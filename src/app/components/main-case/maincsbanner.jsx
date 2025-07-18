@@ -1,0 +1,100 @@
+"use client";
+
+import React from "react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+
+const CasestudyBanner = () => {
+  const pathname = usePathname();
+  return (
+    <>
+      <section
+        className="bg-[#000] py-32 bg-center"
+        style={{
+          backgroundImage: "url('/imgs/spotted-slider/spotted-bg.png')",
+        }}
+      >
+        <div className="max-w-7xl mx-auto px-4">
+          {/* Section Heading */}
+          <div className="mb-12 text-center">
+            <h1
+              className="text-white text-4xl md:text-6xl font-bold"
+              data-aos="fade-up"
+            >
+              Case Study
+            </h1>
+          </div>
+
+          {/* Cards Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {[
+              {
+                title: "E-skills Academy",
+                img: "/imgs/case-study/E-skills.png",
+                link: "/case-studies/Eskills-academy",
+              },
+              {
+                title: "Personafyed",
+                img: "/imgs/case-study/personafyed.png",
+                link: "/case-studies/personafyed",
+              },
+              {
+                title: "Oliono",
+                img: "/imgs/case-study/cs4-img2.png",
+                link: "/case-studies/Oliono",
+              },
+              {
+                title: "PitStopArabia’s",
+                img: "/imgs/case-study/cs5-img1.png",
+                link: "/case-studies/Pitstoparabia",
+              },
+              {
+                title: "RF Salon’s",
+                img: "/imgs/case-study/r-f-title.png",
+                link: "/case-studies/rf-salon",
+              },
+              {
+                title: "AveneDerm’s",
+                img: "/imgs/case-study/cs7-img1.png",
+                link: "/case-studies/Avene-derms",
+              },
+              {
+                title: "Salam Takaful",
+                img: "/imgs/case-study/takaful.png",
+                link: "/case-studies/Salam-takaful",
+              },
+              {
+                title: "Healthy Choices",
+                img: "/imgs/case-study/cs8-img3.png",
+                link: "/case-studies/Healthy-choices",
+              },
+            ].map((item, idx) => (
+              <div key={idx} className="even:lg:mt-5" data-aos="flip-up">
+                <img
+                  src={item.img}
+                  alt={item.title}
+                  className="w-full h-auto rounded-lg mb-4 object-cover"
+                />
+                <div className="flex items-center justify-between">
+                  <h4 className="text-white text-2xl font-semibold">
+                    {item.title}
+                  </h4>
+                  <a
+                    href={item.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-white bg-orange-600 hover:bg-transparent hover:bg-white hover:text-orange-600 px-5 py-2 rounded-full transition whitespace-nowrap"
+                  >
+                    View Case Study
+                  </a>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    </>
+  );
+};
+
+export default CasestudyBanner;

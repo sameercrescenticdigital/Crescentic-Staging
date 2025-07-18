@@ -1,0 +1,230 @@
+"use client";
+import React from "react";
+import Link from "next/link";
+import Image from "next/image";
+import { MapPin, Phone, Mail } from "lucide-react";
+
+const addresses = [
+  {
+    icon: <MapPin size={20} className="text-primary mt-1" />,
+    linesEn: ["160 Robinson Road #14-04", "Singapore (068914)78754"],
+  },
+  {
+    icon: <MapPin size={20} className="text-primary mt-1" />,
+    linesEn: ["5011 Headway Cir Ste 9595", "Austin, TX 78754"],
+  },
+  {
+    icon: <Phone size={20} className="text-primary mt-1" />,
+    linesEn: [
+      <a href="tel:+15125739735" className="underline" key="phone">
+        +1 512-573-9735
+      </a>,
+    ],
+  },
+  {
+    icon: <Mail size={20} className="text-primary mt-1" />,
+    linesEn: [
+      <a
+        href="mailto:sales@crescenticdigital.com"
+        className="underline"
+        key="mail"
+      >
+        sales@crescenticdigital.com
+      </a>,
+    ],
+  },
+];
+
+const socialLinks = [
+  {
+    href: "https://www.facebook.com/crescenticdigital1/",
+    img: "/imgs/contact4.png",
+    alt: "Facebook",
+  },
+  {
+    href: "https://www.instagram.com/crescenticdigital/",
+    img: "/imgs/contact5.png",
+    alt: "Instagram",
+  },
+  {
+    href: "https://pk.linkedin.com/company/crescentic-digital",
+    img: "/imgs/contact1.png",
+    alt: "LinkedIn",
+  },
+  {
+    href: "https://www.behance.net/CrescenticDigital",
+    img: "/imgs/contact2.png",
+    alt: "Behance",
+  },
+  {
+    href: "https://www.pinterest.com/crescentic_digital",
+    img: "/imgs/contact6.png",
+    alt: "Pinterest",
+  },
+];
+
+const overviewLinks = [
+  { href: "/about", label: "About Us" },
+  { href: "/services", label: "Services" },
+  { href: "/case-studies", label: "Case Studies" },
+  { href: "/blog", label: "Blog" },
+  { href: "/contact", label: "Contact Us" },
+];
+
+const webLinks = [
+  {
+    href: "/services/custom-web-development",
+    label: "Custom Web Development",
+  },
+  { href: "/services/ui-ux-design", label: "UI/UX Design Services" },
+  { href: "/services/shopify-development", label: "Shopify Development" },
+  { href: "/services/magento-development", label: "Magento Development" },
+  { href: "/services/wordpress-development", label: "Wordpress Development" },
+  { href: "/services/web-portal-development", label: "Custom Portal" },
+];
+
+const digitalLinks = [
+  {
+    href: "/services/social-media-management",
+    label: "Social Media Marketing & Management",
+  },
+  { href: "/services/email-marketing-services", label: "Email Marketing Services" },
+  {
+    href: "/services/search-engine-optimization",
+    label: "Search Engine Optimization (SEO) Services",
+  },
+  {
+    href: "/services/conversion-rate-optimization",
+    label: "(CRO) Conversion Rate Optimization",
+  },
+];
+
+export default function Footer() {
+  return (
+    <footer
+      className="relative bg-black text-white pt-24 transition-colors duration-300 bg-bottom bg-cover bg-no-repeat"
+      style={{
+        backgroundImage: "url('/imgs/footer-bg.png')",
+      }}
+    >
+      <div className="max-w-7xl mx-auto px-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-left pb-28 ">
+          {/* Logo & Address */}
+          <div className="flex flex-col items-start">
+            <Link href="/" className="inline-block mb-4">
+              <Image
+                width={160}
+                height={160}
+                src="/imgs/crescentic-logo.png"
+                className="mb-4"
+                alt="Crescentic Digital"
+              />
+            </Link>
+
+            <address className="not-italic mb-4 space-y-2">
+              {addresses.map((item, idx) => (
+                <div key={idx} className="flex items-start gap-2 justify-start">
+                  <span className="">{item.icon}</span>
+                  <span>
+                    {item.linesEn.map((line, i) => (
+                      <span key={i} className="block">
+                        {line}
+                      </span>
+                    ))}
+                  </span>
+                </div>
+              ))}
+            </address>
+
+            <div className="flex gap-4 mt-2 items-center">
+              {socialLinks.map((s, i) => (
+                <Link
+                  key={i}
+                  href={s.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:bg-orange-600 rounded-full transition"
+                >
+                  <Image width={32} height={32} src={s.img} alt={s.alt} />
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          {/* Overview */}
+          <div>
+            <h3 className="text-3xl font-bold mb-6">Overview</h3>
+            <ul>
+              {overviewLinks.map((link) => (
+                <li key={link.href} className="mb-2 text-lg custom-animate-link">
+                  <Link
+                    href={link.href}
+                    className="hover:text-orange-600 transition"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Web Solutions */}
+          <div>
+            <h3 className="text-3xl font-bold mb-6">Web Solutions</h3>
+            <ul>
+              {webLinks.map((link) => (
+                <li key={link.href} className="mb-2 text-lg custom-animate-link">
+                  <Link
+                    href={link.href}
+                    className="hover:text-orange-600 transition"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+
+          {/* Digital Marketing */}
+          <div>
+            <h3 className="text-3xl font-bold mb-6">Digital Marketing</h3>
+            <ul>
+              {digitalLinks.map((link) => (
+                <li key={link.href} className="mb-2 text-lg custom-animate-link">
+                  <Link
+                    href={link.href}
+                    className="hover:text-orange-600 transition"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+
+        {/* Bottom Bar */}
+        <div className="flex flex-col md:flex-row justify-between items-center border-t border-gray-700 mt-8 pt-2 pb-2 gap-2 text-sm bg-black">
+          <div className="flex gap-4 items-center">
+            <Link
+              href="/privacy-policy"
+              className="hover:text-orange-600 transition"
+            >
+              Privacy Policy
+            </Link>
+            <span>|</span>
+            <Link
+              href="/terms-and-conditions"
+              className="hover:text-orange-600 transition"
+            >
+              Terms & Conditions
+            </Link>
+          </div>
+          <div className="text-center md:text-right">
+            © 2025 Crescentic Digital.
+          </div>
+        </div>
+      </div>
+    </footer>
+  );
+}

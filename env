@@ -1,0 +1,22 @@
+# SMTP_REV_EMAIL=sales@crescenticdigital.com
+# SMTP_SENDER_EMAIL=salik.taurus@gmail.com
+# SMTP_USERNAME=salik.taurus@gmail.com
+# SMTP_PASSWORD=yivoodnfnmqxhupn
+# SMTP_HOST=smtp.gmail.com
+# SMTP_PORT=587
+# SMTP_USE_TLS=true
+# SMTP_USE_SSL=true
+
+
+SMTP_REV_EMAIL=ubaid@crescenticdigital.com
+SMTP_SENDER_EMAIL=mbilal@crescenticdigital.com
+SMTP_USERNAME=53ae3849e2f510
+SMTP_PASSWORD=35ceba0b5985de
+SMTP_HOST=sandbox.smtp.mailtrap.io
+SMTP_PORT=587
+SMTP_USE_TLS=true
+SMTP_USE_SSL=true
+
+
+NEXT_PUBLIC_RECAPTCHA_SITE_KEY=6LeIxAcTAAAAAJcZVRqyHh71UMIEGNQ_MXjiZKhI
+NEXT_PUBLIC_RECAPTCHA_SECRET_KEY=6LeIxAcTAAAAAGG-vFI1TnRWxMZNFuojJ4WifJWe
