@@ -1,21 +1,15 @@
 "use client";
 
-import React, { useEffect } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { useForm } from "react-hook-form";
 import ReCAPTCHA from "react-google-recaptcha";
 import Script from "next/script";
 
 const Contactsec = () => {
   const { register, handleSubmit, reset } = useForm();
-  const [status, setStatus] = React.useState("");
-  const [recaptchaValue, setRecaptchaValue] = React.useState(null);
-
-  // Re-initialize Calendly widget after script is loaded
-  useEffect(() => {
-    if (typeof window !== "undefined" && window.Calendly) {
-      window.Calendly.initInlineWidgets();
-    }
-  }, []);
+  const [status, setStatus] = useState("");
+  const [recaptchaValue, setRecaptchaValue] = useState(null);
+  const calendlyWidgetRef = useRef(null);
 
   const onSubmit = async (data) => {
     if (!recaptchaValue) {
@@ -41,18 +35,25 @@ const Contactsec = () => {
     }
   };
 
+  const loadCalendly = () => {
+    if (window.Calendly && typeof window.Calendly.initInlineWidget === "function") {
+      window.Calendly.initInlineWidget({
+        url: "https://calendly.com/crescenticdigital-sales",
+        parentElement: calendlyWidgetRef.current,
+        prefill: {},
+        utm: {},
+      });
+    }
+  };
+
   return (
     <section className="bg-orange-600 text-white py-20 overflow-hidden">
       {/* Calendly Script */}
       <Script
-        id="calendly-script"
+        id="calendly-widget"
         src="https://assets.calendly.com/assets/external/widget.js"
         strategy="afterInteractive"
-        onLoad={() => {
-          if (window.Calendly) {
-            window.Calendly.initInlineWidgets();
-          }
-        }}
+        onLoad={loadCalendly}
       />
 
       <div className="max-w-7xl mx-auto px-4">
@@ -68,7 +69,6 @@ const Contactsec = () => {
             </p>
 
             <form className="space-y-6" onSubmit={handleSubmit(onSubmit)}>
-              {/* Row 1: Name + Email */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <input
                   {...register("name", { required: true })}
@@ -84,7 +84,6 @@ const Contactsec = () => {
                 />
               </div>
 
-              {/* Row 2: Phone + Subject */}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <input
                   {...register("phone", { required: true })}
@@ -100,7 +99,6 @@ const Contactsec = () => {
                 />
               </div>
 
-              {/* Message Field */}
               <textarea
                 {...register("message", { required: true })}
                 rows="5"
@@ -108,7 +106,6 @@ const Contactsec = () => {
                 className="w-full px-4 py-3 rounded-md bg-white text-black placeholder-gray-500 focus-visible:outline-none"
               ></textarea>
 
-              {/* reCAPTCHA */}
               <div className="mb-3">
                 {process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY && (
                   <ReCAPTCHA
@@ -118,7 +115,6 @@ const Contactsec = () => {
                 )}
               </div>
 
-              {/* Submit Button */}
               <div className="flex justify-start mt-2">
                 <button
                   type="submit"
@@ -128,7 +124,6 @@ const Contactsec = () => {
                 </button>
               </div>
 
-              {/* Status Message */}
               {status && (
                 <div className="text-sm mt-4 bg-white/20 p-3 rounded">
                   <i className="fa fa-info-circle mr-2"></i>
@@ -138,12 +133,11 @@ const Contactsec = () => {
             </form>
           </div>
 
-          {/* Right Column: Calendly Widget */}
+          {/* Right Column: Calendly Embed */}
           <div className="md:col-span-2" data-aos="fade-left">
             <div
-              className="calendly-inline-widget"
-              data-url="https://calendly.com/crescenticdigital-sales"
-              style={{ minWidth: "100%", height: "100%" }}
+              ref={calendlyWidgetRef}
+              className="w-full h-full min-h-[500px] lg:min-h-[100%]"
             ></div>
           </div>
         </div>
