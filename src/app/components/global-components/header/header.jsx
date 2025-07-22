@@ -214,7 +214,7 @@ const Header = () => {
                             },
                             {
                               label: "Flutter/ Cross-platform",
-                              path: "/services/flutter-platform-development",
+                              path: "/services/flutter-app-development",
                             },
                           ].map(({ label, path }) => (
                             <li key={path} className="custom-animate-link-h">

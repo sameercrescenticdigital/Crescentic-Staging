@@ -1,0 +1,64 @@
+'use client';
+
+import { useEffect, useState } from 'react';
+import { Phone, Mail, ArrowUp, MessageCircle } from 'lucide-react';
+import Link from 'next/link';
+
+export default function FloatingButtons() {
+  const [showScroll, setShowScroll] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setShowScroll(window.scrollY > 200);
+    };
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  const handleScrollTop = () => {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  return (
+    <div className="fixed bottom-4 right-4 flex flex-col items-center space-y-3 z-50">
+      {/* Phone Button */}
+      <Link
+        href="tel:15125739735"
+        aria-label="Call Us"
+        className="bg-black text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg hover:bg-orange-600 transition"
+      >
+        <Phone size={22} />
+      </Link>
+
+      {/* WhatsApp Button */}
+      <Link
+        href="https://api.whatsapp.com/send/?phone=15125739735"
+        target="_blank"
+        aria-label="WhatsApp"
+        className="bg-black text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg hover:bg-green-600 transition"
+      >
+        <MessageCircle size={24} />
+      </Link>
+
+      {/* Email Button */}
+      <Link
+        href="mailto:sales@crescenticdigital.com"
+        aria-label="Email Us"
+        className="bg-black text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg hover:bg-orange-600 transition"
+      >
+        <Mail size={22} />
+      </Link>
+
+      {/* Scroll to Top */}
+      {showScroll && (
+        <button
+          onClick={handleScrollTop}
+          aria-label="Scroll to Top"
+          className="bg-black text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg hover:bg-orange-600 transition"
+        >
+          <ArrowUp size={20} />
+        </button>
+      )}
+    </div>
+  );
+}

@@ -73,7 +73,7 @@ const overviewLinks = [
 
 const webLinks = [
   {
-    href: "/services/custom-web-development",
+    href: "/services/custom-website-development",
     label: "Custom Web Development",
   },
   { href: "/services/ui-ux-design", label: "UI/UX Design Services" },

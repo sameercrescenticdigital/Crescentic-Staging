@@ -1,7 +1,7 @@
 
 import Image from "next/image";
 
-// ✅ Card Component
+// Card Component
 const Card = ({ title, description, icon }) => (
   <div className="bg-transparent p-6 w-full lg:w-72 text-center">
     <Image
@@ -16,13 +16,13 @@ const Card = ({ title, description, icon }) => (
   </div>
 );
 
-// ✅ Data
+// Data
 const processData = [
   {
     title: "Project Research",
     description:
       "Diving deep into your vision to craft tailored strategies and actionable insights.",
-    icon: "/imgs/galaxy-1.png", // ✅ fixed path
+    icon: "/imgs/galaxy-1.png",
   },
   {
     title: "Start Working",
@@ -44,7 +44,7 @@ const processData = [
   },
 ];
 
-// ✅ Section
+// Section
 export default function GalaxySection() {
   return (
     <section
@@ -90,12 +90,12 @@ export default function GalaxySection() {
 
       {/* Glowing Rotating Sun/Orb */}
       <div className="relative">
-        <div className="absolute inset-x-0 h-auto flex justify-center -top-8 z-0 animate-spin rounded-full">
+        <div className="absolute inset-x-0 h-auto flex justify-center md:-top-40 lg:-top-60 z-0 animate-spin">
           <Image
             src="/imgs/sun-orb.png"
             alt="Orbiting Orb"
-            width={500}
-            height={500}
+            width={1000}
+            height={1000}
             unoptimized
           />
         </div>

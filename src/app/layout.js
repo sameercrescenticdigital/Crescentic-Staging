@@ -5,6 +5,7 @@ import AOSInitializer from "./components/global-components/AOSInitializer";
 import Header from "./components/global-components/header/header";
 import Footer from "./components/global-components/footer/footer";
 import CursorDot from "./components/global-components/cusror-dot/cusrordot";
+import FloatingButtons from "./components/global-components/floating-button/floatingButtons";
 import "./styles/globals.css";
 
 const outfit = Outfit({
@@ -53,6 +54,7 @@ export default function RootLayout({ children }) {
         <Header />
         <main className="main-wrapper">{children}</main>
         <Footer />
+        <FloatingButtons />
       </body>
     </html>
   );
