@@ -15,13 +15,14 @@ import React from "react";
 import ServicesBanner from "@/app/components/global-components/services-banner/servicesbanner";
 import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
 import InlineBoxes from "@/app/components/global-components/inline-boxes/inlineboxes";
-import CardsSection from "@/app/components/global-components/cards-section/cardssection";
+import Slider from "@/app/components/global-components/white-slider/slider1";
 import FaqSection from "@/app/components/global-components/Q-A/faq";
 import OrangeBar from "@/app/components/global-components/counter/Orangebar";
 import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
 import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
 export default function ShopifyDevelopment() {
   return (
@@ -36,7 +37,6 @@ export default function ShopifyDevelopment() {
         imageAlt="Custom Contact"
         reverse={true}
       />
-
       <TwoColumnSection
         heading="Our Logo & Branding Services"
         paragraph="Our complete logo and branding services assist companies in developing a powerful visual identity.  From logos to comprehensive brand strategies, we make sure your company is unique and engages with your target market."
@@ -82,48 +82,9 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <CardsSection
-        sectionTitle="Logo & Brand Identity Process"
-        sectionParagraph="Our branding and logo development method guarantees that we comprehend the needs of your company and provide designs that appeal to your target market.  We collaborate closely with you during the whole process."
-        cards={[
-          {
-            number: "01",
-            title: "Discovery & Strategy Session",
-            description:
-              "We start by comprehending your audience, vision and company objectives.  In order to develop a distinctive and powerful brand identity, this session assists us in coordinating our design approach with your goals.",
-          },
-          {
-            number: "02",
-            title: "Audience & Market Research",
-            description:
-              "We carry out in-depth research on industry trends and your target audience.  This guarantees that your branding stands out in your sector and communicates directly to the appropriate audience.",
-          },
-          {
-            number: "03",
-            title: "Logo & Visual Concepts",
-            description:
-              "Our team creates a variety of logo and visual ideas, using imaginative designs to realise your brand's goal.  We make sure the images appeal to your audience and represent your company's ideals.",
-          },
-          {
-            number: "04",
-            title: "Feedback & Iterations",
-            description:
-              "We work together to get your input and improve designs.  This procedure guarantees that your vision is captured in the final branding and that it completely complements your company's identity.",
-          },
-          {
-            number: "05",
-            title: "Brand Book & Asset Delivery",
-            description:
-              "We provide a brand book with rules for using colours, typefaces, logos and other visual components.  We also provide all the resources required for the success of your brand.",
-          },
-          {
-            number: "06",
-            title: "Launch Support",
-            description:
-              "We provide help to make sure everything runs properly during the launch of your brand.  We assist with the new brand identity's implementation on all channels, from digital to print.",
-          },
-        ]}
-      />
+      <CaseStudyBanner />
+      <TestimonialCarousel />│
+      <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for Logo & Brand Identity Service?"
         paragraph="We are experts in developing recognisable brand identities and logos that engage your target market and provide quantifiable outcomes.  Here are some reasons why companies rely on us to make their brand a reality."
@@ -156,6 +117,8 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
+      <GalaxySection />
+      <OrangeBar />
       <FaqSection
         heading="FAQS"
         faqs={[
@@ -186,9 +149,6 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <OrangeBar />
-      <CaseStudyBanner />
-      <TestimonialCarousel />
       <BlogCards />
       <Contactsec />
     </>

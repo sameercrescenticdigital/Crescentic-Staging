@@ -38,7 +38,7 @@ const FaqSection = ({
   };
 
   return (
-    <section className="bg-black text-white px-6 lg:px-8 xl:px-16 py-20">
+    <section className="bg-white text-black px-6 lg:px-8 xl:px-16 py-20">
       <div className="max-w-7xl mx-auto">
         <h2 className="text-center text-5xl mb-10 font-bold">
           {heading}
@@ -46,12 +46,12 @@ const FaqSection = ({
 
         <div className="space-y-2">
           {items.map((faq, index) => (
-            <div key={index} className="bg-gray-900 rounded">
+            <div key={index} className="bg-gray-200 rounded">
               <button
                 onClick={() => toggleAccordion(index)}
                 className="flex w-full justify-between items-center px-4 py-3 mb-0 text-left"
               >
-                <span className="text-base md:text-2xl font-medium text-white">
+                <span className="text-base md:text-2xl font-medium text-black">
                   {faq.question}
                 </span>
                 <span className="w-10 h-10 flex items-center justify-center bg-brand-primary transition-transform duration-300">
@@ -74,7 +74,7 @@ const FaqSection = ({
                 </span>
               </button>
               {activeIndex === index && (
-                <div className="px-4 pb-5 text-white text-base md:text-lg bg-black pt-2">
+                <div className="px-4 pb-5 text-black text-base md:text-lg bg-white pt-2">
                   {faq.answer}
                 </div>
               )}

@@ -51,8 +51,8 @@ export default function Home() {
           className="relative z-20 flex flex-col justify-center items-center h-full text-center text-white px-4"
           data-aos="fade-up"
         >
-          <h1 className="text-4xl md:text-6xl font-bold mb-4">
-            Welcome to Crescentic
+          <h1 className="text-4xl md:text-6xl font-bold mb-4 text-white">
+            <span className="typewriter-effect">Welcome to Crescentic</span>
           </h1>
           <p className="text-lg md:text-xl max-w-xl mb-6">
             We blend creativity with strategy to build bold digital experiences.
@@ -128,7 +128,10 @@ export default function Home() {
         style={{ backgroundImage: "url('/imgs/curve-bg.png')" }}
       >
         <div className="container px-5 py-24 mx-auto">
-          <h2 className="text-3xl text-center mb-10 md:text-5xl font-bold text-gray-900" data-aos="zoom-in-down">
+          <h2
+            className="text-3xl text-center mb-10 md:text-5xl font-bold text-gray-900"
+            data-aos="zoom-in-down"
+          >
             Elevate Your Digital Experience
           </h2>
           <div className="flex flex-col"></div>

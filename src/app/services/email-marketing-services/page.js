@@ -14,13 +14,14 @@ import React from "react";
 import ServicesBanner from "@/app/components/global-components/services-banner/servicesbanner";
 import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
 import InlineBoxes from "@/app/components/global-components/inline-boxes/inlineboxes";
-import CardsSection from "@/app/components/global-components/cards-section/cardssection";
+import Slider from "@/app/components/global-components/white-slider/slider1";
 import FaqSection from "@/app/components/global-components/Q-A/faq";
 import OrangeBar from "@/app/components/global-components/counter/Orangebar";
 import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
 import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
 export default function ShopifyDevelopment() {
   return (
@@ -35,7 +36,6 @@ export default function ShopifyDevelopment() {
         imageAlt="Custom Contact"
         reverse={true}
       />
-
       <TwoColumnSection
         heading="Our Email Marketing Services"
         paragraph="To support the expansion of your company, we provide full-service email marketing.  Our simple, effective and unique strategies guarantee that your emails are seen by the appropriate people and provide results."
@@ -81,48 +81,9 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <CardsSection
-        sectionTitle="Email Marketing Process"
-        sectionParagraph="Our email marketing approach guarantees successful campaigns that use simple, specific methods to engage your audience, increase conversions and provide measurable results."
-        cards={[
-          {
-            number: "01",
-            title: "Strategy Creation",
-            description:
-              "We begin by learning about your target market and company objectives, after which we develop a customised email marketing strategy that maximises engagement and fits your goals.",
-          },
-          {
-            number: "02",
-            title: "List Management",
-            description:
-              "We assist you with creating, purifying and structuring your email list so that it targets the appropriate individuals at the appropriate times, increasing deliverability, engagement and conversion rates.",
-          },
-          {
-            number: "03",
-            title: "Segmentation & Targeting",
-            description:
-              "By segmenting your email list according to behaviour, demographics and interests, we can send each group targeted material that will increase engagement and provide better outcomes.",
-          },
-          {
-            number: "04",
-            title: "Email Design",
-            description:
-              "Our team creates aesthetically pleasing, responsive emails with readable, captivating content that guarantees a flawless experience that motivates clicks, conversions and the intended reaction from your audience.",
-          },
-          {
-            number: "05",
-            title: "Automation Setup",
-            description:
-              "We design automatic processes such as follow-ups, re-engagement sequences and welcome emails to guarantee constant contact and continuous client engagement even when you're not actively running your campaigns.",
-          },
-          {
-            number: "06",
-            title: "Performance Tracking",
-            description:
-              "We keep a careful eye on your email campaigns, monitoring metrics like conversions, click-through rates and open rates. We use this information to optimise and enhance next steps for greater outcomes.",
-          },
-        ]}
-      />
+      <CaseStudyBanner />
+      <TestimonialCarousel />│
+      <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for Email Marketing Services?"
         paragraph="We are a group of reputable email marketing experts committed to assisting companies in expanding using tried-and-true techniques.  Our goal is to maximise return on investment via automation, customisation and quantifiable outcomes."
@@ -155,6 +116,8 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
+      <GalaxySection />
+      <OrangeBar />
       <FaqSection
         heading=" FAQS"
         faqs={[
@@ -188,9 +151,6 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <OrangeBar />
-      <CaseStudyBanner />
-      <TestimonialCarousel />
       <BlogCards />
       <Contactsec />
     </>

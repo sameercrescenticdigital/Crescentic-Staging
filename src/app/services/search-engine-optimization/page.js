@@ -9,13 +9,14 @@ import React from "react";
 import ServicesBanner from "@/app/components/global-components/services-banner/servicesbanner";
 import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
 import InlineBoxes from "@/app/components/global-components/inline-boxes/inlineboxes";
-import CardsSection from "@/app/components/global-components/cards-section/cardssection";
 import FaqSection from "@/app/components/global-components/Q-A/faq";
 import OrangeBar from "@/app/components/global-components/counter/Orangebar";
 import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
 import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import Slider from "@/app/components/global-components/white-slider/slider1";
+import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
 export default function ShopifyDevelopment() {
   return (
@@ -30,7 +31,6 @@ export default function ShopifyDevelopment() {
         imageAlt="Custom Contact"
         reverse={true}
       />
-
       <TwoColumnSection
         heading="SEO Solutions to Accelerate Your Growth"
         paragraph="We offer specialized, results-oriented SEO services that enhance every aspect of your website, from page optimization and technical performance to appealing content, well-chosen keywords and strong backlinks that increase search engine exposure."
@@ -76,48 +76,9 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <CardsSection
-        sectionTitle="Service Engine Optimization (SEO) Process"
-        sectionParagraph="Our SEO approach is made to remain completely in line with Google's changing algorithms while increasing your search exposure, attracting targeted visitors and converting leads."
-        cards={[
-          {
-            number: "01",
-            title: "Deep SEO Audit",
-            description:
-              "To find chances and create a plan that works, we begin with a thorough audit of your website, looking at technical problems, on-page SEO, backlinks, speed and competition.",
-          },
-          {
-            number: "02",
-            title: "Smart Keyword Strategy",
-            description:
-              "We look into high-value, intent-driven keywords that your target audience is using, then arrange and map them to the pages of your website to increase search engine exposure, traffic and company expansion.",
-          },
-          {
-            number: "03",
-            title: "Powerful On-Page Optimization",
-            description:
-              "We enhance the user experience, internal links, headers, metadata and page structure to assist search engines effectively, analyze your website and keep users interested for longer.",
-          },
-          {
-            number: "04",
-            title: "Technical SEO Fixes",
-            description:
-              "We address crawl faults, add schema, speed up load times, handle mobile problems and make sure search engines can easily comprehend, index and rank your website.",
-          },
-          {
-            number: "05",
-            title: "Strategic Content Creation",
-            description:
-              "We create SEO-focused content, such as landing pages, product descriptions, blogs and useful guides, that are designed to be consistent with user intent, raise ranks and entice users to return.",
-          },
-          {
-            number: "06",
-            title: "Growth Through Backlinks",
-            description:
-              "To improve your ranks and reputation in your sector, we establish authority by obtaining high-quality backlinks using secure techniques including outreach, guest blogging and digital public relations.",
-          },
-        ]}
-      />
+      <CaseStudyBanner />
+      <TestimonialCarousel />│
+      <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for SEO?"
         paragraph="We deliver proven SEO strategies backed by experience, research and transparency to help your business grow safely, sustainably, and with real, measurable results."
@@ -150,6 +111,8 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
+      <GalaxySection />
+      <OrangeBar />
       <FaqSection
         heading="FAQS"
         faqs={[
@@ -180,9 +143,6 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <OrangeBar />
-      <CaseStudyBanner />
-      <TestimonialCarousel />
       <BlogCards />
       <Contactsec />
     </>

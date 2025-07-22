@@ -15,13 +15,14 @@ import React from "react";
 import ServicesBanner from "@/app/components/global-components/services-banner/servicesbanner";
 import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
 import InlineBoxes from "@/app/components/global-components/inline-boxes/inlineboxes";
-import CardsSection from "@/app/components/global-components/cards-section/cardssection";
+import Slider from "@/app/components/global-components/white-slider/slider1";
 import FaqSection from "@/app/components/global-components/Q-A/faq";
 import OrangeBar from "@/app/components/global-components/counter/Orangebar";
 import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
 import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
 export default function ShopifyDevelopment() {
   return (
@@ -36,7 +37,6 @@ export default function ShopifyDevelopment() {
         imageAlt="Custom Contact"
         reverse={true}
       />
-
       <TwoColumnSection
         heading="Our Web & App Design Services"
         paragraph="Our web and app design services provide smooth, interesting, and easy-to-use experiences that increase client happiness and conversions.  We create designs that look great on all platforms and devices."
@@ -82,48 +82,9 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <CardsSection
-        sectionTitle="Web & App Design ServicesProcess"
-        sectionParagraph="Our approach to web and app design is easy and successful.  To make sure your product stands out and works effectively, we focus on designing designs that are attractive, practical and easy to use."
-        cards={[
-          {
-            number: "01",
-            title: "Discovery & Research",
-            description:
-              "We begin by learning about your audience and company goals.  We can provide designs that complement your vision and satisfy the demands of your consumers by using the knowledge we get from research.",
-          },
-          {
-            number: "02",
-            title: "Wireframing & Prototyping",
-            description:
-              "To describe the design and functionality, we develop wireframes and prototypes.  This enables us to test concepts, refine them and make sure the design works before proceeding.",
-          },
-          {
-            number: "03",
-            title: "Design & Visuals",
-            description:
-              "Our design team ensures a polished and appealing appearance by bringing the wireframes to life with gorgeous graphics, such as logos, colours and typography that complement your brand.",
-          },
-          {
-            number: "04",
-            title: "Development & Testing",
-            description:
-              "We create the app or website and carry out thorough testing when the design is complete.  This guarantees that everything functions properly across a range of devices and loads quickly.",
-          },
-          {
-            number: "05",
-            title: "Launch & Implementation",
-            description:
-              "We take care of your website or app's launch, making sure everything goes according to plan.  Our staff is there to keep an eye on the process and guarantee an easy user interface and transfer.",
-          },
-          {
-            number: "06",
-            title: "Ongoing Support & Updates",
-            description:
-              "We provide ongoing assistance and frequent updates to maintain the optimisation of your website or app after launch.  We're always willing to address any problems and make changes.",
-          },
-        ]}
-      />
+      <CaseStudyBanner />
+      <TestimonialCarousel />│
+      <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for Web & App Design Services?"
         paragraph="We provide premium, easily navigable web and app designs customised for your company.  Our designs are aesthetically pleasing, useful and user engagement-optimized."
@@ -156,6 +117,8 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
+      <GalaxySection />
+      <OrangeBar />
       <FaqSection
         heading="FAQS"
         faqs={[
@@ -189,9 +152,6 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <OrangeBar />
-      <CaseStudyBanner />
-      <TestimonialCarousel />
       <BlogCards />
       <Contactsec />
     </>

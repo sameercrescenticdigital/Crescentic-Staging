@@ -14,13 +14,14 @@ import React from "react";
 import ServicesBanner from "@/app/components/global-components/services-banner/servicesbanner";
 import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
 import InlineBoxes from "@/app/components/global-components/inline-boxes/inlineboxes";
-import CardsSection from "@/app/components/global-components/cards-section/cardssection";
+import Slider from "@/app/components/global-components/white-slider/slider1";
 import FaqSection from "@/app/components/global-components/Q-A/faq";
 import OrangeBar from "@/app/components/global-components/counter/Orangebar";
 import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
 import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
 export default function ShopifyDevelopment() {
   return (
@@ -35,7 +36,6 @@ export default function ShopifyDevelopment() {
         imageAlt="Custom Contact"
         reverse={true}
       />
-
       <TwoColumnSection
         heading="Our Flutter App Development Services"
         paragraph="Our end-to-end Flutter app development services, which include strategy, design, deployment and continuing support, guarantee high-performing, cross-platform apps that successfully accomplish business goals."
@@ -81,48 +81,9 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <CardsSection
-        sectionTitle="Flutter App Development Process"
-        sectionParagraph="We create demanding Flutter apps using an efficient, agile process that guarantees scalability, performance and solutions that are customized to your company's needs."
-        cards={[
-          {
-            number: "01",
-            title: "Discovery & Strategy Session",
-            description:
-              "We begin by comprehending your project's scope, target users and business objectives.  It allows us in determining the ideal Flutter app solution that fits your functional needs and industry.",
-          },
-          {
-            number: "02",
-            title: "UI/UX Design & Prototyping",
-            description:
-              "Our design team uses Cupertino widgets and Material Design to produce attractive interfaces and user-friendly wireframes.  On both the iOS and Android platforms, this guarantees a smooth, native experience.",
-          },
-          {
-            number: "03",
-            title: "Agile Development & Architecture",
-            description:
-              "We create your app using scalable, clean Flutter code using agile sprints.  Performance and long-term reliability are given top priority in our adaptable architecture, which is built for future expansion.",
-          },
-          {
-            number: "04",
-            title: "Testing & Quality Assurance",
-            description:
-              "Functionality, security, usability and performance are all thoroughly tested for each build, both manually and automatically.  This thorough QA guarantees a faultless, bug-free software experience.",
-          },
-          {
-            number: "05",
-            title: "Launch & Optimization",
-            description:
-              "To guarantee a seamless and successful app launch, we oversee the distribution process to the Play Store and App Store, optimizing metadata and keeping an eye on early user feedback.",
-          },
-          {
-            number: "06",
-            title: "Post-Launch Support",
-            description:
-              "We offer ongoing care and upkeep for your app, which includes security patches, OS compatibility enhancements and the addition of new features based on analytics and user input.",
-          },
-        ]}
-      />
+      <CaseStudyBanner />
+      <TestimonialCarousel />│
+      <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for Flutter App Development?"
         paragraph="We offer skilled solutions to companies that prioritize strategy, innovation and long-term success, guaranteeing measurable outcomes and strong connections."
@@ -155,6 +116,8 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
+      <GalaxySection />
+      <OrangeBar />
       <FaqSection
         heading="FAQS"
         faqs={[
@@ -185,9 +148,6 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <OrangeBar />
-      <CaseStudyBanner />
-      <TestimonialCarousel />
       <BlogCards />
       <Contactsec />
     </>

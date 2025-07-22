@@ -14,13 +14,14 @@ import React from "react";
 import ServicesBanner from "@/app/components/global-components/services-banner/servicesbanner";
 import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
 import InlineBoxes from "@/app/components/global-components/inline-boxes/inlineboxes";
-import CardsSection from "@/app/components/global-components/cards-section/cardssection";
+import Slider from "@/app/components/global-components/white-slider/slider1";
 import FaqSection from "@/app/components/global-components/Q-A/faq";
 import OrangeBar from "@/app/components/global-components/counter/Orangebar";
 import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
 import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
 export default function ShopifyDevelopment() {
   return (
@@ -35,7 +36,6 @@ export default function ShopifyDevelopment() {
         imageAlt="Custom Contact"
         reverse={true}
       />
-
       <TwoColumnSection
         heading="Conversion Rate Optimization Services"
         paragraph="Our Conversion Rate Optimization (CRO) services have a core responsibility and that is to convert each visitor into paying one. We evaluate user behavior, test page layouts, and optimize them. Your site’s performance and visibility are our main duties."
@@ -81,48 +81,9 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <CardsSection
-        sectionTitle="Conversion Rate Optimization Process"
-        sectionParagraph="Our CRO approach finds the factors that prevent users from making a purchase and then makes intelligent adjustments to improve leads, sales and the general functionality of the website without requiring traffic."
-        cards={[
-          {
-            number: "01",
-            title: "Website Performance Audit",
-            description:
-              "We begin by evaluating the usability, structure and speed of your website.  This helps us in identifying any problems that prevent users from clicking, remaining or finishing a form or transaction.",
-          },
-          {
-            number: "02",
-            title: "Audience Behavior Tracking",
-            description:
-              "We look at how visitors navigate your website, what they click, ignore or depart.  This helps us identify their problem areas so that we can improve the design.",
-          },
-          {
-            number: "03",
-            title: "Landing Page Analysis",
-            description:
-              "We thoroughly examine your landing pages to make sure they are understandable, beneficial and easy to use.  Conversion rates may rise significantly with even little adjustments to the content or appearance.",
-          },
-          {
-            number: "04",
-            title: "A/B Testing Execution",
-            description:
-              "To determine what performs best, we test many iterations of layouts, buttons and headlines.  By using A/B testing, we can make informed modifications based on actual user behavior rather than simply assumption or guesswork.",
-          },
-          {
-            number: "05",
-            title: "Funnel Optimization Plan",
-            description:
-              "TWe enhance every stage of your client experience, from the first click to the last transaction.  This makes it easier for more users to navigate your website and do the activity you want.",
-          },
-          {
-            number: "06",
-            title: "Ongoing Reporting & Tweaks",
-            description:
-              "We continue after launch.  To continue increasing your conversions and achieving the greatest outcomes, we continuously monitor data, review results and make minor adjustments.",
-          },
-        ]}
-      />
+      <CaseStudyBanner />
+      <TestimonialCarousel />│
+      <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for Conversion Rate Optimization?"
         paragraph="Our team uses real data, tried-and-true CRO techniques and adjustments that increase sales without spending more money on advertising to help you convert more visitors into customers."
@@ -155,6 +116,8 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
+      <GalaxySection />
+      <OrangeBar />
       <FaqSection
         heading="FAQS"
         faqs={[
@@ -185,9 +148,6 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <OrangeBar />
-      <CaseStudyBanner />
-      <TestimonialCarousel />
       <BlogCards />
       <Contactsec />
     </>

@@ -14,13 +14,14 @@ import React from "react";
 import ServicesBanner from "@/app/components/global-components/services-banner/servicesbanner";
 import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
 import InlineBoxes from "@/app/components/global-components/inline-boxes/inlineboxes";
-import CardsSection from "@/app/components/global-components/cards-section/cardssection";
+import Slider from "@/app/components/global-components/white-slider/slider1";
 import FaqSection from "@/app/components/global-components/Q-A/faq";
 import OrangeBar from "@/app/components/global-components/counter/Orangebar";
 import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
 import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
 export default function ShopifyDevelopment() {
   return (
@@ -35,7 +36,6 @@ export default function ShopifyDevelopment() {
         imageAlt="Custom Contact"
         reverse={true}
       />
-
       <TwoColumnSection
         heading="Search Engine Marketing Services"
         paragraph="Our end-to-end SEM services are designed to increase conversions, click and exposure.  From retargeting to Google Ads, our data-driven strategy guarantees that your investment has the greatest possible financial effect."
@@ -81,48 +81,9 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <CardsSection
-        sectionTitle="Search Engine Marketing Process"
-        sectionParagraph="We use a careful, transparent SEM strategy to assist your company, increase traffic, leads and paid search campaign returns."
-        cards={[
-          {
-            number: "01",
-            title: "Goal Setting First",
-            description:
-              "We start by comprehending your budget, target market and company goals.  This allows us in developing an accurate strategy for a successful sponsored search approach.",
-          },
-          {
-            number: "02",
-            title: "Keyword Research Deep",
-            description:
-              "We determine the most profitable terms by taking into account volume, competition and search intent.  The proper individuals who are prepared to act are drawn to us by these keywords.",
-          },
-          {
-            number: "03",
-            title: "Ad Copy Creation",
-            description:
-              "We create captivating advertising material that corresponds with user searches.  Every advertisement effectively conveys your worth and what you have to offer to get clicks and bring in the appropriate visitors.",
-          },
-          {
-            number: "04",
-            title: "Campaign Setup Done",
-            description:
-              "We create and organize your SEM campaigns on sites like Google and Bing, making sure that targeting, ad groups and bidding tactics are optimized right away.",
-          },
-          {
-            number: "05",
-            title: "Performance Tracking Daily",
-            description:
-              "We keep an eye on your actions in real time to identify issues early.  This saves money and improves results by enabling us to swiftly modify and maintain the effectiveness of your advertisements.",
-          },
-          {
-            number: "06",
-            title: "Optimize And Grow",
-            description:
-              "We test and refine your landing pages, keywords and advertisements on a regular basis.  Reduced expenses, more conversions and improved long-term outcomes are our goals.",
-          },
-        ]}
-      />
+      <CaseStudyBanner />
+      <TestimonialCarousel />│
+      <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for Search Engine Marketing?"
         paragraph="We provide full support, transparent pricing and real results that enable your organization to expand  without misunderstanding. We make performance marketing easy, honest and successful."
@@ -155,6 +116,8 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
+      <GalaxySection />
+      <OrangeBar />
       <FaqSection
         heading="FAQS"
         faqs={[
@@ -186,9 +149,6 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <OrangeBar />
-      <CaseStudyBanner />
-      <TestimonialCarousel />
       <BlogCards />
       <Contactsec />
     </>

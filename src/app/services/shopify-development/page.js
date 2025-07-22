@@ -15,13 +15,14 @@ import React from "react";
 import ServicesBanner from "@/app/components/global-components/services-banner/servicesbanner";
 import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
 import InlineBoxes from "@/app/components/global-components/inline-boxes/inlineboxes";
-import CardsSection from "@/app/components/global-components/cards-section/cardssection";
+import Slider from "@/app/components/global-components/white-slider/slider1";
 import FaqSection from "@/app/components/global-components/Q-A/faq";
 import OrangeBar from "@/app/components/global-components/counter/Orangebar";
 import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
 import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
 export default function ShopifyDevelopment() {
   return (
@@ -36,7 +37,6 @@ export default function ShopifyDevelopment() {
         imageAlt="Custom Contact"
         reverse={true}
       />
-
       <TwoColumnSection
         heading="Our Shopify Expertise"
         paragraph="Future-proof your online store with our end-to-end Shopify development services, built to scale, convert, and perform."
@@ -82,48 +82,9 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <CardsSection
-        sectionTitle="Our Shopify Development Process"
-        sectionParagraph="A proven, collaborative approach to building high-performing Shopify stores crafted to match your brand, engage your audience, and grow your business."
-        cards={[
-          {
-            number: "01",
-            title: "Discovery & Online Consultation",
-            description:
-              "We begin with a thorough session to understand your business goals, product range, brand identity, budget, and unique requirements. Our Shopify experts evaluate your needs and propose the most suitable development plan.",
-          },
-          {
-            number: "02",
-            title: "Custom Design & Planning",
-            description:
-              "Once the strategy is approved, we start designing your store with a focus on clean UI/UX, conversion paths, and mobile responsiveness. You'll receive design previews and updates to ensure complete alignment.",
-          },
-          {
-            number: "03",
-            title: "Development, UAT & QA",
-            description:
-              "Our development team brings your vision to life—building your Shopify store with custom features, apps, and integrations. Rigorous testing (QA) and User Acceptance Testing (UAT) ensure the site works flawlessly across all devices.",
-          },
-          {
-            number: "04",
-            title: "Final Delivery & Launch",
-            description:
-              "After testing and approvals, we launch your store and hand over all assets, documentation, and credentials. Your Shopify store is now ready to drive real business results.",
-          },
-          {
-            number: "05",
-            title: "Support & Store Maintenance",
-            description:
-              "Post-launch, we offer continuous monitoring, bug fixes, performance enhancements, and SEO support to keep your store optimized, secure, and growing.",
-          },
-          {
-            number: "06",
-            title: "Support & Store Maintenance",
-            description:
-              "Post-launch, we offer continuous monitoring, bug fixes, performance enhancements, and SEO support to keep your store optimized, secure, and growing.",
-          },
-        ]}
-      />
+      <CaseStudyBanner />
+      <TestimonialCarousel />│
+      <Slider />
       <InlineBoxes
         heading="Why Our Clients Trust Us"
         paragraph="We're not just developers – we’re your growth partners, focused on sustainable success."
@@ -156,6 +117,8 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
+      <GalaxySection />
+      <OrangeBar />
       <FaqSection
         heading="What People Ask Frequently"
         faqs={[
@@ -187,9 +150,6 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <OrangeBar />
-      <CaseStudyBanner />
-      <TestimonialCarousel />
       <BlogCards />
       <Contactsec />
     </>

@@ -14,13 +14,14 @@ import React from "react";
 import ServicesBanner from "@/app/components/global-components/services-banner/servicesbanner";
 import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
 import InlineBoxes from "@/app/components/global-components/inline-boxes/inlineboxes";
-import CardsSection from "@/app/components/global-components/cards-section/cardssection";
+import Slider from "@/app/components/global-components/white-slider/slider1";
 import FaqSection from "@/app/components/global-components/Q-A/faq";
 import OrangeBar from "@/app/components/global-components/counter/Orangebar";
 import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
 import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
 export default function ShopifyDevelopment() {
   return (
@@ -35,7 +36,6 @@ export default function ShopifyDevelopment() {
         imageAlt="Custom Contact"
         reverse={true}
       />
-
       <TwoColumnSection
         heading="Our Generative AI & Innovation Services"
         paragraph="Our services for generative AI and digital innovation help businesses in harnessing AI's potential to create more intelligent and effective solutions.  Our innovative products improve customer satisfaction and increase efficiency."
@@ -81,48 +81,9 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <CardsSection
-        sectionTitle="Generative AI process"
-        sectionParagraph="Our Generative AI strategy is focused on using modern tools to provide intelligent, customised solutions that boost customer satisfaction and corporate processes.  We help you make AI work."
-        cards={[
-          {
-            number: "01",
-            title: "Discovery & Understanding",
-            description:
-              "We begin by learning about your company's objectives, difficulties, and requirements.  This helps in defining how to incorporate generative AI to maximise benefits and efficiently address issues.",
-          },
-          {
-            number: "02",
-            title: "Data Collection & Analysis",
-            description:
-              "We collect and examine your data to identify patterns and trends.  This stage guarantees the accuracy, applicability and decision-making capacities of the AI models we develop.",
-          },
-          {
-            number: "03",
-            title: "AI Model Development",
-            description:
-              "Our group creates and constructs unique AI models that provide content, automate processes and customise user experiences.  These models are especially made to fit your company's requirements and user preferences.",
-          },
-          {
-            number: "04",
-            title: "Implementation & Integration",
-            description:
-              "We incorporate the AI model into your current systems once it has been built.  We guarantee seamless communication with your platform, ensuring that the AI performs effectively in every step.",
-          },
-          {
-            number: "05",
-            title: "Testing & Optimization",
-            description:
-              "We evaluate the AI solutions extensively to make sure they perform as expected.  We optimise performance by making necessary modifications and enhancements to guarantee optimal user experience and outcomes.",
-          },
-          {
-            number: "06",
-            title: "Ongoing Monitoring & Support",
-            description:
-              "We keep an eye on the AI's performance once it is put into use, updating and improving it as necessary. T o guarantee that the system adapts to your company and technological advancements, we provide continuous support.",
-          },
-        ]}
-      />
+      <CaseStudyBanner />
+      <TestimonialCarousel />│
+      <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for Generative AI Services?"
         paragraph="We provide unique, creative solutions that enhance your company using generative artificial intelligence.  You may engage customers, increase growth and simplify processes with our support."
@@ -155,6 +116,8 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
+      <GalaxySection />
+      <OrangeBar />
       <FaqSection
         heading="FAQS"
         faqs={[
@@ -218,9 +181,6 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <OrangeBar />
-      <CaseStudyBanner />
-      <TestimonialCarousel />
       <BlogCards />
       <Contactsec />
     </>
