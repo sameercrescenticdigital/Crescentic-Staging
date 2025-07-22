@@ -103,7 +103,7 @@ const Header = () => {
 
             {showMegaMenu && (
               <div
-                className={`absolute left-3/4 left-28 -translate-x-1/2 top-12 w-[1100px] bg-white shadow-xl z-50 flex p-4 rounded-3xl transition-all duration-300
+                className={`absolute left-28 -translate-x-1/2 top-12 w-[1100px] bg-white shadow-xl z-50 flex p-4 rounded-3xl transition-all duration-300
       opacity-0 invisible group-hover:visible group-hover:opacity-100`}
                 onMouseEnter={() => setShowMegaMenu(true)}
                 onMouseLeave={() => setShowMegaMenu(false)}

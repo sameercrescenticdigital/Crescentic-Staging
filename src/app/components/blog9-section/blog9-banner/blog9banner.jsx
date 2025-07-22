@@ -32,7 +32,7 @@ const Blog9Banner = () => {
                 />
                 <div>
                   <h6 className="text-white font-semibold">Written By</h6>
-                  <p className="text-white font-medium mt-1">Naseer Ahmed</p>
+                  <p className="text-white font-medium mt-1">Astrid Stark</p>
                 </div>
                 <p className="text-white mt-2 sm:mt-0 text-base">
                   Oct 12, 2024

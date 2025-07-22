@@ -31,7 +31,7 @@ const Blog5Banner = () => {
                 />
                 <div>
                   <h6 className="text-white font-semibold">Written By</h6>
-                  <p className="text-white font-medium mt-1">Ifthiqar mohib</p>
+                  <p className="text-white font-medium mt-1">Sarah Alfredo</p>
                 </div>
                 <p className="text-white mt-2 sm:mt-0 text-base">Feb 03,2025</p>
                 <ul>

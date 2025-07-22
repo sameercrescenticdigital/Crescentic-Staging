@@ -21,6 +21,8 @@ import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
 import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import Slider from "@/app/components/global-components/white-slider/slider1";
+import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
 export default function ShopifyDevelopment() {
   return (
@@ -35,7 +37,6 @@ export default function ShopifyDevelopment() {
         imageAlt="Custom Contact"
         reverse={true}
       />
-
       <TwoColumnSection
         heading="Our Custom Web Development Services"
         paragraph="Our end-to-end web development solutions are built to scale, secure by design, and crafted with a user-first approach delivered entirely by our in-house experts."
@@ -81,48 +82,9 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <CardsSection
-        sectionTitle="Custom Web Development Process"
-        sectionParagraph="A streamlined approach to ensure your website is expertly crafted, thoroughly tested, and fully supported."
-        cards={[
-          {
-            number: "01",
-            title: "Discovery Session",
-            description:
-              "We begin with a detailed consultation to understand your business goals, target audience, unique offerings, budget, and technical requirements. This helps us recommend the most effective development strategy.",
-          },
-          {
-            number: "02",
-            title: "Planning & Proposal",
-            description:
-              "Based on the discovery session, our team creates a tailored project roadmap including timelines, technology stack, and deliverables ensuring clarity before development begins.",
-          },
-          {
-            number: "03",
-            title: "Design & Prototyping",
-            description:
-              "Our UI/UX designers craft wireframes and high-fidelity mockups that align with your brand identity and user needs. You’ll have the chance to review and provide feedback at each stage.",
-          },
-          {
-            number: "04",
-            title: "Development",
-            description:
-              "We build your website using modern, scalable technologies covering both front-end and back-end development. Throughout the process, we keep you in the loop with regular updates.",
-          },
-          {
-            number: "05",
-            title: "Quality Assurance (QA)",
-            description:
-              " Before launch, our QA team rigorously tests the site for functionality, responsiveness, performance, and security. You’ll also review the site to confirm everything meets your expectations.",
-          },
-          {
-            number: "06",
-            title: "Launch & Ongoing Maintenance",
-            description:
-              "We provide the appropriate paperwork, information and training as soon as your site has been approved and operational.  To keep your website safe and effective, we still provide regular upgrades, speed optimisation and regular support.",
-          },
-        ]}
-      />
+      <CaseStudyBanner />
+      <TestimonialCarousel />│
+      <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for Custom Web Development?"
         paragraph="We build high-performing eCommerce experiences that don’t just look great — they convert. Our expert team delivers scalable, optimized, and fully customized solutions across all major platforms."
@@ -156,6 +118,8 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
+      <GalaxySection />
+      <OrangeBar />
       <FaqSection
         heading="FAQS"
         faqs={[
@@ -189,9 +153,6 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <OrangeBar />
-      <CaseStudyBanner />
-      <TestimonialCarousel />
       <BlogCards />
       <Contactsec />
     </>

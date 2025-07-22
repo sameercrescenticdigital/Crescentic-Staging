@@ -1,5 +1,5 @@
-'use client';
-import React, { useEffect, useRef, useState } from 'react';
+"use client";
+import React, { useEffect, useRef, useState } from "react";
 
 const CursorDot = () => {
   const dotRef = useRef(null);
@@ -10,8 +10,10 @@ const CursorDot = () => {
     const dot = dotRef.current;
     const ring = ringRef.current;
 
-    let mouseX = 0, mouseY = 0;
-    let dotX = 0, dotY = 0;
+    let mouseX = 0,
+      mouseY = 0;
+    let dotX = 0,
+      dotY = 0;
 
     const follow = () => {
       dotX += (mouseX - dotX) * 0.15;
@@ -33,26 +35,26 @@ const CursorDot = () => {
 
       const target = e.target;
       const isOrangeSection =
-        target.closest('.orange-section') ||
-        [...target.classList].some((cls) => cls.includes('bg-orange'));
+        target.closest(".orange-section") ||
+        [...target.classList].some((cls) => cls.includes("bg-orange"));
 
       if (isOrangeSection) {
-        dot?.classList.add('bg-black');
-        dot?.classList.remove('bg-orange-600');
+        dot?.classList.add("bg-black");
+        dot?.classList.remove("bg-orange-600");
       } else {
-        dot?.classList.add('bg-orange-600');
-        dot?.classList.remove('bg-black');
+        dot?.classList.add("bg-orange-600");
+        dot?.classList.remove("bg-black");
       }
     };
 
     const handleHover = () => {
-      dot?.classList.add('scale-150');
-      ring?.classList.add('opacity-80', 'scale-125');
+      dot?.classList.add("scale-150");
+      ring?.classList.add("opacity-80", "scale-125");
     };
 
     const handleLeave = () => {
-      dot?.classList.remove('scale-150');
-      ring?.classList.remove('opacity-80', 'scale-125');
+      dot?.classList.remove("scale-150");
+      ring?.classList.remove("opacity-80", "scale-125");
     };
 
     const handleClick = (e) => {
@@ -69,28 +71,32 @@ const CursorDot = () => {
       }, 500);
     };
 
-    window.addEventListener('mousemove', move);
-    window.addEventListener('click', handleClick);
+    window.addEventListener("mousemove", move);
+    window.addEventListener("click", handleClick);
 
-    document.querySelectorAll('a, button, input, textarea, select, label').forEach((el) => {
-      el.addEventListener('mouseenter', handleHover);
-      el.addEventListener('mouseleave', handleLeave);
-    });
+    document
+      .querySelectorAll("a, button, input, textarea, select, label")
+      .forEach((el) => {
+        el.addEventListener("mouseenter", handleHover);
+        el.addEventListener("mouseleave", handleLeave);
+      });
 
     follow();
 
     return () => {
-      window.removeEventListener('mousemove', move);
-      window.removeEventListener('click', handleClick);
-      document.querySelectorAll('a, button, input, textarea, select, label').forEach((el) => {
-        el.removeEventListener('mouseenter', handleHover);
-        el.removeEventListener('mouseleave', handleLeave);
-      });
+      window.removeEventListener("mousemove", move);
+      window.removeEventListener("click", handleClick);
+      document
+        .querySelectorAll("a, button, input, textarea, select, label")
+        .forEach((el) => {
+          el.removeEventListener("mouseenter", handleHover);
+          el.removeEventListener("mouseleave", handleLeave);
+        });
     };
   }, []);
 
   return (
-    <>
+    <div className="hidden md:block">
       <div
         ref={ringRef}
         className="fixed w-10 h-10 border border-orange-400 rounded-full pointer-events-none z-[9998] transition-transform duration-300 ease-out opacity-50 transform -translate-x-1/2 -translate-y-1/2"
@@ -106,7 +112,7 @@ const CursorDot = () => {
           style={{
             left: ripple.x,
             top: ripple.y,
-            transform: 'translate(-50%, -50%)',
+            transform: "translate(-50%, -50%)",
           }}
         />
       ))}
@@ -125,7 +131,7 @@ const CursorDot = () => {
           animation: ripple 0.5s ease-out forwards;
         }
       `}</style>
-    </>
+    </div>
   );
 };
 

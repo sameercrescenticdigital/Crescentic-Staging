@@ -13,13 +13,14 @@ import React from "react";
 import ServicesBanner from "@/app/components/global-components/services-banner/servicesbanner";
 import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
 import InlineBoxes from "@/app/components/global-components/inline-boxes/inlineboxes";
-import CardsSection from "@/app/components/global-components/cards-section/cardssection";
+import Slider from "@/app/components/global-components/white-slider/slider1";
 import FaqSection from "@/app/components/global-components/Q-A/faq";
 import OrangeBar from "@/app/components/global-components/counter/Orangebar";
 import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
 import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
 export default function ShopifyDevelopment() {
   return (
@@ -34,7 +35,6 @@ export default function ShopifyDevelopment() {
         imageAlt="Custom Contact"
         reverse={true}
       />
-
       <TwoColumnSection
         heading="Our Social Media Management Services"
         paragraph="We take care of everything, including content production, advertisements, influencer marketing and community responses, so your social media presence develops with purpose, regularity and understandable outcomes."
@@ -80,48 +80,9 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <CardsSection
-        sectionTitle="Social Media Management Process"
-        sectionParagraph="From brand audit to ongoing optimization, our social media process ensures your content strategy is data-backed, creative, and aligned with your goals."
-        cards={[
-          {
-            number: "01",
-            title: "Audit & Market Research",
-            description:
-              "We examine your existing social media accounts, research your rivals, analyze audience behavior and look at trends to determine what is effective and what you can improve.",
-          },
-          {
-            number: "02",
-            title: "Strategy Development",
-            description:
-              "We create an unique approach for you that includes monthly goals to monitor, the best platforms to employ, content ideas and audience communication techniques.",
-          },
-          {
-            number: "03",
-            title: "Content Creation",
-            description:
-              "Our creative team ensures that everything looks nice and feels appropriate for your business by creating captivating posts, reels, motion graphics and subtitles that your audience will enjoy.",
-          },
-          {
-            number: "04",
-            title: "Publishing & Real-Time Monitoring",
-            description:
-              "We use intelligent technologies to schedule your articles and closely monitor their performance when they go live, keeping an eye on likes, comments and other indicators.",
-          },
-          {
-            number: "05",
-            title: "Paid Campaign Execution",
-            description:
-              "We create and manage advertising campaigns on Facebook, Instagram, TikTok, LinkedIn and other platforms, focusing on the right audience to generate clicks, leads and sales for your company.",
-          },
-          {
-            number: "06",
-            title: "Optimization & Monthly Reporting",
-            description:
-              "We keep eyes on everything, make adjustments when necessary and provide you with straightforward monthly reports that outline our progress, changes and next steps for improved outcomes.",
-          },
-        ]}
-      />
+      <CaseStudyBanner />
+      <TestimonialCarousel />│
+      <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for Social Media Management?"
         paragraph="At Crescentic Digital, we combine creativity, data, and strategy to help brands build strong digital communities and drive real ROI. Here’s why businesses trust us:"
@@ -154,6 +115,8 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
+      <GalaxySection/>
+      <OrangeBar />
       <FaqSection
         heading="FAQS"
         faqs={[
@@ -188,9 +151,6 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <OrangeBar />
-      <CaseStudyBanner />
-      <TestimonialCarousel />
       <BlogCards />
       <Contactsec />
     </>

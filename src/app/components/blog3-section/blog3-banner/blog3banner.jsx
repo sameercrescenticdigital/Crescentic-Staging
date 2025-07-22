@@ -31,7 +31,7 @@ const Blog3Banner = () => {
                 />
                 <div>
                   <h6 className="text-white font-semibold">Written By</h6>
-                  <p className="text-white font-medium mt-1">Sana Gul</p>
+                  <p className="text-white font-medium mt-1">Lura Smith</p>
                 </div>
                 <p className="text-white mt-2 sm:mt-0 text-base">
                   June 22, 2025

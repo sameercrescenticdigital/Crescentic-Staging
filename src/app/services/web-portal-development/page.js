@@ -14,13 +14,14 @@ import React from "react";
 import ServicesBanner from "@/app/components/global-components/services-banner/servicesbanner";
 import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
 import InlineBoxes from "@/app/components/global-components/inline-boxes/inlineboxes";
-import CardsSection from "@/app/components/global-components/cards-section/cardssection";
+import Slider from "@/app/components/global-components/white-slider/slider1";
 import FaqSection from "@/app/components/global-components/Q-A/faq";
 import OrangeBar from "@/app/components/global-components/counter/Orangebar";
 import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
 import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
 export default function ShopifyDevelopment() {
   return (
@@ -35,7 +36,6 @@ export default function ShopifyDevelopment() {
         imageAlt="Custom Contact"
         reverse={true}
       />
-
       <TwoColumnSection
         heading="Our Web Portal Development Services"
         paragraph="Our expertise lies in developing attractive and effective web portals that are customized to your company's requirements, guaranteeing smooth online interactions and peak performance."
@@ -81,48 +81,9 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <CardsSection
-        sectionTitle="Web Portal Development Process"
-        sectionParagraph="We combine strategic planning, technical expertise and design excellence to build high-performing WordPress portals that engage users and grow your business."
-        cards={[
-          {
-            number: "01",
-            title: "Custom WordPress Themes & Plugins",
-            description:
-              "We design and develop tailor-made themes and plugins that are fully aligned with your brand identity and functional needs delivering a unique, seamless experience for your users.",
-          },
-          {
-            number: "02",
-            title: "SEO-Optimized Websites",
-            description:
-              "All our websites follow the latest SEO best practices, including clean code, schema markup, and fast-loading pages helping your site climb search rankings and attract more organic traffic.",
-          },
-          {
-            number: "03",
-            title: "Secure, Fast-Loading Websites",
-            description:
-              "Speed and security are our top priorities. We implement caching, performance optimization, and advanced security measures to ensure your portal loads quickly and stays protected 24/7.",
-          },
-          {
-            number: "04",
-            title: "E-Commerce Solutions",
-            description:
-              "Looking to sell online? We integrate powerful WooCommerce solutions that support smooth shopping experiences, product management, secure payments, and more.",
-          },
-          {
-            number: "05",
-            title: "Responsive, Mobile-First Design",
-            description:
-              "Every portal we build is mobile-first, ensuring flawless functionality and visual appeal on smartphones, tablets, and desktops for a consistently great user experience.",
-          },
-          {
-            number: "06",
-            title: "Ongoing Support & Maintenance",
-            description:
-              "Your success doesn't end at launch. We offer continuous monitoring, regular updates, backups, and on-demand fixes to keep your WordPress portal running at peak performance.",
-          },
-        ]}
-      />
+      <CaseStudyBanner />
+      <TestimonialCarousel />│
+      <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for Custom Web Development?"
         paragraph="We build high-performing eCommerce experiences that don’t just look great — they convert. Our expert team delivers scalable, optimized, and fully customized solutions across all major platforms."
@@ -155,6 +116,8 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
+      <GalaxySection />
+      <OrangeBar />
       <FaqSection
         heading="FAQS"
         faqs={[
@@ -185,9 +148,6 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <OrangeBar />
-      <CaseStudyBanner />
-      <TestimonialCarousel />
       <BlogCards />
       <Contactsec />
     </>

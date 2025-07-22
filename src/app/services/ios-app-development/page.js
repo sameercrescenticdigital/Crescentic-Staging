@@ -14,13 +14,14 @@ import React from "react";
 import ServicesBanner from "@/app/components/global-components/services-banner/servicesbanner";
 import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
 import InlineBoxes from "@/app/components/global-components/inline-boxes/inlineboxes";
-import CardsSection from "@/app/components/global-components/cards-section/cardssection";
+import Slider from "@/app/components/global-components/white-slider/slider1";
 import FaqSection from "@/app/components/global-components/Q-A/faq";
 import OrangeBar from "@/app/components/global-components/counter/Orangebar";
 import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
 import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
 export default function ShopifyDevelopment() {
   return (
@@ -35,7 +36,6 @@ export default function ShopifyDevelopment() {
         imageAlt="Custom Contact"
         reverse={true}
       />
-
       <TwoColumnSection
         heading="Our iOS App Development Services"
         paragraph="We provide full-cycle iOS app development services with the focus on producing user-friendly, high-performing apps.  To guarantee flawless performance, design and functionality for each project, our team makes use of the newest technology."
@@ -81,48 +81,9 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <CardsSection
-        sectionTitle="iOS App Development Process"
-        sectionParagraph="To produce scalable, high-performing iOS apps, we adopt an agile-based approach that guarantees speedy development and smooth user experiences for expansion."
-        cards={[
-          {
-            number: "01",
-            title: "Discovery & Strategy",
-            description:
-              "We begin by knowing your objectives, target market and functional needs.  This helps us in developing a thorough plan to guarantee the success of your iOS app and match it with your corporate goals.",
-          },
-          {
-            number: "02",
-            title: "Wireframing & Prototyping",
-            description:
-              "We concentrate on user flow and app functionality while creating interactive prototypes and user-friendly wireframes.  Before development starts, this helps in picturing the app's user experience, guaranteeing a seamless and interesting trip.",
-          },
-          {
-            number: "03",
-            title: "UI/UX Design",
-            description:
-              "Utilizing Google's Material Design principles, our team creates user-friendly, mobile-first interfaces that are simple and eye-catching. The smooth navigation ensures a smooth and captivating app engagement.",
-          },
-          {
-            number: "04",
-            title: "Agile iOS Development",
-            description:
-              "Our developers construct your project using agile sprints using Swift and SwiftUI, guaranteeing flexibility, transparency and ongoing progress while responding to user feedback for the best possible user experience and performance.",
-          },
-          {
-            number: "05",
-            title: "QA & Device Testing",
-            description:
-              "We carry out thorough human and automated testing on a range of iOS devices to make sure your software runs smoothly and offers the best security, performance and dependability across all suitable devices and iOS versions.",
-          },
-          {
-            number: "06",
-            title: "App Store Deployment",
-            description:
-              "To ensure a seamless and successful app launch, we manage every stage of the App Store deployment, including provisioning profiles, certificates, listing optimization and the final submission.",
-          },
-        ]}
-      />
+      <CaseStudyBanner />
+      <TestimonialCarousel />│
+      <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for iOS App Development?"
         paragraph="Our team of experts offers skilled iOS app development with an agile, user-focused methodology, emphasizing quality, performance and innovation."
@@ -155,6 +116,8 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
+      <GalaxySection />
+      <OrangeBar />
       <FaqSection
         heading="FAQS"
         faqs={[
@@ -185,9 +148,6 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <OrangeBar />
-      <CaseStudyBanner />
-      <TestimonialCarousel />
       <BlogCards />
       <Contactsec />
     </>

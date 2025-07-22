@@ -14,13 +14,14 @@ import React from "react";
 import ServicesBanner from "@/app/components/global-components/services-banner/servicesbanner";
 import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
 import InlineBoxes from "@/app/components/global-components/inline-boxes/inlineboxes";
-import CardsSection from "@/app/components/global-components/cards-section/cardssection";
+import Slider from "@/app/components/global-components/white-slider/slider1";
 import FaqSection from "@/app/components/global-components/Q-A/faq";
 import OrangeBar from "@/app/components/global-components/counter/Orangebar";
 import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
 import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
 export default function ShopifyDevelopment() {
   return (
@@ -35,7 +36,6 @@ export default function ShopifyDevelopment() {
         imageAlt="Custom Contact"
         reverse={true}
       />
-
       <TwoColumnSection
         heading="Magento Development Services Overview"
         paragraph="Use Crescentic Digital's end-to-end development services to fully use Magento, which are made to scale, function and expand with your company."
@@ -81,48 +81,9 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <CardsSection
-        sectionTitle="Magento Development Process"
-        sectionParagraph="We start with an extensive interview to learn about your target market, specific offers, budget, technical needs and company goals.  This enables us to suggest the best growth plan."
-        cards={[
-          {
-            number: "01",
-            title: "Discovery & Planning",
-            description:
-              "Our first step is to comprehend your target market, company goals and particular needs.  This helps in the development of a unique plan that complements your goals and guarantees an easy Magento store setup.",
-          },
-          {
-            number: "02",
-            title: "Custom Design & Development",
-            description:
-              "Our team develops a unique look that is suited to your audience and brand.  We guarantee that the design is user-friendly and responsive, giving customers the best possible shopping experience on all devices.",
-          },
-          {
-            number: "03",
-            title: "Magento Platform Setup",
-            description:
-              "We set up product categories, payment methods, delivery options and other aspects of the Magento platform to meet your company's demands.  This guarantees a strong basis for the functioning of your online store.",
-          },
-          {
-            number: "04",
-            title: "Integration with Third-Party",
-            description:
-              "Our integration of crucial third-party systems, including marketing tools, CRM and ERP, guarantees smooth data flow and operation.  This boosts productivity as well as the general performance and administration of your shop.",
-          },
-          {
-            number: "05",
-            title: "Testing & Quality Assurance",
-            description:
-              "We thoroughly evaluate the website for security, performance and operation before it goes online.  Our quality control method guarantees that your Magento store functions flawlessly and offers customers an ideal experience.",
-          },
-          {
-            number: "06",
-            title: "Launch & Ongoing Support",
-            description:
-              "We utilize the website when it's ready and offer ongoing support.  We keep an eye on performance, address problems and provide regular updates to make sure your store stays optimized and keeps expanding.",
-          },
-        ]}
-      />
+      <CaseStudyBanner />
+      <TestimonialCarousel />│
+      <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for Magento Development?"
         paragraph="Expertly built, performance-driven Magento solutions tailored for growth-focused businesses."
@@ -155,6 +116,8 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
+      <GalaxySection />
+      <OrangeBar />
       <FaqSection
         heading="FAQS"
         faqs={[
@@ -187,9 +150,6 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <OrangeBar />
-      <CaseStudyBanner />
-      <TestimonialCarousel />
       <BlogCards />
       <Contactsec />
     </>

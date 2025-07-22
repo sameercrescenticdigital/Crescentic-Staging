@@ -9,13 +9,14 @@ import React from "react";
 import ServicesBanner from "@/app/components/global-components/services-banner/servicesbanner";
 import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
 import InlineBoxes from "@/app/components/global-components/inline-boxes/inlineboxes";
-import CardsSection from "@/app/components/global-components/cards-section/cardssection";
+import Slider from "@/app/components/global-components/white-slider/slider1";
 import FaqSection from "@/app/components/global-components/Q-A/faq";
 import OrangeBar from "@/app/components/global-components/counter/Orangebar";
 import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
 import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
 export default function ShopifyDevelopment() {
   return (
@@ -30,7 +31,6 @@ export default function ShopifyDevelopment() {
         imageAlt="Custom Contact"
         reverse={true}
       />
-
       <TwoColumnSection
         heading="Our UI/UX Design Services"
         paragraph="Our UI/UX design services provide digital experiences that are easy to use, captivating and simple.  Our goal is to create designs that not only look fantastic but also turn visitors into loyal consumers."
@@ -76,48 +76,9 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <CardsSection
-        sectionTitle="UI/UX Design Workflow Process"
-        sectionParagraph="We use design thinking and user research to develop user-friendly digital experiences that work perfectly on all platforms and devices, are aesthetically pleasing and are simple to use."
-        cards={[
-          {
-            number: "01",
-            title: "Discovery & Audit",
-            description:
-              "We start by learning about your existing user experience, product vision and commercial objectives.  To guarantee a solid design basis, this involves conducting stakeholder interviews, product audits and goal alignment.",
-          },
-          {
-            number: "02",
-            title: "User Research & Personas",
-            description:
-              "We identify the requirements, habits and difficulties of your audience using surveys, interviews and analytics.  To learn how people engage with your product, we develop thorough personas, user journeys and empathy maps.",
-          },
-          {
-            number: "03",
-            title: "Wireframing & UX Flows",
-            description:
-              "We produce flow maps and low-fidelity wireframes that show your design's organisation and flow.  Rapid iterations guarantee that users can finish jobs quickly and with little difficulty.",
-          },
-          {
-            number: "04",
-            title: "Visual UI Design",
-            description:
-              "We use stunning graphics, consistent branding and typography to make interfaces come to life while adhering to accessibility best practices.  For the web, mobile and other devices, our pixel-perfect designs are designed.",
-          },
-          {
-            number: "05",
-            title: "Interactive Prototyping",
-            description:
-              "Before development starts, we may get input and assess usability using clickable prototypes that match the actual user experience.  By doing this, you reduce uncertainty and guarantee that your product is user-ready.",
-          },
-          {
-            number: "06",
-            title: "Handoff to Development + Testing",
-            description:
-              "We provide dev-ready graphics and precise glasses to ensure a seamless transfer.  We use tools like Figma or Zeplin to work with developers and assist quality assurance (QA) to guarantee flawless accuracy.",
-          },
-        ]}
-      />
+      <CaseStudyBanner />
+      <TestimonialCarousel />│
+      <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for UI/UX Design Services?"
         paragraph="Our skilled group of UI/UX designers collaborates with top companies to provide stunning, useful designs that increase conversions.  Our goal is to provide interfaces that are impactful, easy to use and have shown outcomes."
@@ -150,6 +111,8 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
+      <GalaxySection />
+      <OrangeBar />
       <FaqSection
         heading="FAQS"
         faqs={[
@@ -180,9 +143,6 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <OrangeBar />
-      <CaseStudyBanner />
-      <TestimonialCarousel />
       <BlogCards />
       <Contactsec />
     </>

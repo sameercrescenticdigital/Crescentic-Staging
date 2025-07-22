@@ -14,13 +14,14 @@ import React from "react";
 import ServicesBanner from "@/app/components/global-components/services-banner/servicesbanner";
 import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
 import InlineBoxes from "@/app/components/global-components/inline-boxes/inlineboxes";
-import CardsSection from "@/app/components/global-components/cards-section/cardssection";
+import Slider from "@/app/components/global-components/white-slider/slider1";
 import FaqSection from "@/app/components/global-components/Q-A/faq";
 import OrangeBar from "@/app/components/global-components/counter/Orangebar";
 import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
 import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
 export default function ShopifyDevelopment() {
   return (
@@ -35,7 +36,6 @@ export default function ShopifyDevelopment() {
         imageAlt="Custom Contact"
         reverse={true}
       />
-
       <TwoColumnSection
         heading="End-to-End Android App Development Services"
         paragraph="We offer complete Android app development services, from planning and designing the app to launching it and providing continuing support.  Our group guarantees that your app will have scalable, high-performing and simple mobile experiences."
@@ -81,48 +81,9 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <CardsSection
-        sectionTitle="Android App Development Process"
-        sectionParagraph="Our Android app development process uses an agile, transparent methodology that fulfills technical specifications and commercial goals to guarantee high-quality, user-focused products."
-        cards={[
-          {
-            number: "01",
-            title: "Requirement Gathering & Analysis",
-            description:
-              "Understanding your target market, business demands and technological requirements is the first step in helping us develop a clear plan for your app that will help it achieve its goals.",
-          },
-          {
-            number: "02",
-            title: "Wireframing & Prototyping",
-            description:
-              "We create interactive designs and wireframes to show the features and flow of the app, allowing for early user feedback to improve the experience before the implementation.",
-          },
-          {
-            number: "03",
-            title: "UI/UX Design",
-            description:
-              "Utilizing Google's Material Design principles, our team creates user-friendly, mobile-first interfaces that are simple and eye-catching. The smooth navigation ensures a smooth and captivating app engagement.",
-          },
-          {
-            number: "04",
-            title: "Agile Development (Sprints)",
-            description:
-              "We employ agile sprints for continuous improvement, which allows for quicker product rollouts, more flexibility and ongoing real-time input to improve the app and make sure it adapts well to user demands.",
-          },
-          {
-            number: "05",
-            title: "QA, Testing & Play Store Submission",
-            description:
-              "To guarantee security, flawless performance and maximum functionality, we carry out extensive human and automated testing. We also monitor the submission of your app to the Google Play Store.",
-          },
-          {
-            number: "06",
-            title: "Ongoing Support & Updates",
-            description:
-              "We provide ongoing assistance after launch, tracking app performance, resolving issues and releasing updates to keep your app operating smoothly and efficiently.",
-          },
-        ]}
-      />
+      <CaseStudyBanner />
+      <TestimonialCarousel />│
+      <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for Android App Development?"
         paragraph="We provide professional Android app development, offering dependable, high-performing solutions customized to meet your requirements.  We guarantee flawless execution from beginning to end while maintaining dedication to your goals."
@@ -155,6 +116,8 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
+      <GalaxySection />
+      <OrangeBar />
       <FaqSection
         heading="FAQS"
         faqs={[
@@ -180,9 +143,6 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <OrangeBar />
-      <CaseStudyBanner />
-      <TestimonialCarousel />
       <BlogCards />
       <Contactsec />
     </>

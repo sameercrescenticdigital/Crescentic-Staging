@@ -14,13 +14,14 @@ import React from "react";
 import ServicesBanner from "@/app/components/global-components/services-banner/servicesbanner";
 import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
 import InlineBoxes from "@/app/components/global-components/inline-boxes/inlineboxes";
-import CardsSection from "@/app/components/global-components/cards-section/cardssection";
+import Slider from "@/app/components/global-components/white-slider/slider1";
 import FaqSection from "@/app/components/global-components/Q-A/faq";
 import OrangeBar from "@/app/components/global-components/counter/Orangebar";
 import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
 import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
 export default function ShopifyDevelopment() {
   return (
@@ -35,7 +36,6 @@ export default function ShopifyDevelopment() {
         imageAlt="Custom Contact"
         reverse={true}
       />
-
       <TwoColumnSection
         heading="Our Custom WordPress Development Services"
         paragraph="Our WordPress development agency hires hardworking staff, including WordPress developers, UX/UI designers, and digital marketing managers. We do our best to serve our clients with the best possible team."
@@ -81,48 +81,9 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <CardsSection
-        sectionTitle="Custom WordPress Development Process"
-        sectionParagraph="Our WordPress web development process is tailored to your needs and business goals. We keep in mind that during the project, we interact with you and keep you updated on each move."
-        cards={[
-          {
-            number: "01",
-            title: "Discovery & Strategic Planning",
-            description:
-              "We start by learning about your goals, then we establish a clear plan that directs each step of the WordPress design and development process to guarantee that it is in line with your corporate goals.",
-          },
-          {
-            number: "02",
-            title: "UX/UI Design That Converts",
-            description:
-              "We develop user-friendly designs that accurately represent your brand.  After your confirmation, we move forward with development, making sure the design improves user engagement and encourages conversions right away.",
-          },
-          {
-            number: "03",
-            title: "Custom Themes & Plugin ",
-            description:
-              "We create unique themes and strong plugins that are suited to your particular company requirements. We add elements that improve the functioning of your website and make sure it runs smoothly and supports your goals.",
-          },
-          {
-            number: "04",
-            title: "Performance & Security Testing",
-            description:
-              "To guarantee a seamless, safe user experience, we carry out thorough testing for performance, stability and security to make sure your website runs effectively, stays quick and is protected from any dangers.",
-          },
-          {
-            number: "05",
-            title: "Content Migration & Integration",
-            description:
-              "While maintaining data structure and integrity, we guarantee a smooth content conversion to WordPress.  Our staff effortlessly integrates all material, preserving uniformity and enhancing the user interface for enhanced use.",
-          },
-          {
-            number: "06",
-            title: "Ongoing Maintenance & Support",
-            description:
-              "to maintain your WordPress website safe, operational and optimized after launch, we offer continuing support and upgrades that will enable your company to successfully adapt and expand.",
-          },
-        ]}
-      />
+      <CaseStudyBanner />
+      <TestimonialCarousel />│
+      <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for Magento Development?"
         paragraph="Expertly built, performance-driven Magento solutions tailored for growth-focused businesses."
@@ -155,6 +116,8 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
+      <GalaxySection />
+      <OrangeBar />
       <FaqSection
         heading="FAQS"
         faqs={[
@@ -188,9 +151,6 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <OrangeBar />
-      <CaseStudyBanner />
-      <TestimonialCarousel />
       <BlogCards />
       <Contactsec />
     </>

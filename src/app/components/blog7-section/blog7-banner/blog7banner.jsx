@@ -32,7 +32,7 @@ const Blog7Banner = () => {
                 />
                 <div>
                   <h6 className="text-white font-semibold">Written By</h6>
-                  <p className="text-white font-medium mt-1">Shujat Khan</p>
+                  <p className="text-white font-medium mt-1">Russel Warner</p>
                 </div>
                 <p className="text-white mt-2 sm:mt-0 text-base">Oct 17,2024</p>
                 <ul>

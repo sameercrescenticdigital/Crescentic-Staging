@@ -15,13 +15,14 @@ import React from "react";
 import ServicesBanner from "@/app/components/global-components/services-banner/servicesbanner";
 import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
 import InlineBoxes from "@/app/components/global-components/inline-boxes/inlineboxes";
-import CardsSection from "@/app/components/global-components/cards-section/cardssection";
+import Slider from "@/app/components/global-components/white-slider/slider1";
 import FaqSection from "@/app/components/global-components/Q-A/faq";
 import OrangeBar from "@/app/components/global-components/counter/Orangebar";
 import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
 import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
 export default function ShopifyDevelopment() {
   return (
@@ -36,7 +37,6 @@ export default function ShopifyDevelopment() {
         imageAlt="Custom Contact"
         reverse={true}
       />
-
       <TwoColumnSection
         heading="Our Natural Language Processing Services"
         paragraph="We provide advanced technologies to help businesses learn and use language data.  Our NLP services let you make the most of language, whether it's for job automation or customer feedback analysis."
@@ -82,48 +82,9 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <CardsSection
-        sectionTitle="Natural Language Processing Process"
-        sectionParagraph="Our NLP method transforms confused spoken language into knowledge that is both clear and practical.  We take calculated actions to assist your company in better comprehending, organizing and using text."
-        cards={[
-          {
-            number: "01",
-            title: "Collecting the Data",
-            description:
-              "We begin by gathering content from reviews, emails and discussions.  We can better comprehend what others are saying about your company or platform due to this.",
-          },
-          {
-            number: "02",
-            title: "Cleaning the Text",
-            description:
-              "We then eliminate superfluous spaces, symbols and words that are used more than once.  Clear text facilitates learning and improves outcomes for the next stages.",
-          },
-          {
-            number: "03",
-            title: "Understanding the Meaning",
-            description:
-              "We examine the text to determine the true meaning of each word and sentence.  This makes it easier for your system to comprehend actual queries, comments and feedback.",
-          },
-          {
-            number: "04",
-            title: "Finding Important Words",
-            description:
-              "We select the most important words or phrases.  These might be product names, frequent problems or useful suggestions buried in lengthy comments or reviews.",
-          },
-          {
-            number: "05",
-            title: "Checking the Mood",
-            description:
-              "We listen to what others have to say about their feelings, whether they are joyful, angry or uncertain.  This enables you to better comprehend feelings, react appropriately and enhance your offering.",
-          },
-          {
-            number: "06",
-            title: "Giving Clear Output",
-            description:
-              "Lastly, we transform the processed data into clearly accessible insights.  You may make smarter judgments and act quickly and wisely for your business with the aid of charts, summaries and recommendations.",
-          },
-        ]}
-      />
+      <CaseStudyBanner />
+      <TestimonialCarousel />│
+      <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for Natural Language Processing?"
         paragraph="We help your business use language effectively.  Crescentic Digital helps you transform words into actions that increase your success using intelligent technologies, a welcoming team and tangible results."
@@ -156,6 +117,8 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
+      <GalaxySection />
+      <OrangeBar />
       <FaqSection
         heading="FAQS"
         faqs={[
@@ -192,9 +155,6 @@ export default function ShopifyDevelopment() {
           },
         ]}
       />
-      <OrangeBar />
-      <CaseStudyBanner />
-      <TestimonialCarousel />
       <BlogCards />
       <Contactsec />
     </>
