@@ -24,7 +24,7 @@ const Cs4Banner = () => {
               </p>
 
               <Link
-                href="/contact-us"
+                href="/contact#contact-section"
                 className="custom-btn wave-btn text-decoration-none"
               >
                 Contact Us

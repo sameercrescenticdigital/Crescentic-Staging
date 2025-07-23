@@ -31,7 +31,7 @@ export default function ShopifyDevelopment() {
         heading="Smart, Scalable Web Portals Development"
         paragraph="Create more intelligent web portals that are quick, adaptable and scalable to help your organization succeed.  We transform difficult needs into clear, simple platforms."
         buttonText="Request a Custom Quote"
-        buttonLink="#form-section"
+        buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-6-1.png"
         imageAlt="Custom Contact"
         reverse={true}

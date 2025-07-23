@@ -30,7 +30,7 @@ export default function ShopifyDevelopment() {
         heading="Create Consistent Revenue with eCommerce"
         paragraph="Use our experience to build your eCommerce store to boost conversions, attract traffic and guarantee consistent revenues."
         buttonText="Request a Custom Quote"
-        buttonLink="#form-section"
+        buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-3-1.png"
         imageAlt="Custom Contact"
         reverse={true}

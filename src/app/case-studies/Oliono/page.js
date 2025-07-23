@@ -31,7 +31,7 @@ export default function CasestudyPage() {
                 and Real Estate Services"
         imageSrc="/imgs/case-study/oliono-img.png"
         ctaText="Contact Us"
-        ctaLink="/contact-us"
+        ctaLink="/contact#contact-section"
       />
       <LongSection4 />
       <OrangeBar2 counters={customCounters} />

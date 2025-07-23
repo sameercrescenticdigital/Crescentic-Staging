@@ -32,7 +32,7 @@ export default function ShopifyDevelopment() {
         heading="Impressive Web & App Design Solutions"
         paragraph="Using our skills, we develop simple, intuitive designs that keep users interested and convert clicks into devoted clients."
         buttonText="Request a Custom Quote"
-        buttonLink="#form-section"
+        buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-18-1.png"
         imageAlt="Custom Contact"
         reverse={true}

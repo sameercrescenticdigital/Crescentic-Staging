@@ -31,7 +31,7 @@ export default function CasestudyPage() {
                 AveneDerm’s Dermatology Supply Chain"
         imageSrc="/imgs/case-study/Avene-derms-img.png"
         ctaText="Contact Us"
-        ctaLink="/contact-us"
+        ctaLink="/contact#contact-section"
       />
       <LongSection7 />
       <OrangeBar2 counters={customCounters} />

@@ -31,7 +31,7 @@ export default function CasestudyPage() {
                 Magento eCommerce Development"
         imageSrc="/imgs/case-study/Pitstoparabia-img.png"
         ctaText="Contact Us"
-        ctaLink="/contact-us"
+        ctaLink="/contact#contact-section"
       />
       <LongSection5 />
       <OrangeBar2 counters={customCounters} />

@@ -32,7 +32,7 @@ export default function ShopifyDevelopment() {
         heading="Custom Solutions. Maximum Performance"
         paragraph="We design user-friendly, safe and scalable websites that efficiently provide results and increase conversions."
         buttonText="Request a Custom Quote"
-        buttonLink="#form-section"
+        buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-2-1.png"
         imageAlt="Custom Contact"
         reverse={true}

@@ -31,7 +31,7 @@ export default function ShopifyDevelopment() {
         heading="Smart CRO Tweaks to Boost Conversions"
         paragraph="Use CRO to convert more visitors into purchases.  With improved results and no more advertising, we test, adjust and increase your sales."
         buttonText="Request a Custom Quote"
-        buttonLink="#form-section"
+        buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-14-1.png"
         imageAlt="Custom Contact"
         reverse={true}

@@ -31,7 +31,7 @@ export default function ShopifyDevelopment() {
         heading="Transform Your Business with Generative AI"
         paragraph="We build unique online and mobile applications using generative AI to enhance user experiences, improve steps and boost business growth."
         buttonText="Request a Custom Quote"
-        buttonLink="#form-section"
+        buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-19-1.png"
         imageAlt="Custom Contact"
         reverse={true}

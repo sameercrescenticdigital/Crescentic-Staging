@@ -51,7 +51,7 @@ const TestimonialCarousel = () => {
           </p>
           <div className=" mt-6">
             <Link
-              href="/contact"
+              href="/contact#contact-section"
               className="bg-white text-gray-500 border border-gray-500 px-6 py-3 rounded-full font-semibold hover:border hover:border-orange-600 hover:text-white hover:bg-orange-600 transition"
             >
               Contact Us

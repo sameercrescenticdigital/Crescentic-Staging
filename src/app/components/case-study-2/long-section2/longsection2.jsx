@@ -34,7 +34,7 @@ const LongSection2 = () => {
               data-aos="fade-up"
               height={900}
               alt="Hero Image"
-              className=" object-cover rounded-xl mb-6"
+              className="w-full object-cover rounded-xl mb-6"
             />
 
             {/* Paragraph */}

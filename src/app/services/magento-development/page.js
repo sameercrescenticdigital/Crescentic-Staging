@@ -31,7 +31,7 @@ export default function ShopifyDevelopment() {
         heading="Engage Audience with Magento"
         paragraph="Our Magento development company uses unique development, platform migration, optimization, API integration"
         buttonText="Request a Custom Quote"
-        buttonLink="#form-section"
+        buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-4-1.png"
         imageAlt="Custom Contact"
         reverse={true}

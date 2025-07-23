@@ -31,7 +31,7 @@ export default function ShopifyDevelopment() {
         heading="iOS App Development Excellencet"
         paragraph=" We build high-performing iOS apps that look stunning, and work best. Smooth UI. Scalable backend. Secure code."
         buttonText="Request a Custom Quote"
-        buttonLink="#form-section"
+        buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-9-1.png"
         imageAlt="Custom Contact"
         reverse={true}

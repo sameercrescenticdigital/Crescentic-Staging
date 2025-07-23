@@ -31,7 +31,7 @@ export default function ShopifyDevelopment() {
         heading="Smooth, High-Performance Flutter Development"
         paragraph="Using a single codebase, develop, design and launch your application immediately across all platforms.  Get started on your cross-platform adventure right away."
         buttonText="Request a Custom Quote"
-        buttonLink="#form-section"
+        buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-10-1.png"
         imageAlt="Custom Contact"
         reverse={true}

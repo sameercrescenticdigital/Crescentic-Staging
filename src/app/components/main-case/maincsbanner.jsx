@@ -79,14 +79,14 @@ const CasestudyBanner = () => {
                   <h4 className="text-white text-2xl font-semibold">
                     {item.title}
                   </h4>
-                  <a
+                  <Link
                     href={item.link}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-white bg-orange-600 hover:bg-transparent hover:bg-white hover:text-orange-600 px-5 py-2 rounded-full transition whitespace-nowrap"
                   >
                     View Case Study
-                  </a>
+                  </Link>
                 </div>
               </div>
             ))}

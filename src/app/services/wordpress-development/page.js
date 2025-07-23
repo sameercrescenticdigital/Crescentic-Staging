@@ -31,7 +31,7 @@ export default function ShopifyDevelopment() {
         heading="Drive Growth with Custom WordPress"
         paragraph="Utilize our WordPress development services to create an adaptable website with limitless customisation, plugins and SEO optimisation."
         buttonText="Request a Custom Quote"
-        buttonLink="#form-section"
+        buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-5-1.png"
         imageAlt="Custom Contact"
         reverse={true}

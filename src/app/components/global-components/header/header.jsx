@@ -56,11 +56,10 @@ const Header = () => {
   return (
     <header className="w-full fixed top-0 z-50">
       <nav
-        className={`transition-all duration-700 ease-in-out ${
-          scrolled
+        className={`transition-all duration-700 ease-in-out ${scrolled
             ? "bg-black/60 backdrop-blur-[20px] px-4 py-4 mt-2 max-w-6xl"
             : "bg-transparent px-6 py-4 mt-2 max-w-full"
-        } mx-auto rounded-[100px] flex items-center justify-between`}
+          } mx-auto rounded-[100px] flex items-center justify-between`}
       >
         {/* Logo */}
         <div className="flex-1">
@@ -68,9 +67,8 @@ const Header = () => {
             <img
               src="/imgs/crescentic-logo.png"
               alt="Crescentic Digital"
-              className={`transition-all duration-700 ${
-                scrolled ? "w-32" : "w-44"
-              } h-auto`}
+              className={`transition-all duration-700 ${scrolled ? "w-32" : "w-44"
+                } h-auto`}
             />
           </Link>
         </div>
@@ -129,12 +127,11 @@ const Header = () => {
                     <button
                       key={item.id}
                       onMouseEnter={() => setHoveredBox(item.id)}
-                      className={`text-left block px-4 py-3 font-semibold rounded-md transition shadow-xl mb-3 text-center
-        ${
-          hoveredBox === item.id
-            ? "text-white bg-gradient-to-r from-[#d65f00] to-[#fe7201]"
-            : "text-gray-700 hover:text-white hover:bg-gradient-to-r hover:from-[#d65f00] hover:to-[#fe7201]"
-        }`}
+                      className={`block px-4 py-3 font-semibold rounded-md transition shadow-xl mb-3 text-center
+        ${hoveredBox === item.id
+                          ? "text-white bg-gradient-to-r from-[#d65f00] to-[#fe7201]"
+                          : "text-gray-700 hover:text-white hover:bg-gradient-to-r hover:from-[#d65f00] hover:to-[#fe7201]"
+                        }`}
                     >
                       {item.label}
                     </button>
@@ -185,11 +182,10 @@ const Header = () => {
                               <Link
                                 key={path}
                                 href={path}
-                                className={`block py-1 text-md  ${
-                                  pathname === path
+                                className={`block py-1 text-md  ${pathname === path
                                     ? "text-orange-600 font-semibold"
                                     : "text-gray-900 hover:text-orange-600"
-                                }`}
+                                  }`}
                               >
                                 {label}
                               </Link>
@@ -221,11 +217,10 @@ const Header = () => {
                               <Link
                                 key={path}
                                 href={path}
-                                className={`block py-1 text-md ${
-                                  pathname === path
+                                className={`block py-1 text-md ${pathname === path
                                     ? "text-orange-600 font-semibold"
                                     : "text-gray-900 hover:text-orange-600"
-                                }`}
+                                  }`}
                               >
                                 {label}
                               </Link>
@@ -269,11 +264,10 @@ const Header = () => {
                             <Link
                               key={path}
                               href={path}
-                              className={`block py-1 text-md ${
-                                pathname === path
+                              className={`block py-1 text-md ${pathname === path
                                   ? "text-orange-600 font-semibold"
                                   : "text-gray-900 hover:text-orange-600"
-                              }`}
+                                }`}
                             >
                               {label}
                             </Link>
@@ -308,11 +302,10 @@ const Header = () => {
                             <Link
                               key={path}
                               href={path}
-                              className={`block py-1 text-md ${
-                                pathname === path
+                              className={`block py-1 text-md ${pathname === path
                                   ? "text-orange-600 font-semibold"
                                   : "text-gray-900 hover:text-orange-600"
-                              }`}
+                                }`}
                             >
                               {label}
                             </Link>
@@ -345,11 +338,10 @@ const Header = () => {
                             <Link
                               key={path}
                               href={path}
-                              className={`block py-1 text-md ${
-                                pathname === path
+                              className={`block py-1 text-md ${pathname === path
                                   ? "text-orange-600 font-semibold"
                                   : "text-gray-900 hover:text-orange-600"
-                              }`}
+                                }`}
                             >
                               {label}
                             </Link>
@@ -381,7 +373,7 @@ const Header = () => {
         <div className="hidden xl:flex items-center justify-end gap-4 flex-1">
           <div className="fancy-border">
             <Link
-              href="/contact"
+              href="/contact#contact-section"
               className="relative z-10 bg-black text-white font-bold px-8 py-2 text-lg rounded-full flex items-center gap-2 hover:bg-orange-500 hover:text-white transition"
             >
               Contact
@@ -770,7 +762,7 @@ const Header = () => {
               </Link>
               <div className="fancy-border">
                 <Link
-                  href="/contact"
+                  href="/contact#contact-section"
                   className="relative z-10 bg-orange-600 text-white font-bold mx-auto px-24 py-2 text-lg rounded-full flex items-center gap-2 hover:bg-transparent hover:text-white transition"
                 >
                   Contact

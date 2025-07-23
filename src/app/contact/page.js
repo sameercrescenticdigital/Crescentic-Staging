@@ -1,3 +1,6 @@
+import Link from "next/link";
+import Image from "next/image";
+
 export const metadata = {
   title: " Contact Crescentic Digital | Let’s Build Something Great",
   description:
@@ -42,12 +45,12 @@ export default function About() {
               project ideas, or want to explore a collaboration, this is the
               best way to reach us. Let’s build something great together.
             </p>
-            <a
-              href="#contact"
+            <Link
+              href="#contact-section"
               className="inline-block bg-transparent border mt-6 border-white text-white px-6 py-3 rounded-full font-medium hover:bg-orange-600 hover:text-white hover:border-orange-600 transition"
             >
               Let’s Get Started
-            </a>
+            </Link>
           </div>
 
           {/* Image Section */}

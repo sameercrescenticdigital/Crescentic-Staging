@@ -31,7 +31,7 @@ export default function ShopifyDevelopment() {
         heading="Smart and Functional App Development"
         paragraph="We develop Android apps that are slick, quick and useful, with unique designs, clean code and all the functionality you want."
         buttonText="Request a Custom Quote"
-        buttonLink="#form-section"
+        buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-8-1.png"
         imageAlt="Custom Contact"
         reverse={true}

@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import React from "react";
 
 const ServicesBanner = ({
@@ -11,7 +12,7 @@ form — we’ll get back to you shortly. Whether you have questions,
 project ideas, or want to explore a collaboration, this is the best
 way to reach us. Let’s build something great together.`,
   buttonText = "Let’s Get Started",
-  buttonLink = "#contact",
+  buttonLink = "#contact-section",
   imageSrc = "/imgs/contact/contact-main.png",
   imageAlt = "Contact Image",
 }) => {
@@ -32,12 +33,12 @@ way to reach us. Let’s build something great together.`,
         >
           <h1 className="text-4xl md:text-6xl font-bold mb-4">{heading}</h1>
           <p className="text-lg md:text-xl max-w-2xl">{paragraph}</p>
-          <a
+          <Link
             href={buttonLink}
             className="inline-block bg-transparent border mt-6 border-white text-white px-6 py-3 rounded font-medium hover:bg-orange-600 hover:text-white hover:border-orange-600 transition"
           >
             {buttonText}
-          </a>
+          </Link>
         </div>
 
         {/* Image Section */}

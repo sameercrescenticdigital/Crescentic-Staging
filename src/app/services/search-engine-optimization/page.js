@@ -26,7 +26,7 @@ export default function ShopifyDevelopment() {
         heading="SEO That Accelerates Your Success"
         paragraph="Our SEO services increase your ranks, foster trust and increase conversions through skilled planning, thorough study and skilled performance."
         buttonText="Request a Custom Quote"
-        buttonLink="#form-section"
+        buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-11-1.png"
         imageAlt="Custom Contact"
         reverse={true}

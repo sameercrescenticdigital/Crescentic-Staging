@@ -32,7 +32,7 @@ export default function ShopifyDevelopment() {
         heading="Unlock Smart Insights with NLP Technology"
         paragraph="Our NLP solution assists you in understanding text, reviewing client comments and converting words into understandable and useful data."
         buttonText="Request a Custom Quote"
-        buttonLink="#form-section"
+        buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-20-1.png"
         imageAlt="Custom Contact"
         reverse={true}

@@ -30,7 +30,7 @@ export default function ShopifyDevelopment() {
         heading="Grow Your Client With Social Media Management"
         paragraph="We create, schedule and analyze your social media to attract more people. Right strategy, right channels, real results."
         buttonText="Request a Custom Quote"
-        buttonLink="#form-section"
+        buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-13-1.png"
         imageAlt="Custom Contact"
         reverse={true}

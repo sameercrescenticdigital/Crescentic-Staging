@@ -31,7 +31,7 @@ export default function ShopifyDevelopment() {
         heading="Drive More Clicks with Email Marketing "
         paragraph="We provide expert email marketing with simple tools, clear reports, and proven strategies to reach your audience."
         buttonText="Request a Custom Quote"
-        buttonLink="#form-section"
+        buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-15-1.png"
         imageAlt="Custom Contact"
         reverse={true}

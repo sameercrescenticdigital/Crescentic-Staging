@@ -31,7 +31,7 @@ export default function ShopifyDevelopment() {
         heading="Creating Smart, Future-Ready React Websites"
         paragraph="We create optimized, high-performing React websites that are easy to use and trusted by teams who expect perfection."
         buttonText="Request a Custom Quote"
-        buttonLink="#form-section"
+        buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-7-1.png"
         imageAlt="Custom Contact"
         reverse={true}

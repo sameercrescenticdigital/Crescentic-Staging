@@ -10,7 +10,7 @@ const HeroCaseBanner = ({
   description = "Custom Web Development for Eskills Academy to Enhance Online Learning Experience.",
   imageSrc = "/imgs/case-study/case-study.png",
   ctaText = "Contact Us",
-  ctaLink = "/contact-us",
+  ctaLink = "/contact#contact-section",
 }) => {
   return (
     <section

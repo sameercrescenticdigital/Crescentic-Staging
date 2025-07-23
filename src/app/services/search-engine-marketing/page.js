@@ -31,7 +31,7 @@ export default function ShopifyDevelopment() {
         heading="Boost Your Business With Search Engine Marketing"
         paragraph="We develop ROI-driven paid SEM solutions that convert ad clicks into leads, increased conversions and measurable company expansion."
         buttonText="Request a Custom Quote"
-        buttonLink="#form-section"
+        buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-12-1.png"
         imageAlt="Custom Contact"
         reverse={true}

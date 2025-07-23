@@ -32,7 +32,7 @@ export default function ShopifyDevelopment() {
         heading="Design Logos That Drive Conversions"
         paragraph="Your first impression is your logo.  Our branding services provide striking, enduring designs that set you apart.  Together, let's create something incredible!"
         buttonText="Request a Custom Quote"
-        buttonLink="#form-section"
+        buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-17-1.png"
         imageAlt="Custom Contact"
         reverse={true}

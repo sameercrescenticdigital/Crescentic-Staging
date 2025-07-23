@@ -32,7 +32,7 @@ export default function CasestudyPage() {
                 Salon Professional Beauty Supply Business"
         imageSrc="/imgs/case-study/R-F-Salons-img.png"
         ctaText="Contact Us"
-        ctaLink="/contact-us"
+        ctaLink="/contact#contact-section"
       />
       <LongSection6 />
       <OrangeBar2 counters={customCounters} />

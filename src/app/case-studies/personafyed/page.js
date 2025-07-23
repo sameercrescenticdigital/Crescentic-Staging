@@ -24,7 +24,7 @@ export default function CasestudyPage() {
                 Event Tech Platform."
         imageSrc="/imgs/case-study/personafyed-img.png"
         ctaText="Contact Us"
-        ctaLink="/contact-us"
+        ctaLink="/contact#contact-section"
       />
       <LongSection3 />
       <OrangeBar2 />

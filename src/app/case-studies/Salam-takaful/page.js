@@ -24,7 +24,7 @@ export default function CasestudyPage() {
                 Salaam Takaful"
         imageSrc="/imgs/case-study/takaful.png"
         ctaText="Contact Us"
-        ctaLink="/contact-us"
+        ctaLink="/contact#contact-section"
       />
       <LongSection />
       <OrangeBar2 />

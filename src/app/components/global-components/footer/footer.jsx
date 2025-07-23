@@ -16,21 +16,22 @@ const addresses = [
   {
     icon: <Phone size={20} className="text-primary mt-1" />,
     linesEn: [
-      <a href="tel:+15125739735" className="underline" key="phone">
+      <Link target="_black" href="tel:+15125739735" className="underline" key="phone">
         +1 512-573-9735
-      </a>,
+      </Link>,
     ],
   },
   {
     icon: <Mail size={20} className="text-primary mt-1" />,
     linesEn: [
-      <a
+      <Link
+        target="_black"
         href="mailto:sales@crescenticdigital.com"
         className="underline"
         key="mail"
       >
         sales@crescenticdigital.com
-      </a>,
+      </Link>,
     ],
   },
 ];
@@ -68,7 +69,7 @@ const overviewLinks = [
   { href: "/services", label: "Services" },
   { href: "/case-studies", label: "Case Studies" },
   { href: "/blog", label: "Blog" },
-  { href: "/contact", label: "Contact Us" },
+  { href: "/contact#contact-section", label: "Contact Us" },
 ];
 
 const webLinks = [

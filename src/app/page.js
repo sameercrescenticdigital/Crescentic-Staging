@@ -13,6 +13,7 @@ import CaseStudyBanner from "./components/case-study-sec/casestudy";
 import BlogCards from "./components/global-components/recent-blogs/blogcards";
 import GalaxySection from "./components/global-components/galaxy-section/galaxysection";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import Link from "next/link";
 
 export default function Home() {
   const [dir, setDir] = useState("ltr");
@@ -57,12 +58,12 @@ export default function Home() {
           <p className="text-lg md:text-xl max-w-xl mb-6">
             We blend creativity with strategy to build bold digital experiences.
           </p>
-          <a
+          <Link
             href="/services"
             className="bg-orange-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-transparent hover:border hover:text-orange-600 transition"
           >
             Explore Services
-          </a>
+          </Link>
         </div>
       </section>
 
@@ -100,12 +101,12 @@ export default function Home() {
               empowering businesses to achieve new heights of success and
               growth.
             </p>
-            <a
-              href="/contact"
+            <Link
+              href="/contact#contact-section"
               className="inline-block bg-transparent border border-black text-black px-6 py-3 rounded-full font-medium hover:bg-orange-600 hover:text-white hover:border-orange-600 transition"
             >
               Get Started Now
-            </a>
+            </Link>
           </div>
 
           {/* Right Image */}

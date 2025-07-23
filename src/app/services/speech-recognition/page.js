@@ -32,7 +32,7 @@ export default function ShopifyDevelopment() {
         heading="Speech Recognition That Boosts Efficiency"
         paragraph="Our speech recognition technology converts spoken words into text, saving time, effort and simplifying daily activities."
         buttonText="Request a Custom Quote"
-        buttonLink="#form-section"
+        buttonLink="/contact#contact-section"
          headingClass = "typewriter-effect"
         imageSrc="/imgs/services/title-21-1.png"
         imageAlt="Custom Contact"

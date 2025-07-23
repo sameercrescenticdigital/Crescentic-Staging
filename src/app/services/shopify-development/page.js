@@ -32,7 +32,7 @@ export default function ShopifyDevelopment() {
         heading="Shopify Design & Development Experts"
         paragraph="Develop, design, launch, and maintain your search-engine-optimized Shopify website for your e-commerce business with us."
         buttonText="Request a Custom Quote"
-        buttonLink="#form-section"
+        buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-1-1.png"
         imageAlt="Custom Contact"
         reverse={true}

@@ -41,7 +41,7 @@ const Form = () => {
         data-aos="fade-up"
         data-aos-duration="4000"
       >
-        <div className="bg-orange-600 px-4 sm:px-8 md:px-12 lg:px-20 py-10 sm:py-14 md:py-20 relative -top-5 rounded-lg shadow-lg">
+        <div id="contact-section" className="bg-orange-600 px-4 sm:px-8 md:px-12 lg:px-20 py-10 sm:py-14 md:py-20 relative -top-5 rounded-lg shadow-lg">
           <h4 className="w-full text-xl text-center mb-4 text-white font-semibold">
             Contact Us
           </h4>

@@ -26,7 +26,7 @@ export default function ShopifyDevelopment() {
         heading="UI/UX Design That Drives Sales"
         paragraph="We create high-converting UI/UX designs for apps, websites, and software, trusted by Fortune 500s and certified professionals."
         buttonText="Request a Custom Quote"
-        buttonLink="#form-section"
+        buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-16-1.png"
         imageAlt="Custom Contact"
         reverse={true}

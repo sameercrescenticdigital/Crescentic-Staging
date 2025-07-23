@@ -32,8 +32,8 @@ export default function CaseStudyBanner() {
             </h4>
             <div>
               <Link
-                target="_blank"
-                rel="noopener noreferrer"
+                // target="_blank"
+                // rel="noopener noreferrer"
                 href="/case-studies/Eskills-academy"
                 className="inline-block bg-transparent border text-white px-5 py-2 rounded-full font-medium hover:bg-white hover:text-orange-600 transition"
               >
@@ -58,8 +58,8 @@ export default function CaseStudyBanner() {
             </h4>
             <div>
               <Link
-                target="_blank"
-                rel="noopener noreferrer"
+                // target="_blank"
+                // rel="noopener noreferrer"
                 href="/case-studies/personafyed"
                 className="inline-block bg-transparent border text-white px-5 py-2 rounded-full font-medium hover:bg-white hover:text-orange-600 transition"
               >

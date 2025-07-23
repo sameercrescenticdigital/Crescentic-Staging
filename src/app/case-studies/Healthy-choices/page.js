@@ -30,7 +30,7 @@ export default function CasestudyPage() {
                 Application with proper UX & UI Design."
         imageSrc="/imgs/case-study/healthy-choices-title.png"
         ctaText="Contact Us"
-        ctaLink="/contact-us"
+        ctaLink="/contact#contact-section"
       />
       <LongSection8 />
       <OrangeBar2 counters={customCounters} />
