@@ -12,8 +12,8 @@ const Blog2Section = () => {
         <div className="max-w-screen-xl mx-auto px-4">
           <div className="flex flex-wrap -mx-4">
             <div className="w-full lg:w-2/3 px-4">
-              <div className="bg-gray-300 p-5 rounded-lg ">
-                <h2 className="text-black mb-3 ms-2 text-2xl">Key Takeways</h2>
+              <div className="bg-[#f4f4f4] p-5 rounded-lg ">
+                <h2 className="text-black mb-3 font-bold text-2xl">Key Takeways</h2>
                 <ul className="text-black space-y-4 list-disc pl-5">
                   <li>
                     <span className="font-semibold text-lg">
@@ -281,7 +281,7 @@ const Blog2Section = () => {
             </div>
             <div className="w-full lg:w-1/3 px-4" data-aos="fade-left">
               <MiniForm />
-              <div className="bg-gray-200 rounded-lg p-5 mt-5">
+              <div className="bg-[#f4f4f4] rounded-lg p-5 mt-5">
                 <h2 className="font-bold text-lg mb-3">Trending Posts</h2>
                 <Link
                   href="/blog/the-role-of-staff-augmentation-in-driving-growth"
@@ -355,7 +355,7 @@ const Blog2Section = () => {
                   </div>
                 </Link>
               </div>
-              <div className="bg-gray-200 rounded-lg p-5 mt-5" data-aos="fade-left">
+              <div className="bg-[#f4f4f4] rounded-lg p-5 mt-5" data-aos="fade-left">
                 <h2 className="font-bold text-lg mb-3">Related Blogs</h2>
                 <Link
                   href="/blog/is-an-eCommerce-website-necessary-for-selling-your-products"

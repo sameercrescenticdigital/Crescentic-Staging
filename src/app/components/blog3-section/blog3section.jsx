@@ -22,8 +22,8 @@ const Blog3Section = () => {
                 store or are thinking about launching one, here are the top
                 Magento-related trends you should keep your eyes on.
               </p>
-              <div className="bg-gray-300 p-5 rounded-lg ">
-                <h2 className="text-black font-bold text-2xl mb-3 ms-2">Key Takeways</h2>
+              <div className="bg-[#f4f4f4] p-5 rounded-lg ">
+                <h2 className="text-black mb-3 font-bold text-2xl">Key Takeways</h2>
                 <ul className="text-black list-disc pl-5 space-y-4">
                   <li>
                     <span className="font-semibold text-lg">
@@ -337,7 +337,7 @@ const Blog3Section = () => {
             </div>
             <div className="w-full lg:w-1/3 px-4" data-aos="fade-left">
               <MiniForm />
-              <div className="bg-gray-200 rounded-lg p-5 mt-5">
+              <div className="bg-[#f4f4f4] rounded-lg p-5 mt-5">
                 <h2 className="font-bold mb-3">Trending Posts</h2>
                 <Link
                   href="/blog/the-role-of-staff-augmentation-in-driving-growth"
@@ -411,7 +411,7 @@ const Blog3Section = () => {
                   </div>
                 </Link>
               </div>
-              <div className="bg-gray-200 rounded-lg p-5 mt-5" data-aos="fade-left">
+              <div className="bg-[#f4f4f4] rounded-lg p-5 mt-5" data-aos="fade-left">
                 <h2 className="font-bold mb-4">Related Blogs</h2>
                 <Link
                   href="/blog/is-an-eCommerce-website-necessary-for-selling-your-products"

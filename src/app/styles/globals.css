@@ -70,20 +70,23 @@ html[dir='rtl'] body {
 
 .fancy-border {
   --angle: 0deg;
-  border-radius: 9999px;
+  border-radius: 100px;
   display: inline-block;
-  position: relative;
-  border: 2px solid transparent;
+  color: white;
   background: linear-gradient(black, black) padding-box,
-    /* button bg color */
-      conic-gradient(
-        from var(--angle),
-        white 0%,
-        transparent 50%,
-        transparent 100%
-      )
-      border-box;
-  animation: rotateBorder 3.5s linear infinite;
+    conic-gradient(
+      from var(--angle),
+      transparent 0deg,
+      transparent 140deg,
+      white 180deg,
+      transparent 220deg,
+      transparent 360deg
+    ) border-box;
+
+  border: 1px solid transparent;
+  animation: rotateBorder 4s linear infinite;
+  transition: background 01s ease-in-out;
+  cursor: pointer;
 }
 
 * {

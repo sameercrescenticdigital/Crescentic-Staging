@@ -6,7 +6,7 @@ import React from "react";
 const Blog9Banner = () => {
   return (
     <>
-      <section className="bg-black py-36">
+      <section className="bg-black pt-36 pb-10">
         <div className="max-w-7xl mx-auto px-4">
           <div className="flex flex-col lg:flex-row lg:items-end gap-10">
             {/* Left Column */}
@@ -24,7 +24,7 @@ const Blog9Banner = () => {
 
               <div className="flex flex-col sm:flex-row sm:items-center gap-5">
                 <Image
-                  src="/imgs/bg-cd.png"
+                  src="/imgs/cd-badge.png"
                   width={120}
                   height={120}
                   className="rounded object-cover"

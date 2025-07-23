@@ -25,8 +25,8 @@ const Blog7Section = () => {
                 growth and why now is the perfect time to jump in.
               </p>
 
-              <div className="bg-gray-300 p-5 rounded-lg ">
-                <h2 className="text-black mb-3 ms-2 text-lg font-bold">
+              <div className="bg-[#f4f4f4] p-5 rounded-lg ">
+                <h2 className="text-black mb-3 font-bold text-2xl">
                   Key Takeways
                 </h2>
                 <ul className="text-black list-disc pl-5 space-y-5">
@@ -293,7 +293,7 @@ const Blog7Section = () => {
             </div>
             <div className="w-full lg:w-1/3 px-4" data-aos="fade-left">
               <MiniForm />
-              <div className="bg-gray-200 rounded-lg p-5 mt-5">
+              <div className="bg-[#f4f4f4] rounded-lg p-5 mt-5">
                 <h2 className="font-bold mb-3">Trending Posts</h2>
                 <Link
                   href="/blog/the-role-of-staff-augmentation-in-driving-growth"
@@ -367,7 +367,7 @@ const Blog7Section = () => {
                   </div>
                 </Link>
               </div>
-              <div className="bg-gray-200 rounded-lg p-5 mt-5" data-aos="fade-left">
+              <div className="bg-[#f4f4f4] rounded-lg p-5 mt-5" data-aos="fade-left">
                 <h2 className="font-bold mb-3">Related Blogs</h2>
                 <Link
                   href="/blog/building-a-wordPress-website-using-ai-a-step-by-step-guide"

@@ -130,11 +130,9 @@ const Header = () => {
             </Link>
 
             {/* Invisible buffer to prevent flicker */}
-            <div className="absolute left-1/2 -translate-x-1/2 top-full h-4 w-48"></div>
-
             {showMegaMenu && (
               <div
-                className={`absolute left-28 -translate-x-1/2 top-10 w-[1100px] bg-white shadow-xl z-50 flex p-4 rounded-3xl transition-all duration-300
+                className={`absolute left-28 -translate-x-1/2 top-8 w-[1100px] bg-white shadow-xl z-50 flex p-4 rounded-3xl transition-all duration-300
       opacity-0 invisible group-hover:visible group-hover:opacity-100`}
                 onMouseEnter={() => setShowMegaMenu(true)}
                 onMouseLeave={() => setShowMegaMenu(false)}
@@ -412,17 +410,6 @@ const Header = () => {
               Contact
             </Link>
           </div>
-          <div className="fancy-border">
-            <Link
-              href="tel:+1234567890"
-              className="w-12 h-12 rounded-full flex items-center text-lg justify-center bg-black text-white hover:bg-orange-500 hover:text-white transition"
-            >
-              <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M6.62 10.79a15.054 15.054 0 006.59 6.59l2.2-2.2a1.003 1.003 0 011.11-.21c1.2.48 2.5.74 3.83.74a1 1 0 011 1V20a1 1 0 01-1 1C10.84 21 3 13.16 3 3a1 1 0 011-1h3.5a1 1 0 011 1c0 1.33.26 2.63.74 3.83a1.003 1.003 0 01-.21 1.11l-2.2 2.2z" />
-              </svg>
-            </Link>
-          </div>
-          <div className="fancy-border">
             <Link
               href="#"
               className="w-12 h-12 rounded-full flex items-center text-lg justify-center bg-black text-white hover:bg-orange-500 hover:text-white transition"
@@ -431,15 +418,22 @@ const Header = () => {
                 <path d="M20 2H4a2 2 0 00-2 2v16l4-4h14a2 2 0 002-2V4a2 2 0 00-2-2z" />
               </svg>
             </Link>
-          </div>
+            <Link
+              href="tel:+1234567890"
+              className="w-12 h-12 rounded-full flex items-center text-lg justify-center bg-black text-white hover:bg-orange-500 hover:text-white transition"
+            >
+              <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M6.62 10.79a15.054 15.054 0 006.59 6.59l2.2-2.2a1.003 1.003 0 011.11-.21c1.2.48 2.5.74 3.83.74a1 1 0 011 1V20a1 1 0 01-1 1C10.84 21 3 13.16 3 3a1 1 0 011-1h3.5a1 1 0 011 1c0 1.33.26 2.63.74 3.83a1.003 1.003 0 01-.21 1.11l-2.2 2.2z" />
+              </svg>
+            </Link>
         </div>
         {/* Mobile Menu Toggle Button */}
         <div className="xl:hidden flex items-center gap-2">
           {/* Call Button */}
-          <div className="fancy-border">
+          <div className="border-1 border-white">
             <Link
               href="tel:+1234567890"
-              className="w-10 h-10 rounded-full flex items-center justify-center bg-black text-white hover:bg-orange-500 transition"
+              className="w-10 h-10 rounded-full flex items-center justify-center bg-black text-white hover:bg-orange-500 transition border-1 border-white"
             >
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
                 <path d="M6.62 10.79a15.054 15.054 0 006.59 6.59l2.2-2.2a1.003 1.003 0 011.11-.21c1.2.48 2.5.74 3.83.74a1 1 0 011 1V20a1 1 0 01-1 1C10.84 21 3 13.16 3 3a1 1 0 011-1h3.5a1 1 0 011 1c0 1.33.26 2.63.74 3.83a1.003 1.003 0 01-.21 1.11l-2.2 2.2z" />
@@ -447,10 +441,10 @@ const Header = () => {
             </Link>
           </div>
           {/* Message Button */}
-          <div className="fancy-border">
+          <div className="border-1 border-white">
             <Link
               href="#"
-              className="w-10 h-10 rounded-full flex items-center justify-center bg-black text-white hover:bg-orange-500 transition"
+              className="w-10 h-10 rounded-full flex items-center justify-center bg-black text-white hover:bg-orange-500 transition border-1 border-white"
             >
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
                 <path d="M20 2H4a2 2 0 00-2 2v16l4-4h14a2 2 0 002-2V4a2 2 0 00-2-2z" />

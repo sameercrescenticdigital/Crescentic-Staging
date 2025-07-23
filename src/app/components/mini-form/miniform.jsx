@@ -40,8 +40,8 @@ const MiniForm = () => {
   };
 
   return (
-    <div className="bg-gray-200 rounded-lg p-5" data-aos="fade-left">
-      <h2 className="text-black font-bold text-lg mb-3">Speak to an Expert</h2>
+    <div className="bg-[#f4f4f4] rounded-lg p-5" data-aos="fade-left">
+      <h2 className="text-black font-bold text-lg mb-3">Essential Insights</h2>
       <p className="text-black-50 mb-4">
         Please write your name and contact information below. We will respond as
         soon as possible.
@@ -73,22 +73,6 @@ const MiniForm = () => {
         />
 
         <div className="mt-3 space-y-3">
-          <div className="flex items-center">
-            <input
-              id="radio-style-toggle"
-              type="checkbox"
-              checked={checked}
-              onChange={() => setChecked(!checked)}
-              className="h-4 w-4 text-orange-600 focus:ring-orange-500 border-gray-300 rounded"
-            />
-            <label
-              htmlFor="radio-style-toggle"
-              className="ml-2 text-sm text-gray-700"
-            >
-              I confirm that I've read already
-            </label>
-          </div>
-
           <div>
             {process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY && (
               <ReCAPTCHA
