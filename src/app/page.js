@@ -58,7 +58,7 @@ export default function Home() {
             We blend creativity with strategy to build bold digital experiences.
           </p>
           <a
-            href="#services"
+            href="/services"
             className="bg-orange-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-transparent hover:border hover:text-orange-600 transition"
           >
             Explore Services
@@ -101,7 +101,7 @@ export default function Home() {
               growth.
             </p>
             <a
-              href="#contact"
+              href="/contact"
               className="inline-block bg-transparent border border-black text-black px-6 py-3 rounded-full font-medium hover:bg-orange-600 hover:text-white hover:border-orange-600 transition"
             >
               Get Started Now

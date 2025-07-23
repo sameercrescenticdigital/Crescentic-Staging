@@ -18,12 +18,11 @@ const InlineBoxes = ({
         </div>
 
         <div className="flex flex-col md:flex-row md:flex-wrap">
-          <div className="p-4 w-full flex flex-col">
+          <div className="p-4 w-full flex flex-col" data-aos="zoom-out-down">
             {boxes.map((box, index) => (
               <div
                 key={index}
                 className="flex rounded h-full border border-white bg-white/5 p-8 flex-col shadow-[0_8px_20px_rgba(234,88,12,0.5)] mb-5"
-                data-aos="zoom-out-down"
               >
                 <div
                   className={`items-center mb-3 flex flex-col sm:flex-row gap-6 sm:gap-10 ${

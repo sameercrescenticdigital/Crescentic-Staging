@@ -94,7 +94,7 @@ html[dir="rtl"] body {
         transparent 100%
       )
       border-box;
-  animation: rotateBorder 2s linear infinite;
+  animation: rotateBorder 3.5s linear infinite;
 }
 
 * {
