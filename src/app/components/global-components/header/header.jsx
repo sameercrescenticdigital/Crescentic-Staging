@@ -23,20 +23,47 @@ const Header = () => {
   }, []);
 
   useEffect(() => {
-    const handleBodyScroll = () => {
-      if (isMenuOpen && window.innerWidth < 1200) {
-        document.body.style.overflow = "hidden";
-      } else {
-        document.body.style.overflow = "";
-      }
-    };
-    handleBodyScroll();
-    window.addEventListener("resize", handleBodyScroll);
-    return () => {
-      document.body.style.overflow = "";
-      window.removeEventListener("resize", handleBodyScroll);
-    };
-  }, [isMenuOpen]);
+  let scrollY = 0;
+
+  if (isMenuOpen && window.innerWidth < 1200) {
+    // Save current scroll position
+    scrollY = window.scrollY;
+
+    // Lock body scroll
+    document.body.style.position = 'fixed';
+    document.body.style.top = `-${scrollY}px`;
+    document.body.style.left = '0';
+    document.body.style.right = '0';
+    document.body.style.width = '100%';
+  } else {
+    // Restore scroll position
+    const savedY = document.body.style.top;
+    document.body.style.position = '';
+    document.body.style.top = '';
+    document.body.style.left = '';
+    document.body.style.right = '';
+    document.body.style.width = '';
+
+    if (savedY) {
+      window.scrollTo(0, -parseInt(savedY));
+    }
+  }
+
+  return () => {
+    // Cleanup when component unmounts
+    const savedY = document.body.style.top;
+    document.body.style.position = '';
+    document.body.style.top = '';
+    document.body.style.left = '';
+    document.body.style.right = '';
+    document.body.style.width = '';
+
+    if (savedY) {
+      window.scrollTo(0, -parseInt(savedY));
+    }
+  };
+}, [isMenuOpen]);
+
 
   const getImageSrc = (box) => {
     switch (box) {
@@ -57,8 +84,8 @@ const Header = () => {
     <header className="w-full fixed top-0 z-50">
       <nav
         className={`transition-all duration-700 ease-in-out ${scrolled
-            ? "bg-black/60 backdrop-blur-[20px] px-4 py-4 mt-2 max-w-6xl"
-            : "bg-transparent px-6 py-4 mt-2 max-w-full"
+          ? "bg-black/60 backdrop-blur-[20px] px-4 py-4 mt-2 max-w-6xl"
+          : "bg-transparent px-6 py-4 mt-2 max-w-full"
           } mx-auto rounded-[100px] flex items-center justify-between`}
       >
         {/* Logo */}
@@ -85,8 +112,14 @@ const Header = () => {
           {/* Services with Hover */}
           <div
             className="relative group"
-            onMouseEnter={() => setShowMegaMenu(true)}
-            onMouseLeave={() => setShowMegaMenu(false)}
+            onMouseEnter={() => {
+              setShowMegaMenu(true);
+              setHoveredBox("digital-solutions");
+            }}
+            onMouseLeave={() => {
+              setShowMegaMenu(false);
+              setHoveredBox("digital-solutions");
+            }}
           >
             {/* Trigger link */}
             <Link
@@ -101,7 +134,7 @@ const Header = () => {
 
             {showMegaMenu && (
               <div
-                className={`absolute left-28 -translate-x-1/2 top-12 w-[1100px] bg-white shadow-xl z-50 flex p-4 rounded-3xl transition-all duration-300
+                className={`absolute left-28 -translate-x-1/2 top-10 w-[1100px] bg-white shadow-xl z-50 flex p-4 rounded-3xl transition-all duration-300
       opacity-0 invisible group-hover:visible group-hover:opacity-100`}
                 onMouseEnter={() => setShowMegaMenu(true)}
                 onMouseLeave={() => setShowMegaMenu(false)}
@@ -117,7 +150,7 @@ const Header = () => {
                 </div>
 
                 {/* Menu Boxes */}
-                <div className="w-1/4 pr-4 border-r border-gray-300 flex flex-col gap-2">
+                <div className="w-1/4 pr-4 border-r border-gray-300 flex flex-col gap-1">
                   {[
                     { id: "digital-solutions", label: "Digital Solutions" },
                     { id: "digital-marketing", label: "Digital Marketing" },
@@ -127,7 +160,7 @@ const Header = () => {
                     <button
                       key={item.id}
                       onMouseEnter={() => setHoveredBox(item.id)}
-                      className={`block px-4 py-3 font-semibold rounded-md transition shadow-xl mb-3 text-center
+                      className={`block px-4 py-3 font-semibold rounded-md transition shadow-lg mb-3 text-center
         ${hoveredBox === item.id
                           ? "text-white bg-gradient-to-r from-[#d65f00] to-[#fe7201]"
                           : "text-gray-700 hover:text-white hover:bg-gradient-to-r hover:from-[#d65f00] hover:to-[#fe7201]"
@@ -144,7 +177,7 @@ const Header = () => {
                   {hoveredBox === "digital-solutions" && (
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                       <div>
-                        <h4 className="text-black text-xl mb-2">
+                        <h4 className="text-black text-lg mb-2">
                           Website Development
                         </h4>
                         <ul className="list-disc pl-5 marker:text-orange-600">
@@ -183,8 +216,8 @@ const Header = () => {
                                 key={path}
                                 href={path}
                                 className={`block py-1 text-md  ${pathname === path
-                                    ? "text-orange-600 font-semibold"
-                                    : "text-gray-900 hover:text-orange-600"
+                                  ? "text-orange-600 font-semibold"
+                                  : "text-gray-900 hover:text-orange-600"
                                   }`}
                               >
                                 {label}
@@ -195,7 +228,7 @@ const Header = () => {
                       </div>
 
                       <div>
-                        <h4 className="text-black text-xl  mb-2">
+                        <h4 className="text-black text-lg  mb-2">
                           Application Development
                         </h4>
                         <ul className="list-disc pl-5 marker:text-orange-600">
@@ -218,8 +251,8 @@ const Header = () => {
                                 key={path}
                                 href={path}
                                 className={`block py-1 text-md ${pathname === path
-                                    ? "text-orange-600 font-semibold"
-                                    : "text-gray-900 hover:text-orange-600"
+                                  ? "text-orange-600 font-semibold"
+                                  : "text-gray-900 hover:text-orange-600"
                                   }`}
                               >
                                 {label}
@@ -234,7 +267,7 @@ const Header = () => {
                   {/* Digital Marketing */}
                   {hoveredBox === "digital-marketing" && (
                     <div>
-                      <h4 className="text-black text-xl mb-2">
+                      <h4 className="text-black text-lg mb-2">
                         Search Engine Optimization (SEO)
                       </h4>
                       <ul className="list-disc pl-5 marker:text-orange-600">
@@ -265,8 +298,8 @@ const Header = () => {
                               key={path}
                               href={path}
                               className={`block py-1 text-md ${pathname === path
-                                  ? "text-orange-600 font-semibold"
-                                  : "text-gray-900 hover:text-orange-600"
+                                ? "text-orange-600 font-semibold"
+                                : "text-gray-900 hover:text-orange-600"
                                 }`}
                             >
                               {label}
@@ -280,7 +313,7 @@ const Header = () => {
                   {/* Graphic Designing */}
                   {hoveredBox === "graphic-designing" && (
                     <div>
-                      <h4 className="text-black text-xl mb-2">
+                      <h4 className="text-black text-lg mb-2">
                         Graphic Designing
                       </h4>
                       <ul className="list-disc pl-5 marker:text-orange-600">
@@ -303,8 +336,8 @@ const Header = () => {
                               key={path}
                               href={path}
                               className={`block py-1 text-md ${pathname === path
-                                  ? "text-orange-600 font-semibold"
-                                  : "text-gray-900 hover:text-orange-600"
+                                ? "text-orange-600 font-semibold"
+                                : "text-gray-900 hover:text-orange-600"
                                 }`}
                             >
                               {label}
@@ -318,7 +351,7 @@ const Header = () => {
                   {/* AI Solutions */}
                   {hoveredBox === "Ai-solution" && (
                     <div>
-                      <h4 className="text-black text-xl mb-2">AI Solutions</h4>
+                      <h4 className="text-black text-lg mb-2">AI Solutions</h4>
                       <ul className="list-disc pl-5 marker:text-orange-600">
                         {[
                           {
@@ -339,8 +372,8 @@ const Header = () => {
                               key={path}
                               href={path}
                               className={`block py-1 text-md ${pathname === path
-                                  ? "text-orange-600 font-semibold"
-                                  : "text-gray-900 hover:text-orange-600"
+                                ? "text-orange-600 font-semibold"
+                                : "text-gray-900 hover:text-orange-600"
                                 }`}
                             >
                               {label}
@@ -436,8 +469,8 @@ const Header = () => {
       </nav>
       {/* Mobile Sidebar Menu */}
       {isMenuOpen && (
-        <div className="fixed inset-0 bg-black/70 backdrop-blur-sm z-40 xl:hidden">
-          <div className="fixed right-0 top-0 h-full w-[80%] max-w-xs bg-black/95 p-6 overflow-y-auto shadow-xl z-50">
+        <div className="fixed inset-0 bg-black/90 backdrop-blur-sm z-40 xl:hidden">
+          <div className="fixed right-0 top-0 h-full w-[100%]  p-6 overflow-y-auto shadow-xl z-50">
             {/* Close button inside sidebar */}
             <button
               className="absolute top-4 right-4 text-white"
@@ -763,7 +796,7 @@ const Header = () => {
               <div className="fancy-border">
                 <Link
                   href="/contact#contact-section"
-                  className="relative z-10 bg-orange-600 text-white font-bold mx-auto px-24 py-2 text-lg rounded-full flex items-center gap-2 hover:bg-transparent hover:text-white transition"
+                  className="relative z-10 bg-orange-600 text-white font-bold mx-auto justify-center py-2 text-lg rounded-full flex items-center gap-2 hover:bg-transparent hover:text-white transition"
                 >
                   Contact
                 </Link>
