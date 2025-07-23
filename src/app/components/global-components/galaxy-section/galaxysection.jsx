@@ -71,10 +71,13 @@ export default function GalaxySection({
           >
             <Card {...data[0]} />
           </div>
-          <div className="absolute top-0 left-1/2 transform -translate-x-1/2 flex gap-48">
-            <Card {...data[1]} />
-            <Card {...data[2]} />
+          <div data-aos="fade-up">
+            <div className="absolute top-0 left-1/2 transform -translate-x-1/2 flex gap-48">
+              <Card {...data[1]} />
+              <Card {...data[2]} />
+            </div>
           </div>
+
           <div
             className="absolute right-0 top-1/2 bottom-0"
             data-aos="fade-left"

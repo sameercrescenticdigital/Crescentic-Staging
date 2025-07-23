@@ -44,7 +44,7 @@ const BarSection = () => {
                 <Link
                   key={idx}
                   href={`/services/${item.slug}`}
-                  className="text-white hover:text-orange-400 transition text-center"
+                  className="text-white hover:text-orange-600 transition text-center"
                 >
                   <Image
                     src={item.image}
