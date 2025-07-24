@@ -83,7 +83,7 @@ export default function ShopifyDevelopment() {
         ]}
       />
       <CaseStudyBanner />
-      <TestimonialCarousel />│
+      <TestimonialCarousel />
       <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for Logo & Brand Identity Service?"

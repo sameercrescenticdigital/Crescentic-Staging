@@ -97,7 +97,7 @@ export default function ShopifyDevelopment() {
         ]}
       />
       <CaseStudyBanner />
-      <TestimonialCarousel />│
+      <TestimonialCarousel />
       <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital as Your IOS App Development Agency?"

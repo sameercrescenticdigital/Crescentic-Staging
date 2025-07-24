@@ -40,76 +40,52 @@ export default function ShopifyDevelopment() {
         reverse={true}
       />
       <TwoColumnSection
-        heading="Our Shopify Services"
-        paragraph="Struggling to manage your Shopify store? Crescentic Digital has you covered by offering complete Shopify services, from expert design to maintenance support, to streamline growth and boost your brand."
+    heading="Our Shopify Expertise"
+        paragraph="Future-proof your online store with our end-to-end Shopify development services, built to scale, convert, and perform."
         imageSrc="/imgs/services/img-1-1.png"
         imageAlt="E-commerce Illustration"
         backgroundImage="/imgs/3d-bg.png"
         cards={[
           {
             image: "/imgs/services/icon-1-1.png",
-            title: "Shopify Store Development",
+            title: "Shopify Setup",
             description:
-              "We build high-performing Shopify stores tailored to your brand. From structure to scalability, everything is crafted by expert Shopify developers to boost engagement, improve flow and drive consistent business growth.",
+              "Launch a high-performing Shopify store from the ground up or revamp your existing one with seamless app integrations, custom extensions, and tailored themes. We ensure your store looks impressive and converts consistently.",
           },
           {
             image: "/imgs/services/icon-1-2.png",
-            title: "Shopify Website Design",
+            title: "Shopify Migration",
             description:
-              "Our design team blends style with strategy to create a stunning Shopify website. Every element is optimized for clarity, responsiveness and a shopping experience your customers will love.",
+              "Effortlessly migrate your existing store to Shopify without losing data, SEO performance, or functionality. We handle every technical detail to ensure a smooth, disruption-free transition.",
           },
           {
             image: "/imgs/services/icon-1-3.png",
-            title: "Shopify Migration Services",
+            title: "Shopify Theme Development",
             description:
-              "Switching platforms is hassle-free with our expert migration services. We move your data, products and designs safely to Shopify while preserving SEO and maintaining a seamless user experience.",
+              "We craft pixel-perfect, fully responsive Shopify themes that reflect your brand identity while focusing on speed, user experience, and conversion optimization.",
           },
           {
             image: "/imgs/services/icon-1-4.png",
-            title: "Shopify API Integration",
+            title: "Shopify Plus Development",
             description:
-              "We connect your Shopify website to CRMs, ERPs, payment tools and more using secure API integrations. Get smoother workflows, better insights and enhanced functionality without the technical stress.",
+              "As an expert Shopify Plus partner, we deliver enterprise-grade solutions built for scale, performance, and complex business needs perfect for high-volume brands seeking advanced customization.",
           },
           {
             image: "/imgs/services/icon-1-5.png",
-            title: "Shopify App Development",
+            title: "Shopify Upgrade & Maintenance",
             description:
-              "Custom Shopify apps add the power your store needs to stand out. Our Shopify website developers build sleek, feature-rich solutions that streamline operations, improve UX and drive conversions effortlessly.",
-          },
-          {
-            image: "/imgs/services/icon-1-2.png",
-            title: "Shopify SEO Services",
-            description:
-              "Without sacrificing the tone or aesthetics of your brand, Shopify SEO services optimize your store using proven SEO methods that raise exposure, draw in the appropriate kind of customers and boost organic sales.",
-          },
-          {
-            image: "/imgs/services/icon-1-1.png",
-            title: "Shopify Security Enhancement",
-            description:
-              "Your Shopify store stays protected with our proactive security upgrades. From SSL to regular audits, we help you safeguard customer trust and keep business data completely secure.",
-          },
-          {
-            image: "/imgs/services/icon-1-5.png",
-            title: "Shopify Ongoing Maintenance ",
-            description:
-              "Your Shopify store's functionality is maintained with our continuous support. Updates, bug fixes and performance optimization are all handled by us so you can concentrate on expanding your company.",
-          },
-          {
-            image: "/imgs/services/icon-1-3.png",
-            title: "Shopify Performance Optimization",
-            description:
-              "Slow stores cost sales. We boost loading speed, refine code and improve performance to deliver a faster, smoother experience that keeps users engaged and buying.",
+              "Ensure your Shopify store runs at peak performance with our ongoing maintenance, performance audits, bug fixes, and feature updates backed by 24/7 monitoring and support.",
           },
           {
             image: "/imgs/services/icon-1-4.png",
-            title: "Shopify Accessibility Compliance",
+            title: "Shopify SEO",
             description:
-              "We make your Shopify store inclusive for everyone. By applying global accessibility standards, our Shopify website developers improve usability, meet legal benchmarks and strengthen your brand’s reputation online.",
+              "Improve visibility, traffic, and sales with Shopify-focused SEO strategies. We optimize everything from site structure to on-page content to help your store rank and convert better.",
           },
         ]}
       />
       <CaseStudyBanner />
-      <TestimonialCarousel />│
+      <TestimonialCarousel />
       <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for Shopify Developers"
