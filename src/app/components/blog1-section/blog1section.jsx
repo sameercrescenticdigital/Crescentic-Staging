@@ -12,7 +12,7 @@ const Blog1Section = () => {
           <div className="flex flex-wrap -mx-4">
             <div className="w-full lg:w-2/3 px-4">
               <div className="bg-[#f4f4f4] p-5 rounded-lg ">
-                <h2 className="text-black mb-3 font-bold text-2xl">Key Takeways</h2>
+                <h2 className="text-black mb-3 font-bold text-2xl">Essential Insights</h2>
                 <ul className="text-black list-disc list-inside">
                   <li className="fs-5 mb-3">
                     <span className="font-semibold">

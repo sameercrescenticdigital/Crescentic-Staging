@@ -23,7 +23,7 @@ const Blog3Section = () => {
                 Magento-related trends you should keep your eyes on.
               </p>
               <div className="bg-[#f4f4f4] p-5 rounded-lg ">
-                <h2 className="text-black mb-3 font-bold text-2xl">Key Takeways</h2>
+                <h2 className="text-black mb-3 font-bold text-2xl">Essential Insights</h2>
                 <ul className="text-black list-disc pl-5 space-y-4">
                   <li>
                     <span className="font-semibold text-lg">

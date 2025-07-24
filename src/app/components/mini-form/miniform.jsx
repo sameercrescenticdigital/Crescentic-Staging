@@ -41,7 +41,7 @@ const MiniForm = () => {
 
   return (
     <div className="bg-[#f4f4f4] rounded-lg p-5" data-aos="fade-left">
-      <h2 className="text-black font-bold text-lg mb-3">Essential Insights</h2>
+      <h2 className="text-black font-bold text-lg mb-3">Start Your Expert Consultation</h2>
       <p className="text-black-50 mb-4">
         Please write your name and contact information below. We will respond as
         soon as possible.

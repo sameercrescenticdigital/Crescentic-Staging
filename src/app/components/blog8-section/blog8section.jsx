@@ -21,7 +21,7 @@ const Blog8Section = () => {
               </p>
 
               <div className="bg-[#f4f4f4] p-5 rounded-lg">
-                <h2 className="text-black mb-3 font-bold text-2xl">Key Takeways</h2>
+                <h2 className="text-black mb-3 font-bold text-2xl">Essential Insights</h2>
                 <ul className="text-black space-y-4">
                   <li className="text-lg font-bold">
                     What is Digital Marketing, Really?:

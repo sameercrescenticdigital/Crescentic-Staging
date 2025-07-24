@@ -26,7 +26,7 @@ const Blog4Section = () => {
               </p>
               <div className="bg-[#f4f4f4] p-5 rounded-lg">
                 <h2 className="text-black mb-3 font-bold text-2xl">
-                  Key Takeways
+                  Essential Insights
                 </h2>
                 <ul className="text-black list-disc pl-5 space-y-4">
                   <li className="text-lg font-bold">
