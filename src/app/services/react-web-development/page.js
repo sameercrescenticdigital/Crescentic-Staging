@@ -3,10 +3,14 @@ export const metadata = {
   description:
     "Scalable, fast, and secure web apps using React, Next.js, and modern JavaScript stacks. From SPAs to PWAs and full-stack builds.",
   keywords: [
+    "React development services",
+    "React Services",
+    "React web development ",
     "React development",
-    "React JS",
-    "Next.js apps",
-    "PWA development",
+    "React web development Company",
+    "React for web development ",
+    "Hire React web Developers",
+    "React web development services",
   ],
 };
 
@@ -28,8 +32,8 @@ export default function ShopifyDevelopment() {
     <>
       <ServicesBanner
         bgImage="/imgs/services/services-main.png"
-        heading="Creating Smart, Future-Ready React Websites"
-        paragraph="We create optimized, high-performing React websites that are easy to use and trusted by teams who expect perfection."
+        heading="Smart & Scalable React Web Development Services"
+        paragraph="Our React Web Development Services deliver fast, scalable and user-friendly websites designed to support your business growth."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-7-1.png"
@@ -38,46 +42,58 @@ export default function ShopifyDevelopment() {
       />
       <TwoColumnSection
         heading="Our React Web Development Services"
-        paragraph="We help businesses build powerful web and mobile apps using React, optimized for speed, usability, and growth. Whether you're starting from scratch or modernizing an existing app, our team delivers robust solutions tailored to your goals."
+        paragraph="Whether you're launching a new idea or upgrading an existing product, our React development services make it easy to build fast, user-friendly web and apps that drive real growth."
         imageSrc="/imgs/services/img-7-1.png"
         imageAlt="E-commerce Illustration"
         backgroundImage="/imgs/3d-bg.png"
         cards={[
           {
             image: "/imgs/services/react/icon-1-1.png",
-            title: " React JS Web Development",
+            title: " Custom React Development",
             description:
-              "We design unique React websites that are suited to your needs. They provide effortless integration and quick performance, making sure your website is unique with excellent functionality and user experience.",
+              "Generic tools can’t scale your brand. We build custom React web apps customized to your business. They're high-performing, scalable and built for long-term growth with a stunning user experience.",
           },
           {
             image: "/imgs/services/react/icon-1-2.png",
-            title: "Migration to React JS",
+            title: "React UI/UX Design",
             description:
-              "Upgrade to React to improve your platform.  This improves performance, scalability and user interface progress, guaranteeing that your website remains effective and relevant in the rapidly evolving digital world of today.",
+              "Poor design drives users away. Our React services include intuitive, modern interfaces using Tailwind, Material-UI and Ant Design to ensure smooth navigation that converts.",
           },
           {
             image: "/imgs/services/react/icon-1-3.png",
-            title: "React Native Mobile App Development",
+            title: "React Migration Services",
             description:
-              "Use React Native to create cross-platform iOS and Android mobile applications.  These apps are high-performing, reasonably priced and guarantee a flawless experience on all devices without sacrificing quality.",
+              "Still stuck on jQuery or AngularJS? Upgrade your frontend with a seamless React web development migration. We modernize legacy codebases to boost speed, interaction and long-term performance.",
           },
           {
             image: "/imgs/services/react/icon-1-4.png",
-            title: "UI/UX Design & Front-End Optimization",
+            title: "React Native Apps",
             description:
-              "We optimize front-end architecture and create responsive, user-friendly interfaces to make sure your website is aesthetically pleasing, user-friendly and offers a captivating experience that draws users to return.",
+              "Managing two codebases is costly. Build high-performing, cross-platform mobile apps with React development using React Native that deliver a native experience on both iOS and Android, all from one codebase.",
           },
           {
             image: "/imgs/services/react/icon-1-5.png",
-            title: "Backend Integration",
+            title: "React Speed Optimization",
             description:
-              "We provide real-time data changes, authentication and smooth communication between all components by connecting your React front-end to contemporary, scalable backends.",
+              "Slow apps hurt SEO and sales. We work as a trusted React web development company and improve your app’s performance with expert optimization using code-splitting, lazy loading and tuning for better search rankings.",
           },
           {
-            image: "/imgs/services/react/icon-1-4.png",
-            title: "React QA, Testing & Code Audits",
+            image: "/imgs/services/react/icon-1-6.png",
+            title: "Headless React CMS",
             description:
-              "Make sure your React app is safe, streamlined, and free of bugs, we do comprehensive QA, testing, and code audits.  By enhancing performance and dependability, this procedure provides the optimal user experience.",
+              "Need content control with flexibility? We connect React to leading headless CMS platforms like Strapi and Sanity to deliver fast, easily updatable websites.",
+          },
+          {
+            image: "/imgs/services/react/icon-1-1.png",
+            title: "React Ecommerce Solutions",
+            description:
+              "Looking for a custom storefront? We develop powerful React-based ecommerce sites or PWAs integrated with Shopify, WooCommerce or headless APIs. They’re engineered for speed and conversions.",
+          },
+          {
+            image: "/imgs/services/react/icon-1-2.png",
+            title: "React Maintenance Support ",
+            description:
+              "Don’t leave your app unattended. Our React services offer regular updates, bug fixes, speed tuning and security upgrades to keep everything running smoothly and securely.",
           },
         ]}
       />
@@ -85,33 +101,33 @@ export default function ShopifyDevelopment() {
       <TestimonialCarousel />│
       <Slider />
       <InlineBoxes
-        heading="Why Choose Crescentic Digital for React Web Development?"
-        paragraph="Trusted React JS experts delivering high-performance web and mobile apps that scale with your business."
+        heading="Why Choose Crescentic Digital for React web development?"
+        paragraph="Choose Crescentic Digital for dependable and quick React web development that will help you expand your company with clear code, clever design and real results."
         boxes={[
           {
             image: "/imgs/circle/circle-icon-25.png",
             title: "100% Custom React Solutions",
             description:
-              "We build every web solution from scratch using clean, efficient code, ensuring it’s fully tailored to your business needs without relying on pre-made templates or frameworks.",
+              "Our React web development services involve building everything from starting using clean code and without the use of themes. Our custom solutions are made to meet your future goals and specific business needs.",
           },
           {
             image: "/imgs/circle/circle-icon-26.png",
             title: "Full-Stack Development Expertise",
             description:
-              "Our developers are experts in React, Next.js, TypeScript and Node.js, providing seamless integration between front-end and back-end, delivering powerful and smooth user experiences across the entire stack.",
+              "To create excellent front-end and back-end experiences that function flawlessly together, our proficient React web development company combines React, Next.js, TypeScript and Node.js.",
             reverse: true,
           },
           {
             image: "/imgs/circle/circle-icon-27.png",
             title: "Lightning-Fast SPAs & PWAs",
             description:
-              "We specialize in designing high-performance Single Page Applications (SPAs) and Progressive Web Apps (PWAs) that offer native-like experiences, ensuring fast load times and excellent user engagement.",
+              "We utilize React for web development to create progressive and single-page apps that load very quickly, feel like native apps and keep users interested with each click.",
           },
           {
             image: "/imgs/circle/circle-icon-28.png",
             title: "Cross-Platform Mobile App Development",
             description:
-              "Using React Native, we build mobile apps for both iOS and Android with a single codebase, offering cost-effective solutions that provide optimal performance across multiple platforms.",
+              "We use React Native to create iOS and Android apps, saving you time, money, and guaranteeing top performance on all platforms when you hire React web developers from our company.",
             reverse: true,
           },
         ]}
@@ -122,29 +138,31 @@ export default function ShopifyDevelopment() {
         heading="FAQS"
         faqs={[
           {
-            question: "What is a React Website?",
+            question:
+              "What makes your React web development different from others?",
             answer:
-              "A React website is a website built using React, a popular JavaScript library developed by Facebook for building user interfaces, especially for single-page applications (SPAs). React allows developers to create dynamic and interactive websites by breaking the interface into reusable components.",
+              "We promote expansion, clean code and user-friendly designs in our React web development services. We customize every solution as a reputable agency to meet your performance needs, expansion strategies and financial goals.",
           },
           {
-            question: "When should I use React websites?",
+            question: "How do I know if React is right for my project?",
             answer:
-              "You should use React websites when building dynamic, interactive, and performance-oriented web applications. React is ideal for Single-Page Applications (SPAs) where seamless navigation and real-time updates are crucial. It's also great for interactive UIs, such as forms, live chats, and data-driven interfaces, due to its efficient handling of state and component-based structure. If your project requires scalability and maintainability, React’s modular design makes it easy to manage and update as your application grows.",
+              "React is ideal if your project requires speed, dynamic content and an excellent user experience. We provide React development services that are optimized for responsiveness, performance and long-term device and platform flexibility.",
           },
           {
-            question: "How do React websites help in UI development?",
+            question: "Can I build both web and mobile apps using React?",
             answer:
-              "React websites enhance UI development by using a component-based architecture, efficient rendering with virtual DOM, declarative UI design, and reusable components, making interfaces dynamic, maintainable, and highly performant.",
+              "Yes, we can use a single codebase to create both mobile apps and websites with React Native and React for web development. It guarantees a consistent user experience across all platforms and saves money and time.",
           },
           {
-            question: "Are React websites SEO-friendly?",
+            question: "How long does it take to complete a React project?",
             answer:
-              "Yes, react websites are rendered on the client-side, meaning they won’t affect SEO directly. However, for SEO purposes, you should ensure important content in websites is accessible to search engines and users alike, possibly using server-side rendering (SSR).",
+              "The size and features of your project will determine its timeline. Complex apps require more work than simple websites, which might take a few weeks. Our React web development services are effective, transparent and delivery-focused.",
           },
           {
-            question: "How do React websites affect component styling?",
+            question:
+              "Why should I hire Crescentic Digital’s React developers?",
             answer:
-              "React websites allow scoped, component-specific styling using CSS Modules or styled-components. It enables dynamic styling based on state or props, while maintaining flexibility for global styles and preventing style conflicts.",
+              "Crescentic Digital's React web developers are professionals who create scalable, secure and quick applications. We work directly with you to bring your ideas to life with genuine results.",
           },
         ]}
       />

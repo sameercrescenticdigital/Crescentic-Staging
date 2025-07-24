@@ -3,10 +3,13 @@ export const metadata = {
   description:
     "Hire Crescentic Digital for Magento 2 migration, theme customization, B2B features, API integrations, SEO, and more",
   keywords: [
-    " Magento development",
-    "Magento 2 migration",
-    "Magento SEO",
-    " Magento theme development",
+    "Magento Development Services",
+    "Magento development agency",
+    "Magento Upgrade Services",
+    "Magento Web Design Services",
+    "Certified Magento Developers",
+    "Magento eCommerce Development",
+    "Magento Services",
   ],
 };
 
@@ -28,8 +31,8 @@ export default function ShopifyDevelopment() {
     <>
       <ServicesBanner
         bgImage="/imgs/services/services-main.png"
-        heading="Engage Audience with Magento"
-        paragraph="Our Magento development company uses unique development, platform migration, optimization, API integration"
+        heading="Scalable Magento Development Services That Boost Growth"
+        paragraph="Maximize online success with our Magento development services designed to enhance speed, scalability and user experience."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-4-1.png"
@@ -37,47 +40,71 @@ export default function ShopifyDevelopment() {
         reverse={true}
       />
       <TwoColumnSection
-        heading="Magento Development Services Overview"
-        paragraph="Use Crescentic Digital's end-to-end development services to fully use Magento, which are made to scale, function and expand with your company."
+        heading="Our Magento Services"
+        paragraph="It's challenging to run an online store. With unique solutions, our Magento services improve sales, speed up websites and make everything simpler for users."
         imageSrc="/imgs/services/img-4-1.png"
         imageAlt="E-commerce Illustration"
         backgroundImage="/imgs/3d-bg.png"
         cards={[
           {
             image: "/imgs/services/magento/icon-1-1.png",
-            title: "Magento 2 Migration",
+            title: "Magento Custom Development",
             description:
-              "Seamlessly upgrade from Magento 1 or another platform to Magento 2 with zero data loss, improved performance, and enhanced features.",
+              "Frictionless shopping boosts conversions and that’s exactly what your store needs. At Crescentic Digital, we provide Magento website development that’s secure, responsive, and tailored for scalable online growth.",
           },
           {
             image: "/imgs/services/magento/icon-1-2.png",
-            title: "Custom Theme Development",
+            title: "Magento Theme Design",
             description:
-              "We design and develop unique, mobile-responsive Magento themes that reflect your brand identity and maximize user experience.",
+              "First impressions matter, especially in eCommerce. That’s why Crescentic Digital delivers fully custom themes through expert Magento Web Design Services that reflect your brand and drive consistent user engagement.",
           },
           {
             image: "/imgs/services/magento/icon-1-3.png",
-            title: "Third-Party API Integrations",
+            title: "Magento Upgrade Experts",
             description:
-              "Connect your store with ERPs, CRMs, shipping providers, payment gateways, and other third-party tools for a fully integrated workflow.",
+              "An outdated platform slows your growth. Our reliable Magento Upgrade Services enhance security, speed and performance, smoothly converting your store into a powerful and future-ready selling machine.",
           },
           {
-            image: "/imgs/services/magento/icon-1-4.png",
-            title: "Headless Magento Commerce",
+            image: "/imgs/services/magento/icon-1-1.png",
+            title: "Magento Extension Boost",
             description:
-              "Experience lightning-fast performance and ultimate design flexibility with headless Magento solutions powered by modern frontend technologies.",
+              "Unlock features your business truly needs. Our Certified Magento Developers build custom extensions that integrate smoothly and boost functionality without compromising your store’s stability.",
           },
           {
             image: "/imgs/services/magento/icon-1-5.png",
-            title: "B2B Magento Development",
+            title: "Magento Security Shield",
             description:
-              "We build Magento solutions tailored for complex B2B that needs bulk pricing, quote requests, multi-user accounts, and advanced inventory features.",
+              "Cyber threats are real, but your store doesn’t have to be vulnerable. We provide powerful Magento Services that fortify your website with enterprise-grade protection and real-time monitoring.",
           },
           {
             image: "/imgs/services/magento/icon-1-4.png",
+            title: "Magento Maintenance Care",
+            description:
+              "Downtime ruins revenue and reputation. Our ongoing support ensures your store stays updated, secure and running smoothly with the help of a reliable Magento development agency.",
+          },
+          {
+            image: "/imgs/services/magento/icon-1-3.png",
             title: "Magento Speed Optimization",
             description:
-              "Improve load times and site performance with caching, code optimization, CDN setup, and Magento-specific performance tuning.",
+              "Speed converts and every second counts. We focus on fast load times and code-level improvements through expert Magento eCommerce Development that’s built for high performance and reduced bounce rates.",
+          },
+          {
+            image: "/imgs/services/magento/icon-1-5.png",
+            title: "Magento Accessibility Compliance",
+            description:
+              "Being included is crucial, not optional. By using adaptive Magento development Services created for a barrier-free experience, We apply accessibility standards, making your store accessible to all users.",
+          },
+          {
+            image: "/imgs/services/magento/icon-1-2.png",
+            title: "Magento Integration Services",
+            description:
+              "Disconnected systems slow you down. We bridge the gap by delivering smooth Magento solutions that integrate your store with CRMs, ERPs and tools for improved automation and productivity.",
+          },
+          {
+            image: "/imgs/services/magento/icon-1-1.png",
+            title: "Magento Module Development",
+            description:
+              "Generic features don’t always fit your store. Crescentic Digital creates powerful, tailored solutions through its experienced Magento development agency, ensuring your custom modules enhance workflow and user experience.",
           },
         ]}
       />
@@ -85,33 +112,35 @@ export default function ShopifyDevelopment() {
       <TestimonialCarousel />│
       <Slider />
       <InlineBoxes
-        heading="Why Choose Crescentic Digital for Magento Development?"
-        paragraph="Expertly built, performance-driven Magento solutions tailored for growth-focused businesses."
+        heading="Why Choose Crescentic Digital for Magento Website Development?"
+        paragraph="
+Increase revenue with our custom Magento website development designed to enhance functionality, speed and user experience.
+"
         boxes={[
           {
             image: "/imgs/circle/circle-icon-13.png",
             title: "Certified Magento Developers",
             description:
-              "Our team is made up of Adobe Certified Magento developers with deep experience in building robust, scalable, and secure eCommerce platforms customized to your unique business needs.",
+              "Our team consists of Certified Magento developers with expertise in Magento, building safe, scalable and unique platforms that meet industry standards, client requests and your business goals.",
           },
           {
             image: "/imgs/circle/circle-icon-14.png",
             title: "U.S.-Based & Offshore Support",
             description:
-              "We offer the perfect balance of real-time, U.S.-based communication and cost-effective offshore development. This ensures 24/7 availability, faster delivery cycles, and global project agility.",
+              "We offer dependable Magento Development Services 24/7 by combining flexibility from offshore locations with U.S.-based communication. This strategy guarantees real-time upgrades, quicker delivery and affordable support for growing companies.",
             reverse: true,
           },
           {
             image: "/imgs/circle/circle-icon-15.png",
             title: "24/7 Dedicated Project Manager",
             description:
-              "Every project includes a dedicated project manager who serves as your single point of contact ensuring seamless communication, milestone tracking, and rapid issue resolution around the clock.",
+              "A professional manager is included in every Magento development project to improve communication, monitor progress and quickly solve problems, providing you with greater control and peace of mind during the whole process.",
           },
           {
             image: "/imgs/circle/circle-icon-16.png",
             title: "100% Custom Development",
             description:
-              "No cookie-cutter solutions here. We build fully customized Magento stores from backend logic to frontend design, crafted to meet your exact specifications, industry standards, and user expectations.",
+              "As a reputable Magento development agency, we reject templates. We start from the beginning to make sure your website functions exactly as your clients and company want.",
             reverse: true,
           },
         ]}
@@ -122,31 +151,33 @@ export default function ShopifyDevelopment() {
         heading="FAQS"
         faqs={[
           {
-            question: "What is covered in your Magento development?",
+            question:
+              "What Sets Crescentic Digital Apart in Magento Website Development?",
             answer:
-              "Magento Development covers discovery & strategic roadmap, UX/UI design and site development, API & plugin and extensions integration and performance & security testing.",
+              "With more than eight years of proven success in Magento eCommerce Development, Crescentic Digital stands out. Our Certified Magento Developers provide complete support from launch to growth while creating safe, scalable and customized solutions that meet your goals.",
           },
           {
             question:
-              "Can I migrate my current e-commerce store to Magento or migrate Magento data to other platforms?",
+              "How Will You Boost My Magento Store’s Speed and Performance?",
             answer:
-              "Yes, you can transfer your current ecommerce store to Magento or Magento data to other platforms. Read this page. You will get many options on how to move the data.",
+              "We use caching, code optimization, Core Web Vitals enhancements and CDN setup to speed up your store. By using the latest performance techniques, our Magento services guarantees quicker load times, an improved user experience and more conversions.",
           },
           {
             question:
-              "What is Magento 2, and how does it differ from the previous one?",
+              "Can Crescentic Digital Design a Theme That Fits My Brand Perfectly?",
             answer:
-              "Magento 2 is a newer, advanced version of the Magento 1.  You will experience improved performance and a better user experience in it. A more modern technology stack is used in Magento 2. There are lots of high-performing features that are not available in the older Magento 1.",
+              "Of course. Custom responsive themes that enhance your brand are produced by our Magento development services. We prioritize user experience, seamless navigation and clean design to make sure your store functions seamlessly on all devices and looks fantastic.",
           },
           {
-            question: "What is the Magento 2 current version?",
+            question:
+              "Can You Handle Third-Party Magento Integrations for my store?",
             answer:
-              "The last version of Magento 2 was updated to 2.4.7 and out in April 2024.",
+              "Yes, we do. We are a reputable agency that integrates leading payment gateways, CRMs, ERPs and analytics tools. Our smooth connection guarantees an improvement in the entire consumer experience, efficiency and operation of your store.",
           },
           {
-            question: "What is the future of eCommerce with Magento?",
+            question: "How Do You Keep My Magento Website Safe from Threats?",
             answer:
-              "There is a bright future for those webmasters who own Magento stores. Magneto 2 includes, Progressive Web Apps (PWAs), AI push notifications, headless commerce, omnichannel retailing and much more making it an ideal for future sales.",
+              "We protect your website using PCI-compliant protocols, firewall protection and routine audits. To protect client information and your company at all times, our Magento development services employ encryption, secure payments and two-factor authentication.",
           },
         ]}
       />
