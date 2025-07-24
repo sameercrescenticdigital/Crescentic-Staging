@@ -7,7 +7,7 @@ import MiniForm from "../mini-form/miniform";
 const Blog1Section = () => {
   return (
     <>
-      <section className="blog1section py-10 bg-white">
+      <section id="blog-section" className="blog1section py-10 bg-white">
         <div className="max-w-screen-xl mx-auto px-4">
           <div className="flex flex-wrap -mx-4">
             <div className="w-full lg:w-2/3 px-4">
