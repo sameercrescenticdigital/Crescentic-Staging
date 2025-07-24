@@ -3,10 +3,15 @@ export const metadata = {
   description:
     "From themes and plugins to WooCommerce and performance optimization, we deliver custom WordPress solutions that scale.",
   keywords: [
-    "WordPress development",
-    "custom WordPress themes",
-    "WooCommerce",
-    "WordPress SEO",
+    "WordPress Services",
+    "WordPress Development Company",
+    "wordpress development agency",
+    "custom wordpress development company",
+    "wordpress website development company",
+    "wordpress web design services",
+    "wordpress design and development",
+    "wordpress developer support",
+    "WordPress Development Services",
   ],
 };
 
@@ -28,8 +33,8 @@ export default function ShopifyDevelopment() {
     <>
       <ServicesBanner
         bgImage="/imgs/services/services-main.png"
-        heading="Drive Growth with Custom WordPress"
-        paragraph="Utilize our WordPress development services to create an adaptable website with limitless customisation, plugins and SEO optimisation."
+        heading="Transform Your Website with WordPress Development Services"
+        paragraph="Enjoy effective progress with our WordPress development services, offering speed, style, conversions and unique growth solutions."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-5-1.png"
@@ -37,8 +42,8 @@ export default function ShopifyDevelopment() {
         reverse={true}
       />
       <TwoColumnSection
-        heading="Our Custom WordPress Development Services"
-        paragraph="Our WordPress development agency hires hardworking staff, including WordPress developers, UX/UI designers, and digital marketing managers. We do our best to serve our clients with the best possible team."
+        heading="Our WordPress Services"
+        paragraph="We provide unique WordPress services that improve performance, speed and outcomes, allowing your company to expand beyond simple design or launch."
         imageSrc="/imgs/services/img-5-1.png"
         imageAlt="E-commerce Illustration"
         backgroundImage="/imgs/3d-bg.png"
@@ -47,37 +52,49 @@ export default function ShopifyDevelopment() {
             image: "/imgs/services/wordpress/icon-1-1.png",
             title: "WordPress Website Design",
             description:
-              "We design flexible, user-friendly WordPress websites that increase consumer interaction by choosing themes and modifying designs to represent your business.",
+              "Struggling with unclear designs or inconsistent styles? Our WordPress web design services guarantee fully mobile-accessible, aesthetically pleasing designs with clear navigation. We help companies build optimized, user-friendly websites that drive sales.",
           },
           {
             image: "/imgs/services/wordpress/icon-1-2.png",
-            title: "WooCommerce Development",
+            title: "WordPress Theme Customization",
             description:
-              "We create scalable WooCommerce eCommerce websites that effectively handle orders, payments and items while guaranteeing smooth connection and a positive client experience.",
+              "Incorrect theme customization can slow down your website. As a custom WordPress development company, we expertly optimize themes for speed, responsiveness and design, ensuring smooth user experiences, stability and top performance.",
           },
           {
             image: "/imgs/services/wordpress/icon-1-3.png",
-            title: "API & Third-Party Integrations",
+            title: "WordPress API Integration",
             description:
-              "We include third-party APIs, such as social network feeds and payment processors, to improve user engagement with other platforms and the functioning of your website.",
+              "API integration might be challenging, but it improves website speed. As a reputable provider of WordPress development services, we create easy and safe connections that function well on many platforms, devices and third-party apps.",
           },
           {
             image: "/imgs/services/wordpress/icon-1-4.png",
-            title: "WordPress Plugin Development",
+            title: "WordPress eCommerce Solutions",
             description:
-              "To add essential functionality like shopping carts, user logins and contact forms, we create unique plugins that ensure flawless compatibility, security and speed throughout your WordPress website.",
+              "Using WordPress for online sales? As a reputable WordPress website development company, we build secure, scalable eCommerce sites with fast checkout, payment gateway integrations and unique designs for easy purchasing.",
           },
           {
             image: "/imgs/services/wordpress/icon-1-5.png",
-            title: "SEO Optimization & Marketing",
+            title: "WordPress Plugin Development",
             description:
-              "By concentrating on content and structure and utilizing tools like Yoast SEO to generate organic traffic, our SEO specialists optimize your WordPress website for increased search engine exposure.",
+              "Plugins can improve your site, but if they are not designed well, they can potentially cause issues. Our experts in custom WordPress development services create safe and quick plugins that increase functionality without compromising speed.",
           },
           {
             image: "/imgs/services/wordpress/icon-1-4.png",
-            title: "Performance & Security",
+            title: "WordPress SEO Optimization",
             description:
-              "We improve the efficiency, speed and mobile optimization of websites while putting SSL certificates, backups and security measures in place to guarantee seamless, secure operation.",
+              "SEO can feel overwhelming, but we make it simple and effective. Our WordPress design and development team ensures fast loading, optimized content, and strong on-page SEO for higher rankings.",
+          },
+          {
+            image: "/imgs/services/wordpress/icon-1-1.png",
+            title: "WordPress Security Enhancement",
+            description:
+              "Security is important yet often ignored. As a trusted WordPress development agency, we set up malware detection software, firewalls and SSL certificates to completely safeguard your website and client information.",
+          },
+          {
+            image: "/imgs/services/wordpress/icon-1-2.png",
+            title: "WordPress Migration Support",
+            description:
+              "Changing to WordPress for your website? To guarantee the safe transfer of content, design and SEO without broken links, data loss or formatting problems, we provide professional WordPress developer support.",
           },
         ]}
       />
@@ -85,33 +102,33 @@ export default function ShopifyDevelopment() {
       <TestimonialCarousel />│
       <Slider />
       <InlineBoxes
-        heading="Why Choose Crescentic Digital for Magento Development?"
-        paragraph="Expertly built, performance-driven Magento solutions tailored for growth-focused businesses."
+        heading="Why Choose Crescentic Digital for WordPress Website Development?"
+        paragraph="Crescentic Digital delivers WordPress website development using modern strategies that simplify business growth, improve performance and drive hassle-free expansion for long-term online success."
         boxes={[
           {
             image: "/imgs/circle/circle-icon-17.png",
             title: "Expertise & Experience",
             description:
-              "With years of experience in WordPress development, our team has successfully delivered diverse projects across industries from simple landing pages to complex multisite ecosystems. We combine creative design with solid technical execution.",
+              "As a top WordPress development company, we've created dependable websites for a range of sectors by using creative design and skilled coding to create everything from simple pages to complex websites.",
           },
           {
             image: "/imgs/circle/circle-icon-18.png",
             title: "Tailored Solutions",
             description:
-              "No two businesses are the same neither are our solutions. We craft bespoke WordPress websites tailored to your brand, goals, and functionality needs, whether you're a startup, growing business, or large enterprise.",
+              "Our custom WordPress development company creates websites that are only designed to fulfill your company's goals. Every solution is designed to meet your demands, regardless of your company's size.",
             reverse: true,
           },
           {
             image: "/imgs/circle/circle-icon-19.png",
             title: "SEO & Performance Focus",
             description:
-              "Our WordPress sites are built with speed and visibility in mind. We follow SEO best practices, optimize page load times, and ensure your website is ready to rank and ready to convert.",
+              "Our WordPress development services prioritize SEO best practices, mobile compatibility and quick loading times. We guarantee that your website provides the greatest user experience and ranks higher.",
           },
           {
             image: "/imgs/circle/circle-icon-20.png",
             title: "Security & Scalability",
             description:
-              "From firewall configurations to plugin management and user role controls, we build secure websites that grow with your business. Our scalable architecture ensures you're always prepared for future traffic and feature expansion.",
+              "As a reputable WordPress development agency, we create scalable and safe websites with firewalls, role restrictions and plugin management that can expand to meet your business's needs and traffic.",
             reverse: true,
           },
         ]}
@@ -123,31 +140,30 @@ export default function ShopifyDevelopment() {
         faqs={[
           {
             question:
-              "Will my WordPress website be SEO-optimized and mobile-friendly?",
+              "What Makes Crescentic Digital the Right Choice for WordPress Development?",
             answer:
-              "Yes! We will implement both basic and advanced SEO best practices to get your site ranked in the top 10 websites of Google. Your site will be mobile-friendly as well, and we will take care of your website's design in a way that crawls and indexes the mobile version first.",
-          },
-          {
-            question: "Is WordPress offered in my language?",
-            answer:
-              "There is no fixed answer! As of now, there are 169 local WordPress languages. But only 10 languages are fully translated and up to date. This means the admin dashboard, settings, menus, etc., are fully available in those languages. You can visit the WordPress Polyglots page for your language confirmation. At WordPress Polyglots, you can have a discussion and can get your language if not available.",
+              "Choosing Crescentic Digital involves working with a WordPress development agency that offers optimized services, specialized support and unique solutions. We successfully helped several companies in improving user experience and SEO, from design to optimization.",
           },
           {
             question:
-              "What’s included in your custom WordPress development service?",
+              "How Can I Pick the Perfect WordPress Theme for My Website?",
             answer:
-              "Our service covers everything from initial strategy and UX design to custom theme and plugin development, performance optimization, and post-launch support. We tailor every project to meet your business goals and technical requirements.",
+              "The theme you choose will rely on your brand, objectives and customer needs. We help you choose themes, customize them and make sure they are responsive as a WordPress website development company to make sure your website is ideal for your company.",
           },
           {
-            question: "How do I add new features to WordPress?",
+            question: "Why Does My WordPress Website Need Optimization?",
             answer:
-              "You can integrate a lot of functionality and features to your WordPress site using plugins and APIs. For API, you need to hire website developers as you directly cannot add them in your WordPress site. For plugins, just install and configure the plugin settings.",
+              "Fast-loading websites increase SEO, user happiness and conversions. We optimize your website utilizing clever strategies like caching, image compression and file compression as a reputable WordPress development company to guarantee optimal speed and visibility.",
           },
           {
-            question:
-              "Can you redesign my current WordPress site or improve its performance?",
+            question: "What’s the Best Way to Keep My WordPress Site Secure?",
             answer:
-              "Absolutely. We can refresh your site’s design, streamline the user experience, and optimize both backend and frontend performance.",
+              "We use enterprise-level security, plugin updates, two-factor authentication and strong passwords to safeguard your website. Our qualified professionals from a top WordPress development business protect your website from online dangers and viruses.",
+          },
+          {
+            question: "How Long Will It Take to Build My WordPress Website?",
+            answer:
+              "Features and complexity impact timelines. A basic website can be completed in a week, while more complex custom WordPress development could require longer time. We always offer effective WordPress Development Services without sacrificing quality or customer pleasure.",
           },
         ]}
       />
