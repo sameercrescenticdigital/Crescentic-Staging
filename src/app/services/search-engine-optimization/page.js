@@ -2,7 +2,19 @@ export const metadata = {
   title: "SEO Services for B2B Brands | Crescentic Digital",
   description:
     "Transparent, algorithm-safe SEO to grow traffic and leads. Keyword research, technical audits, content, and link building.",
-  keywords: ["SEO services", "B2B SEO", "technical SEO", "link building"],
+  keywords: [
+    "SEO Consulting Services",
+    "SEO development services",
+    "SEO consulting agency",
+    "SEO strategy development",
+    "SEO audits",
+    "ecommerce SEO",
+    "SEO optimization",
+    "SEO content strategy",
+    "Link building",
+    "SEO for website redesign",
+    "SEO reporting",
+  ],
 };
 
 import React from "react";
@@ -23,8 +35,8 @@ export default function ShopifyDevelopment() {
     <>
       <ServicesBanner
         bgImage="/imgs/services/services-main.png"
-        heading="SEO That Accelerates Your Success"
-        paragraph="Our SEO services increase your ranks, foster trust and increase conversions through skilled planning, thorough study and skilled performance."
+        heading="Increase Sales & Revenue with Proven SEO Consulting Services"
+        paragraph="Grow traffic, improve conversions and generate actual revenue growth with Crescentic Digital's successful SEO consulting services."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-11-1.png"
@@ -32,52 +44,46 @@ export default function ShopifyDevelopment() {
         reverse={true}
       />
       <TwoColumnSection
-        heading="SEO Solutions to Accelerate Your Growth"
-        paragraph="We offer specialized, results-oriented SEO services that enhance every aspect of your website, from page optimization and technical performance to appealing content, well-chosen keywords and strong backlinks that increase search engine exposure."
+        heading="Our SEO Development Services "
+        paragraph="Crescentic Digital’s SEO Development Services boost your online visibility with strategic keyword research, on-page SEO, technical fixes and powerful link-building that drives results."
         imageSrc="/imgs/services/img-11-1.png"
         imageAlt="E-commerce Illustration"
         backgroundImage="/imgs/3d-bg.png"
         cards={[
           {
             image: "/imgs/services/seo/icon-1-1.png",
-            title: "Technical & On-Page SEO",
+            title: "SEO Strategy Development",
             description:
-              "We tackle technical problems like crawlability, speed, mobile friendliness, internal linking, metadata and structure to create a strong website foundation that both users and search engines will appreciate.",
+              "Struggling to climb search results? Our SEO strategy development helps you outrank competitors and drive scalable growth with targeted solutions customized to meet your unique business goals.",
           },
           {
             image: "/imgs/services/seo/icon-1-2.png",
-            title: "Content Marketing ",
+            title: "Technical SEO Audits",
             description:
-              "We develop subject clusters, landing pages and blog entries that are optimized for search engines to represent your brand voice, rank highly and convert visitors into buyers.",
-          },
-          {
-            image: "/imgs/services/seo/icon-1-3.png",
-            title: "Smart Link Building",
-            description:
-              "We generate high-quality backlinks using safe, tried-and-true techniques including outreach, digital PR and guest blogging that gradually raise your website authority and ranks.",
+              "Uncover what’s slowing your site down. We conduct thorough technical SEO audits to fix hidden issues affecting site speed, mobile-friendliness, indexing and overall website performance.",
           },
           {
             image: "/imgs/services/seo/icon-1-4.png",
-            title: "Local SEO Solutions",
+            title: "eCommerce SEO",
             description:
-              "We make sure that your Google Business Profile is optimally set up, citations are built, maps are enhanced for visibility, and even local keywords your community searches are being employed to ensure you’re recognized in local searches.",
+              "Turn clicks into customers with optimized eCommerce SEO. From product page structure to keyword targeting and site hierarchy, we help online stores attract traffic and boost conversions.",
           },
           {
             image: "/imgs/services/seo/icon-1-5.png",
-            title: "E-commerce SEO Support",
+            title: "Local SEO Optimization",
             description:
-              "We improve your product visibility using structured data, intelligent category design and descriptions filled with relevant keywords to aid both customers and search engines in easily trusting and finding you.",
+              "Capture attention from nearby customers. Our local SEO optimization services enhance your presence on Google Business, improve local keyword targeting and generate reviews to grow foot traffic.",
           },
           {
             image: "/imgs/services/seo/icon-1-6.png",
-            title: "B2B SEO Strategy",
+            title: "SEO Content Strategy ",
             description:
-              "The goal of our B2B SEO is to generate high-quality leads by supporting each step of your customers' decision-making process with funnel-focused content, account-based strategies and targeted keywords.",
+              "Create content that ranks and resonates with our smart SEO content strategy that aligns with search intent, using keyword mapping, content gaps and on-page SEO to boost rankings.",
           },
         ]}
       />
       <CaseStudyBanner />
-      <TestimonialCarousel />│
+      <TestimonialCarousel />
       <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for SEO?"
