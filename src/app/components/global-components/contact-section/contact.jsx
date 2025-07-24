@@ -4,12 +4,14 @@ import React, { useEffect, useRef, useState } from "react";
 import { useForm } from "react-hook-form";
 import ReCAPTCHA from "react-google-recaptcha";
 import Script from "next/script";
+import { usePathname } from "next/navigation";
 
 const Contactsec = () => {
   const { register, handleSubmit, reset } = useForm();
   const [status, setStatus] = useState("");
   const [recaptchaValue, setRecaptchaValue] = useState(null);
   const calendlyWidgetRef = useRef(null);
+  const pathname = usePathname();
 
   const onSubmit = async (data) => {
     if (!recaptchaValue) {
@@ -36,7 +38,16 @@ const Contactsec = () => {
   };
 
   const loadCalendly = () => {
-    if (window.Calendly && typeof window.Calendly.initInlineWidget === "function") {
+    if (
+      typeof window !== "undefined" &&
+      window.Calendly &&
+      typeof window.Calendly.initInlineWidget === "function"
+    ) {
+      // Clear previous content before initializing
+      if (calendlyWidgetRef.current) {
+        calendlyWidgetRef.current.innerHTML = "";
+      }
+
       window.Calendly.initInlineWidget({
         url: "https://calendly.com/crescenticdigital-sales",
         parentElement: calendlyWidgetRef.current,
@@ -45,6 +56,11 @@ const Contactsec = () => {
       });
     }
   };
+
+  // 🔁 Load Calendly on route change (in case user navigated here via Link)
+  useEffect(() => {
+    loadCalendly();
+  }, [pathname]); // Re-run when route changes
 
   return (
     <section className="bg-orange-600 text-white py-20 overflow-hidden">
