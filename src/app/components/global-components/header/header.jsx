@@ -322,7 +322,7 @@ const Header = () => {
                           },
                           {
                             label: "Logo & Brand Identity",
-                            path: "/services/logo-design",
+                            path: "/services/logo-brand-identity",
                           },
                           {
                             label: "Web & App Design",
@@ -709,7 +709,7 @@ const Header = () => {
                           </li>
                           <li>
                             <Link
-                              href="/services/logo-design"
+                              href="/services/logo-brand-identity"
                               onClick={() => setIsMenuOpen(false)}
                             >
                               Logo & Brand Identity
