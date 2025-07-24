@@ -20,9 +20,9 @@ const cairo = Cairo({
 });
 
 export const metadata = {
-  title: "Crescentic Digital | Custom Web, Mobile & AI Solutions",
+  title: "Crescentic Digital | Custom Web, Shopify, Mobile App & AI Solutions",
   description:
-    "Crescentic Digital is a results-driven tech partner offering web development, mobile apps, AI integration, and digital strategy for businesses worldwide.",
+    "Crescentic Digital is a results-driven tech partner offering web development, Shopify Solutions, mobile apps, AI integration, and digital strategy for businesses worldwide.",
   keywords:
     "web development agency,AI solutions,mobile app development,digital transformation,Crescentic Digital",
 };
