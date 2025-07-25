@@ -45,9 +45,9 @@ const InlineBoxes = ({
                         {box.number}
                       </h5>
                     )}
-                    <h4 className="text-black text-2xl title-font font-bold mb-2">
+                    <h3 className="text-black text-2xl title-font font-bold mb-2">
                       {box.title}
-                    </h4>
+                    </h3>
                     <p className="text-black text-lg">{box.description}</p>
                   </div>
                 </div>

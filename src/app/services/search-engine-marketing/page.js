@@ -28,8 +28,8 @@ export default function ShopifyDevelopment() {
     <>
       <ServicesBanner
         bgImage="/imgs/services/services-main.png"
-        heading="Boost Your Business With Search Engine Marketing"
-        paragraph="We develop ROI-driven paid SEM solutions that convert ad clicks into leads, increased conversions and measurable company expansion."
+        heading="Maximize ROI With Expert Search Engine Marketing Services"
+        paragraph="Ready to dominate search results? Fuel growth and visibility with Crescentic Digital’s search engine marketing services that deliver real results."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-12-1.png"
@@ -37,47 +37,59 @@ export default function ShopifyDevelopment() {
         reverse={true}
       />
       <TwoColumnSection
-        heading="Search Engine Marketing Services"
-        paragraph="Our end-to-end SEM services are designed to increase conversions, click and exposure.  From retargeting to Google Ads, our data-driven strategy guarantees that your investment has the greatest possible financial effect."
+        heading=" Our SEM Services"
+        paragraph="Struggling to stand out online? Our SEM services combine PPC, search ads, display, keywords research and remarketing to boost your online presence and revenue."
         imageSrc="/imgs/services/img-12-1.png"
         imageAlt="E-commerce Illustration"
         backgroundImage="/imgs/3d-bg.png"
         cards={[
           {
             image: "/imgs/services/sem/icon-1-1.png",
-            title: "Google Ads Management",
+            title: "PPC Campaign Management",
             description:
-              "We create audience-specific, high-performing Search, Display, Shopping and YouTube campaigns that guarantee each click generates a return on investment and advances your company's goals.",
+              "Maximize your ROI with our expert PPC campaign management. From smart bidding to targeted ads and A/B testing, we reduce budget waste and deliver high-converting, data-driven advertising strategies.",
           },
           {
             image: "/imgs/services/sem/icon-1-2.png",
-            title: "Bing Ads Management",
+            title: "Google Ads Management",
             description:
-              "We design Microsoft Ads strategies that work for Bing and its partner networks, giving you more cost-effective traffic possibilities and less competition to reach a quality audience.",
+              "Drive real results with our Google Ads management. We optimize campaign structure, boost Quality Scores, cut ad costs and deliver consistent traffic with high-impact visibility on your website.",
           },
           {
             image: "/imgs/services/sem/icon-1-3.png",
-            title: "Local & Geo Targeting PPC",
+            title: "Keyword Research & Strategy",
             description:
-              "Our campaigns are ideal for companies looking to effectively draw in local or regional clients since they concentrate on geographic targeting and mobile users to generate local traffic, foot traffic and leads.",
+              "Every successful campaign begins with smart keyword research. We uncover high-performing search terms, analyze gaps and create data-backed strategies that align with user intent and drive valuable clicks.",
           },
           {
             image: "/imgs/services/sem/icon-1-4.png",
-            title: "eCommerce SEM",
+            title: "Display Advertising",
             description:
-              "We assist online retailers in increasing sales using Google Shopping Ads, smart remarketing and customized methods that expose your goods to consumers who are actively looking to buy.",
+              "Put your brand front and center with engaging display advertising. We design visually stunning ads that boost reach, grow awareness and maintain brand visibility across Google’s Display Network.",
           },
           {
             image: "/imgs/services/sem/icon-1-5.png",
-            title: "Landing Page Optimization",
+            title: "Remarketing Campaigns",
             description:
-              "We create quick, mobile-first landing pages that complement your advertisements, use compelling content and obvious calls to action to enhance user experience and increase conversion rates.",
+              "Bring visitors back with targeted remarketing campaigns. We re-engage users who have shown interest, using persuasive ad creatives and smart placements that turn missed opportunities into paying customers.",
           },
           {
             image: "/imgs/services/sem/icon-1-6.png",
-            title: "Remarketing / Retargeting Ads",
+            title: "Search Ads",
             description:
-              "We use customized online advertisements to re-engage past visitors, keeping your brand at the top of consumers' minds and motivating them to come back and finish their purchase or inquiry.",
+              "Win attention at the right moment with powerful search ads. Our geo-targeted, high-intent campaigns connect your business with local customers actively searching for your products or services.",
+          },
+          {
+            image: "/imgs/services/sem/icon-1-3.png",
+            title: "Landing Page Optimization",
+            description:
+              "Increase conversions with strategic landing page optimization. We enhance speed, design and messaging to match visitor expectations and guide users seamlessly from ad click to final conversion.",
+          },
+          {
+            image: "/imgs/services/sem/icon-1-2.png",
+            title: " Competitor Analysis",
+            description:
+              "Outsmart the competition with deep insights from our team. Our competitor analysis uncovers keyword gaps, reveals rival strategies, and sharpens your ad performance to give you a winning edge.",
           },
         ]}
       />
@@ -85,33 +97,33 @@ export default function ShopifyDevelopment() {
       <TestimonialCarousel />
       <Slider />
       <InlineBoxes
-        heading="Why Choose Crescentic Digital for Search Engine Marketing?"
-        paragraph="We provide full support, transparent pricing and real results that enable your organization to expand  without misunderstanding. We make performance marketing easy, honest and successful."
+        heading="Why Choose Crescentic Digital as Your Search Engine Marketing Agency?"
+        paragraph="As a trusted search engine marketing agency, Crescentic Digital delivers real results through expert support, smart strategies and transparent execution that helps your business grow with clarity."
         boxes={[
           {
             image: "/imgs/circle/circle-icon-53.png",
             title: " Transparent Pricing With No Hidden Costs",
             description:
-              "We provide transparent pricing with no unclear sentences or hidden fees.  You're always aware of the costs and how they help you achieve your company plans.",
+              "No guesswork or hidden fine print. Our Search Engine Marketing services offer clear, upfront pricing so you know exactly what you’re investing in and how it powers real marketing performance.",
           },
           {
             image: "/imgs/circle/circle-icon-54.png",
             title: "No Contracts, Only Proven Results",
             description:
-              "No long-term contracts here. We believe in building trust by delivering real results. Stay with us because it works, not because you’re stuck in an agreement.",
+              "We don’t trap you in long-term contracts. Our SEM services deliver real results that earn your trust, giving you genuine reasons to stay based on performance, not obligation.",
             reverse: true,
           },
           {
             image: "/imgs/circle/circle-icon-55.png",
             title: "Dedicated Expert With Real-Time Insights",
             description:
-              "You receive an invested professional that understands the goals, proactively optimizes campaigns and offers clear findings through an easy to use dashboard.",
+              "You get more than just reports. With expert-led Ads Management, our team uses real-time data to actively optimize campaigns for stronger reach, faster results and measurable success.",
           },
           {
             image: "/imgs/circle/circle-icon-56.png",
             title: "Free Audits And 24/7 Support",
             description:
-              "We provide you with professional insights and round-the-clock help to keep your campaigns operating efficiently and successfully. We also offer free audits, keyword research and 24/7 monitoring.",
+              "Get free audits, round-the-clock support, and ongoing campaign monitoring. Our team pairs 24/7 assistance with powerful keyword research to keep your strategy sharp, competitive, and always performance-ready.",
             reverse: true,
           },
         ]}
@@ -122,30 +134,30 @@ export default function ShopifyDevelopment() {
         heading="FAQS"
         faqs={[
           {
-            question: " How soon can I expect results from SEM campaigns?",
+            question: "How can Search Engine Marketing services improve my online presence?",
             answer:
-              "Results from SEM can start appearing within days of launching your campaign. While immediate traffic is typical, consistent optimization over a few weeks ensures better performance and return on investment.",
+              "Our Search Engine Marketing services help your business appear at the top of search results, using tailored campaigns to attract high-intent visitors and drive instant traffic that converts into measurable growth.",
           },
           {
-            question: "What platforms do you use for SEM?",
+            question: " What platforms are included in your PPC Campaign Management?",
             answer:
-              "We primarily use Google Ads and Microsoft Advertising (Bing Ads), depending on your target audience and goals. These platforms offer broad reach and advanced tools for performance tracking and ad customization.",
+              "Our PPC Campaign Management spans Google, Bing and social media, combining strategic placements with precise targeting to ensure your ads reach the right audience at the right time for maximum impact.",
           },
           {
             question:
-              "Do you manage everything, or will I need to be involved?",
+              "How do you track the success of an SEM campaign?",
             answer:
-              "We offer full-service SEM management, including keyword research, ad creation, bidding strategy, and performance optimization. You're always informed and involved in strategy decisions, but we handle the heavy lifting.",
+              "We measure performance using real-time analytics, focusing on metrics like conversions and ad engagement, then use smart competitor analysis to adjust strategies and outperform others in your industry with confidence.",
           },
           {
-            question: "How is success measured in your SEM campaigns?",
+            question: "Can I use SEM services alongside my SEO strategy?",
             answer:
-              "Success is measured through key performance indicators (KPIs) such as click-through rate (CTR), conversion rate, cost per acquisition (CPA), and return on ad spend (ROAS). We provide regular, transparent reports.",
+              "Definitely. We align paid campaigns with SEO through deep keyword research, ensuring your brand appears where it matters most and reaches customers actively searching for your products or services.",
           },
           {
-            question: "Can SEM work for small or local businesses?",
+            question: "Can you help if I’m new to Google Ads?",
             answer:
-              "Absolutely. SEM is highly scalable and can be geo-targeted to reach customers in specific cities or regions. This makes it a powerful tool for local businesses to compete and grow their customer base.",
+              "Yes. Our Google Ads Management experts handle everything from setup to targeting, guiding you through every step to launch high-performing ads that deliver fast, focused results without confusion or stress.",
           },
         ]}
       />
