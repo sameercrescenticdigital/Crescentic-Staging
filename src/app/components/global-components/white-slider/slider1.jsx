@@ -13,6 +13,7 @@ const sliderImages = [
   { src: "/imgs/slider1/company5.png", alt: "Brands" },
   { src: "/imgs/slider1/company6.png", alt: "Brands" },
   { src: "/imgs/slider1/company7.png", alt: "Brands" },
+  { src: "/imgs/slider1/company8.png", alt: "Brands" },
 ];
 
 const Slider = () => {
