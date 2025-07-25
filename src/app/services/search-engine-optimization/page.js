@@ -78,7 +78,25 @@ export default function ShopifyDevelopment() {
             image: "/imgs/services/seo/icon-1-6.png",
             title: "SEO Content Strategy ",
             description:
-              "Create content that ranks and resonates with our smart SEO content strategy that aligns with search intent, using keyword mapping, content gaps and on-page SEO to boost rankings.",
+              "Create content that ranks and connects with your audience through our smart SEO content strategy, combining search intent, keyword mapping and content insights to boost traffic",
+          },
+          {
+            image: "/imgs/services/seo/icon-1-6.png",
+            title: "Link Building Strategy",
+            description:
+              "Enhance your domain authority with ethical link building strategies. We offer outreach, guest posting, and industry backlinks to improve credibility, rankings, and long-term SEO growth.",
+          },
+          {
+            image: "/imgs/services/seo/icon-1-6.png",
+            title: "SEO for Website Redesign",
+            description:
+              "Confidently redesign your website without losing rankings. Our expert SEO for website redesign services offer redirects, audits, and optimization to protect rankings during site transitions.",
+          },
+          {
+            image: "/imgs/services/seo/icon-1-6.png",
+            title: "SEO Reporting Services",
+            description:
+              "Make smart decisions with our clear SEO reporting that tracks rankings, competitor data and conversions to refine strategy and deliver measurable growth every month.",
           },
         ]}
       />
@@ -86,33 +104,33 @@ export default function ShopifyDevelopment() {
       <TestimonialCarousel />
       <Slider />
       <InlineBoxes
-        heading="Why Choose Crescentic Digital for SEO?"
-        paragraph="We deliver proven SEO strategies backed by experience, research and transparency to help your business grow safely, sustainably, and with real, measurable results."
+        heading="Why Choose Crescentic Digital as Your SEO Consulting Agency?"
+        paragraph="Looking for an SEO consulting agency that delivers real growth? Crescentic Digital blends data, strategy, and proven results to help your business rank higher, grow faster and thrive online."
         boxes={[
           {
             image: "/imgs/circle/circle-icon-49.png",
             title: "Over 10 Years of SEO Experience",
             description:
-              "Our talented staff provides extensive SEO experience that produces long-lasting results for all types of businesses, having achieved success across sectors for more than 10 years.",
+              "With over a decade of proven success, Crescentic Digital offers powerful SEO consulting services customized for startups, enterprises and global brands, driving performance through innovation, expertise and deep search optimization.",
           },
           {
             image: "/imgs/circle/circle-icon-50.png",
             title: "Google-Compliant, Algorithm-Safe Practices",
             description:
-              "We use only legal SEO techniques and follow Google-safe, algorithm-proof approaches to maintain your site's high rating and complete protection from search engine penalties.",
+              "As a leading SEO consulting agency, we use proven white-hat strategies and algorithm-safe methods to protect your rankings, avoid penalties and drive long-term, sustainable search visibility.",
             reverse: true,
           },
           {
             image: "/imgs/circle/circle-icon-51.png",
             title: "Growth Strategy Backed by Research",
             description:
-              "To generate targeted traffic and qualified leads, our keyword and content strategies are never based on guessing but rather on search data, user intent and analytics.",
+              "Every move we make is backed by data. Our team builds your SEO strategy development using trends, competitor analysis and user intent to attract the right audience and boost growth.",
           },
           {
             image: "/imgs/circle/circle-icon-52.png",
             title: "Track Performance, Measure Real ROI",
             description:
-              "To help you always understand performance and how SEO advances your company objectives, we offer monthly updates, important analytics and insightful information.",
+              "Know exactly how your SEO performs. With detailed monthly SEO reporting, Crescentic Digital tracks rankings, traffic and conversions to show what’s working and how it drives measurable business growth.♣",
             reverse: true,
           },
         ]}
@@ -123,29 +141,31 @@ export default function ShopifyDevelopment() {
         heading="FAQS"
         faqs={[
           {
-            question: "How long does it take to see SEO results?",
+            question: "How does an SEO consulting agency help businesses grow?",
             answer:
-              "Most websites begin seeing noticeable improvements within 3 to 6 months which still relies on how effective your SEO strategy is. SEO is a long-term strategy that builds consistent growth over time.",
+              "Our SEO Consulting Services uncover what’s holding your site back and apply tailored strategies like technical fixes, content planning and analytics to increase traffic, boost visibility and drive real business growth.",
           },
           {
-            question: "Will SEO improve my website traffic?",
+            question:
+              "Can your SEO consulting services guarantee first-page rankings?",
             answer:
-              "Yes. By optimizing your site for search engines and users, SEO helps increase visibility and attract more qualified, organic traffic.",
+              "No agency can guarantee first-page results, but our expert-driven approach uses smart keyword targeting, SEO optimization and strong content to consistently improve your rankings and help your business gain more visibility.",
           },
           {
-            question: "Do you offer local SEO services?",
+            question:
+              "How long does it take to see results from SEO consulting?",
             answer:
-              "Absolutely. We optimize your business for local searches, map listings, and local citations to help you connect with nearby customers effectively.",
+              "While some wins are instant, long-term success takes time. With tactics like keyword mapping, content creation and link building, results usually show in 3 to 6 months depending on competition.♣",
           },
           {
-            question: "Can you optimize existing content?",
+            question: "What industries do you specialize in for SEO consulting?",
             answer:
-              "Yes. We audit your current content for improved clarity, verifying it fulfills the user search intent, uses the right keyword targeting, and much more, boosting rankings without starting from scratch.",
+              "We work with B2B, SaaS and retail brands, delivering focused ecommerce SEO strategies that improve product visibility, bring in targeted traffic and convert visitors into loyal customers across your digital storefront.",
           },
           {
-            question: "How do you measure SEO success?",
+            question: " Will my team need to make changes to our website?",
             answer:
-              "We track keyword rankings, organic traffic, bounce rates, and conversions using analytics and monthly reports, ensuring your SEO goals are being met.",
+              "Yes, for best results. Our experts recommend updates like content improvements, technical fixes, or complete SEO for website redesign to ensure your site runs better, ranks higher, and converts faster.",
           },
         ]}
       />

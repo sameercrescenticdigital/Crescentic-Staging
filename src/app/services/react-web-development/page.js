@@ -41,7 +41,7 @@ export default function ShopifyDevelopment() {
         reverse={true}
       />
       <TwoColumnSection
-        heading="Our React Web Development Services"
+        heading="Our React Development Services"
         paragraph="Whether you're launching a new idea or upgrading an existing product, our React development services make it easy to build fast, user-friendly web and apps that drive real growth."
         imageSrc="/imgs/services/img-7-1.png"
         imageAlt="E-commerce Illustration"
@@ -51,49 +51,49 @@ export default function ShopifyDevelopment() {
             image: "/imgs/services/react/icon-1-1.png",
             title: " Custom React Development",
             description:
-              "Generic tools can’t scale your brand. We build custom React web apps customized to your business. They're high-performing, scalable and built for long-term growth with a stunning user experience.",
+              "Generic tools can’t scale your brand. That’s why we offer custom React development tailored to your unique business goals. Our apps are fast, scalable, and built to drive long-term success.",
           },
           {
             image: "/imgs/services/react/icon-1-2.png",
             title: "React UI/UX Design",
             description:
-              "Poor design drives users away. Our React services include intuitive, modern interfaces using Tailwind, Material-UI and Ant Design to ensure smooth navigation that converts.",
+              "Bad design kills conversions. Our UI/UX design experts craft sleek React interfaces using Tailwind, Material-UI or Ant Design to deliver smooth, intuitive user experiences that keep users engaged.",
           },
           {
             image: "/imgs/services/react/icon-1-3.png",
             title: "React Migration Services",
             description:
-              "Still stuck on jQuery or AngularJS? Upgrade your frontend with a seamless React web development migration. We modernize legacy codebases to boost speed, interaction and long-term performance.",
+              "Still using jQuery or AngularJS? Our migration services help modernize outdated codebases with seamless React transitions that boost interactivity, performance and future-readiness for your digital presence.",
           },
           {
             image: "/imgs/services/react/icon-1-4.png",
             title: "React Native Apps",
             description:
-              "Managing two codebases is costly. Build high-performing, cross-platform mobile apps with React development using React Native that deliver a native experience on both iOS and Android, all from one codebase.",
+              "Why maintain two codebases? We build cross-platform React Native apps that deliver a smooth, native-like experience on iOS and Android, all from a single codebase for easier scaling.",
           },
           {
             image: "/imgs/services/react/icon-1-5.png",
             title: "React Speed Optimization",
             description:
-              "Slow apps hurt SEO and sales. We work as a trusted React web development company and improve your app’s performance with expert optimization using code-splitting, lazy loading and tuning for better search rankings.",
+              "Every second counts online. Our speed optimization experts fine-tune your React apps using lazy loading, code splitting and other proven techniques to enhance performance and boost SEO rankings.",
           },
           {
             image: "/imgs/services/react/icon-1-6.png",
-            title: "Headless React CMS",
+            title: "React Headless CMS",
             description:
-              "Need content control with flexibility? We connect React to leading headless CMS platforms like Strapi and Sanity to deliver fast, easily updatable websites.",
+              "Tired of content limitations? We integrate React headless CMS platforms like Strapi and Sanity for fast, flexible sites you can update easily without compromising on speed or functionality.",
           },
           {
             image: "/imgs/services/react/icon-1-1.png",
             title: "React Ecommerce Solutions",
             description:
-              "Looking for a custom storefront? We develop powerful React-based ecommerce sites or PWAs integrated with Shopify, WooCommerce or headless APIs. They’re engineered for speed and conversions.",
+              "Launch a custom storefront with our React ecommerce solutions. We build fast, scalable PWAs and sites powered by Shopify, WooCommerce or headless APIs, all designed to convert and grow.",
           },
           {
             image: "/imgs/services/react/icon-1-2.png",
             title: "React Maintenance Support ",
             description:
-              "Don’t leave your app unattended. Our React services offer regular updates, bug fixes, speed tuning and security upgrades to keep everything running smoothly and securely.",
+              "Apps need ongoing care. Our React development team provides regular updates, bug fixes, speed tuning and security patches to ensure your app remains fast, secure and up-to-date.",
           },
         ]}
       />
@@ -114,20 +114,20 @@ export default function ShopifyDevelopment() {
             image: "/imgs/circle/circle-icon-26.png",
             title: "Full-Stack Development Expertise",
             description:
-              "To create excellent front-end and back-end experiences that function flawlessly together, our proficient React web development company combines React, Next.js, TypeScript and Node.js.",
+              "To create seamless front-end and back-end experiences, our expert React development team leverages React, Next.js, TypeScript, and Node.js. The result? Dynamic, high-performing apps built for speed, scalability, and long-term growth.",
             reverse: true,
           },
           {
             image: "/imgs/circle/circle-icon-27.png",
             title: "Lightning-Fast SPAs & PWAs",
             description:
-              "We utilize React for web development to create progressive and single-page apps that load very quickly, feel like native apps and keep users interested with each click.",
+              "We use cutting-edge speed optimization techniques with React to build single-page and progressive web apps that load in a flash, feel like native apps, and keep users engaged at every click.",
           },
           {
             image: "/imgs/circle/circle-icon-28.png",
             title: "Cross-Platform Mobile App Development",
             description:
-              "We use React Native to create iOS and Android apps, saving you time, money, and guaranteeing top performance on all platforms when you hire React web developers from our company.",
+              "Build once, run everywhere. Our developers create high-performance React Native apps for iOS and Android, saving you time and cost while delivering a seamless mobile experience users love across every platform.",
             reverse: true,
           },
         ]}
@@ -146,12 +146,12 @@ export default function ShopifyDevelopment() {
           {
             question: "How do I know if React is right for my project?",
             answer:
-              "React is ideal if your project requires speed, dynamic content and an excellent user experience. We provide React development services that are optimized for responsiveness, performance and long-term device and platform flexibility.",
+              "React is perfect for fast, interactive apps. Our UI/UX design experts ensure your platform is not only high-performing but also visually stunning and intuitive, creating memorable digital experiences.",
           },
           {
             question: "Can I build both web and mobile apps using React?",
             answer:
-              "Yes, we can use a single codebase to create both mobile apps and websites with React Native and React for web development. It guarantees a consistent user experience across all platforms and saves money and time.",
+              "Yes! We use one codebase to build seamless web and mobile apps. With React headless CMS, you get real-time content control, platform consistency, faster development, and significant cost savings.",
           },
           {
             question: "How long does it take to complete a React project?",

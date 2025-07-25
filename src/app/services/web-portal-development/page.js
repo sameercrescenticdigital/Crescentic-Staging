@@ -49,49 +49,49 @@ export default function ShopifyDevelopment() {
             image: "/imgs/services/web-portal/icon-1-1.png",
             title: " Custom Web Portal Development",
             description:
-              "Generic solutions can slow you down. Our custom web portal development services are built around your unique workflows, user roles and business needs, ensuring efficiency, flexibility and a tailored digital experience.",
+              "Generic platforms fall short. Our custom web portal development strategies are built around your workflows, user needs and business goals to deliver flexible, scalable and fully personalized digital experiences.",
           },
           {
             image: "/imgs/services/web-portal/icon-1-2.png",
             title: "B2B and B2C Portal Development",
             description:
-              "Connecting with partners or customers shouldn’t be complicated. We build scalable B2B and B2C portals that support smooth transactions, secure communication and meaningful engagement, ensuring that your business grows confidently.",
+              "Drive business forward with powerful B2B and B2C portal development solutions that ensure seamless communication, secure transactions and user engagement tailored for partner collaboration and customer satisfaction at every stage.",
           },
           {
             image: "/imgs/services/web-portal/icon-1-3.png",
             title: "Enterprise Portal Development",
             description:
-              "Managing teams or internal operations can get messy without the right tools. Our enterprise portal development services improve communication, collaboration and data access across departments with secure, centralized digital workspaces.",
+              "Simplify internal operations with a centralized enterprise portal that boosts collaboration, enhances communication and improves productivity by giving teams secure access to the tools and data they need every day.",
           },
           {
             image: "/imgs/services/web-portal/icon-1-4.png",
             title: "eLearning Portal Development",
             description:
-              "Traditional learning methods lack engagement or tracking. Our eLearning portal development includes modules, dashboards, quizzes and progress tracking to create smooth, interactive learning experiences for students and instructors alike.",
+              "Create interactive learning journeys with our eLearning portal development solutions featuring progress tracking, custom dashboards, quizzes and reporting tools to engage students and improve knowledge delivery across digital platforms.",
           },
           {
             image: "/imgs/services/web-portal/icon-1-5.png",
             title: "Healthcare Portal Development",
             description:
-              "Patient care depends on smooth, secure interactions. Our HIPAA-compliant healthcare portal development supports appointment booking, patient-doctor communication, along with data sharing while maintaining privacy and peace of mind.",
+              "Improve patient outcomes with powerful healthcare portal development that ensures HIPAA compliance, real-time data sharing, secure messaging and easy appointment scheduling to build trust, protect privacy and streamline care delivery.",
           },
           {
             image: "/imgs/services/web-portal/icon-1-2.png",
-            title: "Job & Recruitment Portals",
+            title: "Recruitment Portals",
             description:
-              "Recruitment can be slow or disorganized. Our job portal solutions include resume databases, job listings and applicant tracking systems to improve hiring for both recruiters and job seekers.",
+              "Our advanced recruitment portals simplify hiring with smart job listings, easy-to-search resume databases and seamless applicant tracking tools that help recruiters and job seekers connect quickly, efficiently and successfully.",
           },
           {
             image: "/imgs/services/web-portal/icon-1-1.png",
             title: "Ecommerce Portals",
             description:
-              "Selling online takes more than just a product page. Our ecommerce portals include multi-vendor support, secure checkouts, product catalogs and customer dashboards designed for conversions and scalable online growth.",
+              "Boost conversions and drive unstoppable growth with high-performance ecommerce portals featuring secure checkouts, dynamic product catalogs, multi-vendor capabilities and intuitive customer dashboards built for trust, convenience and limitless scalability.",
           },
           {
             image: "/imgs/services/web-portal/icon-1-3.png",
-            title: "Portal Maintenance & Support",
+            title: "Web Portal Maintenance",
             description:
-              "Launching is just the beginning. Our web portal development services provide continuous portal maintenance, security updates, performance monitoring to keep your web portal fast, secure and fully functional every day.",
+              "Your portal deserves round-the-clock care. Our web portal maintenance services deliver proactive updates, security patches, and performance monitoring to ensure your platform stays fast, reliable, and business-ready every day.",
           },
         ]}
       />
@@ -101,32 +101,33 @@ export default function ShopifyDevelopment() {
       <InlineBoxes
         heading="Why Choose Crescentic Digital for Web Portal Development?"
         paragraph="We offer expert web portal development that delivers sleek, high-performing portals, optimizing tasks, enhancing user experience and driving real business growth through smart, scalable digital solutions.
+
 "
         boxes={[
           {
             image: "/imgs/circle/circle-icon-21.png",
             title: "Expertise & Experience",
             description:
-              "With years of experience in WordPress development, our team has successfully delivered diverse projects across industries from simple landing pages to complex multisite ecosystems. We combine creative design with solid technical execution.",
+              "With years of experience, Crescentic Digital crafts expert web portal development services by blending sector knowledge and creative design to deliver user-centric, scalable portals that meet real-world functionality and performance demands.",
           },
           {
             image: "/imgs/circle/circle-icon-22.png",
             title: "Tailored Solutions",
             description:
-              "Crescentic Digital have years of experience in web portal development and have produced everything from easy portals to advanced systems. Our team combines strong technical expertise from a variety of sectors with creative design.",
+              "No two businesses are alike. Our custom web portal development ensures every portal aligns with your unique brand, business goals and audience whether you're scaling a startup or refining an enterprise platform.",
             reverse: true,
           },
           {
             image: "/imgs/circle/circle-icon-23.png",
             title: "SEO & Performance Focus",
             description:
-              "Our portal development services are built with speed and search engine optimization in mind. We create portals that rank higher, load faster and transform visitors into satisfied and loyal consumers.",
+              "We build b2b and b2c portal development solutions designed for fast loading, seamless navigation and top SEO performance ensuring higher rankings, better user engagement and stronger business results.",
           },
           {
             image: "/imgs/circle/circle-icon-24.png",
             title: "Security & Scalability",
             description:
-              "We create safe portals with the ability to grow as a reputable web portal development company. We guarantee the security and scalability of your platform, from firewalls to additional upgrades.",
+              "Every enterprise portal is developed with robust security and future growth in mind. From encrypted architecture to scalable upgrades, we ensure your portal evolves securely with your expanding business needs.",
             reverse: true,
           },
         ]}
@@ -139,28 +140,28 @@ export default function ShopifyDevelopment() {
           {
             question: "What makes a web portal better than a regular website?",
             answer:
-              "Real-time data, clever integrations and customized user access are all provided by a web portal. Web portal development, as opposed to regular web development, focuses on enhancing user tasks, productivity and engagement through unique and exciting features.",
+              "Web portal development services go beyond static websites by offering real-time data, secure logins, and integrations that streamline operations, boost productivity, and provide a more interactive and customized user experience.",
           },
           {
             question:
               " How do I know if my business needs a custom web portal?",
             answer:
-              "You probably need custom web portal development if your company needs user dashboards, logins or data management solutions. It facilitates task automation, streamlines processes and improves the online experience for your workers and clients.",
+              "If you require user dashboards, data automation, or client logins, an elearning portal or tailored solution can simplify processes, improve collaboration, and enhance both internal operations and customer-facing experiences effectively.",
           },
           {
             question: "What industries can benefit from Web Portal Services?",
             answer:
-              "Web portal development services are advantageous for almost every area, including healthcare, education, banking and retail. Portals reduce digital tasks and enhance overall business communication and operations, whether they are customer self-service features or employee portals.",
+              "From healthcare portal managing patient data to retail portals improving service, nearly every industry benefits. Portals enhance communication, reduce digital friction, and support seamless interactions across users, staff, and clients.",
           },
           {
             question: " How long does it take to develop a web portal?",
             answer:
-              "The size, characteristics and details of the portals affect the timeline. While sophisticated systems take months, a basic portal could take weeks. As a web portal development company, we provide work quickly without sacrificing features or quality.",
+              "Development time varies. A recruitment portal may take weeks, while larger platforms need months. We ensure timely delivery, balancing speed and quality to meet your business goals without cutting essential features.",
           },
           {
             question: "What happens after my web portal is launched?",
             answer:
-              "We offer updates, support and enhancements following launch. Our web portal developers make sure that everything functions well, is safe and expands to meet your demands so that you are never left to handle things on your own after creation.",
+              "We continuously support your web portal development services with upgrades, performance monitoring, and security enhancements. Our team ensures your portal scales smoothly, runs reliably, and evolves with your growing business needs.",
           },
         ]}
       />

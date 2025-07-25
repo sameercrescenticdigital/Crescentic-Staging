@@ -50,7 +50,7 @@ export default function ShopifyDevelopment() {
             image: "/imgs/services/android/icon-1-1.png",
             title: "Android App Strategy",
             description:
-              "Have a great idea but unsure where to begin? As a top app development company we focus on user goals, market fit and business growth. We lay a strong foundation for scalable, successful apps that stand out.",
+              "Got a brilliant idea but don’t know where to begin? Our expert app strategy services help you shape that idea into a clear roadmap. We focus on user goals, market fit, and business growth to build scalable Android apps that truly succeed.",
           },
           {
             image: "/imgs/services/android/icon-1-2.png",
@@ -62,37 +62,43 @@ export default function ShopifyDevelopment() {
             image: "/imgs/services/android/icon-1-3.png",
             title: "Android App Coding",
             description:
-              "Messy code can crash your app. As an experienced Android app development company, we write secure, lightweight code that performs smoothly across all Android devices, ensuring speed and stability.",
+              "Clunky interfaces drive users away fast. Our Android app design experts craft sleek, intuitive layouts that feel effortless to navigate. Every screen is built to be visually stunning, user-friendly and conversion-focused so your app stands out from the crowd.",
           },
           {
             image: "/imgs/services/android/icon-1-4.png",
-            title: "Android App Testing",
+            title: "Android App Coding",
             description:
-              "Glitches hurt user trust. Every app we build is tested for compatibility, speed, responsiveness and bugs. We provide custom Android app development services, guaranteeing high performance with real-world testing before your launch.",
+              "Performance depends on clean code. Our developers perform secure, lightweight app coding that runs smoothly across all Android devices. This results in a fast, reliable app experience that keeps users engaged and satisfied.",
           },
           {
             image: "/imgs/services/android/icon-1-5.png",
-            title: "Android App Integration",
+            title: "Android App Testing",
             description:
-              "Need your app to connect with APIs or tools? Our Android integration experts handle payment systems, analytics and third-party software, creating fast, flawless connections users can rely on through expert mobile app development.",
+              "Glitches and bugs hurt your reputation. With our thorough Android app testing, we check your app for speed, responsiveness and compatibility. Real-world simulations ensure everything works flawlessly before launch.",
           },
           {
             image: "/imgs/services/android/icon-1-6.png",
-            title: "Android App Deployment",
+            title: "Android App Integration",
             description:
-              "Launching doesn’t have to be overwhelming. As a leading Android app development company, we handle uploads, assets, descriptions and final testing to ensure a smooth, stress-free Google Play launch.",
+              "Need seamless connections with APIs, payment systems or analytics tools? Our app integration services ensure everything works together perfectly. This gives users a smooth experience and boosts your app’s capabilities.",
           },
           {
             image: "/imgs/services/android/icon-1-1.png",
+            title: "Android App Deployment",
+            description:
+              "Launching on Google Play doesn’t have to be stressful. Our Android app deployment team handles every detail from assets and descriptions to final testing. We make sure your release is smooth and hassle-free.",
+          },
+          {
+            image: "/imgs/services/android/icon-1-2.png",
             title: "Android App Support",
             description:
-              "Bugs and updates don’t stop after launch. Our post-launch Android app support ensures your app stays updated, secure and running at peak performance, backed by our Android app development services.",
+              "Success doesn’t stop at launch. Our ongoing app support keeps your app updated, secure and performing at its best. Whether it's fixing bugs or pushing updates, we’ve got you covered every step of the way.",
           },
           {
             image: "/imgs/services/android/icon-1-2.png",
             title: "Android App Upgrades",
             description:
-              "Apps must evolve. Whether it's new features, UI changes or compatibility upgrades, our Android app development agency ensures your app grows with your business and adapts to user needs.",
+              "As your business evolves, so should your app. We deliver impactful app upgrades that include new features, refreshed UI, and improved compatibility to keep your app aligned with user expectations and tech trends.",
           },
         ]}
       />
@@ -107,26 +113,26 @@ export default function ShopifyDevelopment() {
             image: "/imgs/circle/circle-icon-29.png",
             title: "15+ Years of Proven Android Excellence",
             description:
-              "With more than 15 years of Android app development experience, we have created successful apps for a variety of sectors, always keeping speed, user happiness and long-term flexibility in mind.",
+              "With over 15 years of delivering Android app development services, we’ve built high-performing apps across industries. Our focus on speed, user satisfaction, and long-term flexibility ensures every app stands the test of time.",
           },
           {
             image: "/imgs/circle/circle-icon-30.png",
             title: "UX-First, Security-Driven Approach",
             description:
-              "We prioritize high-level safety and user-first design as a reputable Android app development agency, ensuring that your customers have a seamless and safe experience from the first tap to the last screen.",
+              "A strong app strategy starts with understanding your users. As a trusted Android development agency, we design experiences that prioritize security and usability from the first tap to the final screen.",
             reverse: true,
           },
           {
             image: "/imgs/circle/circle-icon-31.png",
             title: "Native Development (Kotlin/Java",
             description:
-              "Our team provides custom Android app development services using Kotlin and Java, which guarantees complete control, seamless operation and simple interaction with Android's built-in features and device capabilities.",
+              "We bring your ideas to life through clean, efficient app coding using Kotlin and Java. This gives your Android app complete control, seamless performance, and full access to native features and device capabilities.",
           },
           {
             image: "/imgs/circle/circle-icon-32.png",
             title: "Transparent, Agile Delivery",
             description:
-              "Being a trustworthy app development company, we include you at every stage. Our agile methodology guarantees quick development, truthful updates and accurate results.",
+              "From planning to launch, our app support process keeps you involved at every step. With our agile approach, you get real-time updates, faster delivery, and continuous improvements that keep your app running smoothly.",
             reverse: true,
           },
         ]}
@@ -140,28 +146,28 @@ export default function ShopifyDevelopment() {
             question:
               "Why should I hire an agency for Android app development instead of a freelancer?",
             answer:
-              "Hiring an Android app development agency guarantees speedier delivery, a knowledgeable staff, improved quality and ongoing support. Keeping your company plans and scalability in mind, agencies also manage every step of the process, from planning to testing.",
+              "Choosing professional Android app development services means you get a full team of experts handling your project with care, speed, and precision. From planning to testing, agencies ensure your app meets business goals and scales with your growth.",
           },
           {
             question: "How long does it take to build a custom Android app?",
             answer:
-              "Features and complexity determine the timeline. Advanced apps require more time than basic ones, which can take 4–6 weeks. We establish reasonable deadlines as an Android app development company and keep you informed at every stage.",
+              "Timelines vary based on features and complexity. A basic app might take 4–6 weeks, while advanced projects take longer. As experts in Android app design, we plan realistic deadlines and keep your vision at the center throughout development.",
           },
           {
             question:
               "What’s included in your Android app development services?",
             answer:
-              "Planning, UI/UX design, coding, testing, deployment and post-launch support are all included in our Android app development process. We offer upgrades, integrations and unique features that are suited to your sector and user requirements.",
+              "Our process covers everything from strategy and UI/UX to coding, Android app testing, deployment, and ongoing support. We also offer tailored integrations and enhancements to keep your app stable, user-friendly, and primed for success in your niche.",
           },
           {
             question: "Can I scale or upgrade my Android app later?",
             answer:
-              "Yes, we use flexible architecture to create scalable apps. You can update technology, add features or redesign interfaces with our Android app development services whenever your company's or users' needs change.",
+              "Absolutely. Our apps are built with flexibility in mind. Whether it’s feature updates, UI improvements, or performance boosts, our app upgrades ensure your product keeps up with changing user expectations and evolving business needs.",
           },
           {
             question: "Do you offer support and maintenance after launch?",
             answer:
-              "Yes. We are a reputable app development agency that offers continuous support, frequent updates, bug repairs and enhancements. Our goal is to ensure that your app remains current, secure and functions properly.",
+              "Yes, post-launch success is just as important. From bug fixes to enhancements and app integration, we provide continuous support so your app remains secure, compatible, and fully optimized for long-term performance.",
           },
         ]}
       />

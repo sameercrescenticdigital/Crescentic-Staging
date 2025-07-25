@@ -47,51 +47,51 @@ export default function ShopifyDevelopment() {
         cards={[
           {
             image: "/imgs/services/flutter/icon-1-1.png",
-            title: "Flutter Planning Strategy",
+            title: "Flutter App Strategy",
             description:
-              "Unsure where to begin? Our Flutter planning strategy aligns your app vision with business goals. As a trusted Flutter App Development Company, we define target users, features, and future needs.",
+              "Unsure where to begin? Our app strategy helps you align your Flutter app vision with business goals. As a trusted App Development Company, we identify your target audience, must-have features, and growth roadmap so your app is built on a solid foundation.",
           },
           {
             image: "/imgs/services/flutter/icon-1-2.png",
             title: "Flutter Interface Design",
             description:
-              "A poor interface leads to bad user experience. Our Flutter experts craft sleek, responsive UIs using Flutter’s widget-based system for seamless interaction on iOS and Android, ensuring your app is clean, fast, and intuitive.",
+              "A poor interface leads to bad user experience. Our Flutter experts design a clean, responsive Flutter interface using Flutter’s powerful widget system, delivering intuitive and high-performance UIs that feel seamless on both iOS and Android devices.",
           },
           {
             image: "/imgs/services/flutter/icon-1-3.png",
             title: "Flutter Clean Code",
             description:
-              "Messy code slows performance and bugs pile up. As a Custom Flutter app development company, we write efficient, scalable Dart code that supports fast execution and cross-platform functionality without compromising on stability or security.",
+              "Messy code hurts speed and trust. Our Flutter Development Services deliver clean, modular Dart code with cross-platform stability, optimized performance, smooth scalability, and built-in security for long-term app success.",
           },
           {
             image: "/imgs/services/flutter/icon-1-4.png",
             title: "Flutter Quality Testing",
             description:
-              "Unstable apps hurt your reputation. We conduct both automated and manual testing across devices, screen sizes and OS versions to ensure your Flutter app performs perfectly before launch.",
+              "Unstable apps damage reputations. That’s why we apply quality testing across devices, screen sizes, and operating systems using both manual and automated methods to ensure your Flutter app is flawless before launch.",
           },
           {
             image: "/imgs/services/flutter/icon-1-5.png",
             title: "Flutter App Integration",
             description:
-              "Third-party tools improve experience, but poor integration causes errors. Through our expert Flutter Development Services, we securely integrate APIs, Firebase, Apple Pay, and more to boost functionality and ensure smooth backend communication.",
+              "Third-party tools can supercharge your app, but only when integrated right. Our expert app integration connects APIs, Firebase, Apple Pay and more, ensuring smooth performance and seamless user experience.",
           },
           {
             image: "/imgs/services/flutter/icon-1-6.png",
             title: "Flutter App Launch",
             description:
-              "Launching can be tricky. As part of our Flutter App Development process, we manage everything from app builds, store submissions, assets, descriptions, to screenshots, ensuring a polished release on both iOS and Android platforms without delays.",
+              "Launching an app takes more than just code. Our app launch service manages store submissions, visuals, descriptions, and assets to ensure your Flutter app works smoothly on iOS and Android.",
           },
           {
             image: "/imgs/services/flutter/icon-1-2.png",
             title: "Flutter Ongoing Support",
             description:
-              "Post-launch bugs damage user trust. Our reliable Flutter App Development Company offers ongoing support, updates and monitoring to keep your app fast, secure, and user-focused.",
+              "Post-launch performance matters. We provide ongoing support with timely updates, bug fixes, performance monitoring, and enhancements to ensure your app stays fast, secure, and focused on user satisfaction.",
           },
           {
             image: "/imgs/services/flutter/icon-1-1.png",
             title: "Flutter Feature Upgrades",
             description:
-              "Apps must evolve with time. As a trusted Flutter App Development Agency, we enhance features, refine UI/UX, and boost performance to meet user demands and market trends.",
+              "Apps that stand still fall behind. We deliver impactful app upgrades by refining features, enhancing design, and boosting speed to keep your app competitive, relevant, and aligned with user expectations.",
           },
         ]}
       />
@@ -106,26 +106,26 @@ export default function ShopifyDevelopment() {
             image: "/imgs/circle/circle-icon-37.png",
             title: "25+ Years of Experience",
             description:
-              "With more than 25 years of combined expertise, our team is a recognized Flutter App Development Company for expanding enterprises, bringing extensive knowledge to every project and producing reliable results.",
+              "With more than 25 years of combined expertise, our team delivers trusted Flutter Development Services tailored for scaling enterprises. We bring deep technical knowledge and proven results to every project, ensuring stability, performance and success from day one.",
           },
           {
             image: "/imgs/circle/circle-icon-38.png",
             title: "Innovative Digital Strategies",
             description:
-              "We create clever strategies specific to your industry using the newest technology and trends. With solutions created for actual business growth, our Flutter experts help you maintain your competitive edge.",
+              "We craft intelligent app strategy plans using the latest technology and market trends. Our Flutter experts align each strategy with your industry, helping your app gain traction and maintain a competitive edge where it matters most.",
             reverse: true,
           },
           {
             image: "/imgs/circle/circle-icon-39.png",
             title: "Client-Centric Approach",
             description:
-              "Always prioritize your company goals. As a Flutter app development agency, we collaborate directly with you, respond to feedback fast and provide solutions that exactly align with your goals.",
+              "Your business goals come first. Our team collaborates closely to design clean, intuitive Flutter interface layouts that reflect your brand and captivate users. We respond to your input quickly, delivering designs that blend beauty with functionality.",
           },
           {
             image: "/imgs/circle/circle-icon-40.png",
             title: "Results-Driven Execution",
             description:
-              "We prioritize actual outcomes from planning to launch. Our unique method of Flutter app development guarantees that your app will achieve KPIs, generate ROI and add real value to your company.",
+              "We’re all about outcomes. Through rigorous quality testing, we ensure your Flutter app performs flawlessly across devices, screen sizes, and OS versions while achieving KPIs, driving growth, and delivering real value.",
             reverse: true,
           },
         ]}
@@ -139,30 +139,30 @@ export default function ShopifyDevelopment() {
             question:
               " Why should I choose your Flutter App Development Agency over others?",
             answer:
-              "We provide full-cycle Flutter development services, which include post-launch support, testing, integration and design. Your software stands out due to our focus on scalability, performance and user experience.",
+              "We offer full-cycle Flutter Development Services that go beyond just building apps. From strategy and testing to post-launch support and design, we ensure your app delivers top-tier performance, scalability, and user experience from start to finish.",
           },
           {
             question:
               "What’s included in your custom Flutter app development process?",
             answer:
-              "Everything is covered by our custom Flutter app development company, including strategy, code, app store release, UI/UX design, third-party integrations and ongoing support to ensure your success right from the beginning.",
+              "Our process includes everything: strategy, UI/UX design, code, testing, app store release, and app integration with tools like Firebase, APIs, and payment gateways. We make sure all systems connect seamlessly to drive performance and efficiency.",
           },
           {
             question:
               "Do you build apps that work across both Android and iOS?",
             answer:
-              "Yes. Flutter enables us to develop one codebase for both platforms. Your app will function smoothly on Android and iOS devices, saving time and reducing development costs.",
+              "Yes, and we ensure a smooth app launch as well. With Flutter’s cross-platform capabilities, we develop a single codebase that runs perfectly on both Android and iOS. This delivers fast, cost-effective deployment and maximum visibility from day one.",
           },
           {
             question:
               "Can your Flutter app development company handle enterprise-level projects?",
             answer:
-              "Absolutely. We have the team and infrastructure to handle large-scale, complex projects. Our process ensures your app is scalable, high-performing, and aligned with business goals",
+              "Absolutely. We’re equipped for complex, large-scale builds and provide structured ongoing support to keep your enterprise app fast, secure, and aligned with business growth long after deployment.",
           },
           {
             question: "How do you ensure long-term success of Flutter apps?",
             answer:
-              "We provide continuous maintenance, performance tracking, and feature upgrades. Our Flutter development services keep your app fast, secure, and in sync with evolving user and market demands.",
+              "We help your app evolve through performance monitoring, maintenance, and regular app upgrades that keep it competitive, feature-rich and in sync with changing user expectations and market trends.",
           },
         ]}
       />

@@ -29,8 +29,8 @@ export default function ShopifyDevelopment() {
     <>
       <ServicesBanner
         bgImage="/imgs/services/services-main.png"
-        heading="Custom Solutions. Maximum Performance"
-        paragraph="We design user-friendly, safe and scalable websites that efficiently provide results and increase conversions."
+        heading="Smart, Scalable Custom Web Development Services That Deliver"
+        paragraph="Transform your digital presence with custom web development services that deliver tailored functionality, seamless user experience and lasting impact."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-2-1.png"
@@ -38,47 +38,59 @@ export default function ShopifyDevelopment() {
         reverse={true}
       />
       <TwoColumnSection
-        heading="Our Custom Web Development Services"
-        paragraph="Our end-to-end web development solutions are built to scale, secure by design, and crafted with a user-first approach delivered entirely by our in-house experts."
+        heading="Our Custom web development services"
+        paragraph="Bring your vision to life with our custom web development services including front-end, back-end development to maintenance and website migration tailored to your business needs"
         imageSrc="/imgs/services/img-2-1.png"
         imageAlt="E-commerce Illustration"
         backgroundImage="/imgs/3d-bg.png"
         cards={[
           {
             image: "/imgs/services/web-development/icon-1-1.png",
-            title: "Full-stack capabilities",
+            title: "FCustom Front End Development",
             description:
-              "We deliver seamless experiences with robust front-end interfaces and powerful back-end systems, all fully integrated for performance and reliability.",
+              "Unresponsive layouts ruin user experience. Our custom front end development with HTML, CSS and JavaScript using React or Vue.js creates fast, responsive interfaces that keep users engaged and satisfied.",
           },
           {
             image: "/imgs/services/web-development/icon-1-2.png",
-            title: "Agile development process",
+            title: "Custom Back End Development",
             description:
-              "Our agile methodology ensures rapid iterations, continuous feedback, and flexible project delivery tailored to your evolving needs.",
+              "Poor backend performance can cost conversions. Our custom back end development with Node.js, PHP or Laravel ensures scalability, keeping your website strong, stable, and built for growth.",
           },
           {
             image: "/imgs/services/web-development/icon-1-3.png",
-            title: "Scalable web architectures",
+            title: "Custom Full Stack Development",
             description:
-              "We build scalable web solutions with enterprise-grade security to support your growth and protect your data from day one.",
+              "Disjointed development leads to delays. We provide seamless full stack development, combining powerful front-end and back-end solutions for a faster, custom-built website that enhance user satisfaction.",
           },
           {
             image: "/imgs/services/web-development/icon-1-4.png",
-            title: "UX/UI-focused design approach",
+            title: "Custom CMS Development",
             description:
-              "Our design process prioritizes user experience, ensuring every interaction is intuitive, engaging, and aligned with your brand.",
+              "Generic CMS platforms limit flexibility. Our custom CMS development with WordPress, Drupal or headless options simplifies content control, boosts efficiency and gives you a tailored backend that fits your needs.",
           },
           {
             image: "/imgs/services/web-development/icon-1-5.png",
-            title: "100% in-house team, no outsourcing",
+            title: "Custom Ecommerce Development",
             description:
-              "From planning to deployment, our dedicated in-house team handles every detail ensuring quality, consistency, and accountability throughout.",
+              "Tired of abandoned carts or slow checkouts? Our custom ecommerce development creates fast stores with smooth navigation, one-click payments and mobile-first design to maximize conversions.",
           },
           {
             image: "/imgs/services/web-development/icon-1-4.png",
-            title: "Tailored development solutions",
+            title: "Custom API Integrations",
             description:
-              "We craft custom web solutions built specifically around your business needs, goals, and technical requirements.",
+              "Disconnected systems cause data chaos. We build custom API integrations that connect CRMs, apps and payment systems, making your website smarter, more efficient and easier to manage across platforms.",
+          },
+          {
+            image: "/imgs/services/web-development/icon-1-4.png",
+            title: " Custom Website Maintenance",
+            description:
+              "Outdated websites risk crashes and slowdowns. Our custom website maintenance includes updates, bug fixes, backups and security checks to keep everything running smoothly.",
+          },
+          {
+            image: "/imgs/services/web-development/icon-1-4.png",
+            title: " Custom Website Migrations",
+            description:
+              "Website migrations can be tricky. We ensure seamless custom migrations by preserving SEO, design and content without downtime or data loss so your users experience a smooth and uninterrupted transition.",
           },
         ]}
       />
@@ -86,34 +98,34 @@ export default function ShopifyDevelopment() {
       <TestimonialCarousel />
       <Slider />
       <InlineBoxes
-        heading="Why Choose Crescentic Digital for Custom Web Development?"
-        paragraph="We build high-performing eCommerce experiences that don’t just look great — they convert. Our expert team delivers scalable, optimized, and fully customized solutions across all major platforms."
+        heading=" Why Choose Crescentic Digital for Custom Web Development?"
+        paragraph="At Crescentic Digital, we don’t just build websites. Our custom web development delivers stunning design, smart functionality, and performance that boost your brand’s growth."
         boxes={[
           {
             image: "/imgs/circle/circle-icon-5.png",
             title:
               "Custom Design for Shopify, Magento, WooCommerce, and BigCommerce",
             description:
-              "We don’t believe in one-size-fits-all. Our design team crafts tailored eCommerce interfaces on the world’s leading platforms—ensuring your store reflects your brand and enhances user engagement.",
+              "Your store deserves more than a generic layout. With expert front end development, we craft pixel-perfect designs that reflect your brand, engage users instantly and perform flawlessly on every leading eCommerce platform.",
           },
           {
             image: "/imgs/circle/circle-icon-6.png",
             title: "Integrated SEO + CRO Strategy",
             description:
-              "Every site we build is optimized from the ground up. Our combined approach to Search Engine Optimization (SEO) and Conversion Rate Optimization (CRO) helps your store get found and drive more sale",
+              "We combine SEO and CRO into every build. Using robust back end development, we create lightning-fast, secure sites that boost rankings, attract visitors, and turn clicks into long-term customers.",
             reverse: true,
           },
           {
             image: "/imgs/circle/circle-icon-7.png",
             title: "Dedicated Project Manager",
             description:
-              "You’ll have a single point of contact from start to finish—ensuring clear communication, timely updates, and a smooth development process that aligns with your vision.",
+              "Enjoy total clarity throughout your journey. With our full stack development expertise, your dedicated manager ensures front-end and back-end work together smoothly to deliver a powerful and cohesive solution tailored to your goals.",
           },
           {
             image: "/imgs/circle/circle-icon-8.png",
-            title: "Proven Increase in Conversions & Traffic",
+            title: " Proven Increase in Conversions & Traffic",
             description:
-              "Our data-backed strategies and performance-optimized builds have consistently delivered measurable improvements in website traffic, engagement, and online revenue for our clients.",
+              "Say goodbye to static sites. Our custom web development services give you full control over your content while enhancing performance to boost organic traffic, increase user engagement, and drive consistent conversion growth.",
             reverse: true,
           },
         ]}
@@ -125,31 +137,31 @@ export default function ShopifyDevelopment() {
         faqs={[
           {
             question:
-              "What makes your custom web development different from using a template?",
+              "What makes Crescentic Digital’s custom web development different from others?",
             answer:
-              "Template websites are quick—but they’re built for everyone, not for you. Our custom development starts with your brand, your users, and your business goals. We design everything from scratch, so your site doesn’t just look good—it works better, loads faster, and gives you full control over features and performance.",
+              "We don’t use cookie-cutter solutions. Crescentic Digital builds custom websites that combine design, functionality and performance. Each site is crafted to match your brand, engage users and deliver measurable growth across all platforms.",
           },
           {
-            question: "Will I be involved in the process?",
+            question: "Which platforms do you support for custom ecommerce development?",
             answer:
-              "Yes. You’ll be involved from day one. Our custom web development agency collaborate with you during each phase—strategy, design, and development. You'll review mockups, approve designs, and test features before launch. We believe in building with you, not just for you.",
-          },
-          {
-            question:
-              "How long does a custom web development project take from start to finish?",
-            answer:
-              "Most projects take 6 to 12 weeks, depending on your needs. We begin with a discovery phase. From there, we move through planning, design, development, testing, and launch—always keeping you in the loop. Complex features like APIs, e-commerce, or integrations can extend the timeline slightly.",
-          },
-          {
-            question: "What happens after my custom site is live?",
-            answer:
-              "Our custom web app development services don’t disappear after launch. We offer post-launch support to monitor performance, fix bugs, update plugins, and keep your site secure. Need new features later? We can handle that, too. Our goal is to build long-term relationships—not just websites.",
+              "We design and develop ecommerce stores for Shopify, Magento, WooCommerce and BigCommerce. Each platform is built for stunning visuals, seamless navigation and conversion-focused functionality to help your online store scale successfully.",
           },
           {
             question:
-              "Can you integrate third-party tools or software into the website?",
+              " Can you migrate my existing website without affecting SEO?",
             answer:
-              "Absolutely. Our custom web development company can connect your site with CRM tools, email platforms, payment gateways, booking systems, or anything else your business runs on.From custom APIs to plugins and third-party apps, we make sure everything works smoothly together and matches your workflow.",
+              "Absolutely. Our custom website migrations preserve your SEO rankings, design, and content while ensuring zero downtime or data loss. You get a smooth and uninterrupted transition to a better-performing platform.",
+          },
+          {
+            question: "Do you provide ongoing support after the website launch?",
+            answer:
+              "Yes. Our custom website maintenance includes regular updates, bug fixes, backups, and security checks to keep your website fast, secure, and performing its best long after the initial launch.",
+          },
+          {
+            question:
+              "How long does it take to complete a custom web development project?",
+            answer:
+              "Project timelines for our custom web development services vary based on complexity, but most websites are completed within weeks. You’ll get clear milestones, regular updates, and a dedicated project manager who keeps everything on track and stress-free from start to finish.cls",
           },
         ]}
       />

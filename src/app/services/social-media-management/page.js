@@ -27,8 +27,8 @@ export default function ShopifyDevelopment() {
     <>
       <ServicesBanner
         bgImage="/imgs/services/services-main.png"
-        heading="Grow Your Client With Social Media Management"
-        paragraph="We create, schedule and analyze your social media to attract more people. Right strategy, right channels, real results."
+        heading="Maximize Online Presence with Social Media Management Services"
+        paragraph="Fuel your brand’s growth with powerful social media management services that spark engagement, build loyalty and dominate online visibility."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-13-1.png"
@@ -36,47 +36,59 @@ export default function ShopifyDevelopment() {
         reverse={true}
       />
       <TwoColumnSection
-        heading="Our Social Media Management Services"
-        paragraph="We take care of everything, including content production, advertisements, influencer marketing and community responses, so your social media presence develops with purpose, regularity and understandable outcomes."
+        heading="Our Social Media Services"
+        paragraph="Ready to make your brand shine? Our Social Media Services combine strategic planning, compelling content and expert management to grow your online presence across every major platform."
         imageSrc="/imgs/services/img-13-1.png"
         imageAlt="E-commerce Illustration"
         backgroundImage="/imgs/3d-bg.png"
         cards={[
           {
             image: "/imgs/services/smm/icon-1-1.png",
-            title: "Smart Content Planning",
+            title: "Social Media Strategy",
             description:
-              "According to your goals, important occasions and audience preferences, we develop a content schedule.  Every month, it ensures that your postings are goal-driven, consistent and timely.",
+              "Struggling to drive results online? Our social media strategy service analyzes your audience, competitors and trends to create customized plans that drive stronger connections and real business impact.",
           },
           {
             image: "/imgs/services/smm/icon-1-2.png",
-            title: "Eye-Catching Visuals",
+            title: "Social Media Advertising",
             description:
-              "From unique visuals to reels and motion design, we create beautiful material that is optimized for every device and captivates viewers in a manner that makes them want to scroll.",
+              "Reach billions with precision. Our social media advertising services craft targeted campaigns using smart A/B testing and budget control to drive more leads straight to your website.",
           },
           {
             image: "/imgs/services/smm/icon-1-3.png",
-            title: "Daily Social Buzz",
+            title: "Content Creation & Scheduling",
             description:
-              "We communicate with your followers every day and publish often to foster trust, increase engagement and maintain your brand's visibility in your audience's social media stream.",
+              "Captivate your audience with scroll-stopping visuals. Our content creation team delivers stunning designs, compelling captions and scheduled posts that showcase your brand while keeping your feed fresh and engaging.",
           },
           {
             image: "/imgs/services/smm/icon-1-4.png",
-            title: "Creator Boost Power",
+            title: "Community Management",
             description:
-              "We collaborate with influencers and use genuine user-generated content to organically promote your message, fostering credibility and increasing your audience via actual voices.",
+              "Timely engagement builds loyalty. Our community management team handles messages, moderates comments and responds quickly to create genuine interactions that keep your brand active, approachable, and top of mind.",
           },
           {
             image: "/imgs/services/smm/icon-1-5.png",
-            title: "Real-Time Responses",
+            title: "Influencer Marketing",
             description:
-              "We quickly respond to messages, filter comments and have conversations with your audience, ensuring that your community is satisfied, heard and engaged with your brand every single day.",
+              "Amplify your reach with influencer marketing. We connect you with trusted creators, manage every campaign detail and track results to help your brand gain authentic exposure and audience trust.",
           },
           {
             image: "/imgs/services/smm/icon-1-6.png",
-            title: "Clear Growth Reports",
+            title: "Reputation Management",
             description:
-              "We provide you monthly reports that are easy to understand, include helpful information and offer simple advice to help you do better and expand more quickly.",
+              "Protect your image before it’s too late. Our reputation management experts handle review responses, monitor sentiment and resolve issues fast to maintain your credibility and build customer confidence.",
+          },
+          {
+            image: "/imgs/services/smm/icon-1-2.png",
+            title: "Platform-Specific Optimization",
+            description:
+              "Each platform is different, so we tailor every detail. Our platform-specific optimization customizes profiles and content to match each channel’s algorithm, ensuring your brand stays relevant for every social media platform.",
+          },
+          {
+            image: "/imgs/services/smm/icon-1-1.png",
+            title: "Performance Analytics & Reporting",
+            description:
+              "No more guesswork. Our performance analytics tools track reach, engagement and conversions in real-time, helping you refine strategies and make smarter decisions with clear, data-driven insights.",
           },
         ]}
       />
@@ -85,69 +97,67 @@ export default function ShopifyDevelopment() {
       <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for Social Media Management?"
-        paragraph="At Crescentic Digital, we combine creativity, data, and strategy to help brands build strong digital communities and drive real ROI. Here’s why businesses trust us:"
+        paragraph="Tired of inconsistent results? At Crescentic Digital, our social media management is built to boost your brand with expert strategy, creative execution and real-time optimization."
         boxes={[
           {
             image: "/imgs/circle/circle-icon-57.png",
             title: "Everything Handled by In-House Experts",
             description:
-              "Everything is handled by our knowledgeable in-house staff, from ad purchasing to content creation.  Better brand consistency, quicker work and more seamless communication without depending on outside providers are all benefits of this.",
+              "With our all-in-one social media management services, every detail from scheduling to campaign execution is handled by skilled in-house pros. You get brand consistency, faster delivery, and direct, reliable communication.",
           },
           {
             image: "/imgs/circle/circle-icon-58.png",
             title: "Industry-Focused Social Media Strategy",
             description:
-              "Whether your business is B2B, retail, healthcare or education, we customize our methods accordingly.  Your social media strategy is well suited to the preferences of your audience, market trends and corporate goals.",
+              "A one-size-fits-all approach doesn’t work. Our tailored social media strategy is built around your industry, aligning audience preferences, platform trends, and business goals for maximum relevance.",
             reverse: true,
           },
           {
             image: "/imgs/circle/circle-icon-59.png",
             title: "Clear Reports with Actionable Insights",
             description:
-              "You'll constantly be aware of the state of your social media accounts.  We provide monthly reports and real-time dashboards with clear data and advice to help you advance.",
+              "We don’t just show you numbers. Through detailed performance analytics, we help you track engagement, identify opportunities, and continuously improve your campaigns for better results.",
           },
           {
             image: "/imgs/circle/circle-icon-60.png",
             title: "One Contact for Everything You Need",
             description:
-              "A committed account manager who is familiar with your brand, maintains organization, responds to inquiries promptly and ensures that nothing is overlooked will be your partner.",
+              "Skip the confusion of multiple contacts. Your dedicated manager coordinates content planning, community management, and campaign updates to keep everything smooth, organized, and on-brand.",
             reverse: true,
           },
         ]}
       />
-      <GalaxySection/>
+      <GalaxySection />
       <OrangeBar />
       <FaqSection
         heading="FAQS"
         faqs={[
           {
             question:
-              "Are these social media management services for small businesses?",
+              "What’s included in your social media management services?",
             answer:
-              "Yes, we do offer affordable social media management services for small businesses.",
+              "Our social media management services include strategy development, content, platform optimization and audience engagement to build a strong online presence and drive growth across all your social channels.",
+          },
+          {
+            question: "How can content creation help my business grow?",
+            answer:
+              "Effective content keeps your brand consistent, engaging, and relevant. We design eye-catching visuals, write compelling captions, and schedule posts to connect with your audience and increase brand loyalty.",
           },
           {
             question:
-              "Can digital marketing agencies use your white label social media management services?",
+              "What results can I expect from social media advertising?",
             answer:
-              "Definitely. Our white label social media management services let agencies deliver expert content, Facebook marketing, and Instagram advertising under their brand.",
+              "Our social media advertising service creates data-driven, targeted campaigns to increase visibility, attract the right audience and turn views into clicks, driving measurable leads and real business conversions.",
           },
           {
-            question:
-              "How is pricing structured for social media manager services?",
+            question: "How does influencer marketing benefit my brand?",
             answer:
-              "Social media management services pricing varies by platform count, posting frequency, and add-ons like Facebook ads or influencer marketing. Ask for our social media management services price list.",
+              "Marketing helps you connect with new, loyal audiences through authentic voices your audience trusts. We partner you with trusted creators who align with your brand to drive authentic engagement and long-term customer trust.",
           },
           {
-            question:
-              "Do your social media management services include content creation?",
+            question: "How do you protect and improve my brand’s reputation?",
             answer:
-              "Yes, our full-service social media management includes content calendars, branded visuals, and captions tailored to your social media strategy and audience.",
-          },
-          {
-            question: "Do you provide social media analytics and reporting?",
-            answer:
-              "Yes, our social media marketing management services include monthly marketing performance analytics covering reach, engagement, and lead generation insights.",
+              "Our reputation management service monitors reviews, addresses customer concerns, and ensures a positive brand image across platforms to strengthen credibility and maintain trust with your audience.",
           },
         ]}
       />

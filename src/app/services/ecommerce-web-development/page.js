@@ -27,8 +27,8 @@ export default function ShopifyDevelopment() {
     <>
       <ServicesBanner
         bgImage="/imgs/services/services-main.png"
-        heading="Create Consistent Revenue with eCommerce"
-        paragraph="Use our experience to build your eCommerce store to boost conversions, attract traffic and guarantee consistent revenues."
+        heading="Boost Conversions with Expert eCommerce Development Services"
+        paragraph="Build a stunning online store with eCommerce development services that deliver sleek design, smart functionality and seamless shopping experiences."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-3-1.png"
@@ -36,47 +36,59 @@ export default function ShopifyDevelopment() {
         reverse={true}
       />
       <TwoColumnSection
-        heading="Our Ecommerce Web Development Services"
-        paragraph="To make your platform stand out and be successful, we provide professional eCommerce web development services that are meant to improve user experience, sales and shop performance."
+        heading="Our eCommerce Web Development Services"
+        paragraph="From stunning storefront design to powerful integrations and mobile optimization, our eCommerce web development services cover everything you need to launch and grow."
         imageSrc="/imgs/services/img-3-1.png"
         imageAlt="E-commerce Illustration"
         backgroundImage="/imgs/3d-bg.png"
         cards={[
           {
             image: "/imgs/services/ecommerce/icon-1-1.png",
-            title: "Custom eCommerce Web Design",
+            title: "eCommerce Website Design",
             description:
-              "We develop unique and attractive websites for your company.  We guarantee a smooth user experience with our designs, allowing clients to explore and purchase with ease.",
+              "Confusing layouts drive customers away. Our eCommerce website design creates mobile-first, conversion-focused storefronts with clean navigation, bold branding, and seamless user experiences that boost conversions.",
           },
           {
             image: "/imgs/services/ecommerce/icon-1-2.png",
-            title: "Shopping Cart Integration",
+            title: "eCommerce Platform Migration",
             description:
-              "A smooth and simple checkout process is guaranteed by our shopping cart integration services.  To make your clients' transactions simple and safe, we use reliable and safe payment channels.",
+              "Worried about data loss during platform migration? We ensure a secure, SEO-friendly transfer from Magento, Wix, WooCommerce, and more with zero downtime, no data loss, and seamless stability.",
           },
           {
             image: "/imgs/services/ecommerce/icon-1-3.png",
-            title: "Responsive eCommerce Websites",
+            title: "Headless eCommerce Development",
             description:
-              "We create eCommerce websites that are responsive, meaning they look fantastic on all screens and provide a smooth purchasing experience for your consumers on desktops, tablets and smartphones.",
+              "Tired of slow, rigid storefronts? Our headless eCommerce development uses powerful frameworks like React and Vue to build fast, API-driven frontends with speed, design and scalability across all devices.",
           },
           {
             image: "/imgs/services/ecommerce/icon-1-4.png",
-            title: "Inventory Management Solutions",
+            title: "eCommerce Store Setup",
             description:
-              "Real-time supply monitoring is made easier with our inventory management services.  This guarantees that your clients' orders are fulfilled smoothly, lowers mistakes and increases product availability.",
+              "Launching an online store shouldn't be overwhelming. Our eCommerce store setup service handles everything from product uploads and payment gateways to shipping rules and backend automation, getting you ready to sell from day one.",
           },
           {
             image: "/imgs/services/ecommerce/icon-1-5.png",
-            title: "SEO Optimization for eCommerce",
+            title: "eCommerce Mobile Optimization",
             description:
-              "We improve your eCommerce website's exposure and rating by optimizing it for search engines.  Your store's revenues and organic traffic can both rise with our SEO strategies.",
+              "A poor mobile experience equals lost sales. We provide eCommerce mobile optimization that ensures responsive layouts, quick load times and simple navigation. This delivers a seamless shopping experience on every screen.",
           },
           {
             image: "/imgs/services/ecommerce/icon-1-4.png",
-            title: "Payment Gateway Integration",
+            title: "eCommerce SEO Services",
             description:
-              "We include secured payment methods to guarantee the security of your clients' transactions.  Multiple payment options are supported by our systems, which improves consumer payments and boosts conversions.",
+              "If your store isn’t visible, it won’t sell. Our eCommerce SEO services improve your search rankings through technical optimization, rich metadata, high-performing product pages and keyword-rich content that attracts and converts the right traffic.",
+          },
+          {
+            image: "/imgs/services/ecommerce/icon-1-4.png",
+            title: "eCommerce App Integration",
+            description:
+              "Tools are powerful if they work together. We offer seamless eCommerce app integration for CRMs, ERPs, payment gateways, inventory systems, and marketing tools. This streamlines your operations and boosts performance across the board.",
+          },
+          {
+            image: "/imgs/services/ecommerce/icon-1-4.png",
+            title: " eCommerce Website Maintenance",
+            description:
+              "Outdated stores break. Our ongoing eCommerce website maintenance keeps your site secure, bug-free, and fast through regular performance checks, security updates, backups, and proactive fixes. We ensure your store runs smoothly so you never miss a sale.",
           },
         ]}
       />
@@ -85,32 +97,32 @@ export default function ShopifyDevelopment() {
       <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for eCommerce Web Development?"
-        paragraph="To help businesses succeed online, Crescentic Digital offers customized eCommerce solutions.  Our knowledgeable staff guarantees excellent development, a flawless user experience and ongoing support for the success of your online business."
+        paragraph="Choosing the right partner for your eCommerce web development journey is crucial. At Crescentic Digital, we combine strategy, innovation and performance to build online stores that truly succeed."
         boxes={[
           {
             image: "/imgs/circle/circle-icon-9.png",
             title: "Customized Solutions",
             description:
-              "Since every company is different, we provide customized eCommerce solutions that fit your goals, brand and target market, guaranteeing a perfect match for your store's needs.",
+              "No two businesses are the same. That’s why our eCommerce development services are built around your unique goals, brand identity, and customer behavior, ensuring your store stands out and performs with purpose.",
           },
           {
             image: "/imgs/circle/circle-icon-10.png",
             title: "Mobile-Optimized Designs",
             description:
-              "We design adaptable eCommerce websites that offer a remarkable shopping experience across all platforms, enabling consumers to purchase conveniently from anywhere at any time, in response to the growing number of mobile visitors.",
+              "With mobile traffic dominating the web, our mobile optimization approach ensures your store looks and functions beautifully on every screen, driving engagement and boosting conversions from any device.",
             reverse: true,
           },
           {
             image: "/imgs/circle/circle-icon-11.png",
             title: "Strong Security",
             description:
-              "By putting SSL certificates, secure payment gateways and other security measures in place, we put your store's security first, safeguarding consumer information and fostering confidence with each transaction.",
+              "We take your store’s protection seriously. From secure payment gateways to SSL encryption, our strategy ensures your site is safe, trusted and built to industry standards, backed by strong eCommerce website maintenance.",
           },
           {
             image: "/imgs/circle/circle-icon-12.png",
             title: "Proven Results in Boosting Conversions & Traffic",
             description:
-              "Our expertise comes in creating eCommerce websites that yield quantifiable outcomes.  Our customized solutions regularly boost organic traffic, improve user engagement and increase conversions for long-term company success.",
+              "Our track record speaks for itself. Through powerful ecommerce SEO services and strategic UX enhancements, we help brands grow organic traffic, improve engagement and turn visitors into paying customers.",
             reverse: true,
           },
         ]}
@@ -121,19 +133,31 @@ export default function ShopifyDevelopment() {
         heading="FAQs"
         faqs={[
           {
-            question: "Does eCommerce have transaction fees?",
+            question:
+              " Can you build a custom eCommerce website tailored to my industry?",
             answer:
-              " No, eCommerce doesn’t charge any extra transaction fees. You can use any payment processor you like without paying additional fees beyond your plan.",
+              " Yes! We specialize in custom eCommerce solutions as part of our comprehensive eCommerce development services, tailored to your niche, audience and brand. Every feature is crafted to align with your goals and maximize your store’s conversion performance.",
           },
           {
-            question: "What is API integration in eCommerce ?",
+            question:
+              " Do you support headless eCommerce development for advanced performance?",
             answer:
-              " API integration means connecting your eCommerce store to other tools like CRMs, ERPs, or shipping services. It helps automatically share and update information between systems.",
+              "Definitely. Our headless eCommerce development uses React and cutting-edge tech to deliver ultra-fast, scalable storefronts built for brands that want more flexibility, speed, and unique user experiences.",
           },
           {
-            question: "What’s included in your eCommerce development service?",
+            question: " What’s included in your eCommerce store setup service?",
             answer:
-              "Our eCommerce development service can include setting up your store, customizing its design, integrating apps or systems, and helping you manage products and orders.",
+              "Our eCommerce store setup includes product uploads, payment integration, shipping setup, and backend automation. We launch your store fully functional, optimized, and ready to generate revenue from day one.",
+          },
+          {
+            question: "Can you integrate third-party apps into my store?",
+            answer:
+              "Absolutely. We integrate CRMs, ERPs, payment gateways, and marketing tools to enhance your store’s functionality, streamline processes, and help your business grow with less manual effort.",
+          },
+          {
+            question: " How do you ensure my store is secure for customers?",
+            answer:
+              "We prioritize security across all our eCommerce development services by implementing SSL certificates, secure payment gateways, regular updates, and real-time monitoring, keeping customer data safe and building trust with every transaction.♣",
           },
         ]}
       />

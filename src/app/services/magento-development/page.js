@@ -50,61 +50,49 @@ export default function ShopifyDevelopment() {
             image: "/imgs/services/magento/icon-1-1.png",
             title: "Magento Custom Development",
             description:
-              "Frictionless shopping boosts conversions and that’s exactly what your store needs. At Crescentic Digital, we provide Magento website development that’s secure, responsive, and tailored for scalable online growth.",
+              "A frictionless shopping experience is key to conversions. Our Magento custom development services are designed to build secure, responsive and scalable online stores tailored to grow with your business.",
           },
           {
             image: "/imgs/services/magento/icon-1-2.png",
             title: "Magento Theme Design",
             description:
-              "First impressions matter, especially in eCommerce. That’s why Crescentic Digital delivers fully custom themes through expert Magento Web Design Services that reflect your brand and drive consistent user engagement.",
+              "Your storefront sets the tone. With expert Magento theme design, we craft visually striking, fully customized themes that capture your brand essence and keep users engaged across every device.",
           },
           {
             image: "/imgs/services/magento/icon-1-3.png",
-            title: "Magento Upgrade Experts",
+            title: "Magento Upgrade",
             description:
-              "An outdated platform slows your growth. Our reliable Magento Upgrade Services enhance security, speed and performance, smoothly converting your store into a powerful and future-ready selling machine.",
+              "Outdated stores lose trust and traffic. Our Magento upgrade solutions enhance speed, security, and performance by migrating your store to the latest version with zero disruptions and maximum future-readiness.",
           },
           {
             image: "/imgs/services/magento/icon-1-1.png",
             title: "Magento Extension Boost",
             description:
-              "Unlock features your business truly needs. Our Certified Magento Developers build custom extensions that integrate smoothly and boost functionality without compromising your store’s stability.",
+              "Don’t settle for off-the-shelf tools. Through our Magento Extension Development services, we create custom features that fit your operations perfectly, seamlessly integrated to boost functionality and store performance.",
           },
           {
             image: "/imgs/services/magento/icon-1-5.png",
-            title: "Magento Security Shield",
+            title: "Magento Security",
             description:
-              "Cyber threats are real, but your store doesn’t have to be vulnerable. We provide powerful Magento Services that fortify your website with enterprise-grade protection and real-time monitoring.",
+              "Cyber threats can cripple your business. Our Magento security services include real-time threat monitoring, SSL setup, and firewalls to keep your store safe, stable, and trusted by your customers.",
           },
           {
             image: "/imgs/services/magento/icon-1-4.png",
-            title: "Magento Maintenance Care",
+            title: " Magento Maintenance",
             description:
-              "Downtime ruins revenue and reputation. Our ongoing support ensures your store stays updated, secure and running smoothly with the help of a reliable Magento development agency.",
+              "Bugs, downtime, and outdated features impact conversions. Our proactive Magento maintenance ensures your store runs smoothly with regular updates, technical support, and quick fixes tailored to your store’s needs.",
           },
           {
             image: "/imgs/services/magento/icon-1-3.png",
             title: "Magento Speed Optimization",
             description:
-              "Speed converts and every second counts. We focus on fast load times and code-level improvements through expert Magento eCommerce Development that’s built for high performance and reduced bounce rates.",
+              "Every second your store delays, customers drop off. Our Magento speed optimization team improves load times, compresses assets, and enhances code performance to reduce bounce rates and increase conversions.",
           },
           {
             image: "/imgs/services/magento/icon-1-5.png",
-            title: "Magento Accessibility Compliance",
-            description:
-              "Being included is crucial, not optional. By using adaptive Magento development Services created for a barrier-free experience, We apply accessibility standards, making your store accessible to all users.",
-          },
-          {
-            image: "/imgs/services/magento/icon-1-2.png",
             title: "Magento Integration Services",
             description:
-              "Disconnected systems slow you down. We bridge the gap by delivering smooth Magento solutions that integrate your store with CRMs, ERPs and tools for improved automation and productivity.",
-          },
-          {
-            image: "/imgs/services/magento/icon-1-1.png",
-            title: "Magento Module Development",
-            description:
-              "Generic features don’t always fit your store. Crescentic Digital creates powerful, tailored solutions through its experienced Magento development agency, ensuring your custom modules enhance workflow and user experience.",
+              "Disconnected tools slow operations. Our Magento integration solutions connect your store with ERPs, CRMs, and other systems, streamlining automation, syncing data and empowering seamless business growth.",
           },
         ]}
       />
@@ -112,35 +100,36 @@ export default function ShopifyDevelopment() {
       <TestimonialCarousel />
       <Slider />
       <InlineBoxes
-        heading="Why Choose Crescentic Digital for Magento Website Development?"
+        heading=" Why Choose Crescentic Digital for Magento Website Development?"
         paragraph="
 Increase revenue with our custom Magento website development designed to enhance functionality, speed and user experience.
+
 "
         boxes={[
           {
             image: "/imgs/circle/circle-icon-13.png",
             title: "Certified Magento Developers",
             description:
-              "Our team consists of Certified Magento developers with expertise in Magento, building safe, scalable and unique platforms that meet industry standards, client requests and your business goals.",
+              "Our certified experts deliver top-tier Magento Development Services built for scalability, performance and flexibility. From planning to launch, we ensure your store meets modern standards and exceeds your business expectations.",
           },
           {
             image: "/imgs/circle/circle-icon-14.png",
             title: "U.S.-Based & Offshore Support",
             description:
-              "We offer dependable Magento Development Services 24/7 by combining flexibility from offshore locations with U.S.-based communication. This strategy guarantees real-time upgrades, quicker delivery and affordable support for growing companies.",
+              "Need around-the-clock support without compromising quality? Our Magento custom development team combines offshore efficiency with U.S.-based communication to deliver flexible, cost-effective service that never sacrifices performance or reliability.",
             reverse: true,
           },
           {
             image: "/imgs/circle/circle-icon-15.png",
             title: "24/7 Dedicated Project Manager",
             description:
-              "A professional manager is included in every Magento development project to improve communication, monitor progress and quickly solve problems, providing you with greater control and peace of mind during the whole process.",
+              "Every project includes a dedicated manager who monitors timelines, resolves issues and keeps communication seamless. It’s how we deliver smooth, professional Magento upgrade experiences without missed milestones or surprises.",
           },
           {
             image: "/imgs/circle/circle-icon-16.png",
             title: "100% Custom Development",
             description:
-              "As a reputable Magento development agency, we reject templates. We start from the beginning to make sure your website functions exactly as your clients and company want.",
+              "We never use templates. As experts in Magento theme design, we craft custom-built storefronts that reflect your brand and elevate user experience while aligning perfectly with your goals and audience.",
             reverse: true,
           },
         ]}
@@ -154,30 +143,30 @@ Increase revenue with our custom Magento website development designed to enhance
             question:
               "What Sets Crescentic Digital Apart in Magento Website Development?",
             answer:
-              "With more than eight years of proven success in Magento eCommerce Development, Crescentic Digital stands out. Our Certified Magento Developers provide complete support from launch to growth while creating safe, scalable and customized solutions that meet your goals.",
+              "With eight years of proven expertise, our Magento Development Services deliver tailored, scalable solutions built from scratch by Certified Magento Developers to match your goals, boost growth, and ensure lasting success.",
           },
           {
             question:
               "How Will You Boost My Magento Store’s Speed and Performance?",
             answer:
-              "We use caching, code optimization, Core Web Vitals enhancements and CDN setup to speed up your store. By using the latest performance techniques, our Magento services guarantees quicker load times, an improved user experience and more conversions.",
+              "We use advanced Magento speed optimization techniques like caching, lazy loading, and CDN integration to enhance performance, reduce load times, improve UX, and help your store convert faster across all devices.",
           },
           {
             question:
               "Can Crescentic Digital Design a Theme That Fits My Brand Perfectly?",
             answer:
-              "Of course. Custom responsive themes that enhance your brand are produced by our Magento development services. We prioritize user experience, seamless navigation and clean design to make sure your store functions seamlessly on all devices and looks fantastic.",
+              "Yes. Our Magento theme design service delivers stunning, responsive storefronts that reflect your brand, improve usability, and create a visually cohesive shopping experience that performs seamlessly on desktops, tablets, and mobiles.",
           },
           {
             question:
-              "Can You Handle Third-Party Magento Integrations for my store?",
+              "Can You Handle Third-Party Magento Integration for My Store?",
             answer:
-              "Yes, we do. We are a reputable agency that integrates leading payment gateways, CRMs, ERPs and analytics tools. Our smooth connection guarantees an improvement in the entire consumer experience, efficiency and operation of your store.",
+              "Absolutely. Our Magento Development Services offer seamless integration solutions that connect your store with CRMs, ERPs, payment gateways, and analytics tools to automate operations, sync data, and streamline your entire customer journey.",
           },
           {
-            question: "How Do You Keep My Magento Website Safe from Threats?",
+            question: " How Do You Keep My Magento Website Safe from Threats?",
             answer:
-              "We protect your website using PCI-compliant protocols, firewall protection and routine audits. To protect client information and your company at all times, our Magento development services employ encryption, secure payments and two-factor authentication.",
+              "We apply robust Magento security practices including encryption, firewalls, PCI compliance, and two-factor authentication to defend against threats, safeguard customer data, and maintain your store’s credibility, performance, and business continuity.",
           },
         ]}
       />
