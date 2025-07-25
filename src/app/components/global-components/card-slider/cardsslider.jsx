@@ -52,7 +52,7 @@ const SixCardSlider = ({ cards = [] }) => {
                       />
                     </div>
                   )}
-                  <h3 className="text-xl font-semibold mb-2">{card.title}</h3>
+                  <h2 className="text-xl font-semibold mb-2">{card.title}</h2>
                   <p className="text-black text-lg">{card.description}</p>
                 </div>
               ))}
