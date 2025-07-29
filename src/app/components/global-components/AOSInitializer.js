@@ -8,11 +8,29 @@ import "aos/dist/aos.css";
 const AOSInitializer = () => {
   useEffect(() => {
     AOS.init({
-      duration: 1000,
-      once: false,
-      mirror: true,
-      offset: 80, // 👈 Adjust this value to trigger animation sooner
+      duration: 800,
+      offset: 0,
+      once: true,
+      mirror: false,
     });
+
+    const timeout = setTimeout(() => {
+      AOS.refresh();
+    }, 300);
+
+    const observer = new MutationObserver(() => {
+      AOS.refreshHard();
+    });
+
+    observer.observe(document.body, {
+      childList: true,
+      subtree: true,
+    });
+
+    return () => {
+      clearTimeout(timeout);
+      observer.disconnect();
+    };
   }, []);
 
   return null;
