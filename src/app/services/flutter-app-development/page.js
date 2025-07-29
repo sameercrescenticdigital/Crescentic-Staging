@@ -6,9 +6,13 @@ export const metadata = {
     " Flutter App Development",
     "Flutter experts",
     "Flutter App Development Agency",
-    "Custom Flutter app development company",
-    "Flutter App Development Company",
-    "Flutter Development Services",
+    "app strategy ",
+    "flutter interface",
+    "quality testing",
+    "app integration",
+    "app launch",
+    "ongoing support",
+    "app upgrades",
   ],
 };
 
@@ -55,7 +59,7 @@ export default function ShopifyDevelopment() {
             image: "/imgs/services/flutter/icon-1-2.png",
             title: "Flutter Interface Design",
             description:
-              "A poor interface leads to bad user experience. Our Flutter experts design a clean, responsive Flutter interface using Flutter’s powerful widget system, delivering intuitive and high-performance UIs that feel seamless on both iOS and Android devices.",
+              "A poor interface results in a frustrating user experience. Our Flutter experts design a clean, responsive Flutter interface using Flutter’s powerful widget system, delivering intuitive and high-performance UIs that feel seamless on both iOS and Android devices.",
           },
           {
             image: "/imgs/services/flutter/icon-1-3.png",
@@ -155,7 +159,7 @@ export default function ShopifyDevelopment() {
           },
           {
             question:
-              "Can your Flutter app development company handle enterprise-level projects?",
+              "Can your app development company handle enterprise-level projects?",
             answer:
               "Absolutely. We’re equipped for complex, large-scale builds and provide structured ongoing support to keep your enterprise app fast, secure, and aligned with business growth long after deployment.",
           },

@@ -4,14 +4,15 @@ export const metadata = {
     "From themes and plugins to WooCommerce and performance optimization, we deliver custom WordPress solutions that scale.",
   keywords: [
     "WordPress Services",
-    "WordPress Development Company",
-    "wordpress development agency",
-    "custom wordpress development company",
-    "wordpress website development company",
-    "wordpress web design services",
-    "wordpress design and development",
-    "wordpress developer support",
-    "WordPress Development Services",
+    "Wordpress website development",
+    "Wordpress website design",
+    "Wordpress theme customization",
+    "Wordpress api integration",
+    "Wordpress ecommerce solutions",
+    "Wordpress plugin development ",
+    "Wordpress seo optimization",
+    "Wordpress security",
+    "Wordpress migration♣",
   ],
 };
 
@@ -34,7 +35,7 @@ export default function ShopifyDevelopment() {
       <ServicesBanner
         bgImage="/imgs/services/services-main.png"
         heading="Transform Your Website with WordPress Development Services"
-        paragraph="Enjoy effective progress with our WordPress development services, offering speed, style, conversions and unique growth solutions."
+        paragraph="Enjoy real results with our WordPress development services, offering speed, style, better conversions and tailored growth solutions."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-5-1.png"
@@ -43,7 +44,7 @@ export default function ShopifyDevelopment() {
       />
       <TwoColumnSection
         heading="Our WordPress Services"
-        paragraph="We provide unique WordPress services that improve performance, speed and outcomes, allowing your company to expand beyond simple design or launch."
+        paragraph="We provide unique WordPress services that enhance performance, increase speed and deliver strong results, helping your company grow beyond just basic website setup."
         imageSrc="/imgs/services/img-5-1.png"
         imageAlt="E-commerce Illustration"
         backgroundImage="/imgs/3d-bg.png"
@@ -56,30 +57,42 @@ export default function ShopifyDevelopment() {
           },
           {
             image: "/imgs/services/wordpress/icon-1-2.png",
-            title: "WordPress eCommerce Solutions",
+            title: "WordPress Theme Customization",
+            description:
+              "Outdated themes hurt speed and user trust. Our WordPress theme customization experts refine performance, responsiveness, and branding to deliver a fast, stunning site that perfectly matches your business identity.",
+          },
+          {
+            image: "/imgs/services/wordpress/icon-1-3.png",
+            title: "WordPress API Integration",
+            description:
+              "API integration might be challenging, but it improves website speed. With our effective WordPress API integration, we create secure and reliable connections that perform efficiently across multiple platforms, devices and third-party applications.",
+          },
+          {
+            image: "/imgs/services/wordpress/icon-1-4.png",
+            title: " WordPress eCommerce Solutions",
             description:
               "Using WordPress for online sales? Our WordPress eCommerce solutions combine custom design, secure payment gateways, and fast checkout features to create a store that converts traffic into loyal buyers.",
           },
           {
-            image: "/imgs/services/wordpress/icon-1-3.png",
-            title: "WordPress Plugin Development",
+            image: "/imgs/services/wordpress/icon-1-5.png",
+            title: " WordPress Plugin Development",
             description:
-              "Bad plugins can slow or crash your site. Our WordPress plugin development team builds custom, secure, and lightning-fast plugins that boost functionality while keeping your site running at peak performance.",
+              "Poorly built plugins can slow down or crash your site. Our WordPress plugin development team builds custom, secure, and lightning-fast plugins that boost functionality while keeping your site running at peak performance.",
           },
           {
             image: "/imgs/services/wordpress/icon-1-4.png",
-            title: " WordPress SEO Optimization",
+            title: "WordPress SEO Optimization",
             description:
               "SEO can feel overwhelming, but we make it simple and effective. Our WordPress SEO optimization strategies ensure fast loading, optimized content, and strong on-page SEO for higher rankings.",
           },
           {
-            image: "/imgs/services/wordpress/icon-1-5.png",
+            image: "/imgs/services/wordpress/icon-1-1.png",
             title: "WordPress Security Enhancement",
             description:
               "Security is important yet often ignored. Our WordPress security services include powerful firewalls, real-time malware protection and SSL setup to keep your data safe and your business secure.",
           },
           {
-            image: "/imgs/services/wordpress/icon-1-4.png",
+            image: "/imgs/services/wordpress/icon-1-6.png",
             title: "WordPress Migration Support",
             description:
               "Changing to WordPress for your website? To guarantee the safe transfer of content, design and SEO without broken links, data loss or formatting problems, we provide professional WordPress migration services.",
@@ -97,7 +110,7 @@ export default function ShopifyDevelopment() {
             image: "/imgs/circle/circle-icon-17.png",
             title: "Expertise & Experience",
             description:
-              "As a leading provider of WordPress Development Services, we've created dependable websites for a range of sectors by using creative design and skilled coding to create everything from simple pages to complex websites.",
+              "As a leading provider of WordPress Development Services, we've built dependable websites for a range of sectors by combining creative design and skilled coding, from simple pages to complex platforms.",
           },
           {
             image: "/imgs/circle/circle-icon-18.png",
@@ -141,15 +154,15 @@ export default function ShopifyDevelopment() {
           {
             question: "Why Does My WordPress Website Need Optimization?",
             answer:
-              "Fast-loading websites boost SEO, user satisfaction, and conversions. Our expert WordPress ecommerce solutions use smart techniques like caching, image optimization, and file compression to ensure your store performs quickly and ranks higher.",
+              "Fast-loading websites boost SEO, user satisfaction, and conversions. Our WordPress optimization experts use techniques like caching, image optimization and file compression to ensure your store performs quickly and ranks higher.",
           },
           {
             question: "What’s the Best Way to Keep My WordPress Site Secure?",
             answer:
-              "We use enterprise-level security, plugin updates, two-factor authentication and strong passwords to safeguard your website. Our qualified professionals from a top WordPress development business protect your website from online dangers and viruses.",
+              "We use enterprise-level security, plugin updates, two-factor authentication and strong passwords to safeguard your website. Our qualified professionals protect your website from online threats using effective tools and secure coding practices.",
           },
           {
-            question: "How Long Will It Take to Build My WordPress Website?",
+            question: " How Long Will It Take to Build My WordPress Website?",
             answer:
               "Features and complexity impact timelines. A basic website can be completed in a week, while more complex custom WordPress development could require longer time. We always offer effective WordPress Development Services without sacrificing quality or customer satisfaction.",
           },

@@ -3,10 +3,17 @@ export const metadata = {
   description:
     "Boost sales with high-performing eCommerce websites. We specialize in Shopify, Magento, WooCommerce, and custom storefronts with CRO & SEO built in.",
   keywords: [
-    "eCommerce development",
-    "Shopify development",
-    "Magento developers",
-    "WooCommerce websites",
+    "eCommerce website design",
+    "platform migration",
+    "headless ecommerce development",
+    "eCommerce store setup ",
+    "mobile optimization",
+    "eCommerce seo services",
+    "app integration",
+    "eCommerce website maintenance",
+    "eCommerce web development",
+    "eCommerce web development services",
+    "eCommerce development services ",
   ],
 };
 import React from "react";

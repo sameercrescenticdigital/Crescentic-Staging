@@ -3,10 +3,16 @@ export const metadata = {
   description:
     " Grow brand visibility and engagement across Facebook, LinkedIn, Instagram, and more. Custom strategies and creative content.",
   keywords: [
-    "social media marketing",
-    "SMM services",
-    "Facebook marketing",
-    ", Instagram management",
+    "social media management",
+    "social media strategy",
+    "content creation",
+    "community management",
+    "social media advertising",
+    "influencer marketing",
+    "performance analytics",
+    "reputation management",
+    "social media services",
+    "social media management services ",
   ],
 };
 import React from "react";
@@ -152,7 +158,7 @@ export default function ShopifyDevelopment() {
           {
             question: "How does influencer marketing benefit my brand?",
             answer:
-              "Marketing helps you connect with new, loyal audiences through authentic voices your audience trusts. We partner you with trusted creators who align with your brand to drive authentic engagement and long-term customer trust.",
+              "Influencer marketing helps you connect with new, loyal audiences through authentic voices your audience trusts. We partner you with trusted creators who align with your brand to drive authentic engagement and long-term customer trust.",
           },
           {
             question: "How do you protect and improve my brand’s reputation?",

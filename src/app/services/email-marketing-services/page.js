@@ -157,7 +157,7 @@ export default function ShopifyDevelopment() {
               " Yes, our email template design service ensures your emails look professional, mobile-friendly, and on-brand. We make sure your message is visually appealing, easy to read, and instantly recognizable.",
           },
           {
-            question: "Do you set up automated email workflows for us?",
+            question: " Do you set up automated email workflows for us?",
             answer:
               "Definitely. We create powerful automated email sequences that run in the background to welcome new leads, re-engage past customers, and guide users through the buying journey without any manual effort.",
           },

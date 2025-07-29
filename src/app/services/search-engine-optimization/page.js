@@ -36,7 +36,7 @@ export default function ShopifyDevelopment() {
       <ServicesBanner
         bgImage="/imgs/services/services-main.png"
         heading="Increase Sales & Revenue with Proven SEO Consulting Services"
-        paragraph="Grow traffic, improve conversions and generate actual revenue growth with Crescentic Digital's successful SEO consulting services."
+        paragraph="Grow traffic, increase conversions, and drive real revenue growth with Crescentic Digital’s expert SEO consulting services."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-11-1.png"

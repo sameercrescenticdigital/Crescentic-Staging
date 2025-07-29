@@ -3,13 +3,16 @@ export const metadata = {
   description:
     "Hire Crescentic Digital for Magento 2 migration, theme customization, B2B features, API integrations, SEO, and more",
   keywords: [
-    "Magento Development Services",
-    "Magento development agency",
-    "Magento Upgrade Services",
-    "Magento Web Design Services",
-    "Certified Magento Developers",
-    "Magento eCommerce Development",
     "Magento Services",
+    "magento website development",
+    "magento custom development",
+    "magento theme design",
+    "magento upgrade",
+    "Magento Extension Development",
+    "magento security",
+    "magento maintenance",
+    "magento speed optimization",
+    "magento integration",
   ],
 };
 
@@ -32,7 +35,7 @@ export default function ShopifyDevelopment() {
       <ServicesBanner
         bgImage="/imgs/services/services-main.png"
         heading="Scalable Magento Development Services That Boost Growth"
-        paragraph="Maximize online success with our Magento development services designed to enhance speed, scalability and user experience."
+        paragraph="Maximize your online success with Magento development services built to enhance speed, scalability and user experience."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-4-1.png"
@@ -41,7 +44,7 @@ export default function ShopifyDevelopment() {
       />
       <TwoColumnSection
         heading="Our Magento Services"
-        paragraph="It's challenging to run an online store. With unique solutions, our Magento services improve sales, speed up websites and make everything simpler for users."
+        paragraph="Running an online store isn’t easy. Our tailored Magento services boost sales, improve website speed and simplify the user experience for smoother operations and better results."
         imageSrc="/imgs/services/img-4-1.png"
         imageAlt="E-commerce Illustration"
         backgroundImage="/imgs/3d-bg.png"
@@ -50,13 +53,13 @@ export default function ShopifyDevelopment() {
             image: "/imgs/services/magento/icon-1-1.png",
             title: "Magento Custom Development",
             description:
-              "A frictionless shopping experience is key to conversions. Our Magento custom development services are designed to build secure, responsive and scalable online stores tailored to grow with your business.",
+              "A smooth shopping experience is key to conversions. Our Magento custom development services are designed to build secure, responsive and scalable online stores tailored to grow with your business.",
           },
           {
             image: "/imgs/services/magento/icon-1-2.png",
             title: "Magento Theme Design",
             description:
-              "Your storefront sets the tone. With expert Magento theme design, we craft visually striking, fully customized themes that capture your brand essence and keep users engaged across every device.",
+              "Your storefront sets the tone. With expert Magento theme design, we craft visually striking, fully customized themes that capture your brand’s essence and keep users engaged across every device.",
           },
           {
             image: "/imgs/services/magento/icon-1-3.png",
@@ -66,21 +69,21 @@ export default function ShopifyDevelopment() {
           },
           {
             image: "/imgs/services/magento/icon-1-1.png",
-            title: "Magento Extension Boost",
+            title: "Magento Extension Development",
             description:
-              "Don’t settle for off-the-shelf tools. Through our Magento Extension Development services, we create custom features that fit your operations perfectly, seamlessly integrated to boost functionality and store performance.",
+              "Don’t settle for generic tools. Through our Magento Extension Development services, we create custom features that fit your operations perfectly, seamlessly integrated to boost functionality and store performance.",
           },
           {
             image: "/imgs/services/magento/icon-1-5.png",
             title: "Magento Security",
             description:
-              "Cyber threats can cripple your business. Our Magento security services include real-time threat monitoring, SSL setup, and firewalls to keep your store safe, stable, and trusted by your customers.",
+              "Cyber threats can cripple your business. Our Magento security services provide real-time threat monitoring, SSL setup and firewalls to keep your store safe, stable, and trusted by your customers.",
           },
           {
             image: "/imgs/services/magento/icon-1-4.png",
             title: " Magento Maintenance",
             description:
-              "Bugs, downtime, and outdated features impact conversions. Our proactive Magento maintenance ensures your store runs smoothly with regular updates, technical support, and quick fixes tailored to your store’s needs.",
+              "Bugs, downtime and outdated features hurt sales. Our proactive Magento maintenance ensures your store runs smoothly with regular updates, technical support, and quick fixes tailored to your store’s needs.",
           },
           {
             image: "/imgs/services/magento/icon-1-3.png",
@@ -116,7 +119,7 @@ Increase revenue with our custom Magento website development designed to enhance
             image: "/imgs/circle/circle-icon-14.png",
             title: "U.S.-Based & Offshore Support",
             description:
-              "Need around-the-clock support without compromising quality? Our Magento custom development team combines offshore efficiency with U.S.-based communication to deliver flexible, cost-effective service that never sacrifices performance or reliability.",
+              "Need 24/7 support without compromising quality? Our Magento custom development team combines offshore efficiency with U.S.-based communication to deliver flexible, cost-effective service that never sacrifices performance or reliability.",
             reverse: true,
           },
           {

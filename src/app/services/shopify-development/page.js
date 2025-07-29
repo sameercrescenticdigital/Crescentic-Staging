@@ -32,8 +32,7 @@ export default function ShopifyDevelopment() {
       <ServicesBanner
         bgImage="/imgs/services/services-main.png"
         heading=" Grow Your Brand With Shopify Development Services"
-        paragraph="
-Our Shopify Development Services are designed to transform your online store into a high-converting digital shopping experience."
+        paragraph="Our Shopify Development Services are built to transform your online store into a high-converting digital shopping experience."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-1-1.png"
@@ -108,7 +107,7 @@ Our Shopify Development Services are designed to transform your online store int
             image: "/imgs/circle/circle-icon-1.png",
             title: "Rich Experience",
             description:
-              "With hands-on experience in Shopify Development Services, we've built and managed 100+ high-performing stores. Our Shopify experts are fluent in HTML, CSS, JavaScript, Shopify Liquid and more, delivering optimized solutions that generate real eCommerce growth.",
+              "Our Shopify SEO services have helped B2B and B2C brands across the U.S. and globally grow traffic, leads and conversions. From startups to enterprises, we tailor scalable SEO strategies that deliver measurable success.",
           },
           {
             image: "/imgs/circle/circle-icon-2.png",
@@ -151,7 +150,7 @@ Our Shopify Development Services are designed to transform your online store int
           },
           {
             question:
-              "Does Crescentic Digital provide Shopify custom theme development?",
+              " Does Crescentic Digital provide Shopify custom theme development?",
             answer:
               "Yes, we create custom themes that align with your brand identity. Whether you're starting new or upgrading through our Shopify Development Services, our designs are built for beauty, function and scalability.",
           },

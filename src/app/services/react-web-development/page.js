@@ -4,13 +4,15 @@ export const metadata = {
     "Scalable, fast, and secure web apps using React, Next.js, and modern JavaScript stacks. From SPAs to PWAs and full-stack builds.",
   keywords: [
     "React development services",
-    "React Services",
-    "React web development ",
-    "React development",
-    "React web development Company",
-    "React for web development ",
-    "Hire React web Developers",
     "React web development services",
+    "React web development",
+    "React development",
+    "ui/ux design",
+    "migration services",
+    "react native apps ",
+    "speed optimization",
+    "react headless cms",
+    "react ecommerce ",
   ],
 };
 
@@ -42,7 +44,7 @@ export default function ShopifyDevelopment() {
       />
       <TwoColumnSection
         heading="Our React Development Services"
-        paragraph="Whether you're launching a new idea or upgrading an existing product, our React development services make it easy to build fast, user-friendly web and apps that drive real growth."
+        paragraph="Whether you're launching a new idea or upgrading an existing product, our React development services make it easy to build fast, user-friendly websites and apps that drive real growth."
         imageSrc="/imgs/services/img-7-1.png"
         imageAlt="E-commerce Illustration"
         backgroundImage="/imgs/3d-bg.png"
@@ -81,7 +83,7 @@ export default function ShopifyDevelopment() {
             image: "/imgs/services/react/icon-1-6.png",
             title: "React Headless CMS",
             description:
-              "Tired of content limitations? We integrate React headless CMS platforms like Strapi and Sanity for fast, flexible sites you can update easily without compromising on speed or functionality.",
+              "Tired of content limitations? We integrate React headless CMS platforms like Strapi and Sanity for fast, flexible sites you can update easily without compromising speed or functionality.",
           },
           {
             image: "/imgs/services/react/icon-1-1.png",
@@ -108,7 +110,7 @@ export default function ShopifyDevelopment() {
             image: "/imgs/circle/circle-icon-25.png",
             title: "100% Custom React Solutions",
             description:
-              "Our React web development services involve building everything from starting using clean code and without the use of themes. Our custom solutions are made to meet your future goals and specific business needs.",
+              "Our React web development services involve building everything from scratch using clean code and without the use of themes. Our custom solutions are made to meet your future goals and specific business needs.",
           },
           {
             image: "/imgs/circle/circle-icon-26.png",

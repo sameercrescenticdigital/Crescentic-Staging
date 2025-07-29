@@ -3,10 +3,17 @@ export const metadata = {
   description:
     "Maximize ROI with expertly managed PPC campaigns. Google Ads, Bing Ads, remarketing, and data-driven ad targeting.",
   keywords: [
+    "Search Engine Marketing services ",
     "SEM services",
-    "PPC management",
-    " Google Ads",
-    "paid search marketing",
+    "search engine marketing agency",
+    " PPC Campaign Management",
+    "Google Ads Managemen",
+    "keyword research",
+    " display advertising",
+    "remarketing campaigns",
+    "search ads ",
+    "landing page optimization",
+    "competitor analysis",
   ],
 };
 
@@ -38,7 +45,7 @@ export default function ShopifyDevelopment() {
       />
       <TwoColumnSection
         heading=" Our SEM Services"
-        paragraph="Struggling to stand out online? Our SEM services combine PPC, search ads, display, keywords research and remarketing to boost your online presence and revenue."
+        paragraph="Struggling to stand out online? Our SEM services combine PPC, search ads, display, keyword research and remarketing to boost your online presence and revenue."
         imageSrc="/imgs/services/img-12-1.png"
         imageAlt="E-commerce Illustration"
         backgroundImage="/imgs/3d-bg.png"
@@ -89,7 +96,7 @@ export default function ShopifyDevelopment() {
             image: "/imgs/services/sem/icon-1-2.png",
             title: " Competitor Analysis",
             description:
-              "Outsmart the competition with deep insights from our team. Our competitor analysis uncovers keyword gaps, reveals rival strategies, and sharpens your ad performance to give you a winning edge.",
+              "Outsmart the competition with deep insights from our team. Our competitor analysis reveals competitor strategies and enhances your ad performance to give you a competitive edge.",
           },
         ]}
       />
@@ -134,18 +141,19 @@ export default function ShopifyDevelopment() {
         heading="FAQS"
         faqs={[
           {
-            question: "How can Search Engine Marketing services improve my online presence?",
+            question:
+              "How can Search Engine Marketing services improve my online presence?",
             answer:
               "Our Search Engine Marketing services help your business appear at the top of search results, using tailored campaigns to attract high-intent visitors and drive instant traffic that converts into measurable growth.",
           },
           {
-            question: " What platforms are included in your PPC Campaign Management?",
+            question:
+              " What platforms are included in your PPC Campaign Management?",
             answer:
               "Our PPC Campaign Management spans Google, Bing and social media, combining strategic placements with precise targeting to ensure your ads reach the right audience at the right time for maximum impact.",
           },
           {
-            question:
-              "How do you track the success of an SEM campaign?",
+            question: "How do you track the success of an SEM campaign?",
             answer:
               "We measure performance using real-time analytics, focusing on metrics like conversions and ad engagement, then use smart competitor analysis to adjust strategies and outperform others in your industry with confidence.",
           },
