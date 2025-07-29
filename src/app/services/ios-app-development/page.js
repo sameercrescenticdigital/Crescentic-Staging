@@ -4,11 +4,13 @@ export const metadata = {
     " Crescentic Digital builds scalable and feature-rich iOS apps using Swift, SwiftUI, and modern Apple frameworks.",
   keywords: [
     "IOS App Development",
-    " IOS App Development Agency",
-    "Custom IOS app development",
-    "Mobile App Development",
-    "IOS App Development Company",
-    "App Development Company",
+    " Success strategy",
+    "IOS app design",
+    "smart coding",
+    "quality testing",
+    "app launch",
+    "ongoing support",
+    "Ios continuous integration",
     "IOS App Development Services",
   ],
 };
@@ -120,7 +122,7 @@ export default function ShopifyDevelopment() {
             image: "/imgs/circle/circle-icon-35.png",
             title: "Full-Cycle IOS App Development",
             description:
-              "From concept to launch, our IOS app design team crafts beautiful, user-friendly interfaces that engage users and reflect your brand perfectly. Expect intuitive designs that drive retention and growth.",
+              "From concept to launch, our IOS app design team crafts beautiful, user-friendly interfaces that engage users and reflect your brand perfectly. Our intuitive designs help retain users and support long-term growth.",
           },
           {
             image: "/imgs/circle/circle-icon-36.png",
@@ -146,7 +148,7 @@ export default function ShopifyDevelopment() {
             question:
               "What’s included in your custom IOS app development process?",
             answer:
-              "Our quality testing ensures your app is bug-free, performs flawlessly, and offers a seamless user experience. From coding to post-launch support, we make sure every detail exceeds expectations.",
+              "Our quality testing ensures your app is bug-free, performs flawlessly and offers a seamless user experience. From coding to post-launch support, we make sure every detail exceeds expectations.",
           },
           {
             question: "Do you build apps that work across all Apple devices?",
@@ -160,9 +162,10 @@ export default function ShopifyDevelopment() {
               "Absolutely. As a full-service app development company, we manage complex projects efficiently, maintaining timelines, performance, and alignment with your business goals every step of the way.",
           },
           {
-            question: "How does your mobile app development team ensure long-term app success?",
+            question:
+              "How does your mobile app development team ensure long-term app success?",
             answer:
-              "Our ongoing support includes frequent updates, performance monitoring, and feature enhancements to keep your IOS app secure, reliable, and continually evolving with your users’ needs and market trends.Our ongoing support includes frequent updates, performance monitoring, and feature enhancements to keep your IOS app secure, reliable, and continually evolving with your users’ needs and market trends.",
+              "Our ongoing support includes frequent updates, performance monitoring, and feature enhancements to keep your IOS app secure, reliable, and continually evolving with your users’ needs and market trends.♣",
           },
         ]}
       />

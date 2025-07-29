@@ -6,11 +6,14 @@ export const metadata = {
     "conversion rate optimization",
     "CRO services",
     "landing page optimization",
+    "conversion rate optimization services ",
     "A/B testing",
-    "copywriting for conversions",
-    "website speed optimization",
     "user behavior analytics",
     "form optimization",
+    "website speed optimization",
+    "copywriting for conversions",
+    "conversion funnel",
+    "CRO mobile optimization",
   ],
 };
 

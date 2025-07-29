@@ -3,13 +3,17 @@ export const metadata = {
   description:
     "Get secure, high-performance Android apps tailored to your business goals. Native development with Kotlin/Java.",
   keywords: [
-    "Android App Development",
-    " Android App Development Agency",
-    " Custom android app development services",
     "Android App Development Services",
-    "Mobile App Development ",
-    "Android App Development Company",
-    "App Development Company",
+    " Android App Development",
+    "Android App Development Agency",
+    "app strategy",
+    "Android app design",
+    "app coding",
+    "Android app testing",
+    "app integration",
+    "Android app deployment",
+    "app support",
+    "app upgrades",
   ],
 };
 
@@ -32,7 +36,7 @@ export default function ShopifyDevelopment() {
       <ServicesBanner
         bgImage="/imgs/services/services-main.png"
         heading="Effective Android App Development Services for Growth"
-        paragraph="Boost your business with our Android App Development services that deliver beautiful design, quick performance and powerful features."
+        paragraph="Boost your business with our Android App Development services that deliver beautiful design, fast performance and powerful features."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-8-1.png"
@@ -41,7 +45,7 @@ export default function ShopifyDevelopment() {
       />
       <TwoColumnSection
         heading="Our Android App Development Solutions"
-        paragraph="From strategy and launch to ongoing support, our Android app development delivers scalable, user-friendly apps that grow with your business while satisfying customers."
+        paragraph="From strategy and launch to ongoing support, our Android app development solutions delivers scalable, user-friendly apps that grow with your business while satisfying customers."
         imageSrc="/imgs/services/img-8-1.png"
         imageAlt="E-commerce Illustration"
         backgroundImage="/imgs/3d-bg.png"
@@ -56,7 +60,7 @@ export default function ShopifyDevelopment() {
             image: "/imgs/services/android/icon-1-2.png",
             title: "Android App Design",
             description:
-              "Outdated or clunky UI? Our Android app development team builds sleek, intuitive layouts that feel natural to users. We ensure every screen is functional, visually appealing and simple to navigate.",
+              "Clunky interfaces drive users away fast. Our Android app design experts craft sleek, intuitive layouts that feel effortless to navigate. Every screen is built to be visually stunning, user-friendly and optimized for conversions so your app stands out from the crowd.",
           },
           {
             image: "/imgs/services/android/icon-1-3.png",
@@ -151,7 +155,7 @@ export default function ShopifyDevelopment() {
           {
             question: "How long does it take to build a custom Android app?",
             answer:
-              "Timelines vary based on features and complexity. A basic app might take 4–6 weeks, while advanced projects take longer. As experts in Android app design, we plan realistic deadlines and keep your vision at the center throughout development.",
+              "Timelines depend on the app’s features and complexity. A basic app may take 4–6 weeks, while more complex builds can take longer. As experts in Android app design, we plan realistic deadlines and keep your vision at the center throughout development.",
           },
           {
             question:

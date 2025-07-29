@@ -6,9 +6,13 @@ export const metadata = {
     "Portal development Services",
     "web portal development",
     "web portal development services",
-    "web portal development Company",
-    "Custom web portal development",
-    "web portal Developers",
+    "custom web portal development",
+    "b2b and b2c portal development",
+    "healthcare portal",
+    "enterprise portal",
+    "elearning portal",
+    "recruitment portals",
+    "ecommerce portals",
   ],
 };
 
@@ -31,7 +35,7 @@ export default function ShopifyDevelopment() {
       <ServicesBanner
         bgImage="/imgs/services/services-main.png"
         heading="Build Smart with Our Web Portal Development Services"
-        paragraph="Achieve growth with our web portal development services that simplify complexity into powerful, scalable and future-ready platforms."
+        paragraph="Achieve growth with our web portal development services that turn complexity into powerful, scalable and future-ready platforms."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-6-1.png"
