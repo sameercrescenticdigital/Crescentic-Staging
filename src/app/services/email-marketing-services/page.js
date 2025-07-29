@@ -3,10 +3,16 @@ export const metadata = {
   description:
     "Boost open rates, automate workflows, and grow revenue with personalized email marketing campaigns and smart segmentation.",
   keywords: [
-    "email marketing",
-    " marketing automation",
-    "B2B email strategy",
-    "drip campaigns",
+    "email marketing services",
+    " email marketing",
+    "email campaign strategy",
+    "email list building",
+    "email content",
+    "email template design",
+    "automated email sequences",
+    "email deliverability",
+    "ecommerce email marketing",
+    "email analytics",
   ],
 };
 
@@ -28,8 +34,8 @@ export default function ShopifyDevelopment() {
     <>
       <ServicesBanner
         bgImage="/imgs/services/services-main.png"
-        heading="Drive More Clicks with Email Marketing "
-        paragraph="We provide expert email marketing with simple tools, clear reports, and proven strategies to reach your audience."
+        heading="Boost Engagement and ROI with Email Marketing Services"
+        paragraph="Grow your business with email marketing services that build real connections, boost loyalty, and turn every email into profit."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-15-1.png"
@@ -38,46 +44,58 @@ export default function ShopifyDevelopment() {
       />
       <TwoColumnSection
         heading="Our Email Marketing Services"
-        paragraph="To support the expansion of your company, we provide full-service email marketing.  Our simple, effective and unique strategies guarantee that your emails are seen by the appropriate people and provide results."
+        paragraph="Ready to turn subscribers into loyal customers? Our Email Marketing Services blend strategy, automation and compelling content to make your brand unforgettable."
         imageSrc="/imgs/services/img-15-1.png"
         imageAlt="E-commerce Illustration"
         backgroundImage="/imgs/3d-bg.png"
         cards={[
           {
             image: "/imgs/services/ems/icon-1-1.png",
-            title: "Strategic Email Planning",
+            title: " Email Campaign Strategy",
             description:
-              "We design customised email campaigns that complement your company's goals.  This requires setting precise goals, identifying target markets and choosing the most effective timing and message to have the most possible impact.",
+              "Guesswork won’t grow your business. Our email campaign strategy builds tailored, data-backed roadmaps aligned with your goals, audience behavior, and trends to ensure every email drives results.",
           },
           {
             image: "/imgs/services/ems/icon-1-2.png",
-            title: "List Building Management",
+            title: "Email List Building",
             description:
-              "We assist you in creating and maintaining top-notch email lists, making sure they are frequently cleaned and checked for improved deliverability and increased audience engagement.",
+              "Sending the same message to everyone kills engagement. We focus on organic email list building and intelligent segmentation to ensure the right subscribers get personalized content that boosts open rates, click-throughs, and conversions.",
           },
           {
             image: "/imgs/services/ems/icon-1-3.png",
-            title: "Segmentation & Targeting",
+            title: "Email Content Creation",
             description:
-              "We divide your email list into segments based on demographics, interests and consumer behaviour. This allows us to deliver each subscriber unique content that increases engagement rates and strengthens your relationship with your audience.",
+              "Boring emails don’t convert. Our high-impact email content turns your messages into powerful stories that grab attention, spark curiosity, build loyalty, and drive action with every scroll, click, and open.",
           },
           {
             image: "/imgs/services/ems/icon-1-4.png",
-            title: "Automation Campaign Setup",
+            title: "Email Template Design",
             description:
-              "We design automatic email sequences, including follow-ups and welcome emails, to grow and re-engage your audience and guarantee ongoing communication even when you're not actively working on campaigns.",
+              "Ugly or broken layouts tank performance. We specialize in email template design that’s responsive, branded, and optimized for fast loading, easy reading, and strong conversions across all devices.",
           },
           {
             image: "/imgs/services/ems/icon-1-5.png",
-            title: "Performance Tracking",
+            title: "Automated Email Sequences",
             description:
-              "We continually optimise to enhance the outcomes and overall success of your email campaigns by monitoring and testing important email performance indicators including open rates, click-through rates and ROI.",
+              "Manual emails can’t scale your business. Our automated email sequences like welcome flows, abandoned cart reminders, upsells, and re-engagement emails work 24/7 to nurture leads and increase customer lifetime value.",
           },
           {
             image: "/imgs/services/ems/icon-1-6.png",
-            title: "Platform Integration Setup",
+            title: "Email Deliverability Optimization",
             description:
-              "To provide continuous automation and data-driven decisions that enhance campaign success and customer relationship management, we set up and integrate email systems like Klaviyo, Mailchimp and HubSpot.",
+              "Landing in the spam folder means lost revenue. We improve your email deliverability by protecting your sender reputation, authenticating domains, and maintaining list hygiene so your emails hit the inbox every time.",
+          },
+          {
+            image: "/imgs/services/ems/icon-1-2.png",
+            title: "Ecommerce Email Marketing ",
+            description:
+              "Generic emails don’t drive ecommerce growth. Our ecommerce email marketing leverages platforms like Klaviyo and Shopify to build high-converting flows that generate repeat purchases and build long-term loyalty.",
+          },
+          {
+            image: "/imgs/services/ems/icon-1-4.png",
+            title: "Email Analytics Service ",
+            description:
+              "Guessing doesn’t grow your business. With powerful email analytics, we track open rates, click-throughs, revenue, and subscriber behavior to help you make smarter, data-driven decisions that continually improve campaign results.",
           },
         ]}
       />
@@ -85,33 +103,33 @@ export default function ShopifyDevelopment() {
       <TestimonialCarousel />
       <Slider />
       <InlineBoxes
-        heading="Why Choose Crescentic Digital for Email Marketing Services?"
-        paragraph="We are a group of reputable email marketing experts committed to assisting companies in expanding using tried-and-true techniques.  Our goal is to maximise return on investment via automation, customisation and quantifiable outcomes."
+        heading="Why Choose Crescentic Digital For Email Marketing"
+        paragraph="Choosing the right partner for Email Marketing can make or break your success. At Crescentic Digital, we bring strategy, creativity, and performance together to drive real results."
         boxes={[
           {
             image: "/imgs/circle/circle-icon-68.png",
-            title: " 25+ Years of Combined Digital Experience",
+            title: " Expert-Led Strategy That Converts",
             description:
-              "Our team has years of experience in digital marketing and can provide the technical expertise and strategic insights to assist companies of all sizes by using email campaigns to achieve success.",
+              "We don’t believe in cookie-cutter solutions. Our team crafts every email campaign strategy around your brand, audience behavior, and goals to increase open rates, conversions, and long-term customer value.",
           },
           {
             image: "/imgs/circle/circle-icon-69.png",
-            title: "82+ Awards for Creative & Campaign Excellence",
+            title: "All-In-One Email Solutions",
             description:
-              "We've received appreciation for our creative email campaigns that boost output and provide great results.  Our dedication to quality and innovative achievement in the field is reflected in our awards.",
+              "Juggling platforms and freelancers wastes time. Our full-stack Email Marketing services handle everything from copy to automation in-house, ensuring faster execution, seamless coordination, and stronger performance for every campaign.",
             reverse: true,
           },
           {
             image: "/imgs/circle/circle-icon-70.png",
-            title: "89+ Active Clients Across Industries",
+            title: " Industry-Specific Email Campaigns",
             description:
-              "Over 89 customers across a variety of sectors, from SaaS to eCommerce, have benefited from our customised email marketing methods, which increase engagement and income via successful campaigns.",
+              "Different industries need different messaging. We use powerful email list building techniques to target the right segments, ensuring your message resonates, converts, and reaches the most engaged subscribers.",
           },
           {
             image: "/imgs/circle/circle-icon-71.png",
-            title: "Certified in Top Platforms",
+            title: "Transparent Reporting, Real Growth",
             description:
-              "Leading email marketing platforms like Klaviyo, HubSpot and Mailchimp have certified our team, guaranteeing that we provide our customers with the highest level of automation, personalisation and deliverability.",
+              "You can’t grow what you can’t measure. Our intuitive email analytics reveal detailed insights into performance, so you can optimize campaigns and make smarter, data-driven marketing decisions faster.",
             reverse: true,
           },
         ]}
@@ -123,31 +141,31 @@ export default function ShopifyDevelopment() {
         faqs={[
           {
             question:
-              "What exactly can your email marketing service do for my business?",
+              "What’s included in your email marketing services?",
             answer:
-              " Our email marketing service delivers meticulously crafted campaigns, written with persuasive power and designed to build relationships, drive measurable engagement, and convert your ideal customers through consistent, timely, and value-driven messages that speak directly to their wants, needs, and untapped desires.",
+              "Our Email Marketing services include everything from strategy and design to automation and analytics. We help you connect with your audience, boost conversions and build loyal customer relationships that last.",
           },
           {
-            question: "How often should I send emails to my subscribers?",
+            question: "Do you write the emails or do we provide the content?",
             answer:
-              " Rather than overwhelm your subscribers or let them forget you exist, we create a well-paced strategy that aligns with your brand’s voice, your customers’ habits, and proven frequency benchmarks that maintain attention, build trust, and encourage continuous interaction without wearing out your welcome.",
-          },
-          {
-            question:
-              "Will you handle the copywriting and design for each campaign?",
-            answer:
-              " Yes, and with the kind of obsessive attention to detail that David Ogilvy himself would have demanded—we write each word with purpose, design each element for clarity and visual persuasion, and obsess over the headline until it grabs the reader by the collar and pulls them in.",
-          },
-          {
-            question: "How do you measure the success of each campaign?",
-            answer:
-              " We measure success through precise metrics—open rates, click-through rates, conversions, and engagement timelines—because what gets measured gets improved, and every email we send is refined and tested to squeeze every drop of value from your list, while maximizing lifetime customer loyalty.",
+              "We take care of the entire email content process for you. Every message is crafted to reflect your brand voice, grab attention, spark engagement, and guide your audience toward taking action.",
           },
           {
             question:
-              "What types of businesses benefit most from your email marketing services?",
+              " Can you design branded templates for our emails?",
             answer:
-              " Whether you run a thriving e-commerce store, a SaaS company scaling for growth, or a service brand hungry for leads, the businesses that benefit most are those ready to communicate with clarity, frequency, and purpose, and want every email to work harder than most websites ever do.",
+              " Yes, our email template design service ensures your emails look professional, mobile-friendly, and on-brand. We make sure your message is visually appealing, easy to read, and instantly recognizable.",
+          },
+          {
+            question: "Do you set up automated email workflows for us?",
+            answer:
+              "Definitely. We create powerful automated email sequences that run in the background to welcome new leads, re-engage past customers, and guide users through the buying journey without any manual effort.",
+          },
+          {
+            question:
+              " How do you improve email performance and inbox placement?",
+            answer:
+              "We improve email deliverability by optimizing your list, authenticating your sender domain, and using best practices that keep your emails landing in inboxes and getting noticed by the right people.",
           },
         ]}
       />
