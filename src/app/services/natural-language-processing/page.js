@@ -166,7 +166,7 @@ export default function ShopifyDevelopment() {
               "How do you ensure the accuracy and quality of NLP models?",
             answer:
               " We rely on proven algorithms and continuously updated training data. From voice to text summarization, every model is tested, fine-tuned, and optimized to deliver precise, reliable, and high-quality output tailored to your goals.",
-          },♣
+          },
         ]}
       />
       <BlogCards />
