@@ -1,188 +1,175 @@
 export const metadata = {
-  title: 'Generative AI Development Services | Custom AI Solutions',
+  title: "Generative AI Development Services | Custom AI Solutions",
   description:
-    'Build LLM-powered apps, AI chatbots, and content automation tools with Crescentic Digital. Tailored solutions using OpenAI, LangChain & more.',
+    "Build LLM-powered apps, AI chatbots, and content automation tools with Crescentic Digital. Tailored solutions using OpenAI, LangChain & more.",
   keywords: [
-    ' generative AI development',
-    'LLM integration',
-    'GPT chatbot development',
-    ' AI automation'
-  ]
-}
+    " generative AI services",
+    "generative AI",
+    "AI content creation ",
+    " AI chatbot ",
+    "AI visual generator",
+    "AI voice",
+    " AI design",
+    "AI coding assistant",
+    "AI marketing",
+    "AI document generator",
+  ],
+};
 
-import React from 'react'
-import ServicesBanner from '@/app/components/global-components/services-banner/servicesbanner'
-import TwoColumnSection from '@/app/components/global-components/two-column/twocolumn'
-import InlineBoxes from '@/app/components/global-components/inline-boxes/inlineboxes'
-import Slider from '@/app/components/global-components/white-slider/slider1'
-import FaqSection from '@/app/components/global-components/Q-A/faq'
-import OrangeBar from '@/app/components/global-components/counter/Orangebar'
-import CaseStudyBanner from '@/app/components/case-study-sec/casestudy'
-import TestimonialCarousel from '@/app/components/global-components/testimonial-slider/Testimonialcarousel'
-import BlogCards from '@/app/components/global-components/recent-blogs/blogcards'
-import Contactsec from '@/app/components/global-components/contact-section/contact'
-import GalaxySection from '@/app/components/global-components/galaxy-section/galaxysection'
+import React from "react";
+import ServicesBanner from "@/app/components/global-components/services-banner/servicesbanner";
+import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
+import InlineBoxes from "@/app/components/global-components/inline-boxes/inlineboxes";
+import Slider from "@/app/components/global-components/white-slider/slider1";
+import FaqSection from "@/app/components/global-components/Q-A/faq";
+import OrangeBar from "@/app/components/global-components/counter/Orangebar";
+import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
+import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
+import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
+import Contactsec from "@/app/components/global-components/contact-section/contact";
+import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
-export default function ShopifyDevelopment () {
+export default function ShopifyDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage='/imgs/services/services-main.png'
-        heading='Transform Your Business with Generative AI'
-        paragraph='We build unique online and mobile applications using generative AI...'
-        buttonText='Request a Custom Quote'
-        buttonLink='/contact#contact-section'
-        imageSrc='/imgs/services/title-19-1.png'
-        imageAlt='Custom Contact'
+        bgImage="/imgs/services/services-main.png"
+        heading="Redefine Your Workflow with Generative AI Development Services"
+        paragraph="Unlock the power of generative AI development services to automate content, captivate users, optimize workflows and drive next-level business innovation.
+"
+        buttonText="Request a Custom Quote"
+        buttonLink="/contact#contact-section"
+        imageSrc="/imgs/services/title-19-1.png"
+        imageAlt="Custom Contact"
         useTypewriter={true}
       />
       <TwoColumnSection
-        heading='Our Generative AI & Innovation Services'
-        paragraph="Our services for generative AI and digital innovation help businesses in harnessing AI's potential to create more intelligent and effective solutions.  Our innovative products improve customer satisfaction and increase efficiency."
-        imageSrc='/imgs/services/img-19-1.png'
-        imageAlt='E-commerce Illustration'
-        backgroundImage='/imgs/3d-bg.png'
+        heading="Our Generative AI Services"
+        paragraph="We offer generative AI services designed to transform how you create, engage and grow with AI-powered content, visuals, chatbots and intelligent automation."
+        imageSrc="/imgs/services/img-19-1.png"
+        imageAlt="E-commerce Illustration"
+        backgroundImage="/imgs/3d-bg.png"
         cards={[
           {
-            image: '/imgs/services/generative-ai/icon-1-1.png',
-            title: 'AI-Powered Web Development',
+            image: "/imgs/services/generative-ai/icon-1-1.png",
+            title: "AI Content Creation",
             description:
-              'We build scalable, intelligent websites with AI capabilities like smart search, personalised experiences and dynamic content creation that increase user engagement and efficiency.'
+              "Content that connects and converts. Our AI content creation service crafts high-quality blogs, product descriptions and social media posts that sound human, stay on-brand and drive meaningful business results.",
           },
           {
-            image: '/imgs/services/generative-ai/icon-1-2.png',
-            title: 'Smart Mobile App Development',
+            image: "/imgs/services/generative-ai/icon-1-2.png",
+            title: "AI Chatbot Solutions",
             description:
-              'Our AI-powered mobile app development improves cross-platform, iOS and Android applications with voice interfaces and customised content, providing outstanding user experiences across all platforms.'
+              "Smarter conversations, less manual work. We provide AI chatbot solutions that deliver instant, intelligent responses 24/7, guiding customers, resolving queries and enhancing satisfaction while freeing up your team’s valuable time.",
           },
           {
-            image: '/imgs/services/generative-ai/icon-1-3.png',
-            title: 'AI-Integrated DevOps',
+            image: "/imgs/services/generative-ai/icon-1-3.png",
+            title: "AI Visual Generator",
             description:
-              'We use artificial intelligence (AI) and machine learning to optimise your development processes. By automating activities like scaling, testing and performance, we increase productivity and simplify the whole development lifecycle.'
+              "Create stunning visuals in minutes. From ad banners to social media creatives, we offer an AI visual generator that can cut visual production time by up to 60%, helping your team stay on-brand, fast and scalable.",
           },
           {
-            image: '/imgs/services/generative-ai/icon-1-4.png',
-            title: 'AI Chatbot Development',
+            image: "/imgs/services/generative-ai/icon-1-4.png",
+            title: " AI Voice Studio",
             description:
-              'We create AI chatbots driven by LLMs that provide organic, human-like dialogues for lead generation, customer support, onboarding and other purposes, improving your interactions with and happiness from customers.'
+              "Lifelike voices, no studio needed. Generate natural voiceovers, replicate your brand tone and create custom audio content for training, ads, or support using our advanced AI voice technology.",
           },
           {
-            image: '/imgs/services/generative-ai/icon-1-5.png',
-            title: 'Generative Engagement Systems',
+            image: "/imgs/services/generative-ai/icon-1-5.png",
+            title: "AI Design Prototypes",
             description:
-              'We create platforms driven by AI that create content, customise user experiences and encourage deeper involvement, increasing customer retention and fostering company growth.'
+              "From idea to interface instantly. Our AI design tools turn rough ideas into polished wireframes and mockups to help you visualize, test and refine faster with fewer revisions.",
           },
           {
-            image: '/imgs/services/generative-ai/icon-1-6.png',
-            title: 'AI Research & Innovation Labs',
+            image: "/imgs/services/generative-ai/icon-1-6.png",
+            title: " AI Coding Assistant",
             description:
-              'We collaborate with companies to build modern AI applications, such as synthetic media and self-governing agents, developing creative solutions that are customised to address the unique problems faced by your sector.'
-          }
+              "Speed up development with ease. We offer an AI coding assistant that generates, reviews and debugs code in real time to help developers work smarter, save time and reduce technical errors confidently.",
+          },
+          {
+            image: "/imgs/services/generative-ai/icon-1-2.png",
+            title: "  AI Marketing Personalization",
+            description:
+              "Reach the right customer every time. We harness the power of AI marketing to personalize content, emails and offers at scale, boosting engagement and conversions like never before.",
+          },
+          {
+            image: "/imgs/services/generative-ai/icon-1-4.png",
+            title: " AI Document Generator",
+            description:
+              "Generate polished business documents in minutes. From pitch decks and proposals to reports and contracts, our AI document generator simplifies formatting and so your team can focus more on strategy than structure.",
+          },
         ]}
       />
       <CaseStudyBanner />
       <TestimonialCarousel />
       <Slider />
       <InlineBoxes
-        heading='Why Choose Crescentic Digital for Generative AI Services?'
-        paragraph='We provide unique, creative solutions that enhance your company using generative artificial intelligence.  You may engage customers, increase growth and simplify processes with our support.'
+        heading="Why Choose Crescentic Digital for Generative AI Solutions?"
+        paragraph="At Crescentic Digital, we blend innovation with strategic execution. Our Generative AI solutions are designed to help you automate intelligently, communicate creatively and operate more efficiently."
         boxes={[
           {
-            image: '/imgs/circle/circle-icon-84.png',
-            title: 'Tailored AI Solutions for Your Business',
+            image: "/imgs/circle/circle-icon-84.png",
+            title: "Tailored AI Solutions for Your Business",
             description:
-              'We comprehend your distinct company demands and develop AI solutions that are suited to address your particular problems, guaranteeing optimal effectiveness, customisation and value for your business operations.'
+              "No two businesses are alike. That’s why we craft generative AI development services tailored to your workflows, industry and goals, ensuring smooth integration, high performance and measurable results across operations.",
           },
           {
-            image: '/imgs/circle/circle-icon-85.png',
-            title: 'Proven Expertise in AI Integration',
+            image: "/imgs/circle/circle-icon-85.png",
+            title: "Proven Expertise in AI Integration",
             description:
-              'We are experts in incorporating Generative AI into your systems with ease due to our years of expertise.  Our team makes sure AI functions properly and improves the functionality of your current platforms.',
-            reverse: true
+              "With years of experience and a deep understanding of enterprise systems, we specialize in embedding AI content creation capabilities into your existing platforms to boost performance without adding complexity.",
+            reverse: true,
           },
           {
-            image: '/imgs/circle/circle-icon-86.png',
-            title: 'Cutting-Edge AI Technology',
+            image: "/imgs/circle/circle-icon-86.png",
+            title: "Cutting-Edge AI Technology",
             description:
-              'We provide creative, effective solutions by using the most recent developments in generative artificial intelligence.  Our technology is designed to help you stay ahead of the competition and enhance your company operations.'
+              "We work with the latest AI chatbot models and tools to deliver smart, scalable and forward-thinking solutions that give your brand a competitive edge in customer support and automation.",
           },
           {
-            image: '/imgs/circle/circle-icon-87.png',
-            title: 'Ongoing Support and Optimization',
+            image: "/imgs/circle/circle-icon-87.png",
+            title: "Ongoing Support and Optimization",
             description:
-              'After installation, we continue.  Our staff guarantees that your generative AI solutions stay current, efficient and in line with your changing company goals by offering ongoing support and improvement.',
-            reverse: true
-          }
+              "AI never stands still and neither do we. We provide continuous support and improvements to keep your AI visual generator tools up-to-date, high-performing and aligned with evolving creative needs.",
+            reverse: true,
+          },
         ]}
       />
       <GalaxySection />
       <OrangeBar />
       <FaqSection
-        heading='FAQS'
+        heading="FAQS"
         faqs={[
           {
-            question: 'What is Generative AI, and how can it help my business?',
-            answer:
-              'Generative AI refers to AI systems that can create new content—text, images, code, and more—based on patterns learned from data. Businesses use it to automate content creation, build intelligent chatbots, generate insights, personalize customer experiences, and more.'
-          },
-          {
-            question: '  What kinds of Generative AI solutions do you build?',
-            answer:
-              ' We develop a wide range of solutions including GPT-based chatbots, AI-powered content generators, AI knowledge assistants, smart search systems, customer support automation, and tailored LLM (Large Language Model) integrations within apps and platforms.'
-          },
-          {
-            question: 'Why do users leave my site after just a few seconds?',
-            answer:
-              ' Many users leave fast when pages take too long to load or feel too busy. We build websites that load fast and guide users to take action. Our team knows what keeps people engaged and what makes them click away.'
-          },
-          {
-            question: 'How secure are your AI integrations?',
-            answer:
-              ' Security is a top priority. We follow industry best practices for encryption, API management, access control, and cloud security. We also support on-premises deployments for enterprise clients needing maximum data protection.'
-          },
-          {
             question:
-              'Can you integrate Generative AI into our existing software or product?',
+              "What makes Crescentic Digital’s Generative AI services stand out?",
             answer:
-              'Absolutely. Our team specializes in integrating AI into existing systems, whether it’s a CRM, mobile app, website, or internal tool. We ensure seamless connectivity and performance through custom APIs and scalable architecture.'
+              "We deliver more than just automation. Our generative AI development services are tailored to your business goals, generating human-like content, visuals and interactions that boost engagement and real results.",
           },
           {
-            question:
-              'Do you offer custom AI model training or only pre-trained models like GPT?',
+            question: " Can you personalize AI tools for my industry?",
             answer:
-              'We offer both. Depending on your business needs, we can fine-tune pre-trained models like GPT or develop smaller, custom AI models using proprietary or domain-specific data.'
+              "Absolutely. We adapt AI tools to your niche, whether it's eCommerce, education, SaaS or healthcare, using smart AI voice technology that connects authentically with your audience and improves brand experience.",
           },
           {
-            question: 'What’s the typical timeline for an AI project?',
+            question: "Do you support integration with existing platforms?",
             answer:
-              'Most MVP-level AI solutions (like a chatbot or content generator) can be delivered in 4–8 weeks. Complex platform integrations or enterprise-grade systems may take longer, depending on scope and data requirements.'
+              "Yes, we do. We specialize in smooth integration, embedding AI design tools directly into your CMS, CRM, or internal systems to elevate creativity and usability without disrupting daily workflows.",
           },
           {
-            question: ' Do I need technical knowledge to work with your team?',
+            question: " How secure are your AI solutions?",
             answer:
-              " Not at all. We offer end-to-end support—from ideation and strategy to development and launch. Our team communicates clearly and aligns with your business goals, whether you're technical or non-technical."
+              "Security is at the core of everything we build. Whether it's customer data or business IP, we implement robust privacy protocols while deploying AI coding assistant features to streamline and safeguard development.",
           },
           {
-            question: ' What industries do you serve with Generative AI?',
+            question: "Can you help optimize existing AI systems?",
             answer:
-              'We’ve delivered AI-powered solutions for industries such as eCommerce, healthcare, education, SaaS, finance, and logistics. Our flexible approach ensures relevance to your domain.'
+              "Of course. Our team can audit, refine and enhance your setup using generative AI development services to turn underperforming tools into personalized engines that drive clicks, engagement and long-term growth.",
           },
-          {
-            question: 'Can you build multilingual AI chatbots?',
-            answer:
-              'Yes. We build multilingual and regionally localized chatbots using NLP and LLMs that support global engagement, including right-to-left languages like Arabic.'
-          },
-          {
-            question:
-              ' What makes Crescentic Digital different from other AI providers?',
-            answer:
-              'We combine deep AI/ML expertise with world-class design, engineering, and DevOps teams—offering end-to-end delivery with security, performance, and business outcomes in focus. We don’t just deploy models; we build usable, valuable products.'
-          }
         ]}
       />
       <BlogCards />
       <Contactsec />
     </>
-  )
+  );
 }

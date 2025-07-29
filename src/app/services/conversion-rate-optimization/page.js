@@ -7,6 +7,10 @@ export const metadata = {
     "CRO services",
     "landing page optimization",
     "A/B testing",
+    "copywriting for conversions",
+    "website speed optimization",
+    "user behavior analytics",
+    "form optimization",
   ],
 };
 
@@ -28,8 +32,8 @@ export default function ShopifyDevelopment() {
     <>
       <ServicesBanner
         bgImage="/imgs/services/services-main.png"
-        heading="Smart CRO Tweaks to Boost Conversions"
-        paragraph="Use CRO to convert more visitors into purchases.  With improved results and no more advertising, we test, adjust and increase your sales."
+        heading="Turn Traffic Into Sales with Conversion Rate Optimization Services"
+        paragraph="Our conversion rate optimization services boost conversions, increase engagement, and turn your existing traffic into consistent, high-value sales."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-14-1.png"
@@ -37,47 +41,59 @@ export default function ShopifyDevelopment() {
         reverse={true}
       />
       <TwoColumnSection
-        heading="Conversion Rate Optimization Services"
-        paragraph="Our Conversion Rate Optimization (CRO) services have a core responsibility and that is to convert each visitor into paying one. We evaluate user behavior, test page layouts, and optimize them. Your site’s performance and visibility are our main duties."
+        heading="Our CRO Services"
+        paragraph="From landing pages to mobile responsiveness, our CRO services offer targeted solutions that enhance user experience, fix drop-off points and improve overall site performance."
         imageSrc="/imgs/services/img-14-1.png"
         imageAlt="E-commerce Illustration"
         backgroundImage="/imgs/3d-bg.png"
         cards={[
           {
             image: "/imgs/services/cro/icon-1-1.png",
-            title: "Bounce Rate Fixes",
+            title: "Landing Page Optimization",
             description:
-              "We assist you in reducing your bounce rate by enhancing the user experience, page design and content clarity to encourage users to stay longer, explore more and take action.",
+              "Cluttered landing pages cause users to bounce. Our landing page optimization services create clean, engaging layouts with strong calls-to-action that keep visitors focused and lead them toward the next step.",
           },
           {
             image: "/imgs/services/cro/icon-1-2.png",
-            title: "Click-Through Boost",
+            title: "A/B Testing (Split Testing)",
             description:
-              "We boost your click-through rate by using more interesting calls-to-action, strategically placed buttons and more clear wording that attracts visitors to click and explore your website further.",
+              "Guesswork wastes time and traffic. With our A/B testing services, you’ll discover exactly which headlines, CTAs, and visuals perform best, so every change is driven by real user data and leads to measurable gains.",
           },
           {
             image: "/imgs/services/cro/icon-1-3.png",
-            title: "Engagement Tracking Insights",
+            title: "User Behavior Analytics",
             description:
-              "We keep track of each visitor's page visits and entry and departure points to enhance content flow and keep people interested in the things that are most important to them.",
+              "If you don’t know where users get stuck, you can’t fix it. With tools like heatmaps and session recordings, our user behavior analytics reveal exactly what’s slowing users down so you can streamline your design and content for smoother engagement.",
           },
           {
             image: "/imgs/services/cro/icon-1-4.png",
-            title: "Speed Optimization Tips",
+            title: " Website Speed Optimization",
             description:
-              "We improve your website's performance so that pages load quickly, decreasing drop-offs and increasing user satisfaction.  Faster websites enhance the likelihood that visitors will become leads and keep them on the site longer.",
+              "Slow load times frustrate users and hurt conversions. Our website speed optimization services compress assets, boost performance, and enhance mobile responsiveness to keep users engaged and ready to convert.",
           },
           {
             image: "/imgs/services/cro/icon-1-5.png",
-            title: "Leads and Conversions",
+            title: " Form Optimization",
             description:
-              "We track cost per conversion and leads produced to ensure that your advertisements are producing real results.  Our adjustments help convert visitors into actual paying clients rather than simply clicks.",
+              "Lengthy or confusing forms drive users away. Through smart form optimization, we make forms faster, more intuitive, and easier to complete while still capturing only what matters and improving the user experience.",
           },
           {
             image: "/imgs/services/cro/icon-1-6.png",
-            title: "ROI Performance Check",
+            title: "Copywriting for Conversions",
             description:
-              "We continuously assess your ROI to ensure that each modification is worthwhile.  Our objective is to improve outcomes without wasting your money on ineffective solutions.",
+              "Weak copy leads to missed opportunities. Our copywriting for conversions emphasizes benefits, addresses pain points, and drives action by guiding visitors from curiosity to conversion.",
+          },
+          {
+            image: "/imgs/services/cro/icon-1-1.png",
+            title: "Conversion Funnel Analysis",
+            description:
+              "A confusing customer journey leads to drop-offs and lost revenue. Our conversion funnel analysis uncovers friction at every stage, from entry to checkout, and helps optimize the entire path to purchase for better results.",
+          },
+          {
+            image: "/imgs/services/cro/icon-1-3.png",
+            title: "CRO Mobile Optimization",
+            description:
+              "Mobile users expect instant results. Our CRO mobile optimization boosts load speed, simplifies navigation, and delivers thumb-friendly designs that keep visitors engaged instead of bouncing away.",
           },
         ]}
       />
@@ -86,32 +102,32 @@ export default function ShopifyDevelopment() {
       <Slider />
       <InlineBoxes
         heading="Why Choose Crescentic Digital for Conversion Rate Optimization?"
-        paragraph="Our team uses real data, tried-and-true CRO techniques and adjustments that increase sales without spending more money on advertising to help you convert more visitors into customers."
+        paragraph="Crescentic Digital delivers powerful, data-driven Conversion Rate Optimization strategies that turn traffic into sales without raising your ad spend, helping you unlock your website’s full conversion potential."
         boxes={[
           {
             image: "/imgs/circle/circle-icon-61.png",
             title: "Data-Driven Approach That Works",
             description:
-              "We use actual data, not assumptions. T o optimize the performance of your website, we analyze user behavior and test adjustments to determine exactly what increases conversions.",
+              "We rely on real data, not assumptions. Using user behavior analytics, we track clicks, scrolls and patterns to uncover what’s stopping users and optimize your site for better conversions.",
           },
           {
             image: "/imgs/circle/circle-icon-65.png",
             title: "CRO Experts You Can Trust",
             description:
-              "Our group is aware of what works.  With years of CRO expertise, we quickly identify problems and resolve them using astute, reliable strategies that are customized to your company's objectives.",
+              "Our experienced CRO specialists use proven A/B testing methods to compare layouts, CTAs and content. We quickly spot what works, tailoring winning strategies to your business for real impact.",
             reverse: true,
           },
           {
             image: "/imgs/circle/circle-icon-66.png",
-            title: "Results Without Wasting Budget",
+            title: "Better Results, No Extra Ad Spend",
             description:
-              "You need greater outcomes from the traffic you presently have, not more traffic.  We help you increase conversions without spending more money on clicks or advertisements.",
+              "Why chase more traffic when you can convert better? Our conversion rate optimization services improve performance using what you already have, maximizing ROI without spending extra on ads or clicks.",
           },
           {
             image: "/imgs/circle/circle-icon-67.png",
             title: "Transparent Reporting and Support",
             description:
-              "We keep you informed with clear updates and reports that are simple to understand.  You'll constantly be aware of what's progressing, what's functioning and how we're assisting in your development.",
+              "We keep you informed every step of the way. From landing page optimization to funnel improvements, our clear reports highlight progress, insights, and next steps to keep you confidently in control.",
             reverse: true,
           },
         ]}
@@ -122,29 +138,29 @@ export default function ShopifyDevelopment() {
         heading="FAQS"
         faqs={[
           {
-            question: "What is conversion rate optimization (CRO)?",
+            question: "How can CRO improve my website’s performance?",
             answer:
-              "Conversion rate optimization is the process of improving your website so more visitors take action, like buying, signing up, or contacting you. Our conversion rate optimization services use data, testing, and smart design to boost performance.",
+              "Our conversion rate optimization services focus on enhancing user experience, guiding visitors more effectively through your site, and increasing conversions without raising your ad spend or relying on additional traffic.",
           },
           {
-            question: "Why do I need CRO services?",
+            question: "Why is website speed so important for conversions?",
             answer:
-              "If your site gets traffic but few sales, CRO is key. Our conversion rate optimization agency finds what’s stopping users and fixes it. Small changes can lead to big gains.",
+              "Slow load times frustrate users and hurt conversions. Through website speed optimization, we ensure fast, responsive performance across devices, helping reduce bounce rates and increase engagement instantly.",
           },
           {
-            question: " How long does CRO take to show results?",
+            question: " What role do forms play in conversions?",
             answer:
-              "Most websites see results in 4–6 weeks. Our team starts testing fast and delivers early wins. Each round of improvements builds better returns over time.",
+              "Complex or lengthy forms can push users away. Our form optimization streamlines lead capture processes, making it easier for visitors to complete actions and boosting submission rates effortlessly.",
           },
           {
-            question: "What tools do you use for CRO?",
+            question: "How does content influence user decisions?",
             answer:
-              "We use top tools like Google Optimize, Hotjar, and A/B testing platforms. Our conversion rate optimization company blends tools with expert insights—no guesswork.",
+              "Great content drives action. With strategic copywriting for conversions, we craft compelling headlines and benefit-focused messaging that guide users through your funnel and turn interest into real results.",
           },
           {
-            question: "Can CRO work for any industry?",
+            question: "Is CRO important for mobile users?",
             answer:
-              "Yes. Our CRO approach fits e-commerce, B2B, SaaS, and more. If your site has visitors, we help convert them. Every business can grow with smart optimization.",
+              "Absolutely. With more users on smartphones, CRO mobile optimization delivers seamless mobile experiences through fast load times, intuitive navigation, and tap-friendly design that boost conversions on all screen sizes.",
           },
         ]}
       />
