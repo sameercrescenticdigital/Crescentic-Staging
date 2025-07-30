@@ -93,7 +93,7 @@ export default function ShopifyDevelopment() {
           },
           {
             image: "/imgs/services/flutter/icon-1-1.png",
-            title: "Flutter Feature Upgrades",
+            title: "Flutter App Upgrades",
             description:
               "Apps that stand still fall behind. We deliver impactful app upgrades by refining features, enhancing design, and boosting speed to keep your app competitive, relevant, and aligned with user expectations.",
           },
