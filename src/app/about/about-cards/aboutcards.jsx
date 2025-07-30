@@ -10,23 +10,14 @@ const AboutCards = () => {
       <div className="container px-5 py-24 mx-auto">
         <div data-aos="fade-up" data-aos-duration="3000">
           <h2 className="text-3xl text-center mb-10 md:text-5xl font-bold text-white">
-            Propelling Business to Success with Futuristic Solutions
+            Our Story: Turning Bold Ideas into Lasting Digital Impact
           </h2>
           <p className="text-lg text-center mb-14 text-white">
-            We assist businesses advancing professionally by constructing
-            innovative and smart solutions that are effective in real life at
-            Crescentic Digital. It is important to us how your business grows
-            rather than what simply meets industry expectations. Every step we
-            take, from building robust digital platforms to running
-            result-oriented campaigns, is focused on your objectives. Our team
-            conducts purposeful delivery after listening and planning carefully.
-            Custom-fit strategies assist every size company no matter the
-            industry since we understand no two businesses are the same. We
-            offer speed, flexibility, simplicity and easy management unlike
-            other competitors making staying ahead of the curve effortless
-            without overwhelming systems. At any stage, be it starting or
-            scaling up, we ensure a robust digital framework for every business
-            around complex roads ahead with continuous change readiness.
+            Driven by a bold vision over 12 years ago, Crescentic Digital has
+            grown into a trusted partner in digital growth, combining strategy,
+            creativity and technology to deliver real-world results, flexible
+            systems and custom-fit strategies that simplify growth and keep you
+            ahead of change.
           </p>
         </div>
 
