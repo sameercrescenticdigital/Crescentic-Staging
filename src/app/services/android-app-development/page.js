@@ -93,13 +93,13 @@ export default function ShopifyDevelopment() {
               "Launching on Google Play doesn’t have to be stressful. Our Android app deployment team handles every detail from assets and descriptions to final testing. We make sure your release is smooth and hassle-free.",
           },
           {
-            image: "/imgs/services/android/icon-1-2.png",
+            image: "/imgs/services/android/icon-1-3.png",
             title: "Android App Support",
             description:
               "Success doesn’t stop at launch. Our ongoing app support keeps your app updated, secure and performing at its best. Whether it's fixing bugs or pushing updates, we’ve got you covered every step of the way.",
           },
           {
-            image: "/imgs/services/android/icon-1-2.png",
+            image: "/imgs/services/android/icon-1-5.png",
             title: "Android App Upgrades",
             description:
               "As your business evolves, so should your app. We deliver impactful app upgrades that include new features, refreshed UI, and improved compatibility to keep your app aligned with user expectations and tech trends.",

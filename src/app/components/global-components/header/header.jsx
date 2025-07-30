@@ -288,7 +288,7 @@ const Header = () => {
                           },
                           {
                             label: "Email Marketing Services",
-                            path: "/services/email-marketing",
+                            path: "/services/email-marketing-services",
                           },
                         ].map(({ label, path }) => (
                           <li key={path} className="custom-animate-link-h">

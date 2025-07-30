@@ -143,7 +143,7 @@ export default function ShopifyDevelopment() {
             question:
               "What makes your React web development different from others?",
             answer:
-              "We promote expansion, clean code and user-friendly designs in our React web development services. We customize every solution as a reputable agency to meet your performance needs, expansion strategies and financial goals.",
+              "We focus on scalable solutions, clean code and user-friendly designs in our React web development services. We customize every solution as a reputable agency to meet your performance needs, expansion strategies and financial goals.",
           },
           {
             question: "How do I know if React is right for my project?",
@@ -158,7 +158,7 @@ export default function ShopifyDevelopment() {
           {
             question: "How long does it take to complete a React project?",
             answer:
-              "The size and features of your project will determine its timeline. Complex apps require more work than simple websites, which might take a few weeks. Our React web development services are effective, transparent and delivery-focused.",
+              "The size and features of your project will determine its timeline. Complex apps require more time than simpler websites, which might take a few weeks. Our React web development services are effective, transparent and delivery-focused.",
           },
           {
             question:
