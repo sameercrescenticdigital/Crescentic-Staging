@@ -75,12 +75,6 @@ export default function ShopifyDevelopment() {
               "Glitches and bugs hurt your reputation. With our thorough Android app testing, we check your app for speed, responsiveness and compatibility. Real-world simulations ensure everything works flawlessly before launch.",
           },
           {
-            image: "/imgs/services/android/icon-1-5.png",
-            title: "Android App Upgrades",
-            description:
-              "As your business evolves, so should your app. We deliver impactful app upgrades that include new features, refreshed UI, and improved compatibility to keep your app aligned with user expectations and tech trends.",
-          },
-          {
             image: "/imgs/services/android/icon-1-6.png",
             title: "Android App Integration",
             description:
@@ -97,6 +91,12 @@ export default function ShopifyDevelopment() {
             title: "Android App Support",
             description:
               "Success doesn’t stop at launch. Our ongoing app support keeps your app updated, secure and performing at its best. Whether it's fixing bugs or pushing updates, we’ve got you covered every step of the way.",
+          },
+          {
+            image: "/imgs/services/android/icon-1-5.png",
+            title: "Android App Upgrades",
+            description:
+              "As your business evolves, so should your app. We deliver impactful app upgrades that include new features, refreshed UI, and improved compatibility to keep your app aligned with user expectations and tech trends.",
           },
         ]}
       />
