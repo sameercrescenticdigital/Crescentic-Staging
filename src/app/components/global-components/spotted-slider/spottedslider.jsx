@@ -61,13 +61,16 @@ const Slider = () => {
         className="max-w-7xl mx-auto px-4"
         style={{ backgroundImage: "url('/imgs/bg-placeholder.png')" }}
       >
-        <div className="mb-10 lg:w-[32rem] mx-auto text-center" data-aos="flip-up" >
+        <div
+          className="mb-10 lg:w-[32rem] mx-auto text-center"
+          data-aos="flip-up"
+        >
           <h2 className="text-3xl md:text-5xl font-bold text-white text-center">
-            Powering Performance with Modern Tools
+            Our Go-To Tools for Digital Success
           </h2>
           <p className="text-lg md:text-xl text-white mt-4  text-center">
-            We use a combination of modern, reliable, and scalable technologies
-            to build high-performance solutions.
+            We use modern, scalable technologies to build fast, reliable
+            solutions that perform flawlessly and grow with your business.
           </p>
         </div>
         <div ref={sliderRef} className="keen-slider">

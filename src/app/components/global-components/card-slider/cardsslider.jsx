@@ -9,25 +9,28 @@ const SixCardSlider = ({ cards = [] }) => {
   const timerRef = useRef(null);
 
   const [sliderRef] = useKeenSlider({
-    loop: true,
-    slides: {
-      perView: 1,
-    },
+    loop: false, // ✅ No infinite loop
+    slides: { perView: 1 },
     created(slider) {
       clearInterval(timerRef.current);
       timerRef.current = setInterval(() => {
-        slider.next();
-      }, 8000); // Auto-slide every 8 seconds
+        // ✅ Only slide forward if not on last slide
+        if (slider.track.details.rel < slider.track.details.slides.length - 1) {
+          slider.next();
+        } else {
+          clearInterval(timerRef.current); // ✅ Stop autoplay
+        }
+      }, 8000);
     },
   });
 
   useEffect(() => {
-    return () => clearInterval(timerRef.current); // Clean up
+    return () => clearInterval(timerRef.current); // Clean up on unmount
   }, []);
 
-  // Create overlapping slides: [0–3], [2–5]
+  // Group cards in sets of 4 (no overlap)
   const grouped = [];
-  for (let i = 0; i <= cards.length - 4; i += 2) {
+  for (let i = 0; i < cards.length; i += 4) {
     grouped.push(cards.slice(i, i + 4));
   }
 
@@ -36,11 +39,11 @@ const SixCardSlider = ({ cards = [] }) => {
       <div ref={sliderRef} className="keen-slider">
         {grouped.map((group, slideIndex) => (
           <div key={slideIndex} className="keen-slider__slide">
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div className="grid grid-cols-2 grid-rows-2 gap-6">
               {group.map((card, index) => (
                 <div
                   key={index}
-                  className="bg-white p-6 rounded-md border border-black shadow h-full"
+                  className="bg-white p-6 rounded-md border border-black shadow h-full cursor-pointer"
                 >
                   {card.image && (
                     <div className="mb-4">

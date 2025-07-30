@@ -36,7 +36,7 @@ const BlogCards = () => {
           className="text-3xl text-center mb-10 md:text-5xl font-bold text-white"
           data-aos="zoom-out"
         >
-          Elevate Your Digital Experience
+          Fresh Takes on Digital Trends
         </h2>
         <div className="flex flex-wrap sm:-m-4 -mx-4 -mb-10 -mt-4">
           {servicesData.map((service, index) => (

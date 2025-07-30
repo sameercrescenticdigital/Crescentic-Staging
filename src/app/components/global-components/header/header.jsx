@@ -288,7 +288,7 @@ const Header = () => {
                           },
                           {
                             label: "Email Marketing Services",
-                            path: "/services/email-marketing",
+                            path: "/services/email-marketing-services",
                           },
                         ].map(({ label, path }) => (
                           <li key={path} className="custom-animate-link-h">
@@ -320,14 +320,14 @@ const Header = () => {
                             label: "UI / UX Design",
                             path: "/services/ui-ux-design",
                           },
-                          {
-                            label: "Logo & Brand Identity",
-                            path: "/services/logo-brand-identity",
-                          },
-                          {
-                            label: "Web & App Design",
-                            path: "/services/web-app-design",
-                          },
+                          // {
+                          //   label: "Logo & Brand Identity",
+                          //   path: "/services/logo-brand-identity",
+                          // },
+                          // {
+                          //   label: "Web & App Design",
+                          //   path: "/services/web-app-design",
+                          // },
                         ].map(({ label, path }) => (
                           <li key={path} className="custom-animate-link-h">
                             <Link
@@ -360,10 +360,10 @@ const Header = () => {
                             label: "Natural Language Processing",
                             path: "/services/natural-language-processing",
                           },
-                          {
-                            label: "Speech Recognition",
-                            path: "/services/speech-recognition",
-                          },
+                          // {
+                          //   label: "Speech Recognition",
+                          //   path: "/services/speech-recognition",
+                          // },
                         ].map(({ label, path }) => (
                           <li key={path} className="custom-animate-link-h">
                             <Link
@@ -707,7 +707,7 @@ const Header = () => {
                               UI / UX Design
                             </Link>
                           </li>
-                          <li>
+                          {/* <li>
                             <Link
                               href="/services/logo-brand-identity"
                               onClick={() => setIsMenuOpen(false)}
@@ -722,7 +722,7 @@ const Header = () => {
                             >
                               Web & App Design
                             </Link>
-                          </li>
+                          </li> */}
                         </ul>
                       )}
                     </div>
@@ -766,14 +766,14 @@ const Header = () => {
                               NLP
                             </Link>
                           </li>
-                          <li className="custom-animate-link-h">
+                          {/* <li className="custom-animate-link-h">
                             <Link
                               href="/services/speech-recognition"
                               onClick={() => setIsMenuOpen(false)}
                             >
                               Speech Recognition
                             </Link>
-                          </li>
+                          </li> */}
                         </ul>
                       )}
                     </div>

@@ -14,7 +14,7 @@ export default function CaseStudyBanner() {
         className="text-3xl md:text-5xl font-bold text-white mb-20 text-center"
         data-aos="zoom-in"
       >
-        Case Study
+        Our Digital Transformation Success Stories
       </h2>
       <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-8">
         {/* Case Study 1 */}
@@ -28,7 +28,7 @@ export default function CaseStudyBanner() {
           />
           <div className="flex items-center justify-between">
             <h4 className="text-white text-2xl md:text-3xl font-semibold mt-2">
-              E-skills Academy
+              PitStopArabia’s
             </h4>
             <div>
               <Link
@@ -54,7 +54,7 @@ export default function CaseStudyBanner() {
           />
           <div className="flex items-center justify-between">
             <h4 className="text-white text-2xl md:text-3xl font-semibold mt-2">
-              Personafyed
+              AveneDerm’s
             </h4>
             <div>
               <Link

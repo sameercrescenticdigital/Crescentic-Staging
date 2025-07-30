@@ -18,34 +18,34 @@ const Card = ({ title, description, icon }) => (
 // ✅ Default Card Data
 const defaultData = [
   {
-    title: "Project Research",
+    title: "Smart Strategy",
     description:
-      "Diving deep into your vision to craft tailored strategies and actionable insights.",
+      "Setting clear goals and smart steps to kickstart your digital success the right way.",
     icon: "/imgs/galaxy-1.png",
   },
   {
-    title: "Start Working",
+    title: "Bold Design",
     description:
-      "Turning ideas into reality with meticulous planning and expert execution.",
+      "Creating eye-catching, easy-to-use designs that people love to click, scroll, and explore.",
     icon: "/imgs/galaxy-2.png",
   },
   {
-    title: "Quality Products",
+    title: "Smooth Launch",
     description:
-      "Delivering innovative solutions built with precision and the latest technologies.",
+      "Turning ideas into smooth, fast websites and digital tools that work beautifully on every screen.",
     icon: "/imgs/galaxy-3.png",
   },
   {
-    title: "Final Launch",
+    title: "Growth Boost",
     description:
-      "Ensuring your product is polished, optimized, and ready to shine.",
+      "Boosting traffic, improving Google rankings, and helping your business grow with real results.",
     icon: "/imgs/galaxy-4.png",
   },
 ];
 
 // ✅ Section Component
 export default function GalaxySection({
-  heading = "Our Proven Process for Delivering Results",
+  heading = "Our Proven Process to Unlock Digital Growth",
   data = defaultData,
 }) {
   return (

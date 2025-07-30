@@ -103,7 +103,7 @@ export default function ShopifyDevelopment() {
       <TestimonialCarousel />
       <Slider />
       <InlineBoxes
-        heading="Why Choose Crescentic Digital for UI/UX Design Services?"
+        heading="Why Choose Crescentic Digital for UI/UX Design?"
         paragraph="When it comes to UI/UX design, Crescentic Digital blends creativity with strategy to build seamless, results-driven user experiences that boost interaction and sales."
         boxes={[
           {

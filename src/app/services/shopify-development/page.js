@@ -107,7 +107,7 @@ export default function ShopifyDevelopment() {
             image: "/imgs/circle/circle-icon-1.png",
             title: "Rich Experience",
             description:
-              "Our Shopify SEO services have helped B2B and B2C brands across the U.S. and globally grow traffic, leads and conversions. From startups to enterprises, we tailor scalable SEO strategies that deliver measurable success.",
+              "With hands-on experience in Shopify Development Services, we've built and managed 100+ high-performing stores. Our Shopify experts are fluent in HTML, CSS, JavaScript, Shopify Liquid and more, delivering optimized solutions that generate real eCommerce growth.",
           },
           {
             image: "/imgs/circle/circle-icon-2.png",

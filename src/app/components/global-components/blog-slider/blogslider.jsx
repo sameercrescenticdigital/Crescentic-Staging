@@ -1,0 +1,121 @@
+"use client";
+
+import { useKeenSlider } from "keen-slider/react";
+import "keen-slider/keen-slider.min.css";
+import { useEffect, useRef } from "react";
+
+export default function BlogSlider() {
+  const [sliderRef, instanceRef] = useKeenSlider({
+    loop: true,
+    mode: "snap",
+    slides: {
+      perView: 3,
+      spacing: 20,
+    },
+    breakpoints: {
+      "(max-width: 1023px)": {
+        slides: {
+          perView: 2,
+          spacing: 15,
+        },
+      },
+      "(max-width: 639px)": {
+        slides: {
+          perView: 1,
+          spacing: 10,
+        },
+      },
+    },
+  });
+
+  const timerRef = useRef(null);
+
+  useEffect(() => {
+    if (instanceRef.current) {
+      timerRef.current = setInterval(() => {
+        instanceRef.current?.next();
+      }, 2000);
+    }
+
+    return () => {
+      if (timerRef.current) clearInterval(timerRef.current);
+    };
+  }, [instanceRef]);
+
+  const cards = [
+    {
+      title: "Digital Solutions",
+      img: "/imgs/card-1.png",
+      desc: `Build smarter experiences with the right tech. We offer complete digital solutions including web development and app development to help your business create better experiences, work smarter, move faster and stay ready for whatever comes next.`,
+    },
+    {
+      title: "Digital Marketing",
+      img: "/imgs/card-2.png",
+      desc: `Reach more people. Get measurable results. Our digital marketing services cover SEO, SEM, social media, CRO, and email marketing to boost your visibility, attract the right audience, and grow your brand effectively.`,
+    },
+    {
+      title: "Graphic Designing",
+      img: "/imgs/card-3.png",
+      desc: `Designs that speak, sell and stand out. Our graphic designing services turn ideas into visuals that connect instantly. From UI/UX to Figma prototypes, every design enhances experience and builds your brand presence.`,
+    },
+    {
+      title: "AI Solutions",
+      img: "/imgs/card-4.png",
+      desc: `AI-powered tools, seamless workflows and real-time insights. Our AI solutions use Generative AI, NLP and Robotic Process Automation to simplify work, boost efficiency and spark innovation across your business.`,
+    },
+  ];
+
+  return (
+    <section
+      className="body-font bg-white bg-no-repeat bg-cover bg-center"
+      style={{ backgroundImage: "url('/imgs/curve-bg.png')" }}
+    >
+      <div className="container px-5 py-24 mx-auto">
+        <h2
+          className="text-3xl max-w-3xl mx-auto text-center mb-10 md:text-5xl font-bold text-gray-900"
+          data-aos="zoom-in-down"
+        >
+          Digital Transformation Services <br /> That Drive Real Business Growth
+        </h2>
+
+        <div ref={sliderRef} className="keen-slider">
+          {cards.map((card, index) => (
+            <div key={index} className="keen-slider__slide rounded-lg p-4">
+              <div className="rounded-lg overflow-hidden">
+                <img
+                  src={card.img}
+                  alt={card.title}
+                  className="object-cover object-center h-full w-full"
+                />
+              </div>
+              <div className="flex items-center justify-between px-4 gap-3 mt-5">
+                <h2 className="text-2xl font-medium text-black">
+                  {card.title}
+                </h2>
+                <span className="w-8 h-8 flex items-center justify-center rounded-full bg-white border border-black text-black hover:bg-orange-600 hover:border-white hover:text-white transition">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    className="w-4 h-4"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    stroke="currentColor"
+                    strokeWidth={2}
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M9 5l7 7-7 7"
+                    />
+                  </svg>
+                </span>
+              </div>
+              <p className="leading-relaxed px-4 text-black mt-2 text-lg">
+                {card.desc}
+              </p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
