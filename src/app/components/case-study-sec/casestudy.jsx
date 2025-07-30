@@ -34,7 +34,7 @@ export default function CaseStudyBanner() {
               <Link
                 // target="_blank"
                 // rel="noopener noreferrer"
-                href="/case-studies/Eskills-academy"
+                href="/case-studies/Pitstoparabia"
                 className="inline-block bg-transparent border text-white px-5 py-2 rounded-full font-medium hover:bg-white hover:text-orange-600 transition"
               >
                 View Case Study
@@ -60,7 +60,7 @@ export default function CaseStudyBanner() {
               <Link
                 // target="_blank"
                 // rel="noopener noreferrer"
-                href="/case-studies/personafyed"
+                href="/case-studies/Avene-derms"
                 className="inline-block bg-transparent border text-white px-5 py-2 rounded-full font-medium hover:bg-white hover:text-orange-600 transition"
               >
                 View Case Study
