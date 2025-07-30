@@ -51,7 +51,7 @@ const CasestudyBanner = () => {
               {
                 title: "RF Salon’s",
                 img: "/imgs/case-study/r-f-title.png",
-                link: "/case-studies/rf-salon",
+                link: "/case-studies/RF-Salon",
               },
               {
                 title: "AveneDerm’s",

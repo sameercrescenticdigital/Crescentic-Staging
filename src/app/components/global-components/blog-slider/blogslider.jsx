@@ -34,7 +34,7 @@ export default function BlogSlider() {
     if (instanceRef.current) {
       timerRef.current = setInterval(() => {
         instanceRef.current?.next();
-      }, 2000);
+      }, 5000);
     }
 
     return () => {

@@ -48,7 +48,7 @@ const socialLinks = [
     alt: "Instagram",
   },
   {
-    href: "https://pk.linkedin.com/company/crescentic-digital",
+    href: "https://www.linkedin.com/company/crescentic-digital",
     img: "/imgs/contact1.png",
     alt: "LinkedIn",
   },

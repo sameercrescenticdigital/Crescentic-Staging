@@ -43,7 +43,7 @@ const ServicesSection2 = () => {
         "At Crescentic Digital, we go beyond building websites — we design powerful digital platforms that drive growth and create memorable user journeys. As one of leading web development agencies, we’ve delivered successful projects, helping businesses from various industries thrive locally and on the global stage.",
       image: "/imgs/services/section2-1.webp",
       items: [
-        "Custom Web Development",
+        "Custom Website Development",
         "Ecommerce Web Development",
         "Shopify Development",
         "Magento Development",
