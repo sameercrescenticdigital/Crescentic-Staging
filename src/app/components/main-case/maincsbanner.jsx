@@ -46,7 +46,7 @@ const CasestudyBanner = () => {
               {
                 title: "PitStopArabia’s",
                 img: "/imgs/case-study/cs5-img1.png",
-                link: "/case-studies/pitstoparabia",
+                link: "/case-studies/pitstop-arabia",
               },
               {
                 title: "RF Salon’s",

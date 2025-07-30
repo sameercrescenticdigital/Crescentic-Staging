@@ -34,7 +34,7 @@ export default function CaseStudyBanner() {
               <Link
                 // target="_blank"
                 // rel="noopener noreferrer"
-                href="/case-studies/pitstoparabia"
+                href="/case-studies/pitstop-arabia"
                 className="inline-block bg-transparent border text-white px-5 py-2 rounded-full font-medium hover:bg-white hover:text-orange-600 transition"
               >
                 View Case Study
