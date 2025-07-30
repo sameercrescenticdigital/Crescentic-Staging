@@ -44,7 +44,7 @@ export default function About() {
           className="relative z-20 flex flex-col justify-center items-start text-white max-w-7xl mx-auto px-4"
           data-aos="fade-up"
         >
-          <h1 className="text-4xl md:text-6xl font-bold mb-4">Get to Know Crescentic Digital: Where Ideas Drive Innovation</h1>
+          <h1 className="text-4xl md:text-6xl max-w-2xl font-bold mb-4">Get to Know Crescentic Digital: Where Ideas Drive Innovation</h1>
           <p className="text-lg md:text-xl max-w-2xl mb-6">
             Welcome to Crescentic Digital. We simplify complexity through innovative digital solutions. We build custom B2B and B2C online stores using Shopify and Magento, backed by 12+ years of experience and real results that speak for themselves.
           </p>

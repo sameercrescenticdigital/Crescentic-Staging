@@ -66,19 +66,19 @@ export default function ShopifyDevelopment() {
             image: "/imgs/services/android/icon-1-3.png",
             title: "Android App Coding",
             description:
-              "Clunky interfaces drive users away fast. Our Android app design experts craft sleek, intuitive layouts that feel effortless to navigate. Every screen is built to be visually stunning, user-friendly and conversion-focused so your app stands out from the crowd.",
-          },
-          {
-            image: "/imgs/services/android/icon-1-4.png",
-            title: "Android App Coding",
-            description:
               "Performance depends on clean code. Our developers perform secure, lightweight app coding that runs smoothly across all Android devices. This results in a fast, reliable app experience that keeps users engaged and satisfied.",
           },
           {
-            image: "/imgs/services/android/icon-1-5.png",
+            image: "/imgs/services/android/icon-1-4.png",
             title: "Android App Testing",
             description:
               "Glitches and bugs hurt your reputation. With our thorough Android app testing, we check your app for speed, responsiveness and compatibility. Real-world simulations ensure everything works flawlessly before launch.",
+          },
+          {
+            image: "/imgs/services/android/icon-1-5.png",
+            title: "Android App Upgrades",
+            description:
+              "As your business evolves, so should your app. We deliver impactful app upgrades that include new features, refreshed UI, and improved compatibility to keep your app aligned with user expectations and tech trends.",
           },
           {
             image: "/imgs/services/android/icon-1-6.png",
@@ -97,12 +97,6 @@ export default function ShopifyDevelopment() {
             title: "Android App Support",
             description:
               "Success doesn’t stop at launch. Our ongoing app support keeps your app updated, secure and performing at its best. Whether it's fixing bugs or pushing updates, we’ve got you covered every step of the way.",
-          },
-          {
-            image: "/imgs/services/android/icon-1-5.png",
-            title: "Android App Upgrades",
-            description:
-              "As your business evolves, so should your app. We deliver impactful app upgrades that include new features, refreshed UI, and improved compatibility to keep your app aligned with user expectations and tech trends.",
           },
         ]}
       />
@@ -128,7 +122,7 @@ export default function ShopifyDevelopment() {
           },
           {
             image: "/imgs/circle/circle-icon-31.png",
-            title: "Native Development (Kotlin/Java",
+            title: "Native Development (Kotlin/Java)",
             description:
               "We bring your ideas to life through clean, efficient app coding using Kotlin and Java. This gives your Android app complete control, seamless performance, and full access to native features and device capabilities.",
           },
