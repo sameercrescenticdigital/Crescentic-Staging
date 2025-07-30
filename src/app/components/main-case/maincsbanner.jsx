@@ -31,7 +31,7 @@ const CasestudyBanner = () => {
               {
                 title: "E-skills Academy",
                 img: "/imgs/case-study/E-skills.png",
-                link: "/case-studies/Eskills-academy",
+                link: "/case-studies/eskills-academy",
               },
               {
                 title: "Personafyed",
@@ -41,32 +41,32 @@ const CasestudyBanner = () => {
               {
                 title: "Oliono",
                 img: "/imgs/case-study/cs4-img2.png",
-                link: "/case-studies/Oliono",
+                link: "/case-studies/oliono",
               },
               {
                 title: "PitStopArabia’s",
                 img: "/imgs/case-study/cs5-img1.png",
-                link: "/case-studies/Pitstoparabia",
+                link: "/case-studies/pitstoparabia",
               },
               {
                 title: "RF Salon’s",
                 img: "/imgs/case-study/r-f-title.png",
-                link: "/case-studies/RF-Salon",
+                link: "/case-studies/rfsalon",
               },
               {
                 title: "AveneDerm’s",
                 img: "/imgs/case-study/cs7-img1.png",
-                link: "/case-studies/Avene-derms",
+                link: "/case-studies/avenederm",
               },
               {
                 title: "Salam Takaful",
                 img: "/imgs/case-study/takaful.png",
-                link: "/case-studies/Salam-takaful",
+                link: "/case-studies/salam-takaful",
               },
               {
                 title: "Healthy Choices",
                 img: "/imgs/case-study/cs8-img3.png",
-                link: "/case-studies/Healthy-choices",
+                link: "/case-studies/healthy-choices",
               },
             ].map((item, idx) => (
               <div key={idx} className="even:lg:mt-5" data-aos="flip-up">

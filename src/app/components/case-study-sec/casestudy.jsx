@@ -22,7 +22,7 @@ export default function CaseStudyBanner() {
           <Image
             width={1000}
             height={1000}
-            alt="E-skills Academy"
+            alt="PitStopArabia’s"
             src="/imgs/case-study/cs5-img1.png"
             className="w-full h-auto mb-4 rounded-lg"
           />
@@ -34,7 +34,7 @@ export default function CaseStudyBanner() {
               <Link
                 // target="_blank"
                 // rel="noopener noreferrer"
-                href="/case-studies/Pitstoparabia"
+                href="/case-studies/pitstoparabia"
                 className="inline-block bg-transparent border text-white px-5 py-2 rounded-full font-medium hover:bg-white hover:text-orange-600 transition"
               >
                 View Case Study
@@ -48,7 +48,7 @@ export default function CaseStudyBanner() {
           <Image
             width={1000}
             height={1000}
-            alt="Personafyed"
+            alt="AveneDerm’s"
             src="/imgs/case-study/cs7-img1.png"
             className="w-full h-auto mb-4 rounded-lg mt-10"
           />
@@ -60,7 +60,7 @@ export default function CaseStudyBanner() {
               <Link
                 // target="_blank"
                 // rel="noopener noreferrer"
-                href="/case-studies/Avene-derms"
+                href="/case-studies/avenederm"
                 className="inline-block bg-transparent border text-white px-5 py-2 rounded-full font-medium hover:bg-white hover:text-orange-600 transition"
               >
                 View Case Study
