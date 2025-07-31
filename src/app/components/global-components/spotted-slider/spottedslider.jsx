@@ -59,7 +59,6 @@ const Slider = () => {
     >
       <div
         className="max-w-7xl mx-auto px-4"
-        style={{ backgroundImage: "url('/imgs/bg-placeholder.png')" }}
       >
         <div
           className="mb-10 lg:w-[32rem] mx-auto text-center"
@@ -85,7 +84,7 @@ const Slider = () => {
                   loading="lazy"
                   width={160}
                   height={160}
-                  src={item.src} // ✅ Fixed path
+                  src={item.src}
                   className="object-contain"
                 />
               </div>
