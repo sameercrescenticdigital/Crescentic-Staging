@@ -13,7 +13,7 @@ const Blog7Section = () => {
         <div className="max-w-screen-xl mx-auto px-4">
           <div className="flex flex-wrap -mx-4">
             <div className="w-full lg:w-2/3 px-4">
-              <p className="text-base text-black mb-3">
+              <p className="text-[19px] text-black mb-3">
                 Podcasts have grown into effective tools for companies trying to
                 connect, convert and expand. They are no longer just for
                 entertainment. Whether you're a small business owner or an
@@ -26,71 +26,71 @@ const Blog7Section = () => {
               </p>
 
               <div className="bg-[#f4f4f4] p-5 rounded-lg ">
-                <h2 className="text-black mb-3 font-bold text-lg">
+                <h2 className="text-black mb-3 font-bold text-[34px]">
                   Essential Insights
                 </h2>
                 <ul className="text-black list-disc pl-5 space-y-5">
-                  <li className="font-bold">
+                  <li className="text-lg font-bold">
                     Why Are Businesses Turning to Podcasts?:
-                    <p className="text-base font-normal text-black">
+                    <p className="text-[19px] text-base font-normal text-black">
                       Podcast listeners are growing as businesses invest for
                       deeper connection and engagement.
                     </p>
                   </li>
-                  <li className="font-bold">
+                  <li className="text-lg font-bold">
                     What Are Podcasts and Why Do They Matter for Business?:
-                    <p className="text-base font-normal text-black">
+                    <p className="text-[19px] text-base font-normal text-black">
                       Podcasts build brand authority, trust and deliver
                       long-form content for marketing growth.
                     </p>
                   </li>
-                  <li className="font-bold">
+                  <li className="text-lg font-bold">
                     Podcasting as a Marketing Power Move:
-                    <p className="text-base font-normal text-black">
+                    <p className="text-[19px] text-base font-normal text-black">
                       Podcasting supports SEO, enhances email campaigns and
                       strengthens social media reach.
                     </p>
                   </li>
-                  <li className="font-bold">
+                  <li className="text-lg font-bold">
                     How to Record a Podcast That Sounds Professional:
-                    <p className="text-base font-normal text-black">
+                    <p className="text-[19px] text-base font-normal text-black">
                       Use simple tools, soundproofing and editing software for
                       clean professional-quality audio.
                     </p>
                   </li>
-                  <li className="font-bold">
+                  <li className="text-lg font-bold">
                     How to Start a Podcast That Drives Business Growth:
-                    <p className="text-base font-normal text-black">
+                    <p className="text-[19px] text-base font-normal text-black">
                       Plan your content, set business goals and launch with
                       consistent publishing strategy.
                     </p>
                   </li>
-                  <li className="font-bold">
+                  <li className="text-lg font-bold">
                     Amplify Your Podcast With Social Media Services:
-                    <p className="text-base font-normal text-black">
+                    <p className="text-[19px] text-base font-normal text-black">
                       Boost reach using reels, teasers, snippets and
                       cross-platform repurposed podcast content.
                     </p>
                   </li>
-                  <li className="font-bold">
+                  <li className="text-lg font-bold">
                     Final Thoughts:
-                    <p className="text-base font-normal text-black">
+                    <p className="text-[19px] text-base font-normal text-black">
                       Podcasts build loyalty, deepen audience relationships and
                       amplify your brand’s unique voice.
                     </p>
                   </li>
                 </ul>
               </div>
-              <h2 className="text-lg mt-5 text-black font-bold mb-3">
+              <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                 Why Are Businesses Turning to Podcasts?
               </h2>
-              <p className="text-base text-black">
+              <p className="text-[19px] text-black">
                 The popularity of audio material is growing quickly. According
                 to Edison Research, over 55% of Americans have listened to a
                 podcast and 28% are weekly listeners. That’s a huge potential
                 audience already tuned in and ready to connect.
               </p>
-              <p className="text-base text-black mt-3 mb-5">
+              <p className="text-[19px] text-black mt-3 mb-5">
                 Podcasts allow you to speak directly to your target market,
                 humanize your brand and share value-driven content that builds
                 trust. The format seems personal, whether you're interviewing
@@ -104,35 +104,35 @@ const Blog7Section = () => {
                 className="object-fit-cover main-cs-img2 rounded"
                 alt="Hero Image"
               />
-              <h2 className="text-lg mt-5 text-black font-bold mb-3">
+              <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                 What Are Podcasts and Why Do They Matter for Business?
               </h2>
-              <p className="text-base text-black mt-3 mb-5">
+              <p className="text-[19px] text-black mt-3 mb-5">
                 What are podcasts, really? In simple terms, podcasts are digital
                 audio programs you can stream or download. Imagine them as
                 current radio programs that are interactive, niche-focused and
                 available on demand.
               </p>
-              <p className="text-base text-black mt-3 mb-5">
+              <p className="text-[19px] text-black mt-3 mb-5">
                 From a business standpoint, podcasts let you:
               </p>
 
               <ul className="text-black list-disc pl-5 space-y-3">
-                <li className="font-bold">
+                <li className="text-lg font-bold">
                   Establish authority in your niche
                 </li>
-                <li className="font-bold">
+                <li className="text-lg font-bold">
                   Build long-term relationships with listeners
                 </li>
-                <li className="font-bold">
+                <li className="text-lg font-bold">
                   Promote your services subtly but effectively
                 </li>
-                <li className="font-bold">
+                <li className="text-lg font-bold">
                   Create repurposable content for blogs, newsletters and reels
                 </li>
               </ul>
 
-              <p className="text-base text-black mt-3 mb-5">
+              <p className="text-[19px] text-black mt-3 mb-5">
                 A perfect example of the approach in action is Shopify Masters'
                 use of interviews with successful business owners to showcase
                 the value of their eCommerce environment rather than completely
@@ -145,53 +145,53 @@ const Blog7Section = () => {
                 className="object-fit-cover main-cs-img2 rounded"
                 alt="Hero Image"
               />
-              <h2 className="text-lg mt-5 text-black font-bold mb-3">
+              <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                 Podcasting as a Marketing Power Move
               </h2>
-              <p className="text-base text-black mb-2">
+              <p className="text-[19px] text-black mb-2">
                 Podcasting is a powerful content approach that works well with
                 your broader digital marketing mix. When combined with email,
                 content marketing and social media campaigns, it amplifies your
                 reach.
               </p>
-              <p className="text-base text-black mt-3 mb-2">
+              <p className="text-[19px] text-black mt-3 mb-2">
                 At Crescentic Digital, we often recommend podcasting to brands
                 that want to develop a deeper voice in the market. It
                 complements your blog, social posts and video efforts without
                 overwhelming your team.
               </p>
-              <p className="text-base text-black mt-3 mb-2">
+              <p className="text-[19px] text-black mt-3 mb-2">
                 Here’s how it supports growth:
               </p>
               <ul className="text-black list-disc pl-5 space-y-4">
-                <li className="font-bold">
+                <li className="text-lg font-bold">
                   Increased brand recall:
-                  <p className="text-base font-normal text-black">
+                  <p className="text-[19px] text-base font-normal text-black">
                     People remember voices more than text
                   </p>
                 </li>
-                <li className="font-bold">
+                <li className="text-lg font-bold">
                   SEO boost:
-                  <p className=" text-base font-normal text-black">
+                  <p className="text-[19px] text-base font-normal text-black">
                     Podcast show notes and transcripts enhance searchability
                   </p>
                 </li>
-                <li className="font-bold">
+                <li className="text-lg font-bold">
                   Lead generation:
-                  <p className=" text-base font-normal text-black">
+                  <p className="text-[19px] text-base font-normal text-black">
                     Drive listeners to visit your site, subscribe or contact you
                   </p>
                 </li>
               </ul>
 
-              <p className="text-base text-black mt-3 mb-2">
+              <p className="text-[19px] text-black mt-3 mb-2">
                 Want a full strategy to grow your business using multimedia?
                 Explore Crescentic Digital’s Content Marketing Services
               </p>
-              <h2 className="text-lg mt-5 text-black font-bold mb-3">
+              <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                 How to Record a Podcast That Sounds Professional
               </h2>
-              <p className="text-base text-black mt-3 mb-2">
+              <p className="text-[19px] text-black mt-3 mb-2">
                 A big part of learning how to start a podcast is understanding
                 how to record it well. You just need the fundamentals done well.
                 There is no need for a studio or costly equipment.
@@ -203,89 +203,89 @@ const Blog7Section = () => {
                 className="object-fit-cover main-cs-img2 rounded"
                 alt="Hero Image"
               />
-              <p className="text-base text-black mt-3 mb-2">
+              <p className="text-[19px] text-black mt-3 mb-2">
                 Plan your episode's opening, body and outro before you start
                 recording and make sure it's engaging. People are not there to
                 receive lectures, however, they are there to listen. Need a
                 guide? This step-by-step podcast setup from Riverside.fm is
                 beginner-friendly and thorough.
               </p>
-              <h2 className="text-lg mt-5 text-black font-bold mb-3">
+              <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                 How to Start a Podcast That Drives Business Growth
               </h2>
-              <p className="text-base text-black mt-3 mb-2">
+              <p className="text-[19px] text-black mt-3 mb-2">
                 Now let’s get into the core process of how to start a podcast
                 that supports your business. Here's a simple roadmap:
               </p>
               <ol className="text-black list-decimal pl-5 space-y-3">
-                <li className="font-medium">
+                <li className="text-lg font-medium">
                   Define your goal: Are you educating? Entertaining? Building
                   authority?
                 </li>
-                <li className="font-medium">
+                <li className="text-lg font-medium">
                   Choose a niche/topic: Stay focused. Don’t talk about
                   everything.
                 </li>
-                <li className="font-medium">
+                <li className="text-lg font-medium">
                   Set a schedule: Weekly or bi-weekly is ideal for audience
                   consistency.
                 </li>
-                <li className="font-medium">
+                <li className="text-lg font-medium">
                   Create branded visuals: Make your cover art appear
                   professional.
                 </li>
-                <li className="font-medium">
+                <li className="text-lg font-medium">
                   Plan 3–5 episodes before launch: So you’re not scrambling each
                   week.
                 </li>
-                <li className="font-medium">
+                <li className="text-lg font-medium">
                   Distributed widely: Apple, Spotify, Google, YouTube, etc.
                 </li>
-                <li className="font-medium">
+                <li className="text-lg font-medium">
                   Promote through social media services: Teasers, quotes,
                   audiograms
                 </li>
-                <li className="font-medium">
+                <li className="text-lg font-medium">
                   Track your metrics: Downloads, plays, retention and traffic
                 </li>
               </ol>
 
-              <p className="text-base text-black mt-3 mb-2">
+              <p className="text-[19px] text-black mt-3 mb-2">
                 Starting a podcast isn’t about going viral overnight. It’s about
                 consistency, storytelling and creating content that actually
                 speaks to your audience.
               </p>
-              <h2 className="text-lg mt-5 text-black font-bold mb-3">
+              <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                 Amplify Your Podcast With Social Media Services
               </h2>
 
-              <p className="text-base text-black mt-3 mb-3">
+              <p className="text-[19px] text-black mt-3 mb-3">
                 What’s a podcast without promotion? That’s where social media
                 services come in. Even the best episodes won’t get traction if
                 no one knows they exist.
               </p>
-              <p className="text-base text-black mb-3">
+              <p className="text-[19px] text-black mb-3">
                 Use Instagram reels, TikTok snippets or LinkedIn soundbites to
                 bring attention to new episodes. Repurpose content into
                 carousels, quotes or polls. Posts that engage readers bring them
                 back to your podcast and ultimately, your company.
               </p>
-              <p className="text-base text-black mb-3">
+              <p className="text-[19px] text-black mb-3">
                 At Crescentic Digital, we help brands build podcast-specific
                 marketing funnels that blend audio and visual content. This
                 multiplies the impact of every episode.
               </p>
 
-              <h2 className="text-lg mt-5 text-black font-bold mb-3">
+              <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                 Final Thoughts: Podcasts Are the New Power Move
               </h2>
-              <p className="text-base text-black  mt-3 mb-3">
+              <p className="text-[19px] text-black  mt-3 mb-3">
                 If you’ve been wondering how to start a podcast, now’s the time
                 to act. Podcasts are now necessary and no longer experimental.
                 With the right voice, a clear goal and smart distribution, you
                 can turn listeners into customers.
               </p>
-              <p className="text-base text-black  mt-3 mb-3">
+              <p className="text-[19px] text-black  mt-3 mb-3">
                 More significantly, podcasting enables you to create a community
                 of individuals who value your brand and trust your voice. And in
                 the long run, that’s what drives real business growth.
@@ -294,7 +294,7 @@ const Blog7Section = () => {
             <div className="w-full lg:w-1/3 px-4" data-aos="fade-left">
               <MiniForm />
               <div className="bg-[#f4f4f4] rounded-lg p-5 mt-5">
-                <h2 className="font-bold mb-3">Trending Posts</h2>
+                <h2 className="font-bold mb-3 text-lg">Trending Posts</h2>
                 <Link
                   href="/blog/the-role-of-staff-augmentation-in-driving-growth"
                   className="text-decoration-none"
@@ -368,7 +368,7 @@ const Blog7Section = () => {
                 </Link>
               </div>
               <div className="bg-[#f4f4f4] rounded-lg p-5 mt-5" data-aos="fade-left">
-                <h2 className="font-bold mb-3">Related Blogs</h2>
+                <h2 className="font-bold mb-3 text-lg">Related Blogs</h2>
                 <Link
                   href="/blog/building-a-wordPress-website-using-ai-a-step-by-step-guide"
                   className="text-decoration-none"

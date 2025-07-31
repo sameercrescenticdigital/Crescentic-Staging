@@ -13,51 +13,51 @@ const Blog10Section = () => {
         <div className="max-w-screen-xl mx-auto px-4">
           <div className="flex flex-wrap -mx-4">
             <div className="w-full lg:w-2/3 px-4">
-              <p className="text-base text-black mb-2">
+              <p className="text-[19px] text-black mb-3">
                 Let's dive into the world of white label solutions and discover
                 why they might be the best investment for your company.
               </p>
               <div className="bg-[#f4f4f4] p-5 rounded-lg ">
-                <h2 className="text-black mb-2 font-bold text-lg">
+                <h2 className="text-black mb-3 font-bold text-[34px]">
                   Essential Insights
                 </h2>
-                <ul className="text-black list-disc pl-5 space-y-5">
-                  <li className="font-semibold">
+                <ul className="text-black space-y-4 list-disc list-inside">
+                  <li className="text-lg font-semibold">
                     What Are White Label Services?:
                     <span className="block text-base font-normal text-gray-700 mt-1">
                       Rebrand ready-made products or services to expand
                       offerings without development effort.
                     </span>
                   </li>
-                  <li className="font-semibold">
+                  <li className="text-lg font-semibold">
                     The Benefits of Using a White Label Service Provider:
                     <span className="block text-base font-normal text-gray-700 mt-1">
                       Instantly extend your services, adding value without
                       internal development or hiring needs.
                     </span>
                   </li>
-                  <li className="font-semibold">
+                  <li className="text-lg font-semibold">
                     Cost-Effective Growth with White Label Solutions:
                     <span className="block text-base font-normal text-gray-700 mt-1">
                       Save costs by outsourcing product development and focusing
                       on core business operations.
                     </span>
                   </li>
-                  <li className="font-semibold">
+                  <li className="text-lg font-semibold">
                     How Staff Augmentation Complements White Label Services:
                     <span className="block text-base font-normal text-gray-700 mt-1">
                       Temporarily hire experts to support increased workload
                       from added white label services.
                     </span>
                   </li>
-                  <li className="font-semibold">
+                  <li className="text-lg font-semibold">
                     Scaling Your Business with White Label Services:
                     <span className="block text-base font-normal text-gray-700 mt-1">
                       Quickly grow and enter new markets with minimal investment
                       and operational burden.
                     </span>
                   </li>
-                  <li className="font-semibold">
+                  <li className="text-lg font-semibold">
                     White Label Services: The Smart Choice for Business
                     Expansion:
                     <span className="block text-base font-normal text-gray-700 mt-1">
@@ -65,7 +65,7 @@ const Blog10Section = () => {
                       partnering with trusted service providers.
                     </span>
                   </li>
-                  <li className="font-semibold">
+                  <li className="text-lg font-semibold">
                     Conclusion:
                     <span className="block text-base font-normal text-gray-700 mt-1">
                       Crescentic Digital helps businesses scale effectively with
@@ -74,10 +74,10 @@ const Blog10Section = () => {
                   </li>
                 </ul>
               </div>
-              <h2 className="text-lg mt-5 text-black font-bold mb-2">
+              <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                 What Are White Label Services?
               </h2>
-              <p className="text-base text-black">
+              <p className="text-[19px] text-black">
                 In simple terms, white label services are products or services
                 created by one company but rebranded and sold by another company
                 as their own. Think of it like buying a generic product that you
@@ -85,17 +85,17 @@ const Blog10Section = () => {
                 businesses to offer a broader range of products or services
                 without the hassle of developing them from scratch.
               </p>
-              <p className="text-base text-black mt-3 mb-5">
+              <p className="text-[19px] text-black mt-3 mb-5">
                 For example, a software company may create a product, and
                 instead of selling it under their own name, they allow other
                 businesses to rebrand it. This saves the rebranding company time
                 and effort, as they don’t need to create the product themselves.
                 Instead, they can focus on marketing and customer service.
               </p>
-              <h2 className="text-lg mt-5 text-black font-bold mb-2">
+              <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                 The Benefits of Using a White Label Service Provider
               </h2>
-              <p className="text-base text-black mt-3 mb-5">
+              <p className="text-[19px] text-black mt-3 mb-5">
                 Partnering with a white label service provider offers numerous
                 advantages for businesses, both large and small. One of the most
                 obvious benefits is the ability to expand your product or
@@ -104,7 +104,7 @@ const Blog10Section = () => {
                 quickly bring new products to market and meet the demands of
                 their customers more efficiently.
               </p>
-              <p className="text-base text-black mt-3 mb-5">
+              <p className="text-[19px] text-black mt-3 mb-5">
                 For example, a digital marketing agency that doesn't specialize
                 in website development can partner with a white label service
                 provider to offer web development as part of their service
@@ -119,10 +119,10 @@ const Blog10Section = () => {
                 className="object-fit-contain main-cs-img2 rounded"
                 alt="Hero Image"
               />
-              <h2 className="text-lg mt-5 text-black font-bold mb-2">
+              <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                 Cost-Effective Growth with White Label Solutions
               </h2>
-              <p className="text-base text-black mt-3 mb-5">
+              <p className="text-[19px] text-black mt-3 mb-5">
                 One of the key reasons businesses choose to use white label
                 solutions is the cost savings. Developing a product or service
                 in-house can be expensive. Not only do you need to hire the
@@ -131,7 +131,7 @@ const Blog10Section = () => {
                 you’re essentially outsourcing the development process, which
                 allows you to focus on your core business operations.
               </p>
-              <p className="text-base text-black mt-3 mb-5">
+              <p className="text-[19px] text-black mt-3 mb-5">
                 For instance, a startup business that offers IT support may not
                 have the resources to create its own help desk software. By
                 partnering with a white label service provider, the startup can
@@ -146,10 +146,10 @@ const Blog10Section = () => {
                 className="object-fit-cover main-cs-img2 rounded"
                 alt="Hero Image"
               />
-              <h2 className="text-lg mt-5 text-black font-bold mb-2">
+              <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                 How Staff Augmentation Complements White Label Services
               </h2>
-              <p className="text-base text-black mb-2">
+              <p className="text-[19px] text-black mb-2">
                 When businesses partner with a white label service provider,
                 they often need additional resources to manage the new services
                 or products. This is where staff augmentation comes into play.
@@ -157,7 +157,7 @@ const Blog10Section = () => {
                 professionals to handle specific tasks or roles, without the
                 long-term commitment of hiring full-time employees.
               </p>
-              <p className="text-base text-black mt-3 mb-2">
+              <p className="text-[19px] text-black mt-3 mb-2">
                 For example, if your business is launching a new product line
                 through a white label service provider, you may need additional
                 customer service representatives or marketing specialists to
@@ -172,10 +172,10 @@ const Blog10Section = () => {
                 className="object-fit-cover main-cs-img2 rounded"
                 alt="Hero Image"
               />
-              <h2 className="text-lg mt-5 text-black font-bold mb-2">
+              <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                 Scaling Your Business with White Label Services
               </h2>
-              <p className="text-base text-black mt-3 mb-2">
+              <p className="text-[19px] text-black mt-3 mb-2">
                 One of the most significant advantages of using white label
                 services is the ability to scale your business quickly. As your
                 business grows, so do your needs. With white label solutions,
@@ -184,7 +184,7 @@ const Blog10Section = () => {
                 development. This scalability allows businesses to remain agile
                 and adapt to changing market demands.
               </p>
-              <p className="text-base text-black mt-3 mb-2">
+              <p className="text-[19px] text-black mt-3 mb-2">
                 For example, a small business selling skincare products might
                 use a white label service provider to offer a wider variety of
                 products, such as cosmetics or fragrances, under their brand.
@@ -192,10 +192,10 @@ const Blog10Section = () => {
                 their offerings with minimal risk and cost, allowing them to
                 keep up with customer demand.
               </p>
-              <h2 className="text-lg mt-5 text-black font-bold mb-2">
+              <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                 White Label Services: The Smart Choice for Business Expansion
               </h2>
-              <p className="text-base text-black mt-3 mb-2">
+              <p className="text-[19px] text-black mt-3 mb-2">
                 Incorporating white label services into your business strategy
                 can provide a wealth of opportunities for growth. Whether you’re
                 looking to expand your product offerings, improve customer
@@ -203,7 +203,7 @@ const Blog10Section = () => {
                 solutions allow you to achieve your goals with minimal
                 investment and risk.
               </p>
-              <p className="text-base text-black mt-3 mb-2">
+              <p className="text-[19px] text-black mt-3 mb-2">
                 Businesses that choose the correct white label service provider
                 may leave the development and operating responsibilities to
                 dependable partners and concentrate on their core competencies,
@@ -212,10 +212,10 @@ const Blog10Section = () => {
                 competitiveness and eventually succeed in a market that is
                 always evolving.
               </p>
-              <h2 className="text-lg mt-5 text-black font-bold mb-2">
+              <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                 Conclusion
               </h2>
-              <p className="text-base text-black mt-3 mb-2">
+              <p className="text-[19px] text-black mt-3 mb-2">
                 At Crescentic Digital, we understand the power of leveraging
                 white label services to streamline operations and drive business
                 growth. Whether you’re looking for cost-effective solutions,
@@ -227,7 +227,7 @@ const Blog10Section = () => {
             <div className="w-full lg:w-1/3 px-4" data-aos="fade-left">
               <MiniForm />
               <div className="bg-[#f4f4f4] rounded-lg p-5 mt-5">
-                <h2 className="font-bold mb-2">Trending Posts</h2>
+                <h2 className="font-bold mb-3 text-lg">Trending Posts</h2>
                 <Link
                   href="/blog/the-role-of-staff-augmentation-in-driving-growth"
                   className="text-decoration-none"
@@ -237,7 +237,7 @@ const Blog10Section = () => {
                       src="/imgs/blog/blog-main.png"
                       width={120}
                       height={120}
-                      className="object-fit-cover rounded mb-2"
+                      className="object-fit-cover rounded mb-3"
                       alt="Hero Image"
                     />
                     <h5 className="text-black fw-medium text-lg">
@@ -254,7 +254,7 @@ const Blog10Section = () => {
                       src="/imgs/blog/card-img1.png"
                       width={120}
                       height={120}
-                      className="object-fit-cover rounded mb-2"
+                      className="object-fit-cover rounded mb-3"
                       alt="Hero Image"
                     />
                     <h5 className="text-black fw-medium text-lg">
@@ -272,7 +272,7 @@ const Blog10Section = () => {
                       src="/imgs/blog/card-img2.png"
                       width={120}
                       height={120}
-                      className="object-fit-cover rounded mb-2"
+                      className="object-fit-cover rounded mb-3"
                       alt="Hero Image"
                     />
                     <h5 className="text-black fw-medium text-lg">
@@ -290,7 +290,7 @@ const Blog10Section = () => {
                       src="/imgs/blog/card-img3.png"
                       width={120}
                       height={120}
-                      className="object-fit-cover rounded mb-2"
+                      className="object-fit-cover rounded mb-3"
                       alt="Hero Image"
                     />
                     <h5 className="text-black fw-medium text-lg">
@@ -301,7 +301,7 @@ const Blog10Section = () => {
                 </Link>
               </div>
               <div className="bg-[#f4f4f4] rounded-lg p-5 mt-5" data-aos="fade-left">
-                <h2 className="font-bold mb-2">Related Blogs</h2>
+                <h2 className="font-bold mb-3 text-lg">Related Blogs</h2>
                 <Link
                   href="/blog/building-a-wordPress-website-using-ai-a-step-by-step-guide"
                   className="text-decoration-none"
@@ -311,7 +311,7 @@ const Blog10Section = () => {
                       src="/imgs/blog/card-img4.png"
                       width={120}
                       height={120}
-                      className="object-fit-cover rounded mb-2"
+                      className="object-fit-cover rounded mb-3"
                       alt="Hero Image"
                     />
                     <h5 className="text-black fw-medium text-lg">
@@ -329,7 +329,7 @@ const Blog10Section = () => {
                       src="/imgs/blog/card-img6.png"
                       width={120}
                       height={120}
-                      className="object-fit-cover rounded mb-2"
+                      className="object-fit-cover rounded mb-3"
                       alt="Hero Image"
                     />
                     <h5 className="text-black fw-medium text-lg">
@@ -347,7 +347,7 @@ const Blog10Section = () => {
                       src="/imgs/blog/card-img2.png"
                       width={120}
                       height={120}
-                      className="object-fit-cover rounded mb-2"
+                      className="object-fit-cover rounded mb-3"
                       alt="Hero Image"
                     />
                     <h5 className="text-black fw-medium text-lg">
@@ -365,7 +365,7 @@ const Blog10Section = () => {
                       src="/imgs/blog/card-img5.png"
                       width={120}
                       height={120}
-                      className="object-fit-cover rounded mb-2"
+                      className="object-fit-cover rounded mb-3"
                       alt="Hero Image"
                     />
                     <h5 className="text-black fw-medium text-lg">
