@@ -9,6 +9,7 @@
     "lint": "next lint"
   },
   "dependencies": {
+    "@hookform/resolvers": "^5.2.1",
     "aos": "^2.3.4",
     "keen-slider": "^6.8.6",
     "lucide-react": "^0.525.0",
@@ -17,7 +18,8 @@
     "react": "latest",
     "react-dom": "latest",
     "react-google-recaptcha": "^3.1.0",
-    "react-hook-form": "^7.60.0"
+    "react-hook-form": "^7.60.0",
+    "yup": "^1.6.1"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",

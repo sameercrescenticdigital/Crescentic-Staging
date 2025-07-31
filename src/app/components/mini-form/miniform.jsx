@@ -4,18 +4,20 @@ import Image from "next/image";
 import React, { useEffect, useState } from "react";
 import { useForm } from "react-hook-form";
 import ReCAPTCHA from "react-google-recaptcha";
+import { yupResolver } from "@hookform/resolvers/yup";
+import { validationSchema } from "./utils/validation-schema";
 
 const MiniForm = () => {
-  const [checked, setChecked] = useState(false);
-  const { register, handleSubmit, reset } = useForm();
+  const {
+    register, handleSubmit, formState: { errors }, reset, setValue, trigger,
+  } = useForm({
+    resolver: yupResolver(validationSchema(true)),
+  });
+
   const [status, setStatus] = React.useState("");
   const [recaptchaValue, setRecaptchaValue] = React.useState(null);
 
   const onSubmit = async (data) => {
-    if (!checked) {
-      setStatus("Please confirm that you have read already.");
-      return;
-    }
 
     if (!recaptchaValue) {
       setStatus("Please verify that you are not a robot.");
@@ -50,27 +52,39 @@ const MiniForm = () => {
         <input
           type="text"
           placeholder="Name"
-          {...register("name", { required: true })}
+          {...register("name")}
           className="w-full px-4 py-2 rounded-full border border-gray-300 focus:outline-none focus:ring-2 focus:ring-orange-500"
         />
+        {errors.name && (
+          <p className="text-sm text-red-300">{errors.name.message}</p>
+        )}
         <input
           type="email"
           placeholder="Email"
-          {...register("email", { required: true })}
+          {...register("email")}
           className="w-full px-4 py-2 rounded-full border border-gray-300 focus:outline-none focus:ring-2 focus:ring-orange-500"
         />
+        {errors.email && (
+          <p className="text-sm text-red-300">{errors.email.message}</p>
+        )}
         <input
           type="text"
           placeholder="Subject"
-          {...register("subject", { required: true })}
+          {...register("subject")}
           className="w-full px-4 py-2 rounded-full border border-gray-300 focus:outline-none focus:ring-2 focus:ring-orange-500"
         />
+        {errors.subject && (
+          <p className="text-sm text-red-300">{errors.subject.message}</p>
+        )}
         <textarea
           rows="5"
           placeholder="Your Message"
-          {...register("message", { required: true })}
+          {...register("message")}
           className="w-full px-4 py-2 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-orange-500"
         />
+        {errors.message && (
+          <p className="text-sm text-red-300">{errors.message.message}</p>
+        )}
 
         <div className="mt-3 space-y-3">
           <div>
@@ -90,8 +104,7 @@ const MiniForm = () => {
           </button>
 
           {status && (
-            <div className="bg-blue-100 border border-blue-300 text-blue-700 px-4 py-3 rounded relative mt-4">
-              <i className="fa-solid fa-info-circle mr-2"></i>
+            <div className="text-sm mt-4 text-white text-center bg-black/25 p-3 rounded">
               {status}
             </div>
           )}

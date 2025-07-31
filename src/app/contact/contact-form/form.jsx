@@ -1,14 +1,24 @@
 "use client";
 import React, { useState } from "react";
 import { useForm } from "react-hook-form";
-import Image from "next/image";
+import ReCAPTCHA from "react-google-recaptcha";
+import { yupResolver } from "@hookform/resolvers/yup";
+import { validationSchema } from "../../utils/validation-schema";
 
 const Form = () => {
-  const { register, handleSubmit, reset } = useForm();
+  const {
+    register, handleSubmit, formState: { errors }, reset, setValue, trigger,
+  } = useForm({
+    resolver: yupResolver(validationSchema(true)),
+  });
+
   const [status, setStatus] = React.useState("");
   const [recaptchaValue, setRecaptchaValue] = React.useState(null);
 
   const onSubmit = async (data) => {
+
+    console.log("Form data:", data);
+
     if (!recaptchaValue) {
       setStatus("Please verify that you are not a robot.");
       return;
@@ -24,6 +34,7 @@ const Form = () => {
 
     const result = await res.json();
     if (result.success) {
+      console.log("Form submission successful:", result);
       setStatus("We will get back to you within 24 hours.!");
       reset();
       setRecaptchaValue(null);
@@ -31,9 +42,11 @@ const Form = () => {
       setStatus("Failed to send.");
     }
   };
+
+
   return (
     <section
-      className="body-font bg-white bg-no-repeat bg-cover bg-center h-[620px] relative mb-16 "
+      className="body-font bg-white bg-no-repeat bg-cover bg-center relative mb-16 "
       style={{ backgroundImage: "url('/imgs/contact/bg-img.png')" }}
     >
       <div
@@ -48,46 +61,79 @@ const Form = () => {
           <h2 className="max-w-3xl mx-auto text-3xl text-center mb-10 md:text-5xl font-bold text-white">
             We’re Here to Help – Reach Out!
           </h2>
-          <form className="space-y-6">
+          <form className="space-y-6" onSubmit={handleSubmit(onSubmit)}>
             {/* First row */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <input
-                {...register("name", { required: true })}
-                type="text"
-                placeholder="Name"
-                className="w-full px-4 py-3 rounded-md bg-white text-black placeholder-gray-500 focus-visible:outline-none"
-              />
-              <input
-                {...register("email", { required: true })}
-                type="email"
-                placeholder="Email"
-                className="w-full px-4 py-3 rounded-md bg-white text-black placeholder-gray-500 focus-visible:outline-none"
-              />
+              <div className="flex flex-col gap-1">
+                <input
+                  {...register("name")}
+                  type="text"
+                  placeholder="Name"
+                  className="w-full px-4 py-3 rounded-md bg-white text-black placeholder-gray-500 focus-visible:outline-none"
+                />
+                {errors.name && (
+                  <p className="text-sm text-red-300">{errors.name.message}</p>
+                )}
+              </div>
+              <div className="flex flex-col gap-1">
+                <input
+                  {...register("email")}
+                  type="email"
+                  placeholder="Email"
+                  className="w-full px-4 py-3 rounded-md bg-white text-black placeholder-gray-500 focus-visible:outline-none"
+                />
+                {errors.email && (
+                  <p className="text-sm text-red-300">{errors.email.message}</p>
+                )}
+              </div>
             </div>
 
             {/* Second row */}
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-              <input
-                {...register("phone", { required: true })}
-                type="text"
-                placeholder="Phone"
-                className="w-full px-4 py-3 rounded-md bg-white text-black placeholder-gray-500 focus-visible:outline-none"
-              />
-              <input
-                {...register("subject", { required: true })}
-                type="text"
-                placeholder="Subject"
-                className="w-full px-4 py-3 rounded-md bg-white text-black placeholder-gray-500 focus-visible:outline-none"
-              />
+              <div className="flex flex-col gap-1">
+                <input
+                  {...register("phone")}
+                  type="number"
+                  placeholder="Phone"
+                  className="w-full px-4 appearance-none py-3 rounded-md bg-white text-black placeholder-gray-500 focus-visible:outline-none"
+                />
+                {errors.phone && (
+                  <p className="text-sm text-red-300">{errors.phone.message}</p>
+                )}
+              </div>
+              <div className="flex flex-col gap-1">
+                <input
+                  {...register("subject")}
+                  type="text"
+                  placeholder="Subject"
+                  className="w-full px-4 py-3 rounded-md bg-white text-black placeholder-gray-500 focus-visible:outline-none"
+                />
+                {errors.subject && (
+                  <p className="text-sm text-red-300">{errors.subject.message}</p>
+                )}
+              </div>
             </div>
 
             {/* Message area */}
-            <textarea
-              {...register("message", { required: true })}
-              rows="5"
-              placeholder="Your Message"
-              className="w-full px-4 py-3 rounded-md bg-white text-black placeholder-gray-500 focus-visible:outline-none"
-            ></textarea>
+            <div className="flex flex-col gap-1">
+              <textarea
+                {...register("message")}
+                rows="5"
+                placeholder="Your Message"
+                className="w-full px-4 py-3 rounded-md bg-white text-black placeholder-gray-500 focus-visible:outline-none"></textarea>
+              {errors.message && (
+                <p className="text-sm text-red-300">{errors.message.message}</p>
+              )}
+            </div>
+            {/* Recaptcha */}
+            <div className="mb-3">
+              {process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY && (
+                <ReCAPTCHA
+                  sitekey={process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY}
+                  onChange={setRecaptchaValue}
+                />
+              )}
+            </div>
 
             {/* Submit Button */}
             <div className="flex justify-center w-full mt-2">
@@ -100,6 +146,11 @@ const Form = () => {
                 </button>
               </div>
             </div>
+            {status && (
+              <div className="text-sm text-center mt-4 bg-white/20 text-white p-3 rounded">
+                {status}
+              </div>
+            )}
           </form>
         </div>
       </div>
