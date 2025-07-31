@@ -38,12 +38,12 @@ const addresses = [
 
 const socialLinks = [
   {
-    href: "https://www.facebook.com/crescenticdigital1/",
+    href: "https://www.facebook.com/crescenticdigital1",
     img: "/imgs/contact4.png",
     alt: "Facebook",
   },
   {
-    href: "https://www.instagram.com/crescenticdigital/",
+    href: "https://www.instagram.com/crescenticdigital",
     img: "/imgs/contact5.png",
     alt: "Instagram",
   },

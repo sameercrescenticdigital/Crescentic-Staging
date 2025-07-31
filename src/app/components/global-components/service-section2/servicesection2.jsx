@@ -60,7 +60,7 @@ const ServicesSection2 = () => {
       items: [
         "Android App Development",
         "iOS App Development",
-        "Flutter Platform Development",
+        "Flutter App Development",
       ],
     },
   ];
