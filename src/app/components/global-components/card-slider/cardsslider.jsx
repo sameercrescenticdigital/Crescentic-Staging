@@ -39,7 +39,7 @@ const SixCardSlider = ({ cards = [] }) => {
       <div ref={sliderRef} className="keen-slider">
         {grouped.map((group, slideIndex) => (
           <div key={slideIndex} className="keen-slider__slide">
-            <div className="grid grid-cols-2 grid-rows-2 gap-6">
+            <div className="grid sm:grid-cols-2 md:grid-cols-4 gap-6">
               {group.map((card, index) => (
                 <div
                   key={index}
