@@ -13,70 +13,70 @@ const Blog4Section = () => {
         <div className="max-w-screen-xl mx-auto px-4">
           <div className="flex flex-wrap -mx-4">
             <div className="w-full lg:w-2/3 px-4">
-              <p className="text-black mb-3">
+              <p className="text-base text-black mb-3">
                 Whether you're an entrepreneur, a freelancer, or a business
                 owner trying to grow online, setting up a website doesn’t
                 require a tech degree anymore.
               </p>
-              <p className="text-black mb-5">
+              <p className="text-base text-black mb-5">
                 In this guide, we’ll walk you through how to make a WordPress
                 website with the help of modern technology. From picking a theme
                 to choosing a smart assistant that writes and designs for you,
                 let’s get your site off the ground.
               </p>
               <div className="bg-[#f4f4f4] p-5 rounded-lg">
-                <h2 className="text-black mb-3 font-bold text-2xl">
+                <h2 className="text-black mb-3 font-bold text-lg">
                   Essential Insights
                 </h2>
                 <ul className="text-black list-disc pl-5 space-y-4">
-                  <li className="text-lg font-bold">
+                  <li className="font-bold">
                     Choosing the Right Platform:
                     <p className="text-base font-normal text-black">
                       Why WordPress is still the top choice for flexibility,
                       SEO, and ease of use.
                     </p>
                   </li>
-                  <li className="text-lg font-bold">
+                  <li className="font-bold">
                     Step-by-Step Setup:
                     <p className="text-base font-normal text-black">
                       A beginner-friendly breakdown from hosting to installation
                       to choosing a theme.
                     </p>
                   </li>
-                  <li className="text-lg font-bold">
+                  <li className="font-bold">
                     What Is Divi and Why It’s a Game-Changer:
                     <p className="text-base font-normal text-black">
                       Learn how Divi lets you build visually stunning pages with
                       no coding.
                     </p>
                   </li>
-                  <li className="text-lg font-bold">
+                  <li className="font-bold">
                     Customizing Your Site With Ease:
                     <p className="text-base font-normal text-black">
                       Tips on branding, essential pages, and must-have plugins.
                     </p>
                   </li>
-                  <li className="text-lg font-bold">
+                  <li className="font-bold">
                     Using AI-Powered Tools to Speed Things Up:
                     <p className="text-base font-normal text-black">
                       Smart ways to create content, design sections, and plan
                       blog topics faster.
                     </p>
                   </li>
-                  <li className="text-lg font-bold">
+                  <li className="font-bold">
                     The Finishing Touches:
                     <p className="text-base font-normal text-black">
                       Checklist for mobile testing, speed, security, analytics,
                       and backups.
                     </p>
                   </li>
-                  <li className="text-lg font-bold">
+                  <li className="font-bold">
                     When to Consider WordPress Development Services:
                     <p className="text-base font-normal text-black">
                       Know when to call in the pros for complex or custom needs.
                     </p>
                   </li>
-                  <li className="text-lg font-bold">
+                  <li className="font-bold">
                     Launch and Grow:
                     <p className="text-base font-normal text-black">
                       How to promote your site post-launch and keep it fresh for
@@ -85,10 +85,10 @@ const Blog4Section = () => {
                   </li>
                 </ul>
               </div>
-              <h2 className="text-2xl mt-5 text-black font-bold mb-3">
+              <h2 className="text-lg mt-5 text-black font-bold mb-3">
                 Choosing the Right Platform: Why WordPress Still Rules
               </h2>
-              <p className="text-black mb-5">
+              <p className="text-base text-black mb-5">
                 WordPress websites are still the gold standard for flexibility
                 and performance. Now let's look into the step-by-step part. For
                 good reason, WordPress powers more than 40% of the internet. It
@@ -102,20 +102,20 @@ const Blog4Section = () => {
                 className="object-fit-cover main-cs-img2 rounded"
                 alt="Hero Image"
               />
-              <p className="text-black mt-3 mb-5">
+              <p className="text-base text-black mt-2 mb-5">
                 Pair it with the right plugins and you’ll have a site that looks
                 professional, loads fast, and works beautifully across devices.
               </p>
-              <h2 className="text-2xl mt-5 text-black font-bold mb-3">
+              <h2 className="text-lg mt-5 text-black font-bold mb-3">
                 Step-by-Step: How to Make a WordPress Website
               </h2>
-              <p className="text-black mt-3 mb-5">
+              <p className="text-base text-black mt-2 mb-5">
                 Let’s break it down in plain English:
               </p>
               <h4 className="text-black font-bold text-xl mb-3">
                 1. Get Hosting and a Domain Name
               </h4>
-              <p className="text-black mb-5">
+              <p className="text-base text-black mb-5">
                 This is your website’s land and address. Go for reliable hosting
                 that includes WordPress pre-installed. Providers like
                 SiteGround, Bluehost, or Cloudways are good starting points.
@@ -123,7 +123,7 @@ const Blog4Section = () => {
               <h4 className="text-black font-bold text-xl mb-3">
                 2. Install WordPress (If Not Already Installed)
               </h4>
-              <p className="text-black mb-5">
+              <p className="text-base text-black mb-5">
                 Most hosts let you install WordPress in a single click. You’ll
                 get access to your admin panel through something like
                 yourdomain.com/wp-admin.
@@ -135,28 +135,28 @@ const Blog4Section = () => {
                 className="object-fit-cover main-cs-img2 rounded"
                 alt="Hero Image"
               />
-              <h4 className="text-black font-bold text-xl mt-3 mb-3">
+              <h4 className="text-black font-bold text-xl mt-2 mb-3">
                 3. Pick a Theme
               </h4>
-              <p className="text-black mb-5">
+              <p className="text-base text-black mb-5">
                 This is where the design magic starts. WordPress gives you
                 thousands of free and premium themes. You can customize most of
                 them without writing a single line of code.
               </p>
-              <h2 className="text-2xl mt-5 text-black font-bold mb-3">
+              <h2 className="text-lg mt-5 text-black font-bold mb-3">
                 What Is Divi and Why It’s a Game-Changer
               </h2>
-              <p className="text-black mt-3 mb-2">
+              <p className="text-base text-black mt-2 mb-2">
                 You might have heard of Divi if you’ve spent any time browsing
                 WordPress themes. But what is Divi really?
               </p>
-              <p className="text-black mt-3 mb-2">
+              <p className="text-base text-black mt-2 mb-2">
                 It's a visual builder that allows you to use drag-and-drop
                 controls to design every aspect of your website, not just a
                 theme. You see what you're building in real time, and you can
                 make changes on the fly without ever touching a line of code
               </p>
-              <h2 className="text-2xl mt-5 text-black font-bold mb-3">
+              <h2 className="text-lg mt-5 text-black font-bold mb-3">
                 Customizing Your Site With Ease
               </h2>
               <Image
@@ -166,31 +166,31 @@ const Blog4Section = () => {
                 className="object-fit-cover main-cs-img2 rounded"
                 alt="Hero Image"
               />
-              <p className="text-black mt-3 mb-2">
+              <p className="text-base text-black mt-2 mb-2">
                 Once your theme is in place, it's time to tweak things. Here’s
                 where you personalize your site:
               </p>
               <ul className="text-black list-disc pl-5 space-y-3">
-                <li className="text-lg font-bold">Add your logo and favicon</li>
-                <li className="text-lg font-bold">
+                <li className="font-bold">Add your logo and favicon</li>
+                <li className="font-bold">
                   Choose your brand colors and fonts
                 </li>
-                <li className="text-lg font-bold">
+                <li className="font-bold">
                   Set up essential pages (Home, About, Services, Contact)
                 </li>
-                <li className="text-lg font-bold">
+                <li className="font-bold">
                   Install plugins like Yoast SEO, WPForms, or Elementor if
                   you’re using a different theme
                 </li>
               </ul>
 
-              <p className="text-black mt-3 mb-5">
+              <p className="text-base text-black mt-2 mb-5">
                 WordPress development services often help you here, especially
                 if you're building something custom like an e-commerce shop or a
                 booking system. But for most small businesses or bloggers, you
                 can do a lot on your own.
               </p>
-              <h2 className="text-2xl mt-5 text-black font-bold mb-3">
+              <h2 className="text-lg mt-5 text-black font-bold mb-3">
                 Using AI-Powered Tools to Speed Things Up
               </h2>
               <Image
@@ -200,71 +200,71 @@ const Blog4Section = () => {
                 className="object-fit-cover main-cs-img2 rounded"
                 alt="Hero Image"
               />
-              <p className="text-black mt-3 mb-3">
+              <p className="text-base text-black mt-2 mb-3">
                 Even if you're not a designer or writer, building a site doesn’t
                 have to slow you down. There are plenty of AI powered tools out
                 there that can help you generate content, suggest layouts,
                 optimize images, or even write SEO-friendly blog posts.
               </p>
-              <p className="text-black mb-3">
+              <p className="text-base text-black mb-3">
                 Here are a few things they can help with:
               </p>
-              <ul className="text-black list-disc pl-5 mt-3 mb-3 space-y-3">
-                <li className="text-lg font-bold">
+              <ul className="text-black list-disc pl-5 mt-2 mb-3 space-y-3">
+                <li className="font-bold">
                   Automatically writing your homepage or about page
                 </li>
-                <li className="text-lg font-bold">
+                <li className="font-bold">
                   Creating placeholder text while you're still planning your
                   content
                 </li>
-                <li className="text-lg font-bold">
+                <li className="font-bold">
                   Designing hero sections with compelling copy and button
                   placements
                 </li>
-                <li className="text-lg font-bold">
+                <li className="font-bold">
                   Generating blog topic ideas and outlines to keep your site
                   fresh
                 </li>
               </ul>
 
-              <p className="text-black  mt-3 mb-3">
+              <p className="text-base text-black  mt-2 mb-3">
                 This is especially helpful for people who want to get their
                 website live quickly without staring at a blank screen for
                 hours.
               </p>
-              <h2 className="text-2xl mt-5 text-black font-bold mb-3">
+              <h2 className="text-lg mt-5 text-black font-bold mb-3">
                 The Finishing Touches
               </h2>
-              <p className="text-black  mt-3 mb-3">
+              <p className="text-base text-black  mt-2 mb-3">
                 Once your site structure is in place and your content is ready,
                 don't forget to:
               </p>
-              <ul className="text-black list-disc pl-5 mt-3 mb-3 space-y-3">
-                <li className="text-lg font-bold">
+              <ul className="text-black list-disc pl-5 mt-2 mb-3 space-y-3">
+                <li className="font-bold">
                   Test on mobile: Make sure it looks great on phones
                 </li>
-                <li className="text-lg font-bold">
+                <li className="font-bold">
                   Speed test your site: Use tools like GTMetrix or Google
                   PageSpeed Insights
                 </li>
-                <li className="text-lg font-bold">
+                <li className="font-bold">
                   Install a security plugin: Such as Wordfence or iThemes
                   Security
                 </li>
-                <li className="text-lg font-bold">
+                <li className="font-bold">
                   Set up Google Analytics and Search Console: To track
                   performance
                 </li>
-                <li className="text-lg font-bold">
+                <li className="font-bold">
                   Back it up regularly: Using plugins like Updraft
                 </li>
               </ul>
 
-              <p className="text-black mt-3 mb-3">
+              <p className="text-base text-black mt-2 mb-3">
                 These small things go a long way in ensuring your WordPress
                 website is not only up but running smoothly long-term.
               </p>
-              <h2 className="text-2xl mt-5 text-black font-bold mb-3">
+              <h2 className="text-lg mt-5 text-black font-bold mb-3">
                 When to Consider WordPress Development Services
               </h2>
               <Image
@@ -274,25 +274,25 @@ const Blog4Section = () => {
                 className="object-fit-cover main-cs-img2 rounded"
                 alt="Hero Image"
               />
-              <p className="text-black mt-3 mb-3">
+              <p className="text-base text-black mt-2 mb-3">
                 Hiring professional WordPress development services can save time
                 and prevent headaches when your idea becomes complex, whether it
                 is a members-only area, a unique booking tool or next-level
                 online shopping.
               </p>
-              <p className="text-black mt-3 mb-3">
+              <p className="text-base text-black mt-2 mb-3">
                 They’ll handle things like:
               </p>
-              <ul className="text-black list-disc pl-5 mt-3 space-y-3">
-                <li className="text-lg font-bold">Custom theme development</li>
-                <li className="text-lg font-bold">
+              <ul className="text-black list-disc pl-5 mt-2 space-y-3">
+                <li className="font-bold">Custom theme development</li>
+                <li className="font-bold">
                   Third-party API integration
                 </li>
-                <li className="text-lg font-bold">Advanced SEO optimization</li>
-                <li className="text-lg font-bold">Maintenance and updates</li>
+                <li className="font-bold">Advanced SEO optimization</li>
+                <li className="font-bold">Maintenance and updates</li>
               </ul>
 
-              <p className="text-black mt-3 mb-2">
+              <p className="text-base text-black mt-2 mb-2">
                 It saves time and ensures everything works as intended without
                 messy code or plugin conflicts. If your project needs a more
                 tailored design experience, you can also explore custom website
@@ -301,7 +301,7 @@ const Blog4Section = () => {
               <h4 className=" mt-5 text-black font-bold mb-3">
                 Launch and Grow
               </h4>
-              <p className="text-black mt-3 mb-2">
+              <p className="text-base text-black mt-2 mb-2">
                 Now that your site is ready, it’s time to share it with the
                 world. Announce your launch on social media, share it with
                 friends, or run a small ad campaign. More importantly, keep
@@ -309,21 +309,21 @@ const Blog4Section = () => {
                 maintenance, much like a plant.
               </p>
 
-              <h2 className="text-2xl mt-5 text-black font-bold mb-3">
+              <h2 className="text-lg mt-5 text-black font-bold mb-3">
                 Final Thoughts
               </h2>
-              <p className="text-black mt-3">
+              <p className="text-base text-black mt-2">
                 This is how to make a WordPress website without getting stuck in
                 technical terms or requiring months of development time.
               </p>
-              <p className="text-black mt-3">
+              <p className="text-base text-black mt-2">
                 With the right theme like Divi, a few well-chosen tools, and a
                 little creativity, you can build a stunning site in days, not
                 weeks. Whether you’re starting a blog, opening an online store,
                 or simply creating an online presence for your brand, WordPress
                 has your back.
               </p>
-              <p className="text-black mt-3">
+              <p className="text-base text-black mt-2">
                 And if you ever feel stuck, Crescentic Digital is always here to
                 guide your next digital move.
               </p>

@@ -12,13 +12,13 @@ const Blog1Section = () => {
           <div className="flex flex-wrap -mx-4">
             <div className="w-full lg:w-2/3 px-4">
               <div className="bg-[#f4f4f4] p-5 rounded-lg ">
-                <h2 className="text-black mb-3 font-bold text-2xl">Essential Insights</h2>
+                <h2 className="text-black mb-3 font-bold text-lg">Essential Insights</h2>
                 <ul className="text-black list-disc list-inside">
                   <li className="fs-5 mb-3">
                     <span className="font-semibold">
                       The Reality of SEO Content Writing:
                     </span>
-                    <p className="text-black ml-4">
+                    <p className="text-base text-black ml-4">
                       Good content still relies on audience understanding,
                       natural tone and SEO best practices.
                     </p>
@@ -27,7 +27,7 @@ const Blog1Section = () => {
                     <span className="font-semibold">
                       How AI Tools Are Changing the Game:
                     </span>
-                    <p className="text-black ml-4">
+                    <p className="text-base text-black ml-4">
                       AI can support writers but doesn't replace creativity,
                       tone, and storytelling.
                     </p>
@@ -36,7 +36,7 @@ const Blog1Section = () => {
                     <span className="font-semibold">
                       Why SEO Consulting Services Still Value Human Writers:
                     </span>
-                    <p className="text-black ml-4">
+                    <p className="text-base text-black ml-4">
                       Strategy-driven content needs real writers who can adapt
                       and personalize.
                     </p>
@@ -45,7 +45,7 @@ const Blog1Section = () => {
                     <span className="font-semibold">
                       The Risks of Relying Too Much on AI-Generated Content:
                     </span>
-                    <p className="text-black ml-4">
+                    <p className="text-base text-black ml-4">
                       Overuse of AI can lead to low-quality, generic, and
                       untrustworthy content.
                     </p>
@@ -54,7 +54,7 @@ const Blog1Section = () => {
                     <span className="font-semibold">
                       So...Will SEO Content Writers Be Replaced?:
                     </span>
-                    <p className="text-black ml-4">
+                    <p className="text-base text-black ml-4">
                       The value of authors who combine technology and creativity
                       will increase, not decrease.
                     </p>
@@ -63,17 +63,17 @@ const Blog1Section = () => {
                     <span className="font-semibold">
                       Final Thoughts: Human Touch Still Matters:
                     </span>
-                    <p className="text-black ml-4">
+                    <p className="text-base text-black ml-4">
                       True growth comes from combining smart tools with real
                       human creativity and strategy.
                     </p>
                   </li>
                 </ul>
               </div>
-              <h2 className="text-3xl mt-5 text-black font-bold mb-3">
+              <h2 className="text-lg mt-5 text-black font-bold mb-3">
                 The Reality of SEO Content Writing
               </h2>
-              <p className="text-black mb-5">
+              <p className="text-base text-black mb-5">
                 SEO content writing is about creating content that consumers
                 trust and search engines love, not just throwing words together.
                 Good writing means knowing how to speak to your audience in a
@@ -86,7 +86,7 @@ const Blog1Section = () => {
                 className="object-fit-cover main-cs-img2 rounded"
                 alt="Hero Image"
               />
-              <p className="text-black mt-3 mb-5">
+              <p className="text-base text-black mt-3 mb-5">
                 When you visit a product page, a blog post, or even a company’s
                 homepage, chances are someone worked hard to make sure that
                 content was:
@@ -98,19 +98,19 @@ const Blog1Section = () => {
                   Written for both people and search engines
                 </li>
               </ul>
-              <p className="text-black mt-3 mb-2">
+              <p className="text-base text-black mt-3 mb-2">
                 Sure, technology has made the process faster in some ways. But
                 faster doesn’t always mean better.
               </p>
-              <p className="text-black mt-3 mb-5">
+              <p className="text-base text-black mt-3 mb-5">
                 In fact, we’ve seen many cases where overuse of tech leads to
                 robotic, flat content that doesn’t convert. That's where human
                 SEO content writers still shine.
               </p>
-              <h2 className="text-3xl mt-5 text-black font-bold mb-3">
+              <h2 className="text-lg mt-5 text-black font-bold mb-3">
                 How AI Tools Are Changing the Game
               </h2>
-              <p className="text-black mb-5">
+              <p className="text-base text-black mb-5">
                 AI tools are changing the game and authors are benefiting from
                 technologies more than ever before. They help check grammar,
                 suggest headlines, or even generate a quick draft. Platforms
@@ -124,53 +124,53 @@ const Blog1Section = () => {
                 className="object-fit-cover main-cs-img2 rounded"
                 alt="Hero Image"
               />
-              <p className="text-black mt-3">
+              <p className="text-base text-black mt-3">
                 Take the blog “From Sketch to Screen” by Tekglide, for example.
                 It highlights how tools support designers without fully
                 replacing them. The same applies to writers. These tools might
                 offer outlines or ideas, but the creative spark still comes from
                 people who understand tone, audience, and storytelling.
               </p>
-              <p className="text-black mt-3">
+              <p className="text-base text-black mt-3">
                 Think of tools like GPS. They guide you, but you still need to
                 drive the car.
               </p>
-              <p className="text-black mt-3">
+              <p className="text-base text-black mt-3">
                 Companies continue to seek out human talent because it allows
                 them to add character, sympathy, and insight to information that
                 is difficult for robots to fully understand.
               </p>
-              <h2 className="text-3xl mt-5 text-black font-bold mb-3">
+              <h2 className="text-lg mt-5 text-black font-bold mb-3">
                 The Challenge of Scaling Content Production
               </h2>
-              <p className="text-black mt-3">
+              <p className="text-base text-black mt-3">
                 In content production with growing demand for blogs, service
                 pages, product descriptions and social posts, businesses often
                 struggle to keep up. That’s where the pressure to automate comes
                 in.
               </p>
-              <p className="text-black mt-3">
+              <p className="text-base text-black mt-3">
                 The challenge is that scaling involves regularly providing
                 high-quality material rather than simply boosting output.
               </p>
-              <p className="text-black mt-3">
+              <p className="text-base text-black mt-3">
                 Imagine a skincare brand pushing out 50 blogs a month. If all of
                 those sound the same or are filled with vague, repeated info,
                 they’ll lose readers fast. On the flip side, content written by
                 real writers brings a fresh angle to each piece, tailored to the
                 brand’s voice and goals.
               </p>
-              <p className="text-black mt-3">
+              <p className="text-base text-black mt-3">
                 Related: If you’re interested in developing scalable,
                 search-friendly content, check out our SEO content strategy
                 services to see how we tailor each plan to your business goals.
               </p>
-              <p className="text-black mt-3">
+              <p className="text-base text-black mt-3">
                 Companies that combine smart tools with experienced SEO content
                 writers often see the best results: faster turnaround, deeper
                 research, and better ranking.
               </p>
-              <h2 className="text-3xl mt-5 text-black font-bold mb-3">
+              <h2 className="text-lg mt-5 text-black font-bold mb-3">
                 Why SEO Consulting Services Still Value Human Writers
               </h2>
               <Image
@@ -180,17 +180,17 @@ const Blog1Section = () => {
                 className="object-fit-cover main-cs-img2 rounded"
                 alt="Hero Image"
               />
-              <p className="text-black mt-3">
+              <p className="text-base text-black mt-3">
                 Most SEO consulting services know that real results come from
                 strategy, not shortcuts.
               </p>
-              <p className="text-black mt-3">
+              <p className="text-base text-black mt-3">
                 These teams depend on individuals to perform the hard work when
                 they assess a website, plan keywords and map out content,
                 particularly when creating long-form blog articles, landing
                 pages or pillar pages.
               </p>
-              <p className="text-black mt-2">
+              <p className="text-base text-black mt-2">
                 Even when automation is part of the process, consultants still
                 need writers who can:
               </p>
@@ -203,18 +203,18 @@ const Blog1Section = () => {
                   Avoid keyword stuffing and filler content
                 </li>
               </ul>
-              <p className="mt-3 text-black">
+              <p className="text-base mt-3 text-black">
                 Machines may suggest keywords, but only a person can connect
                 those keywords with a meaningful message.
               </p>
-              <p className="mt-3 text-black">
+              <p className="text-base mt-3 text-black">
                 So, when it comes to SEO strategy, human input still plays a big
                 role in getting rankings, conversions, and trust.
               </p>
-              <h2 className="text-3xl mt-5 text-black font-bold mb-3">
+              <h2 className="text-lg mt-5 text-black font-bold mb-3">
                 The Risks of Relying Too Much on AI-Generated Content
               </h2>
-              <p className="mt-3 text-black mb-5">
+              <p className="text-base mt-3 text-black mb-5">
                 Let's discuss trust, a crucial topic in AI-generated content.
               </p>
               <Image
@@ -224,49 +224,49 @@ const Blog1Section = () => {
                 className="object-fit-cover main-cs-img2 rounded"
                 alt="Hero Image"
               />
-              <p className="mt-3 text-black">
+              <p className="text-base mt-3 text-black">
                 Search engines like Google are cracking down on low-quality or
                 spammy pages. If your blog sounds unnatural or too generic,
                 chances are it won’t perform well, no matter how “optimized” it
                 claims to be. Google’s own Search Central clarifies that content
                 should be “people-first,” even if AI is used.
               </p>
-              <p className="mt-3 text-black">
+              <p className="text-base mt-3 text-black">
                 According to Search Engine Journal reports, while AI content is
                 allowed, it must offer value, originality, and align with
                 Google’s E-E-A-T framework (Experience, Expertise,
                 Authoritativeness, and Trustworthiness).
               </p>
-              <p className="mt-3 text-black">
+              <p className="text-base mt-3 text-black">
                 It's easy to identify content that lacks human voice, depth or
                 creativity. People want ideas, useful language and knowledge,
                 not just facts.
               </p>
-              <p className="mt-3 text-black">
+              <p className="text-base mt-3 text-black">
                 That’s where real writers have the edge. They understand tone.
                 They read between the lines. They adjust their voice depending
                 on whether they’re writing for startups, law firms, skincare
                 brands, or tech companies.
               </p>
-              <p className="mt-3 text-black">
+              <p className="text-base mt-3 text-black">
                 On top of that, AI-generated content often misses out on local
                 context, cultural references, or emotional nuances that matter
                 in today’s content marketing world.
               </p>
-              <h2 className="text-3xl mt-5 text-black font-bold mb-3">
+              <h2 className="text-lg mt-5 text-black font-bold mb-3">
                 So...Will SEO Content Writers Be Replaced?
               </h2>
-              <p className="mt-3 text-black">
+              <p className="text-base mt-3 text-black">
                 Change is happening, let's face it. The tools have arrived and
                 are becoming better. However, that does not imply that authors
                 are no longer employed.
               </p>
-              <p className="mt-3 text-black">
+              <p className="text-base mt-3 text-black">
                 In fact, writers who know how to blend creativity with
                 technology will become even more valuable. They’ll use tools to
                 boost productivity, not to replace their thinking.
               </p>
-              <p className="mt-3 text-black">
+              <p className="text-base mt-3 text-black">
                 Businesses still need SEO content writers to:
               </p>
               <ul className="text-black mb-5">
@@ -278,26 +278,26 @@ const Blog1Section = () => {
                   Avoid keyword stuffing and filler content
                 </li>
               </ul>
-              <p className="mt-3 text-black">
+              <p className="text-base mt-3 text-black">
                 Instead of fearing replacement, writers can focus on becoming
                 content strategists—people who guide the message, not just type
                 it out.
               </p>
-              <h2 className="text-3xl mt-5 text-black font-bold mb-3">
+              <h2 className="text-lg mt-5 text-black font-bold mb-3">
                 Final Thoughts: Human Touch Still Matterss
               </h2>
-              <p className="mt-3 text-black">
+              <p className="text-base mt-3 text-black">
                 Similar to how technologies aid in design, development or
                 marketing, people make the final decision. At Crescentic
                 Digital, we think it's important to use creative approaches
                 without sacrificing human interaction.
               </p>
-              <p className="mt-3 text-black">
+              <p className="text-base mt-3 text-black">
                 If you're a brand looking to scale your presence online, the
                 sweet spot is simple: combine the efficiency of smart tools with
                 the creativity of real SEO content writers.
               </p>
-              <p className="mt-3 text-black">
+              <p className="text-base mt-3 text-black">
                 Need help crafting content that works for people and search
                 engines? Explore our SEO consulting services to learn how we
                 blend data, strategy, and storytelling for real growth.
