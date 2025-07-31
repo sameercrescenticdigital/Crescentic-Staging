@@ -68,6 +68,7 @@ const ServicesSection2 = () => {
   return (
     <section
       className="py-20 bg-gray-200"
+      id="digital-solutions"
       data-aos="fade-up"
       style={{
         backgroundImage: "url('/imgs/3d-bg.png')",

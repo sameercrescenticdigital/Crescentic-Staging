@@ -7,11 +7,12 @@ import Link from "next/link";
 const BarSection = () => {
   return (
     <section
+    id="ai-solutions"
       className="bg-gray-900 text-white py-20"
       style={{ backgroundImage: "url('/imgs/3d-bg-2.png')" }}
     >
       <div className="max-w-7xl mx-auto px-4">
-        <div className="grid grid-cols-2 lg:grid-cols-3 gap-12 items-start">
+        <div className="grid grid-cols-2 lg:grid-cols-3 gap-12 md:items-center items-start">
           {/* Left Column */}
           <div className="text-center lg:text-left" data-aos="fade-up-right">
             <h2 className="text-4xl font-bold mt-5">AI Solution</h2>

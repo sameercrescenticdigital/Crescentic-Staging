@@ -46,21 +46,25 @@ export default function BlogSlider() {
     {
       title: "Digital Solutions",
       img: "/imgs/card-1.png",
+      link: "/services#digital-solutions",
       desc: `Build smarter experiences with the right tech. We offer complete digital solutions including web development and app development to help your business create better experiences, work smarter, move faster and stay ready for whatever comes next.`,
     },
     {
       title: "Digital Marketing",
       img: "/imgs/card-2.png",
+      link: "/services#digital-marketing",
       desc: `Reach more people. Get measurable results. Our digital marketing services cover SEO, SEM, social media, CRO, and email marketing to boost your visibility, attract the right audience, and grow your brand effectively.`,
     },
     {
       title: "Graphic Designing",
       img: "/imgs/card-3.png",
+      link: "/services#graphic-designing",
       desc: `Designs that speak, sell and stand out. Our graphic designing services turn ideas into visuals that connect instantly. From UI/UX to Figma prototypes, every design enhances experience and builds your brand presence.`,
     },
     {
       title: "AI Solutions",
       img: "/imgs/card-4.png",
+      link: "/services#ai-solutions",
       desc: `AI-powered tools, seamless workflows and real-time insights. Our AI solutions use Generative AI, NLP and Robotic Process Automation to simplify work, boost efficiency and spark innovation across your business.`,
     },
   ];
@@ -88,11 +92,15 @@ export default function BlogSlider() {
                   className="object-cover object-center h-full w-full"
                 />
               </div>
+
               <div className="flex items-center justify-between px-4 gap-3 mt-5">
                 <h2 className="text-2xl font-medium text-black">
                   {card.title}
                 </h2>
-                <span className="w-8 h-8 flex items-center justify-center rounded-full bg-white border border-black text-black hover:bg-orange-600 hover:border-white hover:text-white transition">
+                <a
+                  href={card.link}
+                  className="w-8 h-8 flex items-center justify-center rounded-full bg-white border border-black text-black hover:bg-orange-600 hover:border-white hover:text-white transition"
+                >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"
                     className="w-4 h-4"
@@ -107,8 +115,9 @@ export default function BlogSlider() {
                       d="M9 5l7 7-7 7"
                     />
                   </svg>
-                </span>
+                </a>
               </div>
+
               <p className="leading-relaxed px-4 text-black mt-2 text-lg">
                 {card.desc}
               </p>

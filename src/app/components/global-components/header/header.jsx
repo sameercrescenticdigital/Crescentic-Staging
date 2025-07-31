@@ -23,47 +23,46 @@ const Header = () => {
   }, []);
 
   useEffect(() => {
-  let scrollY = 0;
+    let scrollY = 0;
 
-  if (isMenuOpen && window.innerWidth < 1200) {
-    // Save current scroll position
-    scrollY = window.scrollY;
+    if (isMenuOpen && window.innerWidth < 1200) {
+      // Save current scroll position
+      scrollY = window.scrollY;
 
-    // Lock body scroll
-    document.body.style.position = 'fixed';
-    document.body.style.top = `-${scrollY}px`;
-    document.body.style.left = '0';
-    document.body.style.right = '0';
-    document.body.style.width = '100%';
-  } else {
-    // Restore scroll position
-    const savedY = document.body.style.top;
-    document.body.style.position = '';
-    document.body.style.top = '';
-    document.body.style.left = '';
-    document.body.style.right = '';
-    document.body.style.width = '';
+      // Lock body scroll
+      document.body.style.position = "fixed";
+      document.body.style.top = `-${scrollY}px`;
+      document.body.style.left = "0";
+      document.body.style.right = "0";
+      document.body.style.width = "100%";
+    } else {
+      // Restore scroll position
+      const savedY = document.body.style.top;
+      document.body.style.position = "";
+      document.body.style.top = "";
+      document.body.style.left = "";
+      document.body.style.right = "";
+      document.body.style.width = "";
 
-    if (savedY) {
-      window.scrollTo(0, -parseInt(savedY));
+      if (savedY) {
+        window.scrollTo(0, -parseInt(savedY));
+      }
     }
-  }
 
-  return () => {
-    // Cleanup when component unmounts
-    const savedY = document.body.style.top;
-    document.body.style.position = '';
-    document.body.style.top = '';
-    document.body.style.left = '';
-    document.body.style.right = '';
-    document.body.style.width = '';
+    return () => {
+      // Cleanup when component unmounts
+      const savedY = document.body.style.top;
+      document.body.style.position = "";
+      document.body.style.top = "";
+      document.body.style.left = "";
+      document.body.style.right = "";
+      document.body.style.width = "";
 
-    if (savedY) {
-      window.scrollTo(0, -parseInt(savedY));
-    }
-  };
-}, [isMenuOpen]);
-
+      if (savedY) {
+        window.scrollTo(0, -parseInt(savedY));
+      }
+    };
+  }, [isMenuOpen]);
 
   const getImageSrc = (box) => {
     switch (box) {
@@ -83,10 +82,11 @@ const Header = () => {
   return (
     <header className="w-full fixed top-0 z-50">
       <nav
-        className={`transition-all duration-700 ease-in-out ${scrolled
-          ? "bg-black/60 backdrop-blur-[20px] px-4 py-4 mt-2 max-w-6xl"
-          : "bg-transparent px-6 py-4 mt-2 max-w-full"
-          } mx-auto rounded-[100px] flex items-center justify-between`}
+        className={`transition-all duration-700 ease-in-out ${
+          scrolled
+            ? "bg-black/60 backdrop-blur-[20px] px-4 py-4 mt-2 max-w-6xl"
+            : "bg-transparent px-6 py-4 mt-2 max-w-full"
+        } mx-auto rounded-[100px] flex items-center justify-between`}
       >
         {/* Logo */}
         <div className="flex-1">
@@ -94,8 +94,9 @@ const Header = () => {
             <img
               src="/imgs/crescentic-logo.png"
               alt="Crescentic Digital"
-              className={`transition-all duration-700 ${scrolled ? "w-32" : "w-44"
-                } h-auto`}
+              className={`transition-all duration-700 ${
+                scrolled ? "w-32" : "w-44"
+              } h-auto`}
             />
           </Link>
         </div>
@@ -132,7 +133,7 @@ const Header = () => {
             {/* Invisible buffer to prevent flicker */}
             {showMegaMenu && (
               <div
-                className={`absolute left-28 -translate-x-1/2 top-8 w-[1100px] bg-white shadow-xl z-50 flex p-4 rounded-3xl transition-all duration-300
+                className={`absolute md:pt-4 pt-0 left-28 -translate-x-1/2 top-8 w-[1100px] bg-white shadow-xl z-50 flex p-4 rounded-3xl transition-all duration-300
       opacity-0 invisible group-hover:visible group-hover:opacity-100`}
                 onMouseEnter={() => setShowMegaMenu(true)}
                 onMouseLeave={() => setShowMegaMenu(false)}
@@ -159,10 +160,11 @@ const Header = () => {
                       key={item.id}
                       onMouseEnter={() => setHoveredBox(item.id)}
                       className={`block px-4 py-3 font-semibold rounded-md transition shadow-lg mb-3 text-center
-        ${hoveredBox === item.id
-                          ? "text-white bg-gradient-to-r from-[#d65f00] to-[#fe7201]"
-                          : "text-gray-700 hover:text-white hover:bg-gradient-to-r hover:from-[#d65f00] hover:to-[#fe7201]"
-                        }`}
+        ${
+          hoveredBox === item.id
+            ? "text-white bg-gradient-to-r from-[#d65f00] to-[#fe7201]"
+            : "text-gray-700 hover:text-white hover:bg-gradient-to-r hover:from-[#d65f00] hover:to-[#fe7201]"
+        }`}
                     >
                       {item.label}
                     </button>
@@ -213,10 +215,11 @@ const Header = () => {
                               <Link
                                 key={path}
                                 href={path}
-                                className={`block py-1 text-md  ${pathname === path
-                                  ? "text-orange-600 font-semibold"
-                                  : "text-gray-900 hover:text-orange-600"
-                                  }`}
+                                className={`block py-1 text-md  ${
+                                  pathname === path
+                                    ? "text-orange-600 font-semibold"
+                                    : "text-gray-900 hover:text-orange-600"
+                                }`}
                               >
                                 {label}
                               </Link>
@@ -248,10 +251,11 @@ const Header = () => {
                               <Link
                                 key={path}
                                 href={path}
-                                className={`block py-1 text-md ${pathname === path
-                                  ? "text-orange-600 font-semibold"
-                                  : "text-gray-900 hover:text-orange-600"
-                                  }`}
+                                className={`block py-1 text-md ${
+                                  pathname === path
+                                    ? "text-orange-600 font-semibold"
+                                    : "text-gray-900 hover:text-orange-600"
+                                }`}
                               >
                                 {label}
                               </Link>
@@ -295,10 +299,11 @@ const Header = () => {
                             <Link
                               key={path}
                               href={path}
-                              className={`block py-1 text-md ${pathname === path
-                                ? "text-orange-600 font-semibold"
-                                : "text-gray-900 hover:text-orange-600"
-                                }`}
+                              className={`block py-1 text-md ${
+                                pathname === path
+                                  ? "text-orange-600 font-semibold"
+                                  : "text-gray-900 hover:text-orange-600"
+                              }`}
                             >
                               {label}
                             </Link>
@@ -333,10 +338,11 @@ const Header = () => {
                             <Link
                               key={path}
                               href={path}
-                              className={`block py-1 text-md ${pathname === path
-                                ? "text-orange-600 font-semibold"
-                                : "text-gray-900 hover:text-orange-600"
-                                }`}
+                              className={`block py-1 text-md ${
+                                pathname === path
+                                  ? "text-orange-600 font-semibold"
+                                  : "text-gray-900 hover:text-orange-600"
+                              }`}
                             >
                               {label}
                             </Link>
@@ -369,10 +375,11 @@ const Header = () => {
                             <Link
                               key={path}
                               href={path}
-                              className={`block py-1 text-md ${pathname === path
-                                ? "text-orange-600 font-semibold"
-                                : "text-gray-900 hover:text-orange-600"
-                                }`}
+                              className={`block py-1 text-md ${
+                                pathname === path
+                                  ? "text-orange-600 font-semibold"
+                                  : "text-gray-900 hover:text-orange-600"
+                              }`}
                             >
                               {label}
                             </Link>
@@ -410,22 +417,22 @@ const Header = () => {
               Contact
             </Link>
           </div>
-            <Link
-              href="mailto:sales@crescenticdigital.com"
-              className="w-12 h-12 rounded-full flex items-center text-lg justify-center bg-black text-white hover:bg-orange-500 hover:text-white transition"
-            >
-              <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M20 2H4a2 2 0 00-2 2v16l4-4h14a2 2 0 002-2V4a2 2 0 00-2-2z" />
-              </svg>
-            </Link>
-            <Link
-              href="tel:+15125739735"
-              className="w-12 h-12 rounded-full flex items-center text-lg justify-center bg-black text-white hover:bg-orange-500 hover:text-white transition"
-            >
-              <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
-                <path d="M6.62 10.79a15.054 15.054 0 006.59 6.59l2.2-2.2a1.003 1.003 0 011.11-.21c1.2.48 2.5.74 3.83.74a1 1 0 011 1V20a1 1 0 01-1 1C10.84 21 3 13.16 3 3a1 1 0 011-1h3.5a1 1 0 011 1c0 1.33.26 2.63.74 3.83a1.003 1.003 0 01-.21 1.11l-2.2 2.2z" />
-              </svg>
-            </Link>
+          <Link
+            href="mailto:sales@crescenticdigital.com"
+            className="w-12 h-12 rounded-full flex items-center text-lg justify-center bg-black text-white hover:bg-orange-500 hover:text-white transition"
+          >
+            <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M20 2H4a2 2 0 00-2 2v16l4-4h14a2 2 0 002-2V4a2 2 0 00-2-2z" />
+            </svg>
+          </Link>
+          <Link
+            href="tel:+15125739735"
+            className="w-12 h-12 rounded-full flex items-center text-lg justify-center bg-black text-white hover:bg-orange-500 hover:text-white transition"
+          >
+            <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M6.62 10.79a15.054 15.054 0 006.59 6.59l2.2-2.2a1.003 1.003 0 011.11-.21c1.2.48 2.5.74 3.83.74a1 1 0 011 1V20a1 1 0 01-1 1C10.84 21 3 13.16 3 3a1 1 0 011-1h3.5a1 1 0 011 1c0 1.33.26 2.63.74 3.83a1.003 1.003 0 01-.21 1.11l-2.2 2.2z" />
+            </svg>
+          </Link>
         </div>
         {/* Mobile Menu Toggle Button */}
         <div className="xl:hidden flex items-center gap-2">
@@ -464,7 +471,7 @@ const Header = () => {
       {/* Mobile Sidebar Menu */}
       {isMenuOpen && (
         <div className="fixed inset-0 bg-black/90 backdrop-blur-sm z-40 xl:hidden">
-          <div className="fixed right-0 top-0 h-full w-[100%]  p-6 overflow-y-auto shadow-xl z-50">
+          <div className="fixed right-0 top-0 h-full w-[100%] p-6 overflow-y-auto shadow-xl z-50">
             {/* Close button inside sidebar */}
             <button
               className="absolute top-4 right-4 text-white"
@@ -483,7 +490,7 @@ const Header = () => {
                 About
               </Link>
 
-              {/* Services main dropdown */}
+              {/* Services Dropdown */}
               <div>
                 <button
                   className="flex justify-between items-center w-full"
@@ -512,7 +519,6 @@ const Header = () => {
                       </button>
                       {openServiceSub === "digital" && (
                         <ul className="pl-4 mt-2 space-y-1">
-                          {/* Website-related services */}
                           <li className="custom-animate-link-h">
                             <h6 className="mt-3 font-bold border-b border-orange-600 pb-1">
                               Website Development
@@ -575,7 +581,6 @@ const Header = () => {
                             </Link>
                           </li>
 
-                          {/* ✅ Application Development section */}
                           <li>
                             <h6 className="mt-3 font-bold border-b border-orange-600 pb-1">
                               Application Development
@@ -627,7 +632,6 @@ const Header = () => {
                       {openServiceSub === "marketing" && (
                         <ul className="pl-4 mt-2 space-y-1">
                           <li className="custom-animate-link-h">
-                            {" "}
                             <h6 className="mt-3 font-bold border-b border-orange-600 pb-1">
                               Search Engine Optimization
                             </h6>
@@ -694,7 +698,6 @@ const Header = () => {
                       {openServiceSub === "design" && (
                         <ul className="pl-4 mt-2 space-y-1">
                           <li>
-                            {" "}
                             <h6 className="mt-3 font-bold border-b border-orange-600 pb-1">
                               Graphic Designing
                             </h6>
@@ -708,21 +711,11 @@ const Header = () => {
                             </Link>
                           </li>
                           {/* <li>
-                            <Link
-                              href="/services/logo-brand-identity"
-                              onClick={() => setIsMenuOpen(false)}
-                            >
-                              Logo & Brand Identity
-                            </Link>
-                          </li>
-                          <li>
-                            <Link
-                              href="/services/web-app-design"
-                              onClick={() => setIsMenuOpen(false)}
-                            >
-                              Web & App Design
-                            </Link>
-                          </li> */}
+                      <Link href="/services/logo-brand-identity" onClick={() => setIsMenuOpen(false)}>Logo & Brand Identity</Link>
+                    </li>
+                    <li>
+                      <Link href="/services/web-app-design" onClick={() => setIsMenuOpen(false)}>Web & App Design</Link>
+                    </li> */}
                         </ul>
                       )}
                     </div>
@@ -745,7 +738,6 @@ const Header = () => {
                       {openServiceSub === "ai" && (
                         <ul className="pl-4 mt-2 space-y-1">
                           <li>
-                            {" "}
                             <h6 className="mt-3 font-bold border-b border-orange-600 pb-1">
                               AI Solution's
                             </h6>
@@ -767,13 +759,8 @@ const Header = () => {
                             </Link>
                           </li>
                           {/* <li className="custom-animate-link-h">
-                            <Link
-                              href="/services/speech-recognition"
-                              onClick={() => setIsMenuOpen(false)}
-                            >
-                              Speech Recognition
-                            </Link>
-                          </li> */}
+                      <Link href="/services/speech-recognition" onClick={() => setIsMenuOpen(false)}>Speech Recognition</Link>
+                    </li> */}
                         </ul>
                       )}
                     </div>
@@ -791,6 +778,7 @@ const Header = () => {
                 <Link
                   href="/contact#contact-section"
                   className="relative z-10 bg-orange-600 text-white font-bold mx-auto justify-center py-2 text-lg rounded-full flex items-center gap-2 hover:bg-transparent hover:text-white transition"
+                  onClick={() => setIsMenuOpen(false)}
                 >
                   Contact
                 </Link>

@@ -62,7 +62,9 @@ export default function Home() {
             />
           </h1>
           <p className="text-lg md:text-xl max-w-xl mb-6">
-            Get real results with digital transformation consulting that simplifies change and helps your business thrive in today’s digital world.
+            Get real results with digital transformation consulting that
+            simplifies change and helps your business thrive in today’s digital
+            world.
           </p>
           <Link
             href="/services"
@@ -79,6 +81,12 @@ export default function Home() {
       </section>
       <section>
         <Blogslider />
+      </section>
+      <section>
+        <CaseStudyBanner />
+      </section>
+      <section>
+        <TestimonialCarousel />
       </section>
       <section>
         <SpottedSlider />
@@ -137,12 +145,6 @@ export default function Home() {
       <GalaxySection />
       <section>
         <OrangeBar />
-      </section>
-      <section>
-        <CaseStudyBanner />
-      </section>
-      <section>
-        <TestimonialCarousel />
       </section>
       <section>
         <BlogCards />

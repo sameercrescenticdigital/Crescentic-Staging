@@ -7,6 +7,7 @@ import Link from "next/link";
 const ServiceSection4 = () => {
   return (
     <section
+    id="graphic-designing"
       className="bg-white py-20"
       style={{ backgroundImage: "url('/imgs/3d-bg.png')" }}
     >
