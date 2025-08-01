@@ -30,7 +30,7 @@ import Contactsec from "@/app/components/global-components/contact-section/conta
 import Slider from "@/app/components/global-components/white-slider/slider1";
 import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
-export default function ShopifyDevelopment() {
+export default function SearchEngineOptimization() {
   return (
     <>
       <ServicesBanner

@@ -28,7 +28,7 @@ import BlogCards from "@/app/components/global-components/recent-blogs/blogcards
 import Contactsec from "@/app/components/global-components/contact-section/contact";
 import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
-export default function ShopifyDevelopment() {
+export default function SocialMediaManagement() {
   return (
     <>
       <ServicesBanner
