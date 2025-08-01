@@ -1,14 +1,26 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  reactStrictMode: true,
   async headers() {
     return [
       {
         source: '/(.*)',
         headers: [
-          // Security Headers
           {
             key: 'Content-Security-Policy',
-            value: "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.google.com https://www.gstatic.com; object-src 'none'; frame-ancestors 'none';",
+            value: `
+              default-src 'self';
+              script-src 'self' 'unsafe-inline' 'unsafe-eval' https://www.google.com https://www.gstatic.com;
+              style-src 'self' 'unsafe-inline' https://fonts.googleapis.com;
+              img-src 'self' data: https:;
+              font-src 'self' https://fonts.gstatic.com;
+              frame-src https://www.google.com;
+              object-src 'none';
+              base-uri 'self';
+              connect-src 'self' https://www.google.com https://www.gstatic.com;
+              form-action 'self';
+              frame-ancestors 'none';
+            `.replace(/\s{2,}/g, ' ').trim(),
           },
           {
             key: 'Strict-Transport-Security',
@@ -33,6 +45,10 @@ const nextConfig = {
           {
             key: 'X-XSS-Protection',
             value: '1; mode=block',
+          },
+          {
+            key: 'Cross-Origin-Resource-Policy',
+            value: 'same-origin',
           },
         ],
       },
