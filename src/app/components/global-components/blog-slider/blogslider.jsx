@@ -3,6 +3,8 @@
 import { useKeenSlider } from "keen-slider/react";
 import "keen-slider/keen-slider.min.css";
 import { useEffect, useRef } from "react";
+import Link from "next/link";
+import Image from "next/image";
 
 export default function BlogSlider() {
   const [sliderRef, instanceRef] = useKeenSlider({
@@ -86,7 +88,9 @@ export default function BlogSlider() {
           {cards.map((card, index) => (
             <div key={index} className="keen-slider__slide rounded-lg p-4">
               <div className="rounded-lg overflow-hidden">
-                <img
+                <Image
+                  width={500}
+                  height={500}
                   src={card.img}
                   alt={card.title}
                   className="object-cover object-center h-full w-full"
@@ -97,7 +101,7 @@ export default function BlogSlider() {
                 <h2 className="text-2xl font-medium text-black">
                   {card.title}
                 </h2>
-                <a
+                <Link
                   href={card.link}
                   className="w-8 h-8 flex items-center justify-center rounded-full bg-white border border-black text-black hover:bg-orange-600 hover:border-white hover:text-white transition"
                 >
@@ -115,7 +119,7 @@ export default function BlogSlider() {
                       d="M9 5l7 7-7 7"
                     />
                   </svg>
-                </a>
+                </Link>
               </div>
 
               <p className="leading-relaxed px-4 text-black mt-2 text-lg">

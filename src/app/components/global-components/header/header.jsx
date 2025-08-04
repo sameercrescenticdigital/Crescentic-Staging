@@ -2,6 +2,7 @@
 import React, { useEffect, useState, useRef } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import Image from "next/image";
 
 const Header = () => {
   const [openMobileService, setOpenMobileService] = useState(false);
@@ -91,7 +92,9 @@ const Header = () => {
         {/* Logo */}
         <div className="flex-1">
           <Link href="/" className="shrink-0">
-            <img
+            <Image
+              width={150}
+              height={100}
               src="/imgs/crescentic-logo.png"
               alt="Crescentic Digital"
               className={`transition-all duration-700 ${
@@ -137,7 +140,9 @@ const Header = () => {
               >
                 {/* Image Section */}
                 <div className="hidden md:flex w-1/4 pr-4">
-                  <img
+                  <Image
+                    width={300}
+                    height={300}
                     src={getImageSrc(hoveredBox)}
                     alt="Service"
                     className="w-full h-auto rounded object-contain"

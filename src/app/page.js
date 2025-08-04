@@ -15,6 +15,7 @@ import GalaxySection from "./components/global-components/galaxy-section/galaxys
 import Blogslider from "./components/global-components/blog-slider/blogslider";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
 import TypewriterEffect from "@/app/components/global-components/typewriter-text/TypewriterText";
+import Image from "next/image";
 import Link from "next/link";
 
 export default function Home() {
@@ -98,9 +99,11 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-12 items-center gap-6">
           {/* Left Image */}
           <div className="flex col-span-12 sm:col-span-6 md:col-span-3 justify-center md:justify-start">
-            <img
+            <Image
               src="/imgs/section-left.png"
               alt="Left Side"
+              width={500}
+              height={500}
               data-aos="fade-right"
               className="md:w-40 w-sm lg:w-60 xl:w-72"
             />
@@ -125,7 +128,7 @@ export default function Home() {
             </p>
             <Link
               href="/contact#contact-section"
-              className="inline-block bg-transparent border border-black text-black px-6 py-3 rounded-full font-medium hover:bg-orange-600 hover:text-white hover:border-orange-600 transition"
+              className="inline-block bg-orange-600 border border-orange-600 text-white px-6 py-3 rounded-full font-medium hover:bg-black hover:text-white hover:border-black transition"
             >
               Get Started Now
             </Link>
@@ -133,9 +136,11 @@ export default function Home() {
 
           {/* Right Image */}
           <div className="flex col-span-12 sm:col-span-6 md:col-span-3 justify-center md:justify-end">
-            <img
+            <Image
               data-aos="fade-left"
               src="/imgs/section-right.png"
+              width={500}
+              height={500}
               alt="Right Side"
               className="md:w-40 w-sm lg:w-60 xl:w-72"
             />

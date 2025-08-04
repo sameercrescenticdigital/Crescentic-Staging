@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 
 const CardsSection = ({
   sectionTitle = "Our Shopify Development Process",
@@ -33,7 +34,9 @@ const CardsSection = ({
             <div key={index} className="p-4 w-full sm:w-1/2 lg:w-1/3">
               {card.imageOnly ? (
                 <div className="flex rounded-lg h-full overflow-hidden border-full border-white bg-white/5">
-                  <img
+                  <Image
+                    width={500}
+                    height={500}
                     src={card.image}
                     alt={card.title || "Card Image"}
                     className="w-full object-cover"

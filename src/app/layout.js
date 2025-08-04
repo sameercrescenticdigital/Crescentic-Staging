@@ -27,7 +27,6 @@ export const metadata = {
   icons: {
     icon: "/favicon.ico",
   },
-  themeColor: "#000000",
   verification: {
     google: "nze2SEf7LIoC4remgFHznvdEd6L7WI9Jk0kuWjNWL0I",
   },

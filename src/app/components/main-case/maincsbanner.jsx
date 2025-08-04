@@ -3,6 +3,7 @@
 import React from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import Image from "next/image";
 
 const CasestudyBanner = () => {
   const pathname = usePathname();
@@ -70,7 +71,9 @@ const CasestudyBanner = () => {
               },
             ].map((item, idx) => (
               <div key={idx} className="even:lg:mt-5" data-aos="flip-up">
-                <img
+                <Image
+                  width={1000}
+                  height={1000}
                   src={item.img}
                   alt={item.title}
                   className="w-full h-auto rounded-lg mb-4 object-cover"
