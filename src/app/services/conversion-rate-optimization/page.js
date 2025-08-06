@@ -1,7 +1,7 @@
 export const metadata = {
-  title: "Conversion Rate Optimization Services | CRO for B2B & eCommerce",
+  title: "Drive Sales with Conversion Rate Optimization Services",
   description:
-    "Improve your ROI with CRO strategies that turn traffic into revenue. Heatmaps, A/B testing, UX fixes & performance audits.",
+    "Turn clicks into customers with our CRO services. From A/B testing to landing page and mobile optimization, we help you grow sales without increasing ad spend.",
   keywords: [
     "conversion rate optimization",
     "CRO services",
@@ -35,7 +35,7 @@ export default function ConversionRateOptimization() {
     <>
       <ServicesBanner
         bgImage="/imgs/services/services-main.png"
-        heading="Turn Traffic Into Sales with Conversion Rate Optimization Services"
+        heading="Drive Sales with Conversion Rate Optimization Services"
         paragraph="Our conversion rate optimization services boost conversions, increase engagement, and turn your existing traffic into consistent, high-value sales."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
