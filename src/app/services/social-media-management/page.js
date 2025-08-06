@@ -1,7 +1,7 @@
 export const metadata = {
-  title: " Maximize Reach with Social Media Management Services",
+  title: "Maximize Reach with Social Media Management Services",
   description:
-    " Drive engagement and visibility with our social media services. From strategy to content, ads & management, we help your brand grow across every major platform.",
+    "Drive engagement and visibility with our social media services. From strategy to content, ads & management, we help your brand grow across every major platform.",
   keywords: [
     "social media management",
     "social media strategy",

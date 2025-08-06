@@ -1,6 +1,7 @@
 export const metadata = {
-  title: "Website development | Crescentic Digital",
-  description: "flutter description for responsive devices",
+  title: "Smart, Scalable Custom Web Development Services That Deliver",
+  description:
+    " Maximize your growth with Crescentic Digital’s custom web development. Get fast, scalable and tailored websites that enhance your brand and drive real results.",
   keywords: [
     "Custom web development services ",
     "Cross-Platform Apps",

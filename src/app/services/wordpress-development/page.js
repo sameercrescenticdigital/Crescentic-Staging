@@ -1,7 +1,7 @@
 export const metadata = {
-  title: "Custom WordPress Development | SEO-Optimized WordPress Sites",
+  title: "Transform Your Website with WordPress Development Services",
   description:
-    "From themes and plugins to WooCommerce and performance optimization, we deliver custom WordPress solutions that scale.",
+    "Work with a certified WordPress agency you can trust. Our expert WordPress Services cover development, design, security, smooth migration and ongoing support.",
   keywords: [
     "WordPress Services",
     "Wordpress website development",

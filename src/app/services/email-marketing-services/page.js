@@ -1,7 +1,7 @@
 export const metadata = {
-  title: " Email Marketing Services | Automation & Strategy for B2B",
+  title: " Boost Engagement and ROI with Email Marketing Services",
   description:
-    "Boost open rates, automate workflows, and grow revenue with personalized email marketing campaigns and smart segmentation.",
+    "Drive ROI with expert email marketing. We craft high-performing emails with automation, content and strategy to convert, retain and grow loyal customers.",
   keywords: [
     "email marketing services",
     " email marketing",
@@ -140,8 +140,7 @@ export default function EmailMarketing() {
         heading=" FAQS"
         faqs={[
           {
-            question:
-              "What’s included in your email marketing services?",
+            question: "What’s included in your email marketing services?",
             answer:
               "Our Email Marketing services include everything from strategy and design to automation and analytics. We help you connect with your audience, boost conversions and build loyal customer relationships that last.",
           },
@@ -151,8 +150,7 @@ export default function EmailMarketing() {
               "We take care of the entire email content process for you. Every message is crafted to reflect your brand voice, grab attention, spark engagement, and guide your audience toward taking action.",
           },
           {
-            question:
-              " Can you design branded templates for our emails?",
+            question: " Can you design branded templates for our emails?",
             answer:
               " Yes, our email template design service ensures your emails look professional, mobile-friendly, and on-brand. We make sure your message is visually appealing, easy to read, and instantly recognizable.",
           },

@@ -1,7 +1,7 @@
 export const metadata = {
-  title: " eCommerce Development Services | Shopify, Magento, WooCommerce",
+  title: " Boost Conversions with Expert eCommerce Development Services",
   description:
-    "Boost sales with high-performing eCommerce websites. We specialize in Shopify, Magento, WooCommerce, and custom storefronts with CRO & SEO built in.",
+    "Build your store with a trusted eCommerce web development partner. From web design to SEO, integrations & maintenance, we help brands launch and scale fast.",
   keywords: [
     "eCommerce website design",
     "platform migration",

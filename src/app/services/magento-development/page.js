@@ -1,7 +1,7 @@
 export const metadata = {
-  title: "Certified Magento Developers | Magento 2 Custom Solutions",
+  title: "Scalable Magento Development Services That Boost Growth",
   description:
-    "Hire Crescentic Digital for Magento 2 migration, theme customization, B2B features, API integrations, SEO, and more",
+    "Boost your store with expert Magento Services. As a certified Magento agency, we improve speed, UX, and sales with custom solutions that grow your business.",
   keywords: [
     "Magento Services",
     "magento website development",

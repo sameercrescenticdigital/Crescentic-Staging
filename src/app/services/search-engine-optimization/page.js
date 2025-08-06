@@ -1,7 +1,7 @@
 export const metadata = {
-  title: "SEO Services for B2B Brands | Crescentic Digital",
+  title: " Increase Sales & Revenue with Proven SEO Consulting Services",
   description:
-    "Transparent, algorithm-safe SEO to grow traffic and leads. Keyword research, technical audits, content, and link building.",
+    "Drive growth with Crescentic Digital, a trusted SEO consulting agency. From in-depth audits to content and link building, we help boost rankings and conversions.",
   keywords: [
     "SEO Consulting Services",
     "SEO development services",

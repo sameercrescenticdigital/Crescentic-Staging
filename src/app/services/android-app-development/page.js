@@ -1,7 +1,7 @@
 export const metadata = {
-  title: " Android App Development Services | Kotlin & Java Experts",
+  title: " Effective Android App Development Services for Growth",
   description:
-    "Get secure, high-performance Android apps tailored to your business goals. Native development with Kotlin/Java.",
+    " Partner with our certified Android App Development Agency. We deliver secure, scalable apps with ongoing support to boost your business growth and success.",
   keywords: [
     "Android App Development Services",
     " Android App Development",

@@ -1,7 +1,7 @@
 export const metadata = {
-  title: " UI/UX Design Services | Crescentic Digital",
+  title: " Power Your Digital Success with UI UX Design Services",
   description:
-    " Human-centered UI/UX design focused on usability, engagement, and conversions. Wireframes, prototyping, interfaces & more.",
+    " Unlock high-converting digital experiences with our expert UI/UX design services. We design smooth, user-focused designs that drive clicks, loyalty and ROI.",
   keywords: [
     "UI and UX design services",
     "UI/UX design",
@@ -140,27 +140,32 @@ export default function UiUxDesign() {
         heading="FAQS"
         faqs={[
           {
-            question: "What makes Crescentic Digital’s UI/UX design services stand out?",
+            question:
+              "What makes Crescentic Digital’s UI/UX design services stand out?",
             answer:
               "Our UI UX design services blend creativity and strategy to create interfaces that drive conversions. We design with purpose, ensuring smooth navigation, strong visuals and user-focused interactions that deliver measurable results.",
           },
           {
-            question: " How does Crescentic Digital approach the design process?",
+            question:
+              " How does Crescentic Digital approach the design process?",
             answer:
               "We start by understanding your brand and audience, then craft intuitive UI UX design through research, user personas, journey mapping and collaborative design to ensure a seamless, engaging and goal-driven user experience.",
           },
           {
-            question: "Do you ensure accessibility and usability across all devices?",
+            question:
+              "Do you ensure accessibility and usability across all devices?",
             answer:
               "Yes. We implement responsive design that adapts to all screen sizes, ensuring mobile, tablet, and desktop users enjoy the same smooth, accessible experience across your entire digital platform.",
           },
           {
-            question: "Can you improve the design of my current website or app?",
+            question:
+              "Can you improve the design of my current website or app?",
             answer:
               "Absolutely. Through detailed UI UX consulting, we audit your current platform, identify friction points, and provide practical strategies to improve user experience and overall design performance.",
           },
           {
-            question: "How do you ensure content is well-organized and easy to navigate?",
+            question:
+              "How do you ensure content is well-organized and easy to navigate?",
             answer:
               "We use smart UI UX design services to organize your content with clarity and purpose, helping users navigate easily, take action faster, and enjoy a smooth, frustration-free digital experience.",
           },

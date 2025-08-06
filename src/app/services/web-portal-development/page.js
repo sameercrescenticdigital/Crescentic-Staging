@@ -1,7 +1,7 @@
 export const metadata = {
-  title: "Web Portal Development Company | Custom Portals for B2B & Enterprise",
+  title: "Build Smart with Our Web Portal Development Services",
   description:
-    "Build secure, scalable, and user-friendly web portals tailored to your business needs. B2B, customer, and enterprise-grade solutions.",
+    "Build smarter with Crescentic Digital. We deliver scalable web portal development for B2B, B2C, eLearning, healthcare, ecommerce and ongoing portal maintenance.",
   keywords: [
     "Portal development Services",
     "web portal development",
