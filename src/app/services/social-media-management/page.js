@@ -1,7 +1,7 @@
 export const metadata = {
-  title: " Social Media Management Services | Crescentic Digital",
+  title: " Maximize Reach with Social Media Management Services",
   description:
-    " Grow brand visibility and engagement across Facebook, LinkedIn, Instagram, and more. Custom strategies and creative content.",
+    " Drive engagement and visibility with our social media services. From strategy to content, ads & management, we help your brand grow across every major platform.",
   keywords: [
     "social media management",
     "social media strategy",
@@ -33,7 +33,7 @@ export default function SocialMediaManagement() {
     <>
       <ServicesBanner
         bgImage="/imgs/services/services-main.png"
-        heading="Maximize Online Presence with Social Media Management Services"
+        heading="Maximize Reach with Social Media Management Services"
         paragraph="Fuel your brand’s growth with powerful social media management services that spark engagement, build loyalty and dominate online visibility."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"

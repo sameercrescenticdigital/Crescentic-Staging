@@ -1,7 +1,7 @@
 export const metadata = {
-  title: "Generative AI Development Services | Custom AI Solutions",
+  title: "Boost Your Workflow with Generative AI Development Services",
   description:
-    "Build LLM-powered apps, AI chatbots, and content automation tools with Crescentic Digital. Tailored solutions using OpenAI, LangChain & more.",
+    "Transform your digital strategy with generative AI solutions. We deliver AI tools that automate tasks, create visuals and engage customers like never before.",
   keywords: [
     " generative AI services",
     "generative AI",
@@ -34,7 +34,7 @@ export default function GenerativeAI() {
     <>
       <ServicesBanner
         bgImage="/imgs/services/services-main.png"
-        heading="Redefine Your Workflow with Generative AI Development Services"
+        heading="Boost Your Workflow with Generative AI Development Services"
         paragraph="Unlock the power of generative AI development services to automate content, captivate users, optimize workflows and drive next-level business innovation.
 "
         buttonText="Request a Custom Quote"

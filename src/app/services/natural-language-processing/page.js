@@ -1,7 +1,7 @@
 export const metadata = {
-  title: " NLP Development Services | Crescentic Digital",
+  title: " Analyze and Act with Natural Language Processing Services",
   description:
-    "Empower your applications with Natural Language Processing (NLP) capabilities including sentiment analysis, chatbots, and text classification.",
+    "Transform your operations with natural language processing. Automate content, analyze emotions and create smarter experiences that drive growth and loyalty.",
   keywords: [
     "nlp services",
     "natural language processing",
@@ -33,7 +33,7 @@ export default function NaturalLanguageProcessing() {
     <>
       <ServicesBanner
         bgImage="/imgs/services/services-main.png"
-        heading="Understand, Analyze and Act with Natural Language Processing Services"
+        heading="Analyze and Act with Natural Language Processing Services"
         paragraph="Transform language into powerful results with our Natural Language Processing Services. Uncover insights, automate workflows and create smarter user experiences effortlessly."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"

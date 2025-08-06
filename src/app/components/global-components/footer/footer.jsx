@@ -205,7 +205,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="flex flex-col md:flex-row justify-between items-center border-t border-gray-700 mt-8 pt-2 pb-2 gap-2 text-sm bg-black">
+        <div className="flex flex-col md:flex-row justify-between items-center border-t border-gray-400 mt-8 pt-2 pb-2 gap-2 text-sm bg-black/50">
           <div className="flex gap-4 items-center">
             <Link
               href="/privacy-policy"
