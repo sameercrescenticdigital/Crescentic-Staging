@@ -2,6 +2,7 @@
 import React, { useEffect, useState, useRef } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import Image from "next/image";
 
 const Header = () => {
   const [openMobileService, setOpenMobileService] = useState(false);
@@ -91,7 +92,9 @@ const Header = () => {
         {/* Logo */}
         <div className="flex-1">
           <Link href="/" className="shrink-0">
-            <img
+            <Image
+              width={150}
+              height={100}
               src="/imgs/crescentic-logo.png"
               alt="Crescentic Digital"
               className={`transition-all duration-700 ${
@@ -105,7 +108,7 @@ const Header = () => {
         <div className="hidden xl:flex justify-center items-center gap-8 text-white font-medium flex-1 relative">
           <Link
             href="/about"
-            className="hover:text-orange-500 font-bold transition text-lg"
+            className="hover:text-orange-500 font-bold transition text-lg py-3"
           >
             About
           </Link>
@@ -113,7 +116,11 @@ const Header = () => {
           {/* Services with Hover */}
           <div
             className="relative group"
-            onMouseEnter={() => {
+          >
+            {/* Trigger link */}
+            <Link
+              href="/services"
+              onMouseEnter={() => {
               setShowMegaMenu(true);
               setHoveredBox("digital-solutions");
             }}
@@ -121,11 +128,7 @@ const Header = () => {
               setShowMegaMenu(false);
               setHoveredBox("digital-solutions");
             }}
-          >
-            {/* Trigger link */}
-            <Link
-              href="/services"
-              className="hover:text-orange-500 font-bold transition text-lg"
+              className="hover:text-orange-500 font-bold transition text-lg py-3"
             >
               Services
             </Link>
@@ -133,15 +136,13 @@ const Header = () => {
             {/* Invisible buffer to prevent flicker */}
             {showMegaMenu && (
               <div
-                className={`absolute md:pt-4 pt-0 left-28 -translate-x-1/2 top-8 w-[1100px] bg-white shadow-xl z-50 flex p-4 rounded-3xl transition-all duration-300
-      opacity-0 invisible group-hover:visible group-hover:opacity-100`}
-                onMouseEnter={() => setShowMegaMenu(true)}
-                onMouseLeave={() => setShowMegaMenu(false)}
-                ref={megaMenuRef}
+                className={`absolute md:pt-4 pt-0 left-24 -translate-x-1/2 top-[35px] lg:w-[1100px] bg-white shadow-xl z-50 flex p-4 rounded-3xl transition-all duration-300 opacity-0 invisible group-hover:visible group-hover:opacity-100`} onMouseEnter={() => setShowMegaMenu(true)} onMouseLeave={() => setShowMegaMenu(false)} ref={megaMenuRef}
               >
                 {/* Image Section */}
                 <div className="hidden md:flex w-1/4 pr-4">
-                  <img
+                  <Image
+                    width={300}
+                    height={300}
                     src={getImageSrc(hoveredBox)}
                     alt="Service"
                     className="w-full h-auto rounded object-contain"
@@ -395,13 +396,13 @@ const Header = () => {
 
           <Link
             href="/case-studies"
-            className="hover:text-orange-500 font-bold transition text-lg"
+            className="hover:text-orange-500 font-bold transition text-lg py-3"
           >
             Case Studies
           </Link>
           <Link
             href="/blog"
-            className="hover:text-orange-500 font-bold transition text-lg"
+            className="hover:text-orange-500 font-bold transition text-lg py-3"
           >
             Blog
           </Link>

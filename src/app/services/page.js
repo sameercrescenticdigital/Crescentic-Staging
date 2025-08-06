@@ -1,32 +1,33 @@
 export const metadata = {
-  title: "Crescentic Digital",
-  description: "Tailored Digital Solutions for Your Business",
-};
+  title: 'Crescentic Digital Services – Where Strategy Meets Impact',
+  description:
+    'Grow your business with Crescentic Digital’s development, Marketing, Design & AI solutions. Get smart strategies that make an impact and boost your brand.'
+}
 
-import React from "react";
-import ServicesSection2 from "../components/global-components/service-section2/servicesection2";
-import ServicesSection3 from "../components/global-components/service-section3/servicesection3";
-import ServiceSection4 from "../components/global-components/service-section4/servicesection4";
-import BarSection from "../components/global-components/bar-section/barsection";
+import React from 'react'
+import ServicesSection2 from '../components/global-components/service-section2/servicesection2'
+import ServicesSection3 from '../components/global-components/service-section3/servicesection3'
+import ServiceSection4 from '../components/global-components/service-section4/servicesection4'
+import BarSection from '../components/global-components/bar-section/barsection'
 
 const ServicesPage = () => {
   return (
     <>
       <section
-        className="relative w-full overflow-hidden py-44  bg-center bg-cover bg-no-repeat"
+        className='relative w-full overflow-hidden py-44  bg-center bg-cover bg-no-repeat'
         style={{
-          backgroundImage: "url('/imgs/services/main-bg.png')",
+          backgroundImage: "url('/imgs/services/main-bg.png')"
         }}
       >
-        <div className="absolute inset-0 bg-black/80 z-10"></div>
+        <div className='absolute inset-0 bg-black/80 z-10'></div>
 
         {/* Content */}
         <div
-          className="relative z-20 flex flex-col justify-center text-center items-center text-white max-w-7xl mx-auto px-4"
-          data-aos="fade-up"
+          className='relative z-20 flex flex-col justify-center text-center items-center text-white max-w-7xl mx-auto px-4'
+          data-aos='fade-up'
         >
-          <h5 className="text-1xl md:text-4xl mb-6">Services</h5>
-          <h2 className="text-4xl md:text-6xl font-bold mb-4">
+          <h5 className='text-1xl md:text-4xl mb-6'>Services</h5>
+          <h2 className='text-4xl md:text-6xl font-bold mb-4'>
             Helping Brands to Grow with Digital Products and Solutions
           </h2>
         </div>
@@ -36,7 +37,7 @@ const ServicesPage = () => {
       <ServiceSection4 />
       <BarSection />
     </>
-  );
-};
+  )
+}
 
-export default ServicesPage;
+export default ServicesPage

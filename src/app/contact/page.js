@@ -58,7 +58,9 @@ export default function About() {
             className="w-full md:w-1/2 flex justify-center md:justify-end"
             data-aos="fade-left"
           >
-            <img
+            <Image
+              width={1000}
+              height={1000}
               src="/imgs/contact/contact-main.png"
               alt="About"
               className="max-w-full h-auto rounded-lg shadow-lg"

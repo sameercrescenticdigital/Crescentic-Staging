@@ -9,16 +9,16 @@ const SixCardSlider = ({ cards = [] }) => {
   const timerRef = useRef(null);
 
   const [sliderRef] = useKeenSlider({
-    loop: false, // ✅ No infinite loop
-    slides: { perView: 1 },
+    loop: false, // No infinite loop
+    slides: { perView: 1, spacing: 24 },
     created(slider) {
       clearInterval(timerRef.current);
       timerRef.current = setInterval(() => {
-        // ✅ Only slide forward if not on last slide
+        //  Only slide forward if not on last slide
         if (slider.track.details.rel < slider.track.details.slides.length - 1) {
           slider.next();
         } else {
-          clearInterval(timerRef.current); // ✅ Stop autoplay
+          clearInterval(timerRef.current); // Stop autoplay
         }
       }, 8000);
     },

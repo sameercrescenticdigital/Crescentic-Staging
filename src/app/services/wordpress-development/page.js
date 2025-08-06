@@ -29,7 +29,7 @@ import BlogCards from "@/app/components/global-components/recent-blogs/blogcards
 import Contactsec from "@/app/components/global-components/contact-section/contact";
 import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 
-export default function ShopifyDevelopment() {
+export default function WordPressDevelopment() {
   return (
     <>
       <ServicesBanner
@@ -69,9 +69,9 @@ export default function ShopifyDevelopment() {
           },
           {
             image: "/imgs/services/wordpress/icon-1-4.png",
-            title: " WordPress eCommerce Solutions",
+            title: " WordPress WooCommerce Solutions",
             description:
-              "Using WordPress for online sales? Our WordPress eCommerce solutions combine custom design, secure payment gateways, and fast checkout features to create a store that converts traffic into loyal buyers.",
+              "Sell smarter with our WooCommerce solutions. From stunning custom designs to fast, user-friendly checkouts and secure payment options, we build online stores that turn visitors into loyal customers and boost growth.",
           },
           {
             image: "/imgs/services/wordpress/icon-1-5.png",

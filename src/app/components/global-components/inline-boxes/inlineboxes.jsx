@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 
 const InlineBoxes = ({
   heading = "Why Choose Crescentic Digital for Shopify Development?",
@@ -31,7 +32,9 @@ const InlineBoxes = ({
                 >
                   {box.image && (
                     <div className="w-auto">
-                      <img
+                      <Image
+                        width={200}
+                        height={200}
                         src={box.image}
                         alt={box.title || "Box image"}
                         className="w-32 h-auto"
