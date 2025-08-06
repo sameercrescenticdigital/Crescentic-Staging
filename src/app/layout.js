@@ -19,11 +19,11 @@ const cairo = Cairo({
 });
 
 export const metadata = {
-  title: "Crescentic Digital | Custom Web, Shopify, Mobile App & AI Solutions",
+  title: " Innovation & Growth with Digital Transformation Consulting",
   description:
-    "Crescentic Digital is a results-driven tech partner offering web development, Shopify Solutions, mobile apps, AI integration, and digital strategy for businesses worldwide.",
+    "Accelerate growth with Crescentic Digital. From design to marketing & AI, our digital transformation solutions build smart strategies that drive real results.",
   keywords:
-    "web development agency,AI solutions,mobile app development,digital transformation,Crescentic Digital",
+    "Digital Innovation,Digital Transformation Solutions,Digital Transformation Services,digital growth ,digital solutions,digital marketing,Graphic Designing,AI Solutions, Digital Transformation Consulting",
   icons: {
     icon: "/favicon.ico",
   },
@@ -34,7 +34,11 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" dir="ltr" className={`${outfit.variable} ${cairo.variable}`}>
+    <html
+      lang="en"
+      dir="ltr"
+      className={`${outfit.variable} ${cairo.variable}`}
+    >
       <body>
         {/* GTM Noscript Fallback */}
         <noscript>

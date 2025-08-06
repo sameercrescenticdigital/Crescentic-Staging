@@ -1,8 +1,7 @@
-
 export const metadata = {
-  title: "SEM & PPC Management Services | Google Ads Experts",
+  title: "Maximize ROI With Expert Search Engine Marketing Services",
   description:
-    "Maximize ROI with expertly managed PPC campaigns. Google Ads, Bing Ads, remarketing, and data-driven ad targeting.",
+    "Unlock higher traffic and ROI with Crescentic Digital’s SEM services. As a reliable search engine marketing agency, we design expert campaigns that fuel growth.",
   keywords: [
     "Search Engine Marketing services ",
     "SEM services",

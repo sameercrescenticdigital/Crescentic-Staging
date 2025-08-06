@@ -1,7 +1,7 @@
 export const metadata = {
-  title: "iOS App Development Services | Swift & SwiftUI Experts",
+  title: "Boost Success with IOS App Development Services",
   description:
-    " Crescentic Digital builds scalable and feature-rich iOS apps using Swift, SwiftUI, and modern Apple frameworks.",
+    " Power your mobile success with a top iOS App Development Agency. We design intuitive, secure apps and provide expert support to accelerate your business growth.",
   keywords: [
     "IOS App Development",
     " Success strategy",

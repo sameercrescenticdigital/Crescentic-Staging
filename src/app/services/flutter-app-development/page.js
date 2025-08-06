@@ -1,7 +1,7 @@
 export const metadata = {
-  title: " Flutter App Development Company | Cross-Platform Mobile Apps",
+  title: " Build Powerful Apps Faster with Flutter Development Services",
   description:
-    "Create fast and beautiful cross-platform apps with Flutter. We build native-like apps with a single codebase for Android, iOS & web.",
+    "Partner with our reliable Flutter app development agency, delivering scalable, secure and beautifully designed cross-platform apps backed by expert support.",
   keywords: [
     " Flutter App Development",
     "Flutter experts",

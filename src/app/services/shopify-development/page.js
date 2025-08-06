@@ -1,7 +1,7 @@
 export const metadata = {
-  title: "Shopify Development Services | Custom eCommerce Solutions",
+  title: "Grow Your Brand With Shopify Development Services",
   description:
-    "Crescentic Digital offers expert Shopify development, theme customization, migration, and scalable store solutions tailored to your business.",
+    "Struggling to grow your store? Our expert Shopify Developers deliver great Shopify Services to design, optimize and scale your brand for more sales and success.",
   keywords: [
     "Shopify Development ",
     "Services",

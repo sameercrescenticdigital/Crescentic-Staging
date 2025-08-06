@@ -1,7 +1,7 @@
 export const metadata = {
-  title: "React JS Web Development Company | Crescentic Digital",
+  title: "Smart & Scalable React Web Development Services",
   description:
-    "Scalable, fast, and secure web apps using React, Next.js, and modern JavaScript stacks. From SPAs to PWAs and full-stack builds.",
+    "Accelerate growth with our trusted React development services. Custom UI/UX, headless CMS and React Native solutions designed with clean code for real results.",
   keywords: [
     "React development services",
     "React web development services",
