@@ -47,25 +47,25 @@ export default function BlogSlider() {
   const cards = [
     {
       title: "Digital Solutions",
-      img: "/imgs/card-1.png",
+      img: "/imgs/digital-solution.png",
       link: "/services#digital-solutions",
       desc: `Build smarter experiences with the right tech. We offer complete digital solutions including web development and app development to help your business create better experiences, work smarter, move faster and stay ready for whatever comes next.`,
     },
     {
       title: "Digital Marketing",
-      img: "/imgs/card-2.png",
+      img: "/imgs/digital-marketing.png",
       link: "/services#digital-marketing",
       desc: `Reach more people. Get measurable results. Our digital marketing services cover SEO, SEM, social media, CRO, and email marketing to boost your visibility, attract the right audience, and grow your brand effectively.`,
     },
     {
       title: "Graphic Designing",
-      img: "/imgs/card-3.png",
+      img: "/imgs/graphic-designing.png",
       link: "/services#graphic-designing",
       desc: `Designs that speak, sell and stand out. Our graphic designing services turn ideas into visuals that connect instantly. From UI/UX to Figma prototypes, every design enhances experience and builds your brand presence.`,
     },
     {
       title: "AI Solutions",
-      img: "/imgs/card-4.png",
+      img: "/imgs/ai-solution.png",
       link: "/services#ai-solutions",
       desc: `AI-powered tools, seamless workflows and real-time insights. Our AI solutions use Generative AI, NLP and Robotic Process Automation to simplify work, boost efficiency and spark innovation across your business.`,
     },
