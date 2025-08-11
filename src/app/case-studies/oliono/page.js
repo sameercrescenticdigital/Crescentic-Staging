@@ -1,3 +1,5 @@
+/* eslint-disable react/no-unescaped-entities */
+
 import HeroCaseBanner from "@/app/components/global-components/hero-case-banner/herobanner";
 import React from "react";
 import OrangeBar2 from "@/app/components/global-components/orange-bar2/orangebar2";
