@@ -37,36 +37,42 @@ export default function Home() {
     <main className="min-h-screen flex flex-col">
       {/* === Hero Section with Background Video === */}
       <section className="relative w-full h-screen overflow-hidden">
-        {/* Background Video */}
+        {/* Background Video with Poster */}
         <video
           autoPlay
           muted
           loop
           playsInline
+          poster="/imgs/stage-bg.png" // <- Show instantly
           className="absolute top-0 left-0 w-full h-full object-cover z-0"
         >
-          <source src="/videos/video-bg.mp4" type="video/mp4" />
+          <source src="/videos/optimized-video.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
 
         {/* Overlay */}
         <div className="absolute inset-0 bg-black/50 z-10"></div>
-        <div
-          className="relative z-20 flex flex-col justify-center items-center h-full text-center text-white px-4"
-          data-aos="fade-up"
-        >
+
+        {/* LCP Elements: No AOS delay */}
+        <div className="relative z-20 flex flex-col justify-center items-center h-full text-center text-white px-4">
           <h1 className="text-4xl md:text-6xl max-w-3xl font-bold mb-4 text-white">
+            {/* Hidden full text for instant LCP */}
+            <span className="sr-only">
+              Innovation & Growth with Digital Transformation Consulting
+            </span>
             <TypewriterEffect
               text="Innovation & Growth with Digital Transformation Consulting"
-              speed={60} // typing speed (ms per char)
-              pause={8000} // pause after typing before restarting (in ms)
+              speed={60}
+              pause={8000}
             />
           </h1>
+
           <p className="text-lg md:text-xl max-w-xl mb-6">
             Get real results with digital transformation consulting that
             simplifies change and helps your business thrive in today’s digital
             world.
           </p>
+
           <Link
             href="/services"
             className="bg-orange-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-transparent hover:border hover:text-orange-600 transition"
@@ -92,6 +98,7 @@ export default function Home() {
       <section>
         <SpottedSlider />
       </section>
+
       <section
         className="relative w-full py-14 bg-white bg-cover bg-center overflow-hidden"
         style={{ backgroundImage: "url('/imgs/3d-bg.png')" }}
@@ -147,6 +154,7 @@ export default function Home() {
           </div>
         </div>
       </section>
+
       <GalaxySection />
       <section>
         <OrangeBar />
