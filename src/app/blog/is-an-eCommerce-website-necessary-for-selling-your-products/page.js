@@ -1,3 +1,5 @@
+/* eslint-disable react/no-unescaped-entities */
+
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import Image from "next/image";
 import MiniForm from "@/app/components/mini-form/miniform";
