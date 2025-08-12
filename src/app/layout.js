@@ -1,13 +1,9 @@
-// src/app/layout.js
 import { Outfit, Cairo } from 'next/font/google'
 import Script from 'next/script'
-import dynamic from 'next/dynamic'
 import './styles/globals.css'
-import Header from './components/global-components/header/header'
-import Footer from './components/global-components/footer/footer'
-import ClientWrapper from './ClientWrapper'
+import LayoutUI from './LayoutUI'
 
-// Load fonts with minimal blocking — only required subsets
+// Fonts — minimal subsets
 const outfit = Outfit({
   variable: '--font-outfit',
   subsets: ['latin'],
@@ -22,11 +18,11 @@ const cairo = Cairo({
 })
 
 export const metadata = {
-  title: ' Innovation & Growth with Digital Transformation Consulting',
+  title: 'Innovation & Growth with Digital Transformation Consulting',
   description:
     'Accelerate growth with Crescentic Digital. From design to marketing & AI, our digital transformation solutions build smart strategies that drive real results.',
   keywords:
-    'Digital Innovation,Digital Transformation Solutions,Digital Transformation Services,digital growth ,digital solutions,digital marketing,Graphic Designing,AI Solutions, Digital Transformation Consulting',
+    'Digital Innovation,Digital Transformation Solutions,Digital Transformation Services,digital growth,digital solutions,digital marketing,Graphic Designing,AI Solutions, Digital Transformation Consulting',
   icons: {
     icon: '/favicon.ico'
   },
@@ -43,16 +39,15 @@ export default function RootLayout ({ children }) {
       className={`${outfit.variable} ${cairo.variable}`}
     >
       <head>
-        {/* Preload hero image for faster LCP */}
+        {/* Preload hero image */}
         <link rel='preload' as='image' href='/imgs/stage-bg.png' />
-        {/* Preload fonts with crossorigin for better cache */}
+        {/* Preconnect fonts */}
         <link
           rel='preconnect'
           href='https://fonts.gstatic.com'
           crossOrigin=''
         />
       </head>
-
       <body>
         {/* GTM noscript fallback */}
         <noscript>
@@ -65,7 +60,7 @@ export default function RootLayout ({ children }) {
           />
         </noscript>
 
-        {/* Google Tag Manager — lazy load to avoid blocking */}
+        {/* Google Tag Manager */}
         <Script id='gtm-init' strategy='lazyOnload'>
           {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
             new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -74,7 +69,7 @@ export default function RootLayout ({ children }) {
           })(window,document,'script','dataLayer','GTM-WJW97GNV');`}
         </Script>
 
-        {/* Google Analytics — lazy load */}
+        {/* Google Analytics */}
         <Script
           src='https://www.googletagmanager.com/gtag/js?id=G-CMVSEDC2Z8'
           strategy='lazyOnload'
@@ -86,7 +81,7 @@ export default function RootLayout ({ children }) {
             gtag('config', 'G-CMVSEDC2Z8');`}
         </Script>
 
-        {/* Sender.net — load only after full page load */}
+        {/* Sender.net */}
         <Script id='sender-init' strategy='lazyOnload'>
           {`(function(s,e,n,d,er){
             s['Sender']=er;s[er]=s[er]||function(){(s[er].q=s[er].q||[]).push(arguments)},
@@ -96,16 +91,10 @@ export default function RootLayout ({ children }) {
             sender('1aca57c4a45118');`}
         </Script>
 
-        <Header />
+        {/* Layout UI (all client components) */}
+        <LayoutUI>{children}</LayoutUI>
 
-        <main className='main-wrapper'>
-          <ClientWrapper />
-          {children}
-        </main>
-
-        <Footer />
-
-        {/* Lazy-load background video AFTER page is interactive */}
+        {/* Lazy background video */}
         <Script id='lazy-video-loader' strategy='afterInteractive'>
           {`document.addEventListener('DOMContentLoaded', function(){
               const video = document.createElement('video');

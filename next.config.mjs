@@ -6,27 +6,34 @@ const withBundleAnalyzer = bundleAnalyzer({
 
 /** @type {import('next').NextConfig} */
 const nextConfig = withBundleAnalyzer({
+  // Reduce runtime memory usage
+  output: 'standalone',
+
+  // Disable server-side image optimization to save memory
   images: {
+    unoptimized: true,
     formats: ['image/avif', 'image/webp']
   },
+
+  // Avoid large source maps in production
+  productionBrowserSourceMaps: false,
+
   experimental: {
-    optimizeCss: true, // Minifies Tailwind CSS
-    scrollRestoration: true // Restores scroll position on navigation
+    optimizeCss: true, // keeps Tailwind CSS minimal
+    scrollRestoration: true
   },
+
   async headers () {
     return [
       {
-        // Cache static files aggressively
+        // Cache static assets aggressively
         source: '/_next/static/(.*)',
         headers: [
-          {
-            key: 'Cache-Control',
-            value: 'public, max-age=31536000, immutable'
-          }
+          { key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }
         ]
       },
       {
-        // Security headers for all routes
+        // Apply security headers site-wide
         source: '/(.*)',
         headers: [
           {
