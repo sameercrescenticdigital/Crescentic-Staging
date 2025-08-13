@@ -10,71 +10,97 @@ const BlogGridSection = () => {
       title: "The Role of Staff Augmentation in Driving Business Growth",
       img: "/imgs/blog/card-img1.png",
       link: "/blog/the-role-of-staff-augmentation-in-driving-growth",
-      excerpt:
-        "If you run a growing business or manage a digital team, you’ve probably faced this dilemma",
     },
     {
       title: "Staying Ahead: Magento eCommerce Trends to Watch in 2024",
       img: "/imgs/blog/card-img2.png",
       link: "/blog/magento-ecommerce-trends-to-watch-in-2024",
-      excerpt:
-        "In the world of online shopping, staying ahead of the curve can make or break a business.",
     },
     {
-      title:
-        "Why Monthly Website Maintenance with Crescentic is Essential",
+      title: "Why Monthly Website Maintenance with Crescentic is Essential",
       img: "/imgs/blog/card-img3.png",
       link: "/blog/why-monthly-website-maintenance-with-crescentic-is-essential",
-      excerpt:
-        "Imagine you’re running a beautiful shop in the heart of a busy city.",
     },
     {
-      title:
-        "Building a WordPress Website Using AI: A Step-by-Step Guide",
+      title: "Building a WordPress Website Using AI: A Step-by-Step Guide",
       img: "/imgs/blog/card-img4.png",
       link: "/blog/building-a-wordPress-website-using-ai-a-step-by-step-guide",
-      excerpt:
-        "Making a website used to seem like a complex process that involved coding, developing and optimizing.",
     },
     {
-      title:
-        "Is an eCommerce Website Necessary for Selling Your Products?",
+      title: "Is an eCommerce Website Necessary for Selling Your Products?",
       img: "/imgs/blog/card-img5.png",
       link: "/blog/is-an-eCommerce-website-necessary-for-selling-your-products",
-      excerpt:
-        "Most entrepreneurs wake up one morning and wonder, Do I really need my own online store?",
     },
     {
-      title:
-        "Boosting Sales with Podcasts: A Growth Strategy for Businesses",
+      title: "Boosting Sales with Podcasts: A Growth Strategy for Businesses",
       img: "/imgs/blog/card-img6.png",
       link: "/blog/boosting-sales-with-podcasts-a-growth-strategy-for-businesses",
-      excerpt:
-        "Podcasts have grown into effective tools for companies trying to connect, convert and expand.",
     },
     {
-      title:
-        "The Impact of Digital Marketing on eCommerce Business",
+      title: "The Impact of Digital Marketing on eCommerce Business",
       img: "/imgs/blog/card-img7.png",
       link: "/blog/the-impact-of-digital-marketing-on-eCommerce-business",
-      excerpt:
-        "Operating an eCommerce company without digital marketing is like setting up shop in the middle of nowhere.",
     },
     {
-      title:
-        "The Impact of Social Media on Retention: Why It Works",
+      title: "The Impact of Social Media on Retention: Why It Works",
       img: "/imgs/blog/card-img8.png",
       link: "/blog/the-impact-of-social-media-on-retention-why-it-works",
-      excerpt:
-        "In today’s digital world, social media is essential for growth and engagement. It’s more than posting content.",
     },
     {
       title:
         "Why White Label Services Might Be the Best Investment for Your Business",
       img: "/imgs/blog/card-img9.png",
       link: "/blog/why-white-label-services-might-be-the-best-investment-for-your-business",
-      excerpt:
-        "Companies today are looking for ways to save time, reduce costs, and expand their service offerings.",
+    },
+    {
+      title: "Magento Security Patches eCommerce Owners Should Implement",
+      img: "/imgs/blog/card-img10.png",
+      link: "/blog/magento-security-patches-eCommerce-owners-should-implement",
+    },
+    {
+      title: "How do you permit maintenance mode on your Shopify website?",
+      img: "/imgs/blog/card-img11.png",
+      link: "/blog/how-do-you-permit-maintenance-mode-on-your-shopify-website",
+    },
+    {
+      title: "How to Change Font on Squarespace & Add Custom Font?",
+      img: "/imgs/blog/card-img12.png",
+      link: "/blog/how-to-change-font-on-squarespace-&-add-custom-font",
+    },
+    {
+      title: "Sustainable and Eco-Friendly UI UX Design Practices",
+      img: "/imgs/blog/card-img13.png",
+      link: "/blog/sustainable-and-eco-friendly-ui-ux-design-practices",
+    },
+    {
+      title: "Are Figma Prototypes the Ultimate Presentation Tool?",
+      img: "/imgs/blog/card-img14.png",
+      link: "/blog/are-figma-prototypes-the-ultimate-presentation-tool",
+    },
+    {
+      title: "How can UI UX design best practices help build trust ",
+      img: "/imgs/blog/card-img15.png",
+      link: "/blog/how-can-ui-ux-design-best-practices-help-build-trust",
+    },
+    {
+      title: "The What, Why, & How of SEO vs SEM for Your Brand",
+      img: "/imgs/blog/card-img16.png",
+      link: "/blog/the-what-why-&-how-of-seo-vs-sem-for-your-brand",
+    },
+    {
+      title: "How to Run a Social Media Campaign for Maximum Results",
+      img: "/imgs/blog/card-img17.png",
+      link: "/blog/how-to-run-a-social-media-campaign-for-maximum-results",
+    },
+    {
+      title: "Meet Gemini AI! Discover What’s New & Better Than Before",
+      img: "/imgs/blog/card-img18.png",
+      link: "/blog/meet-gemini-ai-discover-whats-new-&-better-than-before",
+    },
+    {
+      title: "Best Platforms & Approaches to Boost B2B Lead Generation",
+      img: "/imgs/blog/card-img19.png",
+      link: "/blog/best-platforms-&-approaches-to-boost-b2b-lead-generation",
     },
   ];
 
@@ -88,7 +114,10 @@ const BlogGridSection = () => {
               key={idx}
               className="block group transition-transform duration-300 hover:scale-[1.02]"
             >
-              <div className="rounded-lg overflow-hidden shadow-md" data-aos="flip-up">
+              <div
+                className="rounded-lg overflow-hidden shadow-md"
+                data-aos="flip-up"
+              >
                 <Image
                   src={item.img}
                   width={394}
