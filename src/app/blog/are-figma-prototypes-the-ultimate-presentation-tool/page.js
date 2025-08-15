@@ -167,7 +167,7 @@ export default function BlogInner() {
                   User journey mapping, as highlighted by research from{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
-                    href="https://www.crescenticdigital.com/services/shopify-development"
+                    href="https://www.nngroup.com/articles/journey-mapping-101/"
                   >
                     {" "}
                     Nielsen Norman Group
@@ -198,8 +198,15 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3 mb-2">
                   Clear communication and High Fidelity Mockups during the
                   design process ensure final products align with your vision
-                  and user needs. Check out our ui ux design services to ensure
-                  pixel-perfect results every time.
+                  and user needs. Check out our{" "}
+                  <a
+                    style={{ color: "#ff7200", fontWeight: "bold" }}
+                    href="https://www.crescenticdigital.com/services/ui-ux-design"
+                  >
+                    {" "}
+                    ui ux design services
+                  </a>{" "}
+                  to ensure pixel-perfect results every time.
                 </p>
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   Early Usability Testing for Smarter Product Design

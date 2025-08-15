@@ -136,11 +136,19 @@ export default function BlogInner() {
                   stop these threats before they do damage.
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-5">
-                  The CISA Alert on Adobe & Magento vulnerabilities (April 2024)
-                  highlighted how critical some of these patches are, especially
-                  when it comes to cross-site scripting (XSS) and command
-                  injection. Ignoring such warnings can leave your store exposed
-                  to real-world threats.
+                  The{" "}
+                  <a
+                    style={{ color: "#ff7200", fontWeight: "bold" }}
+                    href="https://socradar.io/cisa-highlights-critical-adobe-security-updates-for-acrobat-magento-and-more/"
+                  >
+                    {" "}
+                    CISA Alert
+                  </a>{" "}
+                  on Adobe & Magento vulnerabilities (April 2024) highlighted
+                  how critical some of these patches are, especially when it
+                  comes to cross-site scripting (XSS) and command injection.
+                  Ignoring such warnings can leave your store exposed to
+                  real-world threats.
                 </p>
                 <Image
                   src="/imgs/blogs/blog11-1.png"
@@ -187,11 +195,19 @@ export default function BlogInner() {
                 </ul>
 
                 <p className="text-[19px] text-black mb-2">
-                  The Sucuri Blog’s Quick Guide to Magento Security Patches
-                  (March 2025) breaks down how these patches differ from full
-                  version upgrades and includes a step-by-step installation
-                  guide. It’s a helpful reference for any store owner looking to
-                  boost site security the right way.
+                  The{" "}
+                  <a
+                    style={{ color: "#ff7200", fontWeight: "bold" }}
+                    href="https://blog.sucuri.net/2025/03/quick-guide-to-magento-security-patches.html"
+                  >
+                    {" "}
+                    Sucuri Blog’s
+                  </a>{" "}
+                  Quick Guide to Magento Security Patches (March 2025) breaks
+                  down how these patches differ from full version upgrades and
+                  includes a step-by-step installation guide. It’s a helpful
+                  reference for any store owner looking to boost site security
+                  the right way.
                 </p>
                 <Image
                   src="/imgs/blogs/blog11-2.png"
@@ -237,6 +253,31 @@ export default function BlogInner() {
                   className="object-fit-cover main-cs-img2 rounded"
                   alt="Hero Image"
                 />
+                <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
+                  Work with a Skilled Magento Developer
+                </h2>
+                <p className="text-[19px] text-black mt-3 mb-2">
+                  Not sure how to apply these patches yourself? That’s where a
+                  skilled Magento developer becomes essential. They back up your
+                  store, test patches in a staging environment, and ensure
+                  everything works properly before making updates live on your
+                  site.
+                </p>
+                <p className="text-[19px] text-black mt-3 mb-2">
+                  At Crescentic Digital, our certified Magento developers go
+                  beyond basic patching. We perform complete security audits to
+                  protect your store from advanced threats. As Lounge Lizard
+                  suggests, proactive maintenance helps you stay secure without
+                  waiting for problems to appear first. Explore{" "}
+                  <a
+                    style={{ color: "#ff7200", fontWeight: "bold" }}
+                    href="https://www.crescenticdigital.com/services/magento-development"
+                  >
+                    {" "}
+                    our Magento development
+                  </a>{" "}
+                  services to see how we can help.
+                </p>
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   How Often Should You Apply Security Patches?
                 </h2>
@@ -324,8 +365,15 @@ export default function BlogInner() {
                   lifting so you can focus on growing your business.
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-2">
-                  And if you need help right now, get in touch with Crescentic
-                  Digital to secure your store and protect your future.
+                  And if you need help right now, get in touch with{" "}
+                  <a
+                    style={{ color: "#ff7200", fontWeight: "bold" }}
+                    href="https://www.crescenticdigital.com/contact#contact-section"
+                  >
+                    {" "}
+                    Crescentic Digital
+                  </a>{" "}
+                  to secure your store and protect your future.
                 </p>
               </div>
               <div className="w-full lg:w-1/3 px-4" data-aos="fade-left">
