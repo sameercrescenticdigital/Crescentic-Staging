@@ -207,50 +207,50 @@ export default function BlogInner() {
                   show professionalism and boost engagement, especially when
                   handled through maintenance mode.
                 </p>
-                <table className="table-auto border-collapse border border-gray-300 w-full">
+                <table className="table-auto border-collapse border border-white w-full">
                   <thead>
                     <tr>
-                      <th className="border border-gray-300 px-4 py-2 bg-orange-300 text-left">
+                      <th className="border border-white px-4 py-2 bg-orange-600 text-left">
                         Tip
                       </th>
-                      <th className="border border-gray-300 px-4 py-2 bg-orange-300 text-left">
+                      <th className="border border-white px-4 py-2 bg-orange-600 text-left">
                         Description
                       </th>
                     </tr>
                   </thead>
                   <tbody>
                     <tr>
-                      <td className="border border-gray-300 px-4 py-2">
+                      <td className="border border-white bg-orange-200 px-4 py-2">
                         Launch Countdown
                       </td>
-                      <td className="border border-gray-300 px-4 py-2">
+                      <td className="border border-white bg-orange-200 px-4 py-2">
                         Display a timer that shows when your site will be live
                         again.
                       </td>
                     </tr>
                     <tr>
-                      <td className="border border-gray-300 px-4 py-2">
+                      <td className="border border-white bg-orange-200 px-4 py-2">
                         Email or Promo Subscription
                       </td>
-                      <td className="border border-gray-300 px-4 py-2">
+                      <td className="border border-white bg-orange-200 px-4 py-2">
                         Allow users to sign up for updates or special offers
                         when the site returns.
                       </td>
                     </tr>
                     <tr>
-                      <td className="border border-gray-300 px-4 py-2">
+                      <td className="border border-white bg-orange-200 px-4 py-2">
                         Customer Support Contact
                       </td>
-                      <td className="border border-gray-300 px-4 py-2">
+                      <td className="border border-white bg-orange-200 px-4 py-2">
                         Share your email or contact form so users can still
                         reach you with questions.
                       </td>
                     </tr>
                     <tr>
-                      <td className="border border-gray-300 px-4 py-2">
+                      <td className="border border-white bg-orange-200 px-4 py-2">
                         Social Media Links
                       </td>
-                      <td className="border border-gray-300 px-4 py-2">
+                      <td className="border border-white bg-orange-200 px-4 py-2">
                         Add links to your socials to stay connected and share
                         updates in real-time.
                       </td>
