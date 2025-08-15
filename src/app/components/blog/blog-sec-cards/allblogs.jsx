@@ -78,7 +78,7 @@ const BlogGridSection = () => {
       link: "/blog/are-figma-prototypes-the-ultimate-presentation-tool",
     },
     {
-      title: "How can UI UX design best practices help build trust ",
+      title: "How can UI/UX design best practices help build trust ",
       img: "/imgs/blog/card-img15.png",
       link: "/blog/how-can-ui-ux-design-best-practices-help-build-trust",
     },

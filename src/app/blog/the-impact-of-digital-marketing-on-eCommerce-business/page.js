@@ -7,9 +7,11 @@ import Link from "next/link";
 import React from "react";
 
 export const metadata = {
-  title: "How Digital Marketing Shapes eCommerce Business in 2025",
+  title: "The Impact of Digital Marketing on eCommerce Business",
   description:
-    "Discover how digital marketing drives growth for eCommerce businesses, from B2B and B2C strategies to essential tools like SEO, content and social media.",
+    "Explore how digital marketing services grow companies, covering types of digital marketing, B2B and B2C strategies and tools like SEO, content and social media.",
+  keywords:
+    "types of digital marketing,Digital Marketing Services,b2b digital marketing,B2C Digital Marketing,what is digital marketing,why is digital marketing important,social media services,eCommerce Business",
 };
 
 export default function BlogInner() {
@@ -17,7 +19,8 @@ export default function BlogInner() {
     <>
       <BlogDetailBanner
         title="The Impact of Digital Marketing on eCommerce Business"
-        description="To be honest, operating an eCommerce company in the modern day without a strong digital marketing strategy is like setting up shop in the middle of nowhere. Sure, your products may be great, but if no one knows where to find them, what’s the point?"
+        description="To be honest, operating an eCommerce business in the modern day without a strong digital marketing strategy is like setting up shop in the middle of nowhere. Sure, your products may be great, but if no one knows where to find them, what’s the point?
+"
         imagePath="/imgs/blogs/The-Impact-of-Digital-Marketing-on-eCommerce-Business.png"
         link="#blog-section"
         containerClass=""
@@ -38,13 +41,13 @@ export default function BlogInner() {
 
                 <div className="bg-[#f4f4f4] p-5 rounded-lg">
                   <h2 className="text-black mb-3 font-bold text-[34px]">
-                    Essential Insights
+                    Key Takeaways: What You'll Learn in This Blog
                   </h2>
                   <ul className="text-black space-y-4">
                     <li className="text-lg font-bold">
                       What is Digital Marketing, Really?:
                       <p className="text-[19px] text-black font-normal">
-                        Digital marketing means more than online ads, it's
+                        Digital marketing means more than online ads, its
                         strategy, storytelling and customer engagement.
                       </p>
                     </li>
@@ -77,11 +80,11 @@ export default function BlogInner() {
                       </p>
                     </li>
                     <li className="text-lg font-bold">
-                      Final Thoughts:
+                      Final Thoughts: Digital Marketing Services are the Growth
+                      Engine:
                       <p className="text-[19px] text-black font-normal">
-                        Digital Marketing is the Growth Engine: In 2025 digital
-                        marketing fuels growth, it is essential for long-term
-                        success.
+                        In 2025 digital marketing fuels growth, it is essential
+                        for long-term success.
                       </p>
                     </li>
                   </ul>
@@ -91,11 +94,14 @@ export default function BlogInner() {
                 </h2>
                 <p className="text-[19px] text-black">
                   Before diving into strategies, let’s unpack the basics. So,
-                  what is digital marketing? It’s the use of digital channels
-                  like search engines, websites, social media, email and mobile
-                  apps to promote products or services. Instead of traditional
-                  billboards or flyers, businesses now run Instagram campaigns,
-                  optimize Google ads or create email drip sequences to attract
+                  what is digital marketing?
+                </p>
+                <p className="text-[19px] text-black mt-3 mb-5">
+                  It’s the use of digital channels like search engines,
+                  websites, social media, email and mobile apps to promote
+                  products or services. Instead of traditional billboards or
+                  flyers, businesses now run Instagram campaigns, optimize
+                  Google ads or create email drip sequences to attract
                   customers.
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-5">
@@ -158,13 +164,18 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3 mb-5">
                   Simply, digital marketing enables an eCommerce business to
                   stay competitive with major competitors without having a huge
-                  budget.
+                  budget. Want tailored strategies that fit your business?
+                  Explore{" "}
+                  <a
+                    style={{ color: "#ff7200", fontWeight: "bold" }}
+                    href="https://www.crescenticdigital.com/"
+                  >
+                    {" "}
+                    Crescentic Digital
+                  </a>{" "}
+                  to see how we help brands grow online.
                 </p>
-                <p className="text-[19px] text-black mt-3 mb-5">
-                  Want tailored strategies that fit your business? Explore
-                  Crescentic Digital’s Digital Marketing Services to see how we
-                  help brands grow online.
-                </p>
+
                 <Image
                   src="/imgs/blogs/blog8-2.png"
                   width={850}
@@ -177,8 +188,9 @@ export default function BlogInner() {
                 </h2>
                 <p className="text-[19px] text-black mb-2">
                   When it comes to selling online, not every marketing type fits
-                  every product or brand. So let’s break down the types of
-                  digital marketing most useful for eCommerce businesses:
+                  every product or brand. So let’s break down the{" "}
+                  <span className="font-bold">types of digital marketing </span>
+                  most useful for eCommerce companies:
                 </p>
                 <Image
                   src="/imgs/blogs/blog8-3.png"
@@ -191,12 +203,17 @@ export default function BlogInner() {
                   Let’s say you run a skincare brand. Creating skincare routine
                   videos (content marketing), running Google Ads (SEM) and
                   sending discount emails to new customers (email marketing) are
-                  practical, cost-effective ways to grow.
-                </p>
-                <p className="text-[19px] text-black mt-3 mb-2">
-                  Want to go further? Use tools like Google Trends to discover
-                  which product categories are trending and align your marketing
-                  accordingly.
+                  practical, cost-effective ways to grow. Want to go further?
+                  Use tools like{" "}
+                  <a
+                    style={{ color: "#ff7200", fontWeight: "bold" }}
+                    href="https://trends.google.com/trends/"
+                  >
+                    {" "}
+                    Google Trends
+                  </a>{" "}
+                  to discover which product categories are trending and align
+                  your marketing accordingly.
                 </p>
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   Difference Between B2B and B2C Digital Marketing
@@ -206,9 +223,9 @@ export default function BlogInner() {
                   why understanding the distinction between B2B digital
                   marketing and B2C is crucial.
                 </p>
-                <h4 className="font-bold text-lg mb-2 mt-4 text-black">
+                <h3 className="font-bold text-lg mb-2 mt-3 text-black">
                   B2B Digital Marketing
-                </h4>
+                </h3>
                 <p className="text-[19px] text-black">
                   In B2B Digital Marketing if you sell wholesale or business
                   supplies, your tone and strategy will lean professional.
@@ -226,9 +243,9 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3 mb-2">
                   B2B is about building relationships and trust over time.
                 </p>
-                <h4 className="text-lg font-bold mb-2 mt-4 text-black">
+                <h3 className="text-lg font-bold mb-2 mt-4 text-black">
                   B2C Digital Marketing
-                </h4>
+                </h3>
                 <p className="text-[19px] text-black mt-3 mb-2">
                   In B2C Digital Marketing, fast connection and emotional appeal
                   are the goals for direct-to-consumer companies, such as those
@@ -244,10 +261,11 @@ export default function BlogInner() {
                 </ul>
 
                 <p className="text-[19px] text-black mt-3 mb-2">
-                  The best eCommerce businesses blend both approaches if they
-                  serve mixed audiences. At Crescentic Digital, we help our
-                  clients balance this through customized campaigns that hit the
-                  right note with the right buyer.
+                  A best <span className="font-bold">eCommerce business</span>{" "}
+                  blends both approaches if they serve mixed audiences. At
+                  Crescentic Digital, we help our clients balance this through
+                  customized campaigns that hit the right note with the right
+                  buyer.
                 </p>
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   Boosting Conversions with Social Media Services
@@ -283,19 +301,40 @@ export default function BlogInner() {
                 </ul>
 
                 <p className="text-[19px] text-black mt-3 mb-3">
-                  Want to see this in action? Check out Glossier’s Instagram. It
-                  is a prime example of using social content to boost both sales
-                  and brand image.
+                  Want to see this in action? This guide from{" "}
+                  <a
+                    style={{ color: "#ff7200", fontWeight: "bold" }}
+                    href="https://skillfloor.com/blog/the-effects-of-digital-marketing-on-e-commerce-sales"
+                  >
+                    {" "}
+                    Skillfloor
+                  </a>{" "}
+                  explores how SEO, social media, and email marketing work
+                  together to drive traffic and conversions for eCommerce
+                  brands.
                 </p>
                 <p className="text-[19px] text-black mb-3">
                   For businesses just getting started or looking to scale,
-                  Crescentic Digital offers social media services tailored to
-                  match your voice and convert your followers.
+                  Crescentic Digital offers{" "}
+                  <a
+                    style={{ color: "#ff7200", fontWeight: "bold" }}
+                    href="https://www.crescenticdigital.com/services/social-media-management"
+                  >
+                    {" "}
+                    social media management services
+                  </a>{" "}
+                  tailored to match your voice and convert your followers.
                 </p>
 
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
-                  Final Thoughts: Digital Marketing is the Growth Engine
+                  Final Thoughts: Digital Marketing Services are the Growth
+                  Engine
                 </h2>
+                <p className="text-[19px] text-black  mt-3 mb-3">
+                  If you are an eCommerce business and have not yet made an
+                  investment in digital marketing services, you are not only
+                  falling behind but also invisible to your clients.
+                </p>
                 <p className="text-[19px] text-black  mt-3 mb-3">
                   Digital marketing isn’t a trend. It’s the engine that powers
                   modern commerce. From SEO to email, social media to influencer
