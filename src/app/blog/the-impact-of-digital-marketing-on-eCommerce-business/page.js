@@ -188,9 +188,8 @@ export default function BlogInner() {
                 </h2>
                 <p className="text-[19px] text-black mb-2">
                   When it comes to selling online, not every marketing type fits
-                  every product or brand. So let’s break down the{" "}
-                  <span className="font-bold">types of digital marketing </span>
-                  most useful for eCommerce companies:
+                  every product or brand. So let’s break down the types of
+                  digital marketing most useful for eCommerce companies:
                 </p>
                 <Image
                   src="/imgs/blogs/blog8-3.png"
@@ -261,11 +260,10 @@ export default function BlogInner() {
                 </ul>
 
                 <p className="text-[19px] text-black mt-3 mb-2">
-                  A best <span className="font-bold">eCommerce business</span>{" "}
-                  blends both approaches if they serve mixed audiences. At
-                  Crescentic Digital, we help our clients balance this through
-                  customized campaigns that hit the right note with the right
-                  buyer.
+                  A best eCommerce business blends both approaches if they serve
+                  mixed audiences. At Crescentic Digital, we help our clients
+                  balance this through customized campaigns that hit the right
+                  note with the right buyer.
                 </p>
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   Boosting Conversions with Social Media Services

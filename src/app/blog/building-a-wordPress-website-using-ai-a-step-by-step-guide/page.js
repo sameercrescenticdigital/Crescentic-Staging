@@ -244,7 +244,7 @@ export default function BlogInner() {
                   you can do a lot on your own.
                 </p>
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
-                  Using AI-Powered Tools to Speed Things Up
+                  Using AI Powered Tools to Speed Things Up
                 </h2>
                 <Image
                   src="/imgs/blogs/blog5-4.png"

@@ -174,12 +174,11 @@ export default function BlogInner() {
                   That’s where lead generation services come in.
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-5">
-                  Lead generation services like the ones offered by{" "}
-                  <span className="font-bold">Crescentic Digital</span> can help
-                  you build a solid lead list, handle outreach, and even follow
-                  up with prospects. Our clients often come to us because
-                  they’ve spent hours trying to connect with leads but with very
-                  little success.
+                  Lead generation services like the ones offered by Crescentic
+                  Digital can help you build a solid lead list, handle outreach,
+                  and even follow up with prospects. Our clients often come to
+                  us because they’ve spent hours trying to connect with leads
+                  but with very little success.
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-5">
                   Outsourcing to experts helps you get better results without
@@ -307,11 +306,8 @@ export default function BlogInner() {
                 <ul className="text-black space-y-4 list-disc pl-5">
                   <li className="text-lg">
                     <p className="text-[19px] text-base mt-1">
-                      Use{" "}
-                      <span className="font-bold">
-                        LinkedIn Sales Navigator
-                      </span>{" "}
-                      to build a list of 500 targeted companies.
+                      Use LinkedIn Sales Navigator to build a list of 500
+                      targeted companies.
                     </p>
                   </li>
 

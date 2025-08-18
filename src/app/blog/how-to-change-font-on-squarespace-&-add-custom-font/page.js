@@ -103,9 +103,8 @@ export default function BlogInner() {
                         Final Thoughts:
                       </span>
                       <p className="text-[19px] text-base mt-1">
-                        Proper font use enhances your brand’s
-                        professionalism—test, optimize, and consider expert help
-                        when needed.
+                        Proper font use enhances your brand’s professionalism,
+                        test, optimize, and consider expert help when needed.
                       </p>
                     </li>
                   </ul>
@@ -119,6 +118,9 @@ export default function BlogInner() {
                   Changing fonts is as easy as heading to the{" "}
                   <span className="font-bold">Design</span> section of your
                   dashboard.
+                </p>
+                <p className="text-[19px] text-black mt-2 mb-5">
+                  Here’s how you can get started:
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-5">
                   1. Go to your Squarespace website dashboard
@@ -295,11 +297,7 @@ export default function BlogInner() {
                   It just takes a few extra steps to implement.
                 </p>
                 <p className="text-[19px] text-black mb-4">
-                  Here’s{" "}
-                  <span className="font-bold">
-                    how to change font on Squarespace
-                  </span>
-                  and add a custom one:
+                  Here’s how to change font on Squarespace and add a custom one:
                 </p>
                 <p className="text-[19px] text-black mb-4">
                   1. Go to Design / Custom CSS
@@ -432,8 +430,7 @@ export default function BlogInner() {
                   Whether you’re experimenting with Squarespace fonts, adjusting
                   colors of your website or uploading your own custom font file,
                   make sure everything works smoothly on desktop and mobile. And
-                  when in doubt, trust a team with real{" "}
-                  <span>Squarespace development</span>
+                  when in doubt, trust a team with real Squarespace development
                   experience to guide you through it.
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-4">

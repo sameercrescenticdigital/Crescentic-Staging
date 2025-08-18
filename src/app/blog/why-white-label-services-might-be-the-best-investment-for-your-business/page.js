@@ -179,12 +179,10 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mb-2">
                   When businesses partner with a service provider, they often
                   need additional resources to manage the new services or
-                  products. This is where{" "}
-                  <span className="font-bold">staff augmentation</span> comes
-                  into play. Augmentation allows businesses to temporarily hire
-                  skilled professionals to handle specific tasks or roles,
-                  without the long-term commitment of hiring full-time
-                  employees.
+                  products. This is where staff augmentation comes into play.
+                  Augmentation allows businesses to temporarily hire skilled
+                  professionals to handle specific tasks or roles, without the
+                  long-term commitment of hiring full-time employees.
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-2">
                   For example, if your business is launching a new product line
@@ -254,11 +252,17 @@ export default function BlogInner() {
                 </h2>
                 <p className="text-[19px] text-black mt-3 mb-2">
                   At Crescentic Digital, we understand the power of leveraging
-                  white label services to streamline operations and drive
-                  business growth. Whether you’re looking for cost-effective
-                  solutions, faster product development, or enhanced customer
-                  offerings, this service can be the game-changer your business
-                  needs.
+                  <a
+                    style={{ color: "#ff7200", fontWeight: "bold" }}
+                    href="https://www.crescenticdigital.com/"
+                  >
+                    {" "}
+                    white label services
+                  </a>{" "}
+                  to streamline operations and drive business growth. Whether
+                  you’re looking for cost-effective solutions, faster product
+                  development, or enhanced customer offerings, this service can
+                  be the game-changer your business needs.
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-2">
                   <a

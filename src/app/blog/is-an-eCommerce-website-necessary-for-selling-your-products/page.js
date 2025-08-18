@@ -206,10 +206,17 @@ export default function BlogInner() {
                   real-time. You are now planning rather than assuming.
                 </p>
                 <p className="text-black text-[19px] mt-3 mb-2">
-                  At Crescentic Digital’s Marketing Solutions, we work with
-                  businesses to create marketing strategies that convert.
-                  Driving traffic to your own website makes everything simpler
-                  and more efficient, from sponsored ads to content production.
+                  At Crescentic Digital, we work with businesses to create
+                  <a
+                    style={{ color: "#ff7200", fontWeight: "bold" }}
+                    href="https://www.crescenticdigital.com/services"
+                  >
+                    {" "}
+                    marketing strategies
+                  </a>{" "}
+                  that convert. Driving traffic to your own website makes
+                  everything simpler and more efficient, from sponsored ads to
+                  content production.
                 </p>
                 <p className="text-black text-[19px] mt-3 mb-2">
                   At Crescentic Digital, we work with businesses to create

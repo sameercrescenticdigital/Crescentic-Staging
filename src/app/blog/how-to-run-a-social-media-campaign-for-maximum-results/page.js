@@ -349,10 +349,8 @@ export default function BlogInner() {
                   To make sure your social media marketing campaign resonates
                   with your audience, do some research. Look at their
                   demographics, interests and what type of content they engage
-                  with. You can use tools like{" "}
-                  <span className="font-bold">Facebook Insights</span> or{" "}
-                  <span className="font-bold">Instagram Analytics</span> to
-                  learn more about your audience’s behavior.
+                  with. You can use tools like Facebook Insights or Instagram
+                  Analytics to learn more about your audience’s behavior.
                 </p>
                 <h3 className="text-[30px] mt-5 text-black font-bold mb-3">
                   2. Set a Budget
