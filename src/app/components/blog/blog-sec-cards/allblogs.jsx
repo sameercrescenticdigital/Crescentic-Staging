@@ -42,9 +42,9 @@ const BlogGridSection = () => {
       link: "/blog/the-impact-of-digital-marketing-on-eCommerce-business",
     },
     {
-      title: "The Impact of Social Media on Retention: Why It Works",
+      title: "Why Is Social Media Good for Customer Retention and Loyalty?",
       img: "/imgs/blog/card-img8.png",
-      link: "/blog/the-impact-of-social-media-on-retention-why-it-works",
+      link: "/blog/why-is-social-media-good-for-customer-retention-and-loyalty",
     },
     {
       title:

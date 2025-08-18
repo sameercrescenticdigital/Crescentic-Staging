@@ -129,9 +129,8 @@ export default function BlogInner() {
                   visibility on search engines like Google, Bing and Yahoo. It
                   involves optimizing various aspects of your website, such as
                   content, keywords and site structure, to make it more
-                  search-engine friendly. The ultimate goal of{" "}
-                  <span className="font-bold">SEO</span> is to increase organic
-                  traffic on your website.
+                  search-engine friendly. The ultimate goal of SEO is to
+                  increase organic traffic on your website.
                 </p>
                 <Image
                   src="/imgs/blogs/blog17-1.png"
@@ -144,10 +143,9 @@ export default function BlogInner() {
                   Different Types of SEO You Should Know
                 </h2>
                 <p className="text-[19px] text-black mt-3 mb-5">
-                  To dive deeper, there are several different{" "}
-                  <span className="font-bold">types of SEO</span> that each play
-                  a vital role in improving your search rankings. Some of the
-                  main types include:
+                  To dive deeper, there are several different types of SEO that
+                  each play a vital role in improving your search rankings. Some
+                  of the main types include:
                 </p>
                 <ul className="text-black space-y-4 list-disc pl-5">
                   <li className="text-lg">
@@ -253,13 +251,12 @@ export default function BlogInner() {
                   When to Use SEO
                 </h3>
                 <p className="text-[19px] text-black mb-4">
-                  <span className="font-bold">SEO</span> is the best choice if
-                  you're looking for long-term growth and sustainable traffic.
-                  It may take time to see results, but once you rank for the
-                  right keywords, the traffic you receive can be consistent and
-                  organic. It’s a great choice for businesses with a steady
-                  product or service offering that doesn't require immediate
-                  results.
+                  SEO is the best choice if you're looking for long-term growth
+                  and sustainable traffic. It may take time to see results, but
+                  once you rank for the right keywords, the traffic you receive
+                  can be consistent and organic. It’s a great choice for
+                  businesses with a steady product or service offering that
+                  doesn't require immediate results.
                 </p>
                 <h3 className="text-[30px] mt-5 text-black font-bold mb-3">
                   When to Use SEM

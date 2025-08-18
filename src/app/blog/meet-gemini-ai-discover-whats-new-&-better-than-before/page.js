@@ -298,7 +298,7 @@ export default function BlogInner() {
                 </h2>
                 <p className="text-[19px] text-black mt-3 mb-2">
                   Let’s take some real-life examples from our clients at
-                  <span className="font-bold">Crescentic Digital</span>.
+                  Crescentic Digital.
                 </p>
                 <ul className="text-black space-y-4 list-disc pl-5">
                   <li className="text-lg">

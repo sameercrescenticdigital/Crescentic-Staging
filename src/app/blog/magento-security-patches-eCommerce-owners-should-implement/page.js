@@ -168,28 +168,27 @@ export default function BlogInner() {
                   <li className="text-lg font-semibold">
                     Security patches
                     <span className="block text-base font-normal text-gray-700 mt-1">
-                      – Fix security vulnerabilities and prevent common attacks
+                      Fix security vulnerabilities and prevent common attacks
                       like SQL injection or XSS (cross-site scripting)
                     </span>
                   </li>
                   <li className="text-lg font-semibold">
                     Performance patches
                     <span className="block text-base font-normal text-gray-700 mt-1">
-                      – Improve the speed and efficiency of your store
+                      Improve the speed and efficiency of your store
                     </span>
                   </li>
                   <li className="text-lg font-semibold">
                     Bug fixes
                     <span className="block text-base font-normal text-gray-700 mt-1">
-                      – Resolve coding or display errors affecting user
-                      experience
+                      Resolve coding or display errors affecting user experience
                     </span>
                   </li>
                   <li className="text-lg font-semibold">
                     Compliance updates
                     <span className="block text-base font-normal text-gray-700 mt-1">
-                      – Help your store stay aligned with regulations like
-                      PCI-DSS or
+                      Help your store stay aligned with regulations like PCI-DSS
+                      or
                     </span>
                   </li>
                 </ul>
@@ -274,9 +273,9 @@ export default function BlogInner() {
                     href="https://www.crescenticdigital.com/services/magento-development"
                   >
                     {" "}
-                    our Magento development
+                    our Magento development services
                   </a>{" "}
-                  services to see how we can help.
+                  to see how we can help.
                 </p>
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   How Often Should You Apply Security Patches?

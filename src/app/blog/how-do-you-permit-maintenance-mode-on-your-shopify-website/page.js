@@ -159,9 +159,8 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3 mb-5">
                   Want to make it even more professional? You can customize your
                   password page to reflect your brand style using HTML/CSS. This
-                  ensures your{" "}
-                  <span className="font-bold">shopify theme customization</span>{" "}
-                  doesn’t stop even when your store is offline.
+                  ensures your shopify theme customization doesn’t stop even
+                  when your store is offline.
                 </p>
                 <Image
                   src="/imgs/blogs/blog12-1.png"
@@ -334,19 +333,19 @@ export default function BlogInner() {
                 </p>
                 <ul className="text-black space-y-4 list-disc list-inside">
                   <li className="text-lg font-semibold">
-                    Email Signup Tools –
+                    Email Signup Tools
                     <span className="block text-base font-normal text-gray-700 mt-1">
                       Collect customer emails during downtime
                     </span>
                   </li>
                   <li className="text-lg font-semibold">
-                    Live Chat Widgets –
+                    Live Chat Widgets
                     <span className="block text-base font-normal text-gray-700 mt-1">
                       Let customers reach out even while the site is down
                     </span>
                   </li>
                   <li className="text-lg font-semibold">
-                    Analytics Integration –
+                    Analytics Integration
                     <span className="block text-base font-normal text-gray-700 mt-1">
                       Track visits to your maintenance mode page and measure
                       engagement

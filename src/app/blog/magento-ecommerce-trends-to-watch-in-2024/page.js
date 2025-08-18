@@ -29,9 +29,9 @@ export default function BlogInner() {
           <div className="max-w-screen-xl mx-auto px-4">
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
-                <h2 className="text-black text-[34px] font-bold mb-3 ms-2">
+                <p className="text-black text-[19px] mb-3 ms-2">
                   But what’s changing in 2025?
-                </h2>
+                </p>
                 <p className="text-[19px] text-black mb-5">
                   This year we were pushing for speed, flexibility and a
                   shopping journey that feels at least as smooth-and maybe even
@@ -289,9 +289,17 @@ export default function BlogInner() {
                 </p>
                 <p className="text-[19px] text-black mt-3">
                   Platforms like Crescentic Digital are already offering
-                  tailored magento development services that align with these
-                  2025 trends. Investing in the right development team today can
-                  save you months of headaches tomorrow.
+                  tailored{" "}
+                  <a
+                    style={{ color: "#ff7200", fontWeight: "bold" }}
+                    href="https://www.crescenticdigital.com/services/magento-development"
+                  >
+                    {" "}
+                    magento development services
+                  </a>{" "}
+                  that align with these 2025 trends. Investing in the right
+                  development team today can save you months of headaches
+                  tomorrow.
                 </p>
 
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">

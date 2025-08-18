@@ -113,29 +113,40 @@ export default function BlogInner() {
                   </ul>
                 </div>
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
-                  What Does Green Web Design Really Mean?
+                  Embracing Low Impact Design for Digital Products
                 </h2>
                 <p className="text-[19px] text-black mb-5">
-                  Green web design reduces the environmental impact of digital
-                  products while keeping them functional and appealing. UI UX
-                  design supports this by creating user-friendly, efficient
-                  experiences that load faster, use fewer resources, and promote
-                  responsible digital behavior.
+                  Low impact design isn’t just about color palettes. It’s a
+                  design philosophy. Digital goods that follow this approach
+                  prioritize efficiency at every stage, from coding to content
+                  loading. Here's what it involves:
+                </p>
+                <ul className="text-black space-y-4 list-disc pl-5">
+                  <li className="text-lg">
+                    Using lightweight images and fonts
+                  </li>
+
+                  <li className="text-lg">Designing with minimalism in mind</li>
+
+                  <li className="text-lg">Reducing unnecessary animations</li>
+
+                  <li className="text-lg">Writing clean, reusable code</li>
+                  <li className="text-lg">
+                    Cutting down on pop-ups and auto-play videos
+                  </li>
+                </ul>
+                <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
+                  Why Website Performance Optimization Matters
+                </h2>
+                <p className="text-[19px] text-black mb-5">
+                  Performance optimization is one of the best ways to make your
+                  design more eco-friendly. Speed and sustainability go hand in
+                  hand. A lightweight site uses less bandwidth, less server
+                  energy, and gives users faster access.
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-5">
-                  Eco-conscious websites that load quickly, use optimized
-                  assets, and feature simplified navigation can cut energy usage
-                  by up to 70%. These green web design practices, as highlighted
-                  by{" "}
-                  <a
-                    style={{ color: "#ff7200", fontWeight: "bold" }}
-                    href="https://uxplanet.org/sustainability-in-ui-design-0c643965c100"
-                  >
-                    {" "}
-                    UX Planet
-                  </a>{" "}
-                  , boost performance, improve usability, and promote
-                  sustainable user behavior.
+                  Here’s a quick chart showing the connection between page size
+                  and carbon footprint:
                 </p>
                 <Image
                   src="/imgs/blogs/blog14-1.png"
