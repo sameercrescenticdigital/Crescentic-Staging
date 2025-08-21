@@ -16,7 +16,12 @@ const addresses = [
   {
     icon: <Phone size={20} className="text-primary mt-1" />,
     linesEn: [
-      <Link target="_black" href="tel:+15125739735" className="underline" key="phone">
+      <Link
+        target="_black"
+        href="tel:+15125739735"
+        className="underline"
+        key="phone"
+      >
         +1 512-573-9735
       </Link>,
     ],
@@ -89,7 +94,10 @@ const digitalLinks = [
     href: "/services/social-media-management",
     label: "Social Media Marketing & Management",
   },
-  { href: "/services/email-marketing-services", label: "Email Marketing Services" },
+  {
+    href: "/services/email-marketing-services",
+    label: "Email Marketing Services",
+  },
   {
     href: "/services/search-engine-optimization",
     label: "Search Engine Optimization (SEO) Services",
@@ -102,14 +110,9 @@ const digitalLinks = [
 
 export default function Footer() {
   return (
-    <footer
-      className="relative bg-black text-white pt-24 transition-colors duration-300 bg-bottom bg-cover bg-no-repeat"
-      style={{
-        backgroundImage: "url('/imgs/footer-bg.png')",
-      }}
-    >
+    <footer className=" bg-black text-white">
       <div className="max-w-7xl mx-auto px-4">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-left pb-28 ">
+        <div className="footer-lay grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-left">
           {/* Logo & Address */}
           <div className="flex flex-col items-start">
             <Link href="/" className="inline-block mb-4">
@@ -157,7 +160,10 @@ export default function Footer() {
             <h3 className="text-3xl font-bold mb-6">Overview</h3>
             <ul>
               {overviewLinks.map((link) => (
-                <li key={link.href} className="mb-2 text-lg custom-animate-link">
+                <li
+                  key={link.href}
+                  className="mb-2 text-lg custom-animate-link"
+                >
                   <Link
                     href={link.href}
                     className="hover:text-orange-600 transition"
@@ -174,7 +180,10 @@ export default function Footer() {
             <h3 className="text-3xl font-bold mb-6">Web Solutions</h3>
             <ul>
               {webLinks.map((link) => (
-                <li key={link.href} className="mb-2 text-lg custom-animate-link">
+                <li
+                  key={link.href}
+                  className="mb-2 text-lg custom-animate-link"
+                >
                   <Link
                     href={link.href}
                     className="hover:text-orange-600 transition"
@@ -191,7 +200,10 @@ export default function Footer() {
             <h3 className="text-3xl font-bold mb-6">Digital Marketing</h3>
             <ul>
               {digitalLinks.map((link) => (
-                <li key={link.href} className="mb-2 text-lg custom-animate-link">
+                <li
+                  key={link.href}
+                  className="mb-2 text-lg custom-animate-link"
+                >
                   <Link
                     href={link.href}
                     className="hover:text-orange-600 transition"
@@ -205,7 +217,7 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="flex flex-col md:flex-row justify-between items-center border-t border-gray-400 mt-8 pt-2 pb-2 gap-2 text-sm bg-black/50">
+        <div className="flex flex-col md:flex-row justify-between items-center border-t border-gray-400 pt-2 pb-2 gap-2 text-sm bg-black/50">
           <div className="flex gap-4 items-center">
             <Link
               href="/privacy-policy"

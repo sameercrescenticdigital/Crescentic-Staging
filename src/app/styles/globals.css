@@ -45,8 +45,8 @@ body {
   font-family: var(--font-outfit);
 }
 
-body[dir='rtl'],
-html[dir='rtl'] body {
+body[dir="rtl"],
+html[dir="rtl"] body {
   font-family: var(--font-cairo);
 }
 
@@ -63,9 +63,27 @@ html[dir='rtl'] body {
 }
 
 @property --angle {
-  syntax: '<angle>';
+  syntax: "<angle>";
   inherits: false;
   initial-value: 0deg;
+}
+
+.footer-lay {
+  background-image: url("/imgs/footer-design.png");
+  position: relative;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  background-size: contain;
+  padding-top: 70px;
+  padding-bottom: 120px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.ft-logo {
+  width: 90%;
+  height: auto;
+  display: block;
+  object-fit: contain;
 }
 
 .fancy-border {
@@ -75,13 +93,14 @@ html[dir='rtl'] body {
   color: white;
   background: linear-gradient(black, black) padding-box,
     conic-gradient(
-      from var(--angle),
-      transparent 0deg,
-      transparent 140deg,
-      white 180deg,
-      transparent 220deg,
-      transparent 360deg
-    ) border-box;
+        from var(--angle),
+        transparent 0deg,
+        transparent 140deg,
+        white 180deg,
+        transparent 220deg,
+        transparent 360deg
+      )
+      border-box;
 
   border: 2px solid transparent;
   animation: rotateBorder 4s linear infinite;
@@ -103,7 +122,7 @@ a {
 }
 
 .blog-body {
-  background-image: url('/imgs/blog/shaped-bg.png');
+  background-image: url("/imgs/blog/shaped-bg.png");
   background-position: top right;
   background-repeat: no-repeat;
   background-size: cover;
@@ -125,7 +144,7 @@ a {
 }
 
 .custom-animate-link a:after {
-  content: '';
+  content: "";
   position: absolute;
   left: 0;
   bottom: 0;
@@ -157,7 +176,7 @@ a {
 }
 
 .custom-animate-link-h a:after {
-  content: '';
+  content: "";
   position: absolute;
   left: 0;
   bottom: 0;
