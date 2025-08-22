@@ -140,6 +140,8 @@ export default function BlogInner() {
                   site goes down or gets hacked, even for a short time, it could
                   cost you customers, reputation, and revenue. Google emphasizes
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://developers.google.com/search/blog/2018/08/links-mobile-usability-and-site?hl=en"
                   >
@@ -207,6 +209,8 @@ export default function BlogInner() {
                   or worrying whether your SSL certificate is expired. That’s
                   where Crescentic’s{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/custom-website-development"
                   >
@@ -257,6 +261,8 @@ export default function BlogInner() {
                   Although all of this takes place in the background, the
                   effects are significant and obvious. You can also check out
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com"
                   >
@@ -299,6 +305,8 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3 mb-3">
                   Explore{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/"
                   >
@@ -428,6 +436,8 @@ export default function BlogInner() {
                   You're investing in the strength, growth, and reputation of
                   your brand when you work with{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/contact#contact-section"
                   >

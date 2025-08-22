@@ -184,6 +184,8 @@ export default function BlogInner() {
                   and content to align with those objectives. For helpful
                   guidance, explore{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://owl.purdue.edu/owl/"
                   >
@@ -411,6 +413,8 @@ export default function BlogInner() {
                   For more detailed insights into social media strategies, you
                   can explore{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://blog.hootsuite.com/social-media-marketing-strategy/"
                   >
@@ -450,6 +454,8 @@ export default function BlogInner() {
                   the success of your campaign. If you’re looking for
                   professional support, Crescentic Digital offers expert{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/shopify-development"
                   >
@@ -461,6 +467,8 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mb-4">
                   For more insights and to get started with your campaign, visit
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com"
                   >

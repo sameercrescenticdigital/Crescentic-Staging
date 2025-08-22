@@ -134,6 +134,8 @@ export default function BlogInner() {
                   Companies like{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://hbr.org"
                   >
                     {" "}
@@ -185,6 +187,8 @@ export default function BlogInner() {
                   wasting time or money. See how we do it on our{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://www.crescenticdigital.com/"
                   >
                     {" "}
@@ -234,6 +238,8 @@ export default function BlogInner() {
                   ABM helps you get quality over quantity. According to
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://www.forrester.com/bold/"
                   >
                     {" "}
@@ -351,6 +357,8 @@ export default function BlogInner() {
                   Need help? That’s what we’re here for at{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://www.crescenticdigital.com"
                   >
                     {" "}

@@ -99,6 +99,8 @@ export default function BlogInner() {
                   to{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://www.edisonresearch.com/the-infinite-dial-2024/"
                   >
                     {" "}
@@ -155,6 +157,8 @@ export default function BlogInner() {
                   Abmatic.ai’s blog on{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://abmatic.ai/blog/power-of-podcasting-for-business-growth"
                   >
                     {" "}
@@ -215,6 +219,8 @@ export default function BlogInner() {
                   Explore Crescentic Digital’s{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://www.crescenticdigital.com/services/search-engine-marketing"
                   >
                     {" "}
@@ -314,6 +320,8 @@ export default function BlogInner() {
                   At{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://crescenticdigital.com/"
                   >
                     {" "}

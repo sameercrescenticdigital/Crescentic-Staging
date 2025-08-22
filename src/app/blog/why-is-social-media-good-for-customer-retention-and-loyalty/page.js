@@ -33,6 +33,8 @@ export default function BlogInner() {
                 <p className="text-black text-[19px] mb-3">
                   Research published in{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.808525/full"
                   >
@@ -158,6 +160,8 @@ export default function BlogInner() {
                   engagement, ROI, and customer relationships, as highlighted in
                   the{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.sprinklr.com/blog/social-media-business-marketing/?utm_source=chatgpt.com"
                   >
@@ -236,6 +240,8 @@ export default function BlogInner() {
                 <p className="text-black text-[19px] mb-2">
                   Investing in our{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/social-media-management"
                   >
@@ -300,6 +306,8 @@ export default function BlogInner() {
                 <p className="text-black text-[19px]">
                   At{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/"
                   >

@@ -40,6 +40,8 @@ export default function BlogInner() {
                   Magento-related trends you should keep your eyes on. Explore
                   broader{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.statista.com/topics/871/online-shopping/"
                   >
@@ -224,6 +226,8 @@ export default function BlogInner() {
                   viewed more products, and completed more checkouts. Explore
                   how PWAs are transforming eCommerce in this{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.smashingmagazine.com/2016/08/a-beginners-guide-to-progressive-web-apps/"
                   >
@@ -291,6 +295,8 @@ export default function BlogInner() {
                   Platforms like Crescentic Digital are already offering
                   tailored{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/magento-development"
                   >
@@ -337,6 +343,8 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3">
                   Let{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/contact#contact-section"
                   >

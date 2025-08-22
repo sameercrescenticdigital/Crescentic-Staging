@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.1",
-    "@next/bundle-analyzer": "^15.4.6",
+    "@next/bundle-analyzer": "^15.5.0",
     "aos": "^2.3.4",
     "critters": "^0.0.23",
     "keen-slider": "^6.8.6",

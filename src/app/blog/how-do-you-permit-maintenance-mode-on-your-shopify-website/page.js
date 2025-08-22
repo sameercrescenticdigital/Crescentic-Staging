@@ -120,6 +120,8 @@ export default function BlogInner() {
                   harming your store’s credibility. Read more about{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://mangools.com/blog/downtime-seo/"
                   >
                     {" "}
@@ -273,6 +275,8 @@ export default function BlogInner() {
                   recommendations, check{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
                   >
                     {" "}
@@ -317,6 +321,8 @@ export default function BlogInner() {
                   stays secure and your visitors stay informed. Explore our
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://www.crescenticdigital.com/services/shopify-development"
                   >
                     {" "}
@@ -373,6 +379,8 @@ export default function BlogInner() {
                   chance to build trust. Need help?{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://www.crescenticdigital.com/contact#contact-section"
                   >
                     {" "}

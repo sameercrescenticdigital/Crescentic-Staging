@@ -138,6 +138,8 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3 mb-5">
                   The{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://socradar.io/cisa-highlights-critical-adobe-security-updates-for-acrobat-magento-and-more/"
                   >
@@ -196,6 +198,8 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mb-2">
                   The{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://blog.sucuri.net/2025/03/quick-guide-to-magento-security-patches.html"
                   >
@@ -269,6 +273,8 @@ export default function BlogInner() {
                   suggests, proactive maintenance helps you stay secure without
                   waiting for problems to appear first. Explore{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/magento-development"
                   >
@@ -366,6 +372,8 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3 mb-2">
                   And if you need help right now, get in touch with{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/contact#contact-section"
                   >

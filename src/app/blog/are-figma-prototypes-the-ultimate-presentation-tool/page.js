@@ -137,6 +137,8 @@ export default function BlogInner() {
                   functionality. According to{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://en.wikipedia.org/wiki/Website_wireframe"
                   >
                     {" "}
@@ -168,6 +170,8 @@ export default function BlogInner() {
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.nngroup.com/articles/journey-mapping-101/"
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                   >
                     {" "}
                     Nielsen Norman Group
@@ -201,6 +205,8 @@ export default function BlogInner() {
                   and user needs. Check out our{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://www.crescenticdigital.com/services/ui-ux-design"
                   >
                     {" "}
@@ -322,6 +328,8 @@ export default function BlogInner() {
                   working design fast. Check out{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://www.crescenticdigital.com/"
                   >
                     {" "}

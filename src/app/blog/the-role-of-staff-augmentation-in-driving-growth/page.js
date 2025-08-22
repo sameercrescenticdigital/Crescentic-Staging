@@ -120,6 +120,8 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mb-5">
                   What is{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://en.wikipedia.org/wiki/Staff_augmentation"
                   >
@@ -168,6 +170,8 @@ export default function BlogInner() {
                   where multiple client projects run at once. One week might
                   require extra Shopify developers, while another might need{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/search-engine-optimization"
                   >
@@ -245,6 +249,8 @@ export default function BlogInner() {
                   bring fresh ideas, technical depth, and productivity boosts.
                   As{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.forbes.com/councils/forbestechcouncil/2021/07/15/how-to-increase-software-team-productivity-with-staff-augmentation/"
                   >
@@ -346,6 +352,8 @@ export default function BlogInner() {
                   Want to know how staff augmentation could work for your
                   business?{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/contact#contact-section"
                   >
