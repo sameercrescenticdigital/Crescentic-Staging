@@ -141,6 +141,8 @@ export default function BlogInner() {
                   work best,{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://www.canva.com/learn/font-design/"
                   >
                     {" "}
@@ -235,6 +237,8 @@ export default function BlogInner() {
                   your site easier to read. According to{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://www.nngroup.com/articles/principles-visual-design/"
                   >
                     {" "}
@@ -369,6 +373,8 @@ export default function BlogInner() {
                   You can also check out Crescentic Digital’s{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://www.crescenticdigital.com/services/ui-ux-design"
                   >
                     {" "}
@@ -438,6 +444,8 @@ export default function BlogInner() {
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/"
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                   >
                     {" "}
                     Crescentic Digital

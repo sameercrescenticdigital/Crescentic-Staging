@@ -107,6 +107,8 @@ export default function BlogInner() {
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-5">
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.investopedia.com/terms/w/white-label-product.asp"
                   >
@@ -217,6 +219,8 @@ export default function BlogInner() {
                   allows them to scale quickly without developing new products.
                   The{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://en.wikipedia.org/wiki/White-label_product"
                   >
@@ -253,6 +257,8 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3 mb-2">
                   At Crescentic Digital, we understand the power of leveraging
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/"
                   >
@@ -266,6 +272,8 @@ export default function BlogInner() {
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-2">
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/contact#contact-section"
                   >

@@ -118,6 +118,8 @@ export default function BlogInner() {
                   According to{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://www.crescenticdigital.com/services/shopify-development"
                   >
                     {" "}
@@ -229,6 +231,8 @@ export default function BlogInner() {
                   navigation, and fast loading. According to{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://www.crescenticdigital.com/services/shopify-development"
                   >
                     {" "}
@@ -305,6 +309,8 @@ export default function BlogInner() {
                   UI/UX design? Crescentic Digital offers complete{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://www.crescenticdigital.com/services/ui-ux-design"
                   >
                     {" "}
@@ -319,6 +325,8 @@ export default function BlogInner() {
                   trust factor by getting in touch through our{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://www.crescenticdigital.com/contact#contact-section"
                   >
                     {" "}

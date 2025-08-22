@@ -102,6 +102,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img19.png",
       link: "/blog/best-platforms-&-approaches-to-boost-b2b-lead-generation",
     },
+    {
+      title: "How to Build a Strong eCommerce Platform for Business Growth",
+      img: "/imgs/blog/card-img20.png",
+      link: "/blog/how-to-build-a-strong-eCommerce-platform-for-business-growth",
+    },
   ];
 
   return (

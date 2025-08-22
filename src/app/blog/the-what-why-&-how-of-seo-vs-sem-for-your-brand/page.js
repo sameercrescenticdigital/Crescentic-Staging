@@ -195,6 +195,8 @@ export default function BlogInner() {
                   while SEM lets you pay for immediate visibility through ads
                   like{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/shopify-development"
                   >
@@ -218,6 +220,8 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3 mb-2">
                   Hiring our{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/shopify-development"
                   >
@@ -389,6 +393,8 @@ export default function BlogInner() {
                   For more information on the evolving world of SEO, you can
                   check out{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://en.wikipedia.org/wiki/Search_engine_optimization"
                   >
@@ -407,6 +413,8 @@ export default function BlogInner() {
                   ideal to stay competitive, boost visibility, and attract
                   traffic now and in the future. For more expert insights, visit
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com"
                   >

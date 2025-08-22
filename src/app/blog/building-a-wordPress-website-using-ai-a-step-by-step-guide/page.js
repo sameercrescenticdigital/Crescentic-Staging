@@ -227,6 +227,8 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3 mb-5">
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://en.wikipedia.org/wiki/AI-assisted_software_development"
                   >
                     {" "}
@@ -288,6 +290,8 @@ export default function BlogInner() {
                   Scott on{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://www.theverge.com/decoder-podcast-with-nilay-patel/669409/microsoft-cto-kevin-scott-interview-ai-natural-language-search-openai"
                   >
                     {" "}
@@ -346,6 +350,8 @@ export default function BlogInner() {
                   Hiring professional{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     href="https://www.crescenticdigital.com/services/wordpress-development"
                   >
                     {" "}

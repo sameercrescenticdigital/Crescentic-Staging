@@ -177,6 +177,8 @@ export default function BlogInner() {
                   Simple layouts and easy navigation reduce unnecessary clicks
                   and loading, which also saves energy.{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.uxpin.com/studio/blog/green-ux/"
                   >
@@ -247,6 +249,8 @@ export default function BlogInner() {
                   or upgrading your current UI UX design, we help you do it with
                   performance and planet in mind. Explore our{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/ui-ux-design"
                   >
@@ -279,6 +283,8 @@ export default function BlogInner() {
                   support a healthier planet while improving performance. Need
                   help going greener?{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com"
                   >

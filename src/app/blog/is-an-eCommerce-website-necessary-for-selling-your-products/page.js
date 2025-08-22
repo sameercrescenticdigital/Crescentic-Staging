@@ -32,6 +32,8 @@ export default function BlogInner() {
                 <p className="text-black text-[19px] mb-3">
                   According to{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.shipbob.com/blog/6-reasons-need-ecommerce-website/"
                   >
@@ -150,6 +152,8 @@ export default function BlogInner() {
                 <p className="text-black text-[19px] mt-3 mb-5">
                   Need help defining your brand’s digital presence? Explore our
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/ecommerce-web-development"
                   >
@@ -208,6 +212,8 @@ export default function BlogInner() {
                 <p className="text-black text-[19px] mt-3 mb-2">
                   At Crescentic Digital, we work with businesses to create
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services"
                   >
@@ -221,6 +227,8 @@ export default function BlogInner() {
                 <p className="text-black text-[19px] mt-3 mb-2">
                   At Crescentic Digital, we work with businesses to create
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services"
                   >
@@ -236,6 +244,8 @@ export default function BlogInner() {
                   see exactly what’s working and what’s not, and adjust your
                   strategy accordingly. (Still not sure? Check out{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://blog.hubspot.com/marketing/ecommerce-marketing"
                   >

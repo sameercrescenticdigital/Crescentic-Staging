@@ -158,6 +158,8 @@ export default function BlogInner() {
                   complex tasks without confusion, especially when you’re
                   immersed in Google apps, as noted by{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.techradar.com/best/best-ai-tools"
                   >
@@ -197,6 +199,8 @@ export default function BlogInner() {
                   marketing and search-related tasks, especially in
                   Google-centric workflows, as explained in{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://searchengineland.com/use-google-gemini-seo-433357"
                   >
@@ -255,6 +259,8 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3 mb-2">
                   One of our service pages covers more on this. Explore our
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/generative-ai"
                   >
@@ -399,6 +405,8 @@ export default function BlogInner() {
                   Want more helpful tools and tips? Explore our blog or reach
                   out to us at{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com"
                   >

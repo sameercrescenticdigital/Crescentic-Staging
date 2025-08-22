@@ -167,6 +167,8 @@ export default function BlogInner() {
                   budget. Want tailored strategies that fit your business?
                   Explore{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/"
                   >
@@ -205,6 +207,8 @@ export default function BlogInner() {
                   practical, cost-effective ways to grow. Want to go further?
                   Use tools like{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://trends.google.com/trends/"
                   >
@@ -301,6 +305,8 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3 mb-3">
                   Want to see this in action? This guide from{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://skillfloor.com/blog/the-effects-of-digital-marketing-on-e-commerce-sales"
                   >
@@ -315,6 +321,8 @@ export default function BlogInner() {
                   For businesses just getting started or looking to scale,
                   Crescentic Digital offers{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/social-media-management"
                   >

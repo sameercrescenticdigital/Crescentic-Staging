@@ -174,6 +174,8 @@ export default function BlogInner() {
                   them to add character, sympathy, and insight to information
                   that is difficult for robots to fully understand. According to
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.searchenginejournal.com/category/seo/seo-strategy/"
                   >
@@ -210,6 +212,8 @@ export default function BlogInner() {
                   interested in developing scalable, search-friendly content,
                   check out{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com"
                   >
@@ -289,6 +293,8 @@ export default function BlogInner() {
                 <p className="text-[19px] mt-3 text-black">
                   As{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.thinkwithgoogle.com/intl/en-apac/"
                   >
@@ -361,6 +367,8 @@ export default function BlogInner() {
                   Need help crafting content that works for people and search
                   engines? Explore our{" "}
                   <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/search-engine-optimization"
                   >
