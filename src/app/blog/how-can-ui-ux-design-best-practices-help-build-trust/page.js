@@ -192,7 +192,7 @@ export default function BlogInner() {
                   comfortable. This makes navigation simple and builds
                   confidence from the moment someone lands on your site.
                 </p>
-                <p className="text-[19px] text-black mt-3 mb-2">
+                <p className="text-[19px] text-black mt-3 mb-4">
                   They also plan for errors by using clear messages that explain
                   what went wrong and how to fix it. This kind of thoughtful
                   UI/UX design makes users feel supported and not lost. When

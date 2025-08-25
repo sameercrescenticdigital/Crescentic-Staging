@@ -188,7 +188,7 @@ export default function BlogInner() {
                     </p>
                   </li>
                 </ul>
-                <p className="text-[19px] text-black mt-3 mb-2">
+                <p className="text-[19px] text-black mt-3 mb-4">
                   Once your goals are set, you can plan your campaign’s strategy
                   and content to align with those objectives. For helpful
                   guidance, explore{" "}

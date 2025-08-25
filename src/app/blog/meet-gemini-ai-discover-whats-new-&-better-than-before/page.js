@@ -379,7 +379,7 @@ export default function BlogInner() {
                     </p>
                   </li>
                 </ul>
-                <p className="text-[19px] text-black mt-3 mb-2">
+                <p className="text-[19px] text-black mt-3 mb-4">
                   This AI adapts to your style, making everyday tasks simpler
                   and faster. Whether you’re studying, running a business or
                   just exploring ideas, it’s built to fit naturally into your

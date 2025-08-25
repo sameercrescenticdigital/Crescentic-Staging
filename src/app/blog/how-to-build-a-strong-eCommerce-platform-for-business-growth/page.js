@@ -238,7 +238,7 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mb-4">
                   Here’s what to focus on:
                 </p>
-                <ul className="text-black space-y-4 list-disc pl-5">
+                <ul className="text-black space-y-4 list-disc pl-5 mb-4">
                   <li className="text-lg">
                     <p className="text-[19px] text-base mt-1">
                       Real-time inventory tracking to avoid overselling
