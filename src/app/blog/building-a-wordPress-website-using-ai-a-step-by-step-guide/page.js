@@ -19,7 +19,7 @@ export default function BlogInner() {
     <>
       <BlogDetailBanner
         title="Building WordPress Websites Using AI: A Step-by-Step Guide"
-        description="Making a website used to seem like a complex process that involved coding, developing, and optimizing. But in today’s world, building a website has become easier than ever, thanks to powerful tools and smart platforms like WordPress websites. Whether you're an entrepreneur, a freelancer, or a business owner trying to grow online, setting up a website doesn’t require a tech degree anymore."
+        description=""
         imagePath="/imgs/blogs/Building-a-WordPress-Website-Using-AI-A-Step-by-Step-Guide.png"
         link="#blog-section"
         containerClass=""
@@ -30,12 +30,21 @@ export default function BlogInner() {
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
                 <p className="text-[19px] text-black mb-3">
+                  Making a website used to seem like a complex process that
+                  involved coding, developing, and optimizing. But in today’s
+                  world, building a website has become easier than ever, thanks
+                  to powerful tools and smart platforms like WordPress websites.
+                  Whether you're an entrepreneur, a freelancer, or a business
+                  owner trying to grow online, setting up a website doesn’t
+                  require a tech degree anymore.
+                </p>
+                <p className="text-[19px] text-black mb-3">
                   In this guide, we’ll walk you through how to make a WordPress
                   website with the help of modern technology. From picking a
                   theme to choosing a smart assistant that writes and designs
                   for you, let’s get your site off the ground.
                 </p>
-                <div className="bg-[#f4f4f4] p-5 rounded-lg">
+                {/* <div className="bg-[#f4f4f4] p-5 rounded-lg">
                   <h2 className="text-black mb-3 font-bold text-[34px]">
                     Key Takeaways: What You’ll Learn in This Guide
                   </h2>
@@ -105,7 +114,7 @@ export default function BlogInner() {
                       </p>
                     </li>
                   </ul>
-                </div>
+                </div> */}
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   Choosing the Right Platform: Why WordPress Still Rules
                 </h2>

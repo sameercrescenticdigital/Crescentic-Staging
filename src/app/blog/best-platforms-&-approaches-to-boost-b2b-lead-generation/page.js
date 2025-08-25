@@ -19,8 +19,7 @@ export default function BlogInner() {
     <>
       <BlogDetailBanner
         title="Best Platforms & Approaches to Boost B2B Lead Generation"
-        description="Generating leads is a big deal, especially if you’re in the B2B world. You don’t just want a lot of leads. You want the right ones. That’s where B2B Lead Generation comes in.
-"
+        description=""
         imagePath="/imgs/blogs/best-platforms-&-approaches-to-boost-b2b-lead-generation.png"
         link="#blog-section"
         containerClass=""
@@ -30,14 +29,19 @@ export default function BlogInner() {
           <div className="max-w-screen-xl mx-auto px-4">
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
-                <div className="bg-[#f4f4f4] p-5 rounded-lg ">
-                  <p className="text-[19px] text-black mb-5">
-                    Whether you're a startup or a growing business, the trick is
-                    to know which platforms work and which strategies give you
-                    the most return for your time and budget. Let’s explore what
-                    works best today and how you can apply it without feeling
-                    overwhelmed.
-                  </p>
+                <p className="text-[19px] text-black mb-5">
+                  Generating leads is a big deal, especially if you’re in the
+                  B2B world. You don’t just want a lot of leads. You want the
+                  right ones. That’s where B2B Lead Generation comes in.
+                </p>
+                <p className="text-[19px] text-black mb-5">
+                  Whether you're a startup or a growing business, the trick is
+                  to know which platforms work and which strategies give you the
+                  most return for your time and budget. Let’s explore what works
+                  best today and how you can apply it without feeling
+                  overwhelmed.
+                </p>
+                {/* <div className="bg-[#f4f4f4] p-5 rounded-lg ">
                   <h2 className="text-black mb-3 font-bold text-[34px]">
                     Key Takeaways
                   </h2>
@@ -112,7 +116,7 @@ export default function BlogInner() {
                       </p>
                     </li>
                   </ul>
-                </div>
+                </div> */}
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   What is B2B Lead Generation?
                 </h2>

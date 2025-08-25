@@ -19,7 +19,7 @@ export default function BlogInner() {
     <>
       <BlogDetailBanner
         title="How to Run a Social Media Campaign for Maximum Results"
-        description="In today’s digital world, running a successful social media campaign is one of the most powerful ways to engage with your audience and boost your brand. Whether you’re launching a new product, promoting an event, or increasing visibility, it can help you achieve your goals. But, how do you get started? Let’s dive into everything you need to know about running an effective strategy."
+        description=""
         imagePath="/imgs/blogs/how-to-run-a-social-media-campaign-for-maximum-results.png"
         link="#blog-section"
         containerClass=""
@@ -29,7 +29,7 @@ export default function BlogInner() {
           <div className="max-w-screen-xl mx-auto px-4">
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
-                <div className="bg-[#f4f4f4] p-5 rounded-lg ">
+                {/* <div className="bg-[#f4f4f4] p-5 rounded-lg ">
                   <h2 className="text-black mb-3 font-bold text-[34px]">
                     Key Takeaways
                   </h2>
@@ -110,7 +110,16 @@ export default function BlogInner() {
                       </p>
                     </li>
                   </ul>
-                </div>
+                </div> */}
+                <p className="text-[19px] text-black mb-5">
+                  In today’s digital world, running a successful social media
+                  campaign is one of the most powerful ways to engage with your
+                  audience and boost your brand. Whether you’re launching a new
+                  product, promoting an event, or increasing visibility, it can
+                  help you achieve your goals. But, how do you get started?
+                  Let’s dive into everything you need to know about running an
+                  effective strategy.
+                </p>
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   What is Social Media Marketing?
                 </h2>

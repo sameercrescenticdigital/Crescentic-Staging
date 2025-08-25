@@ -19,7 +19,7 @@ export default function BlogInner() {
     <>
       <BlogDetailBanner
         title="Are Figma Prototypes the Ultimate Presentation Tool?"
-        description="If you've ever wondered whether Figma prototypes are just fancy slides or something more powerful, you're in the right place. These interactive mockups bring your design to life. Think of them as dynamic presentations that help you test ideas, share experiences, and gather feedback, all in one smooth workflow."
+        description=""
         imagePath="/imgs/blogs/are-figma-prototypes-the-ultimate-presentation-tool.png"
         link="#blog-section"
         containerClass=""
@@ -30,12 +30,20 @@ export default function BlogInner() {
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
                 <p className="text-[19px] text-black mb-5">
+                  If you've ever wondered whether Figma prototypes are just
+                  fancy slides or something more powerful, you're in the right
+                  place. These interactive mockups bring your design to life.
+                  Think of them as dynamic presentations that help you test
+                  ideas, share experiences, and gather feedback, all in one
+                  smooth workflow.
+                </p>
+                <p className="text-[19px] text-black mb-5">
                   In this blog, we'll explore why Figma prototypes are
                   game-changers and how you can use them to enhance design
                   clarity, collaboration, and user testing before hitting
                   launch.
                 </p>
-                <div className="bg-[#f4f4f4] p-5 rounded-lg ">
+                {/* <div className="bg-[#f4f4f4] p-5 rounded-lg ">
                   <h2 className="text-black mb-3 font-bold text-[34px]">
                     Key Takeaways
                   </h2>
@@ -102,7 +110,7 @@ export default function BlogInner() {
                       </p>
                     </li>
                   </ul>
-                </div>
+                </div> */}
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   Interactive Design Tools Make All the Difference
                 </h2>

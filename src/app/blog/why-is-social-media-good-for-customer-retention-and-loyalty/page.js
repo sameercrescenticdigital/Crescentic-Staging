@@ -20,7 +20,7 @@ export default function BlogInner() {
       <BlogDetailBanner
         title="Why Is Social Media Good for Customer Retention and Loyalty?
 "
-        description="Why is social media good for businesses in today’s digital world? It plays a vital role in business growth and customer engagement. It’s not just about gaining followers or posting content. It’s about building strong relationships, boosting visibility, and creating personalized experiences that improve customer retention and contribute to long-term success by connecting with the audience."
+        description=""
         imagePath="/imgs/blogs/The-Impact-of-Social-Media-on-Retention-Why-It-Works.png"
         link="#blog-section"
         containerClass=""
@@ -30,6 +30,15 @@ export default function BlogInner() {
           <div className="max-w-screen-xl mx-auto px-4">
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
+                <p className="text-black text-[19px] mb-3">
+                  Why is social media good for businesses in today’s digital
+                  world? It plays a vital role in business growth and customer
+                  engagement. It’s not just about gaining followers or posting
+                  content. It’s about building strong relationships, boosting
+                  visibility, and creating personalized experiences that improve
+                  customer retention and contribute to long-term success by
+                  connecting with the audience.
+                </p>
                 <p className="text-black text-[19px] mb-3">
                   Research published in{" "}
                   <a
@@ -51,7 +60,7 @@ export default function BlogInner() {
                   loyalty and see why it can pay off for nearly any sector.
                 </p>
 
-                <div className="bg-[#f4f4f4] p-5 rounded-lg">
+                {/* <div className="bg-[#f4f4f4] p-5 rounded-lg">
                   <h2 className="text-black mb-3 font-bold text-2xl">
                     Key Takeaways
                   </h2>
@@ -106,7 +115,7 @@ export default function BlogInner() {
                       </p>
                     </li>
                   </ul>
-                </div>
+                </div> */}
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   Social Media: A Powerful Driver of Brand Visibility
                 </h2>

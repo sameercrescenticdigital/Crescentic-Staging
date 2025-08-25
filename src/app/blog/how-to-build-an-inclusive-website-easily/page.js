@@ -19,7 +19,7 @@ export default function BlogInner() {
     <>
       <BlogDetailBanner
         title="Web Accessibility: How to Build an Inclusive Website Easily"
-        description="Web accessibility ensures that everyone, including people with disabilities, can easily use websites. Imagine visiting a site but struggling to read content because the colors are too faint, images lack descriptions, or the site doesn’t work well with screen readers. Accessibility focuses on removing these barriers so all users can navigate and interact with websites equally and effortlessly."
+        description=""
         imagePath="/imgs/blogs/how-to-build-an-inclusive-website-easily.png"
         link="#blog-section"
         containerClass=""
@@ -29,6 +29,15 @@ export default function BlogInner() {
           <div className="max-w-screen-xl mx-auto px-4">
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
+                <p className="text-[19px] text-black mb-5">
+                  Web accessibility ensures that everyone, including people with
+                  disabilities, can easily use websites. Imagine visiting a site
+                  but struggling to read content because the colors are too
+                  faint, images lack descriptions, or the site doesn’t work well
+                  with screen readers. Accessibility focuses on removing these
+                  barriers so all users can navigate and interact with websites
+                  equally and effortlessly.
+                </p>
                 <p className="text-[19px] text-black mb-5">
                   Web accessibility isn’t just a nice-to-have feature anymore.
                   It’s now essential, especially since laws like the Americans

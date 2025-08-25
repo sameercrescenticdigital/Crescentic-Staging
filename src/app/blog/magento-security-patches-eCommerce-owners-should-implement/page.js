@@ -19,7 +19,7 @@ export default function BlogInner() {
     <>
       <BlogDetailBanner
         title="Magento Security Patches eCommerce Owners Should Implement"
-        description="Running an online store means more than just selling products. It also means keeping your customers’ data safe. And if you’re using Magento, focusing on magento security should be at the top of your list to ensure your website stays protected."
+        description=""
         imagePath="/imgs/blogs/magento-security-patches-eCommerce-owners-should-implement.png"
         link="#blog-section"
         containerClass=""
@@ -30,6 +30,12 @@ export default function BlogInner() {
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
                 <p className="text-[19px] text-black mb-2">
+                  Running an online store means more than just selling products.
+                  It also means keeping your customers’ data safe. And if you’re
+                  using Magento, focusing on magento security should be at the
+                  top of your list to ensure your website stays protected.
+                </p>
+                <p className="text-[19px] text-black mb-2">
                   Magento is powerful, flexible, and widely used. But like any
                   digital platform, it can have vulnerabilities. That’s where
                   Magento security patches come in. These patches are like
@@ -39,7 +45,7 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mb-3">
                   Let’s break it all down in simple terms.
                 </p>
-                <div className="bg-[#f4f4f4] p-5 rounded-lg ">
+                {/* <div className="bg-[#f4f4f4] p-5 rounded-lg ">
                   <h2 className="text-black mb-3 font-bold text-[34px]">
                     Key Takeaways
                   </h2>
@@ -101,7 +107,7 @@ export default function BlogInner() {
                       </span>
                     </li>
                   </ul>
-                </div>
+                </div> */}
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   Why Security Patches Matter in Adobe Commerce
                 </h2>

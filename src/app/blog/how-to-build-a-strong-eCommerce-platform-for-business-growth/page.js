@@ -88,7 +88,7 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3 mb-2">
                   Builders often come with:
                 </p>
-                <ul className="text-black space-y-4 list-disc pl-5">
+                <ul className="text-black space-y-4 list-disc pl-5 mb-3">
                   <li className="text-lg">
                     <p className="text-[19px] text-base mt-1">
                       Ready-made themes designed for sales

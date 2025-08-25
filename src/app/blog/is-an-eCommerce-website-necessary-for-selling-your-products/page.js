@@ -19,7 +19,7 @@ export default function BlogInner() {
     <>
       <BlogDetailBanner
         title="Is an eCommerce Website Necessary for Selling Your Products?"
-        description="Most entrepreneurs eventually ask themselves, Do I really need my own online store? It’s a fair question, especially when platforms like Instagram, Etsy, and others make it so easy to start selling. But the truth is, having a branded eCommerce website isn’t just a nice-to-have anymore. If you want to grow your business, stay ahead of the competition, and take control of your brand, your own website is the way to go."
+        description=""
         imagePath="/imgs/blogs/Is-an-eCommerce-Website-Necessary-for-Selling-Your-Products.png"
         link="#blog-section"
         containerClass=""
@@ -29,6 +29,15 @@ export default function BlogInner() {
           <div className="max-w-screen-xl mx-auto px-4">
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
+                <p className="text-black text-[19px] mb-3">
+                  Most entrepreneurs eventually ask themselves, Do I really need
+                  my own online store? It’s a fair question, especially when
+                  platforms like Instagram, Etsy, and others make it so easy to
+                  start selling. But the truth is, having a branded eCommerce
+                  website isn’t just a nice-to-have anymore. If you want to grow
+                  your business, stay ahead of the competition, and take control
+                  of your brand, your own website is the way to go.
+                </p>
                 <p className="text-black text-[19px] mb-3">
                   According to{" "}
                   <a
@@ -47,7 +56,7 @@ export default function BlogInner() {
                   table.
                 </p>
 
-                <div className="bg-[#f4f4f4] p-5 rounded-lg ">
+                {/* <div className="bg-[#f4f4f4] p-5 rounded-lg ">
                   <h2 className="text-[34px] text-black mb-3 font-bold">
                     Essential Insights
                   </h2>
@@ -102,7 +111,7 @@ export default function BlogInner() {
                       </p>
                     </li>
                   </ul>
-                </div>
+                </div> */}
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   Your Store, Your Rules
                 </h2>

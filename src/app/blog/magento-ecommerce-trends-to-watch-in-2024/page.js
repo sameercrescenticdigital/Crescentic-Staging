@@ -19,7 +19,7 @@ export default function BlogInner() {
     <>
       <BlogDetailBanner
         title="Staying Ahead: Magento eCommerce Trends to Watch in 2025"
-        description="In the world of online shopping, staying ahead of the curve can make or break a business. Whether you're selling fashion, gadgets, or even handmade soap, your online store needs to evolve with customer behavior and technology. Magento eCommerce continues to be a go-to platform for many store owners looking to grow their digital presence."
+        description=""
         imagePath="/imgs/blogs/Staying-Ahead-Magento-eCommerce.png"
         link="#blog-section"
         containerClass=""
@@ -29,7 +29,15 @@ export default function BlogInner() {
           <div className="max-w-screen-xl mx-auto px-4">
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
-                <p className="text-black text-[19px] mb-3 ms-2">
+                <p className="text-black text-[19px] mb-3 ">
+                  In the world of online shopping, staying ahead of the curve
+                  can make or break a business. Whether you're selling fashion,
+                  gadgets, or even handmade soap, your online store needs to
+                  evolve with customer behavior and technology. Magento
+                  eCommerce continues to be a go-to platform for many store
+                  owners looking to grow their digital presence.
+                </p>
+                <p className="text-black text-[19px] mb-3">
                   But what’s changing in 2025?
                 </p>
                 <p className="text-[19px] text-black mb-5">
@@ -51,7 +59,7 @@ export default function BlogInner() {
                   on Statista to understand how digital shopping behaviors are
                   shifting.
                 </p>
-                <div className="bg-[#f4f4f4] p-5 rounded-lg ">
+                {/* <div className="bg-[#f4f4f4] p-5 rounded-lg ">
                   <h2 className="text-black mb-3 font-bold text-[34px]">
                     Key Takeaways: Magento Trends You Can’t Miss in 2025
                   </h2>
@@ -128,7 +136,7 @@ export default function BlogInner() {
                       </p>
                     </li>
                   </ul>
-                </div>
+                </div> */}
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   Adobe Magento Is Leveling Up
                 </h2>

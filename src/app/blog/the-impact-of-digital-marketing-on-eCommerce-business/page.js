@@ -19,8 +19,7 @@ export default function BlogInner() {
     <>
       <BlogDetailBanner
         title="The Impact of Digital Marketing on eCommerce Business"
-        description="To be honest, operating an eCommerce business in the modern day without a strong digital marketing strategy is like setting up shop in the middle of nowhere. Sure, your products may be great, but if no one knows where to find them, what’s the point?
-"
+        description=""
         imagePath="/imgs/blogs/The-Impact-of-Digital-Marketing-on-eCommerce-Business.png"
         link="#blog-section"
         containerClass=""
@@ -31,6 +30,13 @@ export default function BlogInner() {
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
                 <p className="text-[19px] text-black mb-3">
+                  To be honest, operating an eCommerce business in the modern
+                  day without a strong digital marketing strategy is like
+                  setting up shop in the middle of nowhere. Sure, your products
+                  may be great, but if no one knows where to find them, what’s
+                  the point?
+                </p>
+                <p className="text-[19px] text-black mb-3">
                   Digital marketing bridges that gap. It’s the fuel that powers
                   visibility, customer engagement and revenue in the fast-moving
                   world of online retail. Whether you're just starting or
@@ -39,7 +45,7 @@ export default function BlogInner() {
                   online.
                 </p>
 
-                <div className="bg-[#f4f4f4] p-5 rounded-lg">
+                {/* <div className="bg-[#f4f4f4] p-5 rounded-lg">
                   <h2 className="text-black mb-3 font-bold text-[34px]">
                     Key Takeaways: What You'll Learn in This Blog
                   </h2>
@@ -88,7 +94,7 @@ export default function BlogInner() {
                       </p>
                     </li>
                   </ul>
-                </div>
+                </div> */}
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   What is Digital Marketing, Really?
                 </h2>
