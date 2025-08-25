@@ -265,7 +265,7 @@ export default function BlogInner() {
                   className="object-fit-cover main-cs-img2 rounded"
                   alt="Hero Image"
                 />
-                <p className="text-[19px] text-black mb-5">
+                <p className="text-[19px] text-black mb-5 mt-3">
                   Although all of this takes place in the background, the
                   effects are significant and obvious. You can also check out
                   <a

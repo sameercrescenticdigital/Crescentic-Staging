@@ -196,7 +196,7 @@ export default function BlogInner() {
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   What is SEM?
                 </h2>
-                <p className="text-[19px] text-black mt-3 mb-2">
+                <p className="text-[19px] text-black mt-3 mb-4">
                   What is SEM? SEM (Search Engine Marketing) is a digital
                   marketing strategy that includes both paid and unpaid methods
                   to drive traffic to your website. When comparing SEO vs SEM,
