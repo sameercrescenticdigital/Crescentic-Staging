@@ -19,7 +19,7 @@ export default function BlogInner() {
     <>
       <BlogDetailBanner
         title="Boost Sales with Podcasting: A Smart Business Growth Tool"
-        description="Podcasts have grown into effective tools for companies trying to connect, convert and expand. They are no longer just for entertainment. Whether you're a small business owner or an established brand, integrating podcasting into your strategy can open the door to new audiences and deeper engagement. Now, the issue is how to launch a podcast that advances your company objectives rather than why."
+        description=""
         imagePath="/imgs/blogs/Boosting-Sales-with-Podcasts-A-Growth-Strategy-for-Businesses.png"
         link="#blog-section"
         containerClass=""
@@ -30,12 +30,21 @@ export default function BlogInner() {
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
                 <p className="text-[19px] text-black mb-3">
+                  Podcasts have grown into effective tools for companies trying
+                  to connect, convert and expand. They are no longer just for
+                  entertainment. Whether you're a small business owner or an
+                  established brand, integrating podcasting into your strategy
+                  can open the door to new audiences and deeper engagement. Now,
+                  the issue is how to launch a podcast that advances your
+                  company objectives rather than why.
+                </p>
+                <p className="text-[19px] text-black mb-3">
                   In this blog, we’ll walk you through the essentials of
                   launching a podcast, how it fuels business growth and why now
                   is the perfect time to jump in.
                 </p>
 
-                <div className="bg-[#f4f4f4] p-5 rounded-lg ">
+                {/* <div className="bg-[#f4f4f4] p-5 rounded-lg ">
                   <h2 className="text-black mb-3 font-bold text-[34px]">
                     Key Takeaways: How Podcasts Can Fuel Your Business Growth
                   </h2>
@@ -90,7 +99,7 @@ export default function BlogInner() {
                       </p>
                     </li>
                   </ul>
-                </div>
+                </div> */}
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   Why Are Businesses Turning to Podcasts?
                 </h2>

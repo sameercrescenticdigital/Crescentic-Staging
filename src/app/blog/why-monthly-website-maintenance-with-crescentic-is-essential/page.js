@@ -19,7 +19,7 @@ export default function BlogInner() {
     <>
       <BlogDetailBanner
         title="Why Monthly Website Maintenance with Crescentic is Essential"
-        description="Imagine you’re running a beautiful shop in the heart of a busy city. Your products are top-notch, the design is stunning, and the foot traffic is great. But what if you never cleaned it? Never fixed the lights or checked the locks on your doors? Eventually, customers would stop coming. That’s exactly what happens when you ignore regular website maintenance.
+        description="
 "
         imagePath="/imgs/blogs/Why-Monthly-Website-Maintenance-with-Crescentic-is-Essential.png"
         link="#blog-section"
@@ -31,6 +31,14 @@ export default function BlogInner() {
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
                 <p className="text-[19px] text-black mb-5">
+                  Imagine you’re running a beautiful shop in the heart of a busy
+                  city. Your products are top-notch, the design is stunning, and
+                  the foot traffic is great. But what if you never cleaned it?
+                  Never fixed the lights or checked the locks on your doors?
+                  Eventually, customers would stop coming. That’s exactly what
+                  happens when you ignore regular website maintenance.
+                </p>
+                <p className="text-[19px] text-black mb-5">
                   Your website serves as a storefront, salesperson and help desk
                   all in one in today's digitally-first society. And just like
                   any valuable business asset, it needs regular upkeep to stay
@@ -38,7 +46,7 @@ export default function BlogInner() {
                   into play, and Crescentic Digital is here to make sure your
                   digital presence stays sharp, secure, and seamless.
                 </p>
-                <div className="bg-[#f4f4f4] p-5 rounded-lg ">
+                {/* <div className="bg-[#f4f4f4] p-5 rounded-lg ">
                   <h2 className="text-black mb-3 ms-2 font-bold text-[34px]">
                     Key Takeaways:
                   </h2>
@@ -116,7 +124,7 @@ export default function BlogInner() {
                       </p>
                     </li>
                   </ul>
-                </div>
+                </div> */}
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   What Is Website Maintenance?
                 </h2>

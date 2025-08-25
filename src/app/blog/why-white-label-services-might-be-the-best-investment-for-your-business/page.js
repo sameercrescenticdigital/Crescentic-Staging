@@ -19,7 +19,7 @@ export default function BlogInner() {
     <>
       <BlogDetailBanner
         title=" Why White Label Services Help Grow Your Company Fast"
-        description="In today's fast-paced business world, companies are constantly looking for ways to save time, reduce costs, and expand their service offerings. One strategy that has been gaining popularity is the use of white label services. But what exactly is this and how can they benefit your business? Let's dive into the world of these solutions and discover why they might be the best investment for your company."
+        description=""
         imagePath="/imgs/blogs/Why-White-Label-Services-Might-Be-the-Best-Investment-for-Your-Business.png"
         link="#blog-section"
         containerClass=""
@@ -29,7 +29,16 @@ export default function BlogInner() {
           <div className="max-w-screen-xl mx-auto px-4">
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
-                <div className="bg-[#f4f4f4] p-5 rounded-lg ">
+                <p className="text-[19px] text-black">
+                  In today's fast-paced business world, companies are constantly
+                  looking for ways to save time, reduce costs, and expand their
+                  service offerings. One strategy that has been gaining
+                  popularity is the use of white label services. But what
+                  exactly is this and how can they benefit your business? Let's
+                  dive into the world of these solutions and discover why they
+                  might be the best investment for your company.
+                </p>
+                {/* <div className="bg-[#f4f4f4] p-5 rounded-lg ">
                   <h2 className="text-black mb-3 font-bold text-[34px]">
                     Key Takeaways
                   </h2>
@@ -84,7 +93,7 @@ export default function BlogInner() {
                       </span>
                     </li>
                   </ul>
-                </div>
+                </div> */}
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   What Are White Label Services?
                 </h2>

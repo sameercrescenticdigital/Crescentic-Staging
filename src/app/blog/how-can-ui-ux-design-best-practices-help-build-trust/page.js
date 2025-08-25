@@ -19,7 +19,7 @@ export default function BlogInner() {
     <>
       <BlogDetailBanner
         title="How Can UI/UX Design Best Practices Help Build Trust?"
-        description="When visitors land on your site, they form snap judgments in just seconds. That's why using solid UI/UX design principles isn’t just about aesthetics. It’s about creating a trustworthy experience. In this post, we’ll explore how thoughtful design fosters confidence, reduces barriers, and keeps people coming back."
+        description=""
         imagePath="/imgs/blogs/how-can-ui-ux-design-best-practices-help-build-trust.png"
         link="#blog-section"
         containerClass=""
@@ -29,7 +29,15 @@ export default function BlogInner() {
           <div className="max-w-screen-xl mx-auto px-4">
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
-                <div className="bg-[#f4f4f4] p-5 rounded-lg ">
+                <p className="text-[19px] text-black mb-5">
+                  When visitors land on your site, they form snap judgments in
+                  just seconds. That's why using solid UI/UX design principles
+                  isn’t just about aesthetics. It’s about creating a trustworthy
+                  experience. In this post, we’ll explore how thoughtful design
+                  fosters confidence, reduces barriers, and keeps people coming
+                  back.
+                </p>
+                {/* <div className="bg-[#f4f4f4] p-5 rounded-lg ">
                   <h2 className="text-black mb-3 font-bold text-[34px]">
                     Key Takeaways
                   </h2>
@@ -103,7 +111,7 @@ export default function BlogInner() {
                       </p>
                     </li>
                   </ul>
-                </div>
+                </div> */}
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   What Is UI UX Design and Why It Matters
                 </h2>

@@ -19,7 +19,7 @@ export default function BlogInner() {
     <>
       <BlogDetailBanner
         title="Meet Gemini AI! Discover What’s New & Better Than Before"
-        description="If you've been hearing a lot about Gemini AI lately and are wondering what the buzz is about, you're in the right place. Whether you're a business owner, a student, or someone who just likes using smart tools to make life easier, Gemini is worth checking out.
+        description="
 "
         imagePath="/imgs/blogs/meet-gemini-ai-discover-whats-new-&-better-than-before.png"
         link="#blog-section"
@@ -31,6 +31,13 @@ export default function BlogInner() {
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
                 <div className="bg-[#f4f4f4] p-5 rounded-lg ">
+                  <p className="text-[19px] text-black mb-5">
+                    If you've been hearing a lot about Gemini AI lately and are
+                    wondering what the buzz is about, you're in the right place.
+                    Whether you're a business owner, a student, or someone who
+                    just likes using smart tools to make life easier, Gemini is
+                    worth checking out.
+                  </p>
                   <p className="text-[19px] text-black mb-5">
                     It’s not just another name in the market. This tool is
                     packed with helpful features, a better interface, and an

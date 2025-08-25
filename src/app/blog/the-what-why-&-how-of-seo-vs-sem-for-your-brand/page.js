@@ -19,7 +19,7 @@ export default function BlogInner() {
     <>
       <BlogDetailBanner
         title="The What, Why, & How of SEO vs SEM for Your Brand"
-        description="When it comes to digital marketing, one of the first decisions you’ll face is whether to focus on SEO vs SEM. Both strategies are vital for improving your brand's online visibility and driving traffic to your website, but they function in very different ways. In this guide, we’ll break down the key differences, benefits and how each approach can work for your business."
+        description=""
         imagePath="/imgs/blogs/the-what-why-&-how-of-seo-vs-sem-for-your-brand.png"
         link="#blog-section"
         containerClass=""
@@ -29,7 +29,16 @@ export default function BlogInner() {
           <div className="max-w-screen-xl mx-auto px-4">
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
-                <div className="bg-[#f4f4f4] p-5 rounded-lg ">
+                <p className="text-[19px] text-black mb-5">
+                  When it comes to digital marketing, one of the first decisions
+                  you’ll face is whether to focus on SEO vs SEM. Both strategies
+                  are vital for improving your brand's online visibility and
+                  driving traffic to your website, but they function in very
+                  different ways. In this guide, we’ll break down the key
+                  differences, benefits and how each approach can work for your
+                  business.
+                </p>
+                {/* <div className="bg-[#f4f4f4] p-5 rounded-lg ">
                   <h2 className="text-black mb-3 font-bold text-[34px]">
                     Key Takeaways
                   </h2>
@@ -119,7 +128,7 @@ export default function BlogInner() {
                       </p>
                     </li>
                   </ul>
-                </div>
+                </div> */}
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   What is SEO?
                 </h2>

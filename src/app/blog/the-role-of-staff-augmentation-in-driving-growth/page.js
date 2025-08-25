@@ -19,7 +19,7 @@ export default function BlogInner() {
     <>
       <BlogDetailBanner
         title="The Role of Staff Augmentation in Driving Business Growth"
-        description="If you run a growing business or manage a digital team, you’ve probably faced this dilemma: you need more talent, but hiring full-time employees feels slow, expensive, and sometimes unnecessary. This is where staff augmentation steps in. This adaptable strategy enables businesses to hire highly skilled workers on a project basis without having to commit to long-term employment."
+        description=""
         imagePath="/imgs/blogs/The-Role-of-Staff-Augmentation.png"
         link="#blog-section"
         containerClass=""
@@ -30,6 +30,15 @@ export default function BlogInner() {
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
                 <p className="text-[19px] text-black mb-5">
+                  If you run a growing business or manage a digital team, you’ve
+                  probably faced this dilemma: you need more talent, but hiring
+                  full-time employees feels slow, expensive, and sometimes
+                  unnecessary. This is where staff augmentation steps in. This
+                  adaptable strategy enables businesses to hire highly skilled
+                  workers on a project basis without having to commit to
+                  long-term employment.
+                </p>
+                <p className="text-[19px] text-black mb-5">
                   We'll explain what staff augmentation is, how it operates and
                   why it's supporting businesses, particularly in the technology
                   sector, in scaling more quickly, successfully and economically
@@ -37,7 +46,7 @@ export default function BlogInner() {
                   traditional hiring, and how companies like Crescentic Digital
                   are using this model to stay ahead in a fast-moving market.
                 </p>
-                <div className="bg-[#f4f4f4] p-5 rounded-lg ">
+                {/* <div className="bg-[#f4f4f4] p-5 rounded-lg ">
                   <h2 className="text-black mb-3 font-bold text-[34px]">
                     Key Takeaways
                   </h2>
@@ -113,7 +122,7 @@ export default function BlogInner() {
                       </p>
                     </li>
                   </ul>
-                </div>
+                </div> */}
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   What is Staff Augmentation?
                 </h2>

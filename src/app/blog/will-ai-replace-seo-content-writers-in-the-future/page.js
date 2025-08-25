@@ -17,7 +17,7 @@ export default function BlogInner() {
     <>
       <BlogDetailBanner
         title="Will AI Replace SEO Content Writers in the Future?"
-        description="The question on many minds today: Will technology take over human writing jobs? Especially when it comes to digital marketing, people are wondering if tools can now do what once took hours of brainstorming, research, and writing."
+        description=""
         imagePath="/imgs/blogs/will-ai-replace.png"
         link="#blog-section"
         containerClass=""
@@ -28,11 +28,17 @@ export default function BlogInner() {
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
                 <p className="text-[19px] text-black mb-5">
+                  The question on many minds today: Will technology take over
+                  human writing jobs? Especially when it comes to digital
+                  marketing, people are wondering if tools can now do what once
+                  took hours of brainstorming, research, and writing.
+                </p>
+                <p className="text-[19px] text-black mb-5">
                   Let’s break this down. We’ll explore what’s really happening
                   behind the scenes of online content creation, and whether or
                   not human SEO content writers are being pushed out.
                 </p>
-                <div className="bg-[#f4f4f4] p-5 rounded-lg ">
+                {/* <div className="bg-[#f4f4f4] p-5 rounded-lg ">
                   <h2 className="text-black mb-3 font-bold text-[34px]">
                     Key Takeaways
                   </h2>
@@ -102,7 +108,7 @@ export default function BlogInner() {
                       </p>
                     </li>
                   </ul>
-                </div>
+                </div> */}
                 <h2 className="text-3xl mt-5 text-black font-bold mb-3">
                   The Reality of SEO Content Writing
                 </h2>

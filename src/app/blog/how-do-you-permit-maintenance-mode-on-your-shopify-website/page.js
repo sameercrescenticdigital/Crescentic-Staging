@@ -19,7 +19,7 @@ export default function BlogInner() {
     <>
       <BlogDetailBanner
         title="How Do You Permit Maintenance Mode on Your Website?"
-        description="Running an online store means you’ll sometimes need to make updates, fix issues, or roll out a new design. During that time, you don’t want customers seeing broken pages or unfinished work. That’s where maintenance mode comes in."
+        description=""
         imagePath="/imgs/blogs/how-do-you-permit-maintenance-mode-on-your-shopify-website.png"
         link="#blog-section"
         containerClass=""
@@ -30,12 +30,18 @@ export default function BlogInner() {
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
                 <p className="text-[19px] text-black mb-3">
+                  Running an online store means you’ll sometimes need to make
+                  updates, fix issues, or roll out a new design. During that
+                  time, you don’t want customers seeing broken pages or
+                  unfinished work. That’s where maintenance mode comes in.
+                </p>
+                <p className="text-[19px] text-black mb-3">
                   While Shopify doesn’t have a built-in maintenance mode button
                   like some platforms, there are several smart ways to set it up
                   on your website without compromising your brand. Let’s break
                   it down in simple, clear steps.
                 </p>
-                <div className="bg-[#f4f4f4] p-5 rounded-lg ">
+                {/* <div className="bg-[#f4f4f4] p-5 rounded-lg ">
                   <h2 className="text-black mb-3 font-bold text-[34px]">
                     Key Takeaways
                   </h2>
@@ -97,7 +103,7 @@ export default function BlogInner() {
                       </span>
                     </li>
                   </ul>
-                </div>
+                </div> */}
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   Why You Might Need to Update Your Shopify Website
                 </h2>

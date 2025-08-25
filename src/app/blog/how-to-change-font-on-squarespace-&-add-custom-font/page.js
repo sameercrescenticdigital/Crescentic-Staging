@@ -19,7 +19,7 @@ export default function BlogInner() {
     <>
       <BlogDetailBanner
         title="How to Change Font on Squarespace & Add Custom Font?"
-        description="Fonts might seem like a small detail, but they say a lot about your brand. A clean, bold font can make your website feel modern and trustworthy, while a fancy script font might create a luxury vibe. If you’re using Squarespace, changing your font style is easier than you think. In this blog, we’ll walk you through how to change font on Squarespace, add custom fonts, and match your design to your brand personality."
+        description=""
         imagePath="/imgs/blogs/how-to-change-font-on-squarespace-&-add-custom-font.png"
         link="#blog-section"
         containerClass=""
@@ -30,10 +30,19 @@ export default function BlogInner() {
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
                 <p className="text-[19px] text-black mb-5">
+                  Fonts might seem like a small detail, but they say a lot about
+                  your brand. A clean, bold font can make your website feel
+                  modern and trustworthy, while a fancy script font might create
+                  a luxury vibe. If you’re using Squarespace, changing your font
+                  style is easier than you think. In this blog, we’ll walk you
+                  through how to change font on Squarespace, add custom fonts,
+                  and match your design to your brand personality.
+                </p>
+                <p className="text-[19px] text-black mb-5">
                   Let’s explore how you can control your site’s typography
                   without needing a full redesign.
                 </p>
-                <div className="bg-[#f4f4f4] p-5 rounded-lg ">
+                {/* <div className="bg-[#f4f4f4] p-5 rounded-lg ">
                   <h2 className="text-black mb-3 font-bold text-[34px]">
                     Key Takeaways
                   </h2>
@@ -108,7 +117,7 @@ export default function BlogInner() {
                       </p>
                     </li>
                   </ul>
-                </div>
+                </div> */}
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   Working with Squarespace 7.1
                 </h2>

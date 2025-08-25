@@ -4,7 +4,6 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { MoveRightIcon } from "lucide-react";
-
 const BlogDetailBanner = ({
   title,
   description,
@@ -29,9 +28,9 @@ const BlogDetailBanner = ({
 
           {/* Text Column */}
           <div className="lg:w-2/3 text-white" data-aos="fade-up">
-            <h1 className="text-4xl md:text-5xl font-bold mb-6">{title}</h1>
+            <h1 className="text-4xl md:text-6xl font-bold mb-6">{title}</h1>
             <p className="text-lg mb-8">{description}</p>
-            {link && (
+            {/* {link && (
               <Link
                 href={link}
                 className="hidden group lg:inline-flex items-end text-sm font-medium text-primary hover:text-primary/80 transition hover:text-orange-500"
@@ -41,7 +40,7 @@ const BlogDetailBanner = ({
                   <MoveRightIcon size={16} />
                 </span>
               </Link>
-            )}
+            )} */}
           </div>
         </div>
       </div>

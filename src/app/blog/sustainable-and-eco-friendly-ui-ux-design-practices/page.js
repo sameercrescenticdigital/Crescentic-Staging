@@ -19,7 +19,7 @@ export default function BlogInner() {
     <>
       <BlogDetailBanner
         title="Sustainable and Eco-Friendly UI UX Design Practices"
-        description="The digital world of today is fast-paced, but it also generates a lot of waste. From energy-hungry websites to heavy graphics that slow everything down, many designers don’t realize the environmental impact of poor design choices. That’s why ui ux design is now evolving to be smarter, greener, and more sustainable."
+        description=""
         imagePath="/imgs/blogs/sustainable-and-eco-friendly-ui-ux-design-practices.png"
         link="#blog-section"
         containerClass=""
@@ -30,11 +30,19 @@ export default function BlogInner() {
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
                 <p className="text-[19px] text-black mb-5">
+                  The digital world of today is fast-paced, but it also
+                  generates a lot of waste. From energy-hungry websites to heavy
+                  graphics that slow everything down, many designers don’t
+                  realize the environmental impact of poor design choices.
+                  That’s why ui ux design is now evolving to be smarter,
+                  greener, and more sustainable.
+                </p>
+                <p className="text-[19px] text-black mb-5">
                   In this blog, we’ll explore what design really means and how
                   you can create amazing user experiences without compromising
                   the planet.
                 </p>
-                <div className="bg-[#f4f4f4] p-5 rounded-lg ">
+                {/* <div className="bg-[#f4f4f4] p-5 rounded-lg ">
                   <h2 className="text-black mb-3 font-bold text-[34px]">
                     Key Takeaways
                   </h2>
@@ -111,7 +119,7 @@ export default function BlogInner() {
                       </p>
                     </li>
                   </ul>
-                </div>
+                </div> */}
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   Embracing Low Impact Design for Digital Products
                 </h2>
