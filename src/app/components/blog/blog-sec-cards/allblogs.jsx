@@ -112,6 +112,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img21.png",
       link: "/blog/how-to-build-an-inclusive-website-easily",
     },
+    {
+      title: "Best Approches To Increase Website Traffic And Visibility",
+      img: "/imgs/blog/card-img22.png",
+      link: "/blog/best-approaches-to-increase-website-traffic-and-visibility",
+    },
   ];
 
   return (
