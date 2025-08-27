@@ -117,6 +117,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img22.png",
       link: "/blog/best-approaches-to-increase-website-traffic-and-visibility",
     },
+    {
+      title: "Powerful Green Marketing Solutions For A Greener Future",
+      img: "/imgs/blog/card-img23.png",
+      link: "/blog/powerful-green-marketing-solutions-for-a-greener-future",
+    },
   ];
 
   return (
