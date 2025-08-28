@@ -122,6 +122,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img23.png",
       link: "/blog/powerful-green-marketing-solutions-for-a-greener-future",
     },
+    {
+      title: "How Generative AI Is Opitmizing Web And App Development",
+      img: "/imgs/blog/card-img24.png",
+      link: "/blog/how-generative-ai-is-optimizing-web-and-app-development",
+    },
   ];
 
   return (
