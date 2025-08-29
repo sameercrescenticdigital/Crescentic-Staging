@@ -127,6 +127,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img24.png",
       link: "/blog/how-generative-ai-is-optimizing-web-and-app-development",
     },
+    {
+      title: "Creating Scalable Mobile Apps With AI App Development",
+      img: "/imgs/blog/card-img25.png",
+      link: "/blog/creating-scalable-mobile-apps-with-ai-app-development",
+    },
   ];
 
   return (
