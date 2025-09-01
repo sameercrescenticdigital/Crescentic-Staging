@@ -132,6 +132,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img25.png",
       link: "/blog/creating-scalable-mobile-apps-with-ai-app-development",
     },
+    {
+      title: "From NLP To Smart UX How AI & ML Boots User Engagement",
+      img: "/imgs/blog/card-img26.png",
+      link: "/blog/from-nlp-to-smart-ux-how-ai-and-ml-boost-user-engagement",
+    },
   ];
 
   return (
