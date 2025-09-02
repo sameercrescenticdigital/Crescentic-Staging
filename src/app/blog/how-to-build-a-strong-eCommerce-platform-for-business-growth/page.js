@@ -1,4 +1,4 @@
-/* eslint-disable react/no-unescaped-entities */
+
 
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
