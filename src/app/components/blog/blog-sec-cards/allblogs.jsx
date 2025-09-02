@@ -137,6 +137,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img26.png",
       link: "/blog/from-nlp-to-smart-ux-how-ai-and-ml-boost-user-engagement",
     },
+    {
+      title: "Creating The Future Of User Interface With The Best Tools",
+      img: "/imgs/blog/card-img27.png",
+      link: "/blog/creating-the-future-of-user-interface-with-the-best-tools",
+    },
   ];
 
   return (
