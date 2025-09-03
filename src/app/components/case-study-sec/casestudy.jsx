@@ -1,32 +1,12 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 
 // Full case study list
 const allCaseStudies = [
-  {
-    title: "E-skills Academy",
-    img: "/imgs/case-study/E-skills.png",
-    link: "/case-studies/eskills-academy",
-  },
-  {
-    title: "Personafyed",
-    img: "/imgs/case-study/personafyed.png",
-    link: "/case-studies/personafyed",
-  },
-  {
-    title: "Oliono",
-    img: "/imgs/case-study/cs4-img2.png",
-    link: "/case-studies/oliono",
-  },
-  {
-    title: "PitStopArabia’s",
-    img: "/imgs/case-study/cs5-img1.png",
-    link: "/case-studies/pitstop-arabia",
-  },
   {
     title: "RF Salon’s",
     img: "/imgs/case-study/r-f-title.png",
@@ -49,22 +29,8 @@ const allCaseStudies = [
   },
 ];
 
-// Shuffle utility
-function getRandomTwo(arr) {
-  const shuffled = [...arr].sort(() => 0.5 - Math.random());
-  return shuffled.slice(0, 2);
-}
-
 const CasestudyBanner = () => {
   const pathname = usePathname();
-
-  const [selectedStudies, setSelectedStudies] = useState([]);
-
-  // Run random selection only on client
-  useEffect(() => {
-    const randomTwo = getRandomTwo(allCaseStudies);
-    setSelectedStudies(randomTwo);
-  }, []);
 
   return (
     <section
@@ -86,7 +52,7 @@ const CasestudyBanner = () => {
 
         {/* Cards Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {selectedStudies.map((item, idx) => (
+          {allCaseStudies.slice(0, 2).map((item, idx) => (
             <div key={idx} className="even:lg:mt-5" data-aos="flip-up">
               <Image
                 src={item.img}
