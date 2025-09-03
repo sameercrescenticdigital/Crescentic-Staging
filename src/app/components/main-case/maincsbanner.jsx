@@ -29,26 +29,26 @@ const CasestudyBanner = () => {
           {/* Cards Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {[
-              {
-                title: "E-skills Academy",
-                img: "/imgs/case-study/E-skills.png",
-                link: "/case-studies/eskills-academy",
-              },
-              {
-                title: "Personafyed",
-                img: "/imgs/case-study/personafyed.png",
-                link: "/case-studies/personafyed",
-              },
-              {
-                title: "Oliono",
-                img: "/imgs/case-study/cs4-img2.png",
-                link: "/case-studies/oliono",
-              },
-              {
-                title: "PitStopArabia’s",
-                img: "/imgs/case-study/cs5-img1.png",
-                link: "/case-studies/pitstop-arabia",
-              },
+              // {
+              //   title: "E-skills Academy",
+              //   img: "/imgs/case-study/E-skills.png",
+              //   link: "/case-studies/eskills-academy",
+              // },
+              // {
+              //   title: "Personafyed",
+              //   img: "/imgs/case-study/personafyed.png",
+              //   link: "/case-studies/personafyed",
+              // },
+              // {
+              //   title: "Oliono",
+              //   img: "/imgs/case-study/cs4-img2.png",
+              //   link: "/case-studies/oliono",
+              // },
+              // {
+              //   title: "PitStopArabia’s",
+              //   img: "/imgs/case-study/cs5-img1.png",
+              //   link: "/case-studies/pitstop-arabia",
+              // },
               {
                 title: "RF Salon’s",
                 img: "/imgs/case-study/r-f-title.png",
