@@ -142,6 +142,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img27.png",
       link: "/blog/creating-the-future-of-user-interface-with-the-best-tools",
     },
+    {
+      title: "Optimizing Industry Specifice User Experience Design With AI",
+      img: "/imgs/blog/card-img28.png",
+      link: "/blog/optimizing-industry-specific-user-experience-design-with-ai",
+    },
   ];
 
   return (
