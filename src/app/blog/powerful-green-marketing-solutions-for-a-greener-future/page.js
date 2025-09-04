@@ -482,73 +482,70 @@ export default function BlogInner() {
                 >
                   <h2 className="font-bold text-lg mb-3">Related Blogs</h2>
                   <Link
-                    href="/blog/is-an-eCommerce-website-necessary-for-selling-your-products"
+                    href="/blog/meet-gemini-ai-discover-whats-new-&-better-than-before"
                     className="text-decoration-none"
                   >
                     <div className="flex items-center gap-4">
                       <Image
-                        src="/imgs/blog/card-img5.png"
+                        src="/imgs/blog/card-img18.png"
                         width={120}
                         height={120}
                         className="object-fit-cover rounded mb-3"
                         alt="Hero Image"
                       />
                       <h5 className="text-black text-lg">
-                        Is an eCommerce Website Necessary for Selling Your
-                        Products...
+                     Meet Gemini AI Discover Whats New & Better Than Before..
                       </h5>
                     </div>
                   </Link>
                   <Link
-                    href="/blog/boosting-sales-with-podcasts-a-growth-strategy-for-businesses"
+                    href="/blog/how-to-build-a-strong-eCommerce-platform-for-business-growth"
                     className="text-decoration-none"
                   >
                     <div className="flex items-center gap-4">
                       <Image
-                        src="/imgs/blog/card-img6.png"
+                        src="/imgs/blog/card-img20.png"
                         width={120}
                         height={120}
                         className="object-fit-cover rounded mb-3"
                         alt="Hero Image"
                       />
                       <h5 className="text-black text-lg">
-                        Boosting Sales with Podcasts: A Growth Strategy for
-                        Businesses...
+                       How to Build a Strong eCommerce Platform for Business Growth..
                       </h5>
                     </div>
                   </Link>
                   <Link
-                    href="/blog/the-impact-of-digital-marketing-on-eCommerce-business"
+                    href="/blog/powerful-green-marketing-solutions-for-a-greener-future"
                     className="text-decoration-none"
                   >
                     <div className="flex items-center gap-4">
                       <Image
-                        src="/imgs/blog/card-img7.png"
+                        src="/imgs/blog/card-img23.png"
                         width={120}
                         height={120}
                         className="object-fit-cover rounded mb-3"
                         alt="Hero Image"
                       />
                       <h5 className="text-black text-lg">
-                        The Impact of Digital Marketing on eCommerce Business..
+                       Powerful Green Marketing Solutions For A Greener Future...
                       </h5>
                     </div>
                   </Link>
                   <Link
-                    href="/blog/why-monthly-website-maintenance-with-crescentic-is-essential"
+                    href="/blog/from-nlp-to-smart-ux-how-ai-and-ml-boost-user-engagement"
                     className="text-decoration-none"
                   >
                     <div className="flex items-center gap-4">
                       <Image
-                        src="/imgs/blog/card-img3.png"
+                        src="/imgs/blog/card-img26.png"
                         width={120}
                         height={120}
                         className="object-fit-cover rounded mb-3"
                         alt="Hero Image"
                       />
                       <h5 className="text-black text-lg">
-                        Why Monthly Website Maintenance with Crescentic is
-                        Essential...
+                        From NLP To Smart UX How AI & ML Boots User Engagement
                       </h5>
                     </div>
                   </Link>
