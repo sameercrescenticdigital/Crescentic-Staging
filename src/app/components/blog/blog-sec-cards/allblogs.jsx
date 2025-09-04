@@ -147,6 +147,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img28.png",
       link: "/blog/optimizing-industry-specific-user-experience-design-with-ai",
     },
+    {
+      title: "Boost Conversions with CRO and Digital Marketing Stategies",
+      img: "/imgs/blog/card-img29.png",
+      link: "/blog/boost-conversions-with-cro-and-digital-marketing-strategies",
+    },
   ];
 
   return (
