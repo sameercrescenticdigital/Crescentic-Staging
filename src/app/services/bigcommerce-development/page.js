@@ -1,13 +1,19 @@
 export const metadata = {
-  title: " BigCommerce Development Services | Crescentic Digital",
+  title: " Transform Your Store with BigCommerce Development Services | Crescentic Digital",
   description:
-    "Empower your applications with Natural Language Processing (NLP) capabilities including sentiment analysis, chatbots, and text classification.",
+    " Boost sales with BigCommerce services. From store setup to BigCommerce API integration, delivering scalable, secure, and sales-driven solutions for success.",
   keywords: [
-    "NLP services",
-    "natural language processing",
-    "chatbot development",
-    "sentiment analysis",
-    "AI text analysis",
+    "bigcommerce development services ",
+    "bigcommerce services ",
+    "bigcommerce development ",
+    "bigcommerce store ",
+    "bigcommerce theme development ",
+    "bigcommerce theme customization",
+    "bigcommerce app development",
+    "bigcommerce migration",
+    "bigcommerce seo",
+    "bigcommerce api ",
+    "bigcommerce support (",
   ],
 };
 
@@ -137,12 +143,14 @@ export default function BigCommerceDevelopment() {
         heading="What People Ask Frequently"
         faqs={[
           {
-            question: "What makes Crescentic Digital’s BigCommerce Development Services unique?",
+            question:
+              "What makes Crescentic Digital’s BigCommerce Development Services unique?",
             answer:
               "Crescentic Digital delivers tailored services, including BigCommerce API solutions, custom design, and integrations. Our tailored solutions boost efficiency, sales, and scalability while being fully backed by proven industry expertise and client-focused success.",
           },
           {
-            question: "How long does it take to build a BigCommerce website with Crescentic Digital?",
+            question:
+              "How long does it take to build a BigCommerce website with Crescentic Digital?",
             answer:
               "Timelines depend on complexity, customizations, and integrations. As an experienced BigCommerce migration partner, Crescentic Digital provides structured roadmaps, seamless execution, and transparent communication, ensuring every project is delivered on time with premium quality.",
           },

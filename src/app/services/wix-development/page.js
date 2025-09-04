@@ -1,13 +1,20 @@
 export const metadata = {
-  title: " Wix Development Services | Crescentic Digital",
+  title:
+    " Grow Online Faster with Expert WIX Development Services | Crescentic Digital",
   description:
-    "Empower your applications with Natural Language Processing (NLP) capabilities including sentiment analysis, chatbots, and text classification.",
+    " Unlock growth with Crescentic Digital’s WIX SEO and WIX app integrations. We build scalable websites designed to attract visitors, boost sales and deliver results.",
   keywords: [
-    "NLP services",
-    "natural language processing",
-    "chatbot development",
-    "sentiment analysis",
-    "AI text analysis",
+    "wix development services ",
+    "wix services",
+    "wix web development ",
+    "wix website design ",
+    "wix seo",
+    "wix store ",
+    "wix app  ",
+    "wix template ",
+    "wix landing pages",
+    "wix mobile ",
+    "wix website maintenance",
   ],
 };
 

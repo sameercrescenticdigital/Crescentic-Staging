@@ -1,13 +1,19 @@
 export const metadata = {
-  title: "B2B Development Services | Crescentic Digital",
+  title:
+    "Effective B2B eCommerce Development Services for Growth | Crescentic Digital",
   description:
-    "Empower your applications with Natural Language Processing (NLP) capabilities including sentiment analysis, chatbots, and text classification.",
+    "Crescentic Digital delivers tailored B2B portals and powerful B2B eCommerce solutions, helping businesses streamline operations and achieve long-term growth.",
   keywords: [
-    "NLP services",
-    "natural language processing",
-    "chatbot development",
-    "sentiment analysis",
-    "AI text analysis",
+    "b2b ecommerce development services",
+    "b2b ecommerce services",
+    "b2b ecommerce development",
+    "b2b portals",
+    "b2b ecommerce solutions ",
+    "crm integration ",
+    "supply chain automation",
+    "ai powered analytics ",
+    "b2b marketplace development ",
+    "cloud based solutions",
   ],
 };
 

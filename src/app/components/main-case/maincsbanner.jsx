@@ -70,7 +70,7 @@ const CasestudyBanner = () => {
                 link: "/case-studies/healthy-choices",
               },
             ].map((item, idx) => (
-              <div key={idx} className="even:lg:mt-5" data-aos="flip-up">
+              <div key={idx} className="lg:mt-5" data-aos="flip-up">
                 <Image
                   width={1000}
                   height={1000}
@@ -86,7 +86,7 @@ const CasestudyBanner = () => {
                     href={item.link}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-white bg-orange-600 hover:bg-transparent hover:bg-white hover:text-orange-600 px-5 py-2 rounded-full transition whitespace-nowrap"
+                    className="text-white bg-orange-500 hover:bg-transparent hover:bg-white hover:text-orange-500 px-5 py-2 rounded-full transition whitespace-nowrap"
                   >
                     View Case Study
                   </Link>
