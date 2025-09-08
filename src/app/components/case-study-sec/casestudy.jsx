@@ -53,7 +53,7 @@ const CasestudyBanner = () => {
         {/* Cards Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           {allCaseStudies.slice(0, 2).map((item, idx) => (
-            <div key={idx} className="even:lg:mt-5" data-aos="flip-up">
+            <div key={idx} className=":lg:mt-5" data-aos="flip-up">
               <Image
                 src={item.img}
                 alt={item.title}

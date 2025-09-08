@@ -152,6 +152,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img29.png",
       link: "/blog/boost-conversions-with-cro-and-digital-marketing-strategies",
     },
+    {
+      title: "Magento 2 Adobe Commerce MCP & AI Agents: Changing the Game",
+      img: "/imgs/blog/card-img30.png",
+      link: "/blog/bmagento-2-adobe-commerce-mcp-ai-agents-changing-the-game",
+    },
   ];
 
   return (
