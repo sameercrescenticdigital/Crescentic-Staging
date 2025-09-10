@@ -159,12 +159,12 @@ const BlogGridSection = () => {
     },
     {
       title: "Designing for Dignity Why UX Design Demands Respect and Agency",
-      img: "/imgs/blog/card-img31.png",
+      img: "/imgs/blog/card-img32.png",
       link: "/blog/designing-for-dignity-why-ux-design-demands-respect-and-agency",
     },
     {
       title: "From Code to Intelligence AI Impact on Laravel Development",
-      img: "/imgs/blog/card-img32.png",
+      img: "/imgs/blog/card-img31.png",
       link: "/blog/from-code-to-intelligence-ai-impact-on-laravel-development",
     },
     {
