@@ -157,6 +157,21 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img30.png",
       link: "/blog/magento-2-adobe-commerce-mcp-ai-agents-changing-the-game",
     },
+    {
+      title: "Designing for Dignity Why UX Design Demands Respect and Agency",
+      img: "/imgs/blog/card-img31.png",
+      link: "/blog/designing-for-dignity-why-ux-design-demands-respect-and-agency",
+    },
+    {
+      title: "From Code to Intelligence AI Impact on Laravel Development",
+      img: "/imgs/blog/card-img32.png",
+      link: "/blog/from-code-to-intelligence-ai-impact-on-laravel-development",
+    },
+    {
+      title: "Why AI Beats SEO and PPC Strategies for Smarter Growth",
+      img: "/imgs/blog/card-img33.png",
+      link: "/blog/why-ai-beats-seo-and-ppc-strategies-for-smarter-growth",
+    },
   ];
 
   return (
