@@ -177,6 +177,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img34.png",
       link: "/blog/how-a-modern-wordpress-website-boosts-your-business-success",
     },
+    {
+      title: "Stop Losing Hours Let AI Agents Take Over Your Workflow",
+      img: "/imgs/blog/card-img35.png",
+      link: "/blog/stop-losing-hours-let-ai-agents-take-over-your-workflow",
+    },
   ];
 
   return (
