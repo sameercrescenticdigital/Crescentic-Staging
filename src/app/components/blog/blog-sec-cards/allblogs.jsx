@@ -172,6 +172,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img33.png",
       link: "/blog/why-ai-beats-seo-and-ppc-strategies-for-smarter-growth",
     },
+    {
+      title: "How a Modern WordPress Website Boosts Your Business Success",
+      img: "/imgs/blog/card-img34.png",
+      link: "/blog/how-a-modern-wordpress-website-boosts-your-business-success",
+    },
   ];
 
   return (
