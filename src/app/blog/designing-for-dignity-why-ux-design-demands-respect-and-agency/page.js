@@ -42,27 +42,7 @@ export default function BlogInner() {
                   users can rely on and feel confident using. This focus on
                   ethics strengthens credibility and helps businesses foster
                   long-term relationships with their audience. You can read more
-                  about why good UX demands respect and agency here.
-                </p>
-                <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
-                  Exploring the Benefits of the Laravel Framework
-                </h2>
-                <p className="text-[19px] text-black mb-5">
-                  The Laravel framework is more than just a set of coding tools.
-                  It gives developers everything they need to build modern,
-                  secure, and scalable web apps quickly. With its clean syntax,
-                  easy-to-follow structure, and ready-made features, Laravel
-                  helps cut repetitive work, save time, and reduce errors.
-                </p>
-                <p className="text-[19px] text-black mt-3 mb-5">
-                  With UX design, ethical considerations guide every choice we
-                  make, from layout to interactions. By prioritizing honesty,
-                  transparency, and user well-being, we create interfaces that
-                  users can rely on and feel confident using. This focus on
-                  ethics strengthens credibility and helps businesses foster
-                  long-term relationships with their audience. You can read more
-                  about why good UX demands respect and agency{" "}
-                  <a
+                  about why good UX demands respect and agency  <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     target="_blank"
                     rel="nofollow noopener noreferrer"
@@ -191,7 +171,7 @@ export default function BlogInner() {
                   long-term connections with the product.
                 </p>
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
-                  Ipmlementing Usability Testing to Align with User Needs
+                  Implementing Usability Testing to Align with User Needs
                 </h2>
                 <p className="text-[19px] text-black mt-3 mb-2">
                   Usability testing helps uncover how real users interact with a
