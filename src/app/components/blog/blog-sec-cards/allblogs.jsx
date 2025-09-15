@@ -182,6 +182,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img35.png",
       link: "/blog/stop-losing-hours-let-ai-agents-take-over-your-workflow",
     },
+    {
+      title: "AI in Supply Chain Management: The Key to Business Efficiency",
+      img: "/imgs/blog/card-img36.png",
+      link: "/blog/ai-in-supply-chain-management-the-key-to-business-efficiency",
+    },
   ];
 
   return (
