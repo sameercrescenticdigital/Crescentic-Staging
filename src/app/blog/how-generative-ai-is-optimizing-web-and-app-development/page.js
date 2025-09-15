@@ -1,5 +1,3 @@
-
-
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -82,6 +80,12 @@ export default function BlogInner() {
                     </p>
                   </li>
                 </ul>
+                <p className="text-[19px] text-black mt-3 mb-2">
+                  For example, when asking what is generative ai in practice,
+                  think of a developer creating several homepage layouts within
+                  minutes, testing them quickly, and selecting the best option
+                  without having to build everything entirely from scratch.
+                </p>
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   Code Generation
                 </h2>
@@ -465,7 +469,7 @@ export default function BlogInner() {
                         alt="Hero Image"
                       />
                       <h5 className="text-black text-lg">
-                     Meet Gemini AI Discover Whats New & Better Than Before..
+                        Meet Gemini AI Discover Whats New & Better Than Before..
                       </h5>
                     </div>
                   </Link>
@@ -482,7 +486,8 @@ export default function BlogInner() {
                         alt="Hero Image"
                       />
                       <h5 className="text-black text-lg">
-                       How to Build a Strong eCommerce Platform for Business Growth..
+                        How to Build a Strong eCommerce Platform for Business
+                        Growth..
                       </h5>
                     </div>
                   </Link>
@@ -499,7 +504,8 @@ export default function BlogInner() {
                         alt="Hero Image"
                       />
                       <h5 className="text-black text-lg">
-                       Powerful Green Marketing Solutions For A Greener Future...
+                        Powerful Green Marketing Solutions For A Greener
+                        Future...
                       </h5>
                     </div>
                   </Link>
