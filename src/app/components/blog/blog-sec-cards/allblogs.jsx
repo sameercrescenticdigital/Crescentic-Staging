@@ -187,6 +187,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img36.png",
       link: "/blog/ai-in-supply-chain-management-the-key-to-business-efficiency",
     },
+    {
+      title: "5 Local SEO Mistakes That Are Hurting Your Business Growth",
+      img: "/imgs/blog/card-img37.png",
+      link: "/blog/5-local-seo-mistakes-that-are-hurting-your-business-growth",
+    },
   ];
 
   return (
