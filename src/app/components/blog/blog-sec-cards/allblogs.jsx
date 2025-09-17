@@ -192,6 +192,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img37.png",
       link: "/blog/5-local-seo-mistakes-that-are-hurting-your-business-growth",
     },
+    {
+      title: "Search Engine Marketing: A Complete Guide for Businesses",
+      img: "/imgs/blog/card-img38.png",
+      link: "/blog/search-engine-marketing-a-complete-guide-for-businesses",
+    },
   ];
 
   return (
