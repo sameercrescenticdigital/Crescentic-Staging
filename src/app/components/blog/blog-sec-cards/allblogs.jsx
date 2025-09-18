@@ -197,6 +197,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img38.png",
       link: "/blog/search-engine-marketing-a-complete-guide-for-businesses",
     },
+    {
+      title: "5 Social Media Management Tools Every Brand Needs to Grow",
+      img: "/imgs/blog/card-img39.png",
+      link: "/blog/5-social-media-management-tools-every-brand-needs-to-grow",
+    },
   ];
 
   return (
