@@ -1,8 +1,8 @@
 export const metadata = {
   title:
-    "Effective Woocommerce Development Services for Growth | Crescentic Digital",
+    "Transform your Store with woocommerce development services  | Crescentic Digital",
   description:
-    "Crescentic Digital delivers tailored B2B portals and powerful WooCommerce solutions, helping businesses streamline operations and achieve long-term growth.",
+    "Get expert woocommerce development and woocommerce website design services to build fast, secure, and scalable online stores that drive sales.",
   keywords: [
     "woocommerce development services ",
     "woocommerce services",
