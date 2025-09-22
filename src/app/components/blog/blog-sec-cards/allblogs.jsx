@@ -202,6 +202,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img39.png",
       link: "/blog/5-social-media-management-tools-every-brand-needs-to-grow",
     },
+    {
+      title: "8 Best Conversion Rate Optimization Tools Driving Results",
+      img: "/imgs/blog/card-img40.png",
+      link: "/blog/8-best-conversion-rate-optimization-tools-driving-results",
+    },
   ];
 
   return (

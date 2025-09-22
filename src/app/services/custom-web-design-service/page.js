@@ -1,20 +1,20 @@
 export const metadata = {
   title:
-    " Launch Smarter with Expert Figma Prototyping Services | Crescentic Digital",
+    "  Transform Your Brand with Powerful Custom Web Design Services | Crescentic Digital",
   description:
-    "Bring your ideas to life with expert Figma Prototyping and prototyping solutions that create interactive, clickable designs for faster & smarter launches.",
+    " Boost your brand with expert web design services and responsive website design delivering engaging, user-friendly, and high-performing websites for success.",
   keywords: [
-    "prototyping services ",
-    "prototyping solutions",
-    "Figma Prototyping",
-    "interactive prototyping",
-    "micro interaction",
-    "user flow",
-    "mobile app prototyping",
-    "design prototyping",
-    "system integration ",
-    "collaboration tools ",
-    "high fidelity prototyping ",
+    "web design services",
+    "web design ",
+    "responsive website design",
+    "ecommerce store design",
+    "landing page design",
+    "corporate website design",
+    "portfolio website design ",
+    "custom wordpress design",
+    "user experience design",
+    "website redesign services",
+    "custom web design services",
   ],
 };
 

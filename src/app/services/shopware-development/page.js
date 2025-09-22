@@ -1,8 +1,8 @@
 export const metadata = {
   title:
-    "Effective Shopware Development Services for Growth | Crescentic Digital",
+    " Build, Scale, and Succeed with Shopware Development Services | Crescentic Digital",
   description:
-    "Crescentic Digital delivers tailored Shopware Development solutions, helping businesses streamline operations and achieve long-term growth.",
+    " Drive growth with expert shopware development and performance optimization services to build scalable, high-performing, and SEO-friendly online stores.",
   keywords: [
     "shopware development services ",
     "shopware services",
