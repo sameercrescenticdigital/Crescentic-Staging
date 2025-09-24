@@ -8,14 +8,14 @@ const Secondsection = () => {
   return (
     <section className="py-12">
       <div className="max-w-7xl mx-auto px-4">
-        <div className="flex flex-col lg:flex-row items-end gap-10">
+        <div className="flex flex-col lg:flex-row gap-10 items-center">
           {/* Left Column - Image & Heading */}
           <div className="lg:w-1/2 w-full" data-aos="fade-right">
             <h2 className="text-white text-4xl font-bold mb-6">
               Spotlight on Our Latest Blog
             </h2>
             <Image
-              src="/imgs/blog/blog-main.png"
+              src="/imgs/blog/card-img41.png"
               width={630}
               height={394}
               alt="Hero Image"
@@ -26,16 +26,15 @@ const Secondsection = () => {
           {/* Right Column - Blog Details */}
           <div className="lg:w-1/2 w-full" data-aos="fade-left">
             <h2 className="text-white text-3xl font-bold mb-4">
-              Will AI Replace SEO Content Writers in the Future?
+              Wix Vs WordPress Key Differences Every Business Should Know
             </h2>
             <p className="text-white text-lg leading-relaxed mb-6">
-              The question on many minds today: Will technology take over human
-              writing jobs? Especially when it comes to digital marketing,
-              people are wondering if tools can now do what once took hours of
-              brainstorming, research, and writing.
+              Building a website in 2025 means choosing wisely between Wix vs
+              WordPress. Both platforms offer powerful tools, professional
+              designs, and millions of users worldwide.
             </p>
             <Link
-              href="/blog/will-ai-replace-seo-content-writers-in-the-future"
+              href="/blog/wix-vs-wordpress-key-differences-every-business-should-know"
               className="inline-block bg-transparent text-white border hover:border-orange-600 hover:bg-orange-600 transition px-6 py-3 rounded-full font-medium"
             >
               Read More
