@@ -204,7 +204,7 @@ const BlogGridSection = () => {
     },
     {
       title: "Wix vs WordPress: Key Differences Every Business Should Know",
-      img: "/imgs/blog/card-img41.png",
+      img: "/imgs/blog/image_360.png",
       link: "/blog/wix-vs-wordpress-key-differences-every-business-should-know",
     },
     {
