@@ -203,9 +203,19 @@ const BlogGridSection = () => {
       link: "/blog/5-social-media-management-tools-every-brand-needs-to-grow",
     },
     {
-      title: "8 Best Conversion Rate Optimization Tools Driving Results",
-      img: "/imgs/blog/card-img40.png",
-      link: "/blog/8-best-conversion-rate-optimization-tools-driving-results",
+      title: "Wix vs WordPress: Key Differences Every Business Should Know",
+      img: "/imgs/blog/card-img41.png",
+      link: "/blog/wix-vs-wordpress-key-differences-every-business-should-know",
+    },
+    {
+      title: "Squarespace Website Design: Creative Layout Ideas and Tips",
+      img: "/imgs/blog/card-img42.png",
+      link: "/blog/squarespace-website-design-creative-layout-ideas-and-tips",
+    },
+    {
+      title: "Why Brands Are Adopting Modern B2B eCommerce Solutions",
+      img: "/imgs/blog/card-img43.png",
+      link: "/blog/why-brands-choose-modern-b2b-ecommerce-solutions-in-2025",
     },
   ];
 
