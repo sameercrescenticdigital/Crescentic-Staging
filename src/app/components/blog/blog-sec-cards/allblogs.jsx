@@ -217,6 +217,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img43.png",
       link: "/blog/why-brands-choose-modern-b2b-ecommerce-solutions-in-2025",
     },
+    {
+      title: "Top Reasons to Choose a Hybrid B2B and B2C eCommerce Platform",
+      img: "/imgs/blog/card-img44.png",
+      link: "/blog/top-reasons-to-choose-a-hybrid-b2b-and-b2c-ecommerce-platform",
+    },
   ];
 
   return (
