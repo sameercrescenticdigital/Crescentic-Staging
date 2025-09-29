@@ -40,11 +40,9 @@ export default function BigCommerceDevelopment() {
         paragraph="Take your business higher with our B2C eCommerce Development, delivering smooth performance, scalable platforms and features that fuel engagement and drive conversions."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
-        headingClass="typewriter-effect"
         imageSrc="/imgs/services/title-25-1.png"
         imageAlt="Custom Contact"
         reverse={true}
-        useTypewriter={true}
       />
       <TwoColumnSection
         heading="Our B2C Services"

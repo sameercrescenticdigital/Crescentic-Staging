@@ -70,14 +70,19 @@ const Header = () => {
       case "digital-solutions":
         return "/imgs/header/digital-solutions.jpg";
       case "digital-marketing":
-        return "/imgs/header/digital-marketing.jpg";
-      case "graphic-designing":
-        return "/imgs/header/graphic-designing.jpg";
-      case "Ai-solution":
-        return "/imgs/header/ai-solution.jpg";
+        return "/imgs/header/digital-marketing.png";
+      case "AI Solution":
+        return "/imgs/header/ai.png";
+      case "Staff Augmentation":
+        return "/imgs/header/staff.png";
       default:
         return "/imgs/header/digital-solutions.jpg";
     }
+  };
+
+  // Check if current hovered box should show an image (hide image only for digital-solutions)
+  const shouldShowImage = (box) => {
+    return box !== "digital-solutions";
   };
 
   return (
@@ -114,20 +119,18 @@ const Header = () => {
           </Link>
 
           {/* Services with Hover */}
-          <div
-            className="relative group"
-          >
+          <div className="relative group">
             {/* Trigger link */}
             <Link
               href="/services"
               onMouseEnter={() => {
-              setShowMegaMenu(true);
-              setHoveredBox("digital-solutions");
-            }}
-            onMouseLeave={() => {
-              setShowMegaMenu(false);
-              setHoveredBox("digital-solutions");
-            }}
+                setShowMegaMenu(true);
+                setHoveredBox("digital-solutions");
+              }}
+              onMouseLeave={() => {
+                setShowMegaMenu(false);
+                setHoveredBox("digital-solutions");
+              }}
               className="hover:text-orange-500 font-bold transition text-lg py-3"
             >
               Services
@@ -136,36 +139,28 @@ const Header = () => {
             {/* Invisible buffer to prevent flicker */}
             {showMegaMenu && (
               <div
-                className={`absolute md:pt-4 pt-0 left-24 -translate-x-1/2 top-[35px] lg:w-[1100px] bg-white shadow-xl z-50 flex p-4 rounded-3xl transition-all duration-300 opacity-0 invisible group-hover:visible group-hover:opacity-100`} onMouseEnter={() => setShowMegaMenu(true)} onMouseLeave={() => setShowMegaMenu(false)} ref={megaMenuRef}
+                className={`absolute md:pt-4 pt-0 left-24 -translate-x-1/2 top-[35px] lg:w-[1100px] bg-white shadow-xl z-50 flex p-4 rounded-3xl transition-all duration-300 opacity-0 invisible group-hover:visible group-hover:opacity-100`}
+                onMouseEnter={() => setShowMegaMenu(true)}
+                onMouseLeave={() => setShowMegaMenu(false)}
+                ref={megaMenuRef}
               >
-                {/* Image Section */}
-                <div className="hidden md:flex w-1/4 pr-4">
-                  <Image
-                    width={300}
-                    height={300}
-                    src={getImageSrc(hoveredBox)}
-                    alt="Service"
-                    className="w-full h-auto rounded object-contain"
-                  />
-                </div>
-
                 {/* Menu Boxes */}
                 <div className="w-1/4 pr-4 border-r border-gray-300 flex flex-col gap-1">
                   {[
                     { id: "digital-solutions", label: "Digital Solutions" },
                     { id: "digital-marketing", label: "Digital Marketing" },
-                    { id: "graphic-designing", label: "Graphic Designing" },
-                    { id: "Ai-solution", label: "AI Solutions" },
+                    { id: "AI Solution", label: "AI Solution" },
+                    // { id: "Staff Augmentation", label: "Staff Augmentation" },
                   ].map((item) => (
                     <button
                       key={item.id}
                       onMouseEnter={() => setHoveredBox(item.id)}
                       className={`block px-4 py-3 font-semibold rounded-md transition shadow-lg mb-3 text-center
-        ${
-          hoveredBox === item.id
-            ? "text-white bg-gradient-to-r from-[#d65f00] to-[#fe7201]"
-            : "text-gray-700 hover:text-white hover:bg-gradient-to-r hover:from-[#d65f00] hover:to-[#fe7201]"
-        }`}
+              ${
+                hoveredBox === item.id
+                  ? "text-white bg-gradient-to-r from-[#d65f00] to-[#fe7201]"
+                  : "text-gray-700 hover:text-white hover:bg-gradient-to-r hover:from-[#d65f00] hover:to-[#fe7201]"
+              }`}
                     >
                       {item.label}
                     </button>
@@ -173,24 +168,20 @@ const Header = () => {
                 </div>
 
                 {/* Service Content */}
-                <div className="w-1/2 pl-6 space-y-4">
+                <div
+                  className={`${
+                    shouldShowImage(hoveredBox) ? "w-1/2" : "w-3/4"
+                  } pl-6 space-y-4`}
+                >
                   {/* Digital Solutions */}
                   {hoveredBox === "digital-solutions" && (
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
                       <div>
                         <h4 className="text-black text-lg mb-2">
                           Website Development
                         </h4>
                         <ul className="list-disc pl-5 marker:text-orange-600">
                           {[
-                            {
-                              label: "Custom Web Development",
-                              path: "/services/custom-website-development",
-                            },
-                            {
-                              label: "Ecommerce Web Development",
-                              path: "/services/ecommerce-web-development",
-                            },
                             {
                               label: "Shopify Development",
                               path: "/services/shopify-development",
@@ -204,12 +195,71 @@ const Header = () => {
                               path: "/services/wordpress-development",
                             },
                             {
+                              label: "Custom Web Development",
+                              path: "/services/custom-website-development",
+                            },
+                            {
                               label: "Web Portal Development",
                               path: "/services/web-portal-development",
                             },
                             {
                               label: "React Web Development",
                               path: "/services/react-web-development",
+                            },
+                            {
+                              label: "Bigcommerce Development",
+                              path: "/services/bigcommerce-development",
+                            },
+                            {
+                              label: "Wix Development",
+                              path: "/services/wix-development",
+                            },
+                            {
+                              label: "Squarespace Development",
+                              path: "/services/squarespace-development",
+                            },
+                          ].map(({ label, path }) => (
+                            <li key={path} className="custom-animate-link-h">
+                              <Link
+                                key={path}
+                                href={path}
+                                className={`block py-1 text-md  ${
+                                  pathname === path
+                                    ? "text-orange-600 font-semibold"
+                                    : "text-gray-900 hover:text-orange-600"
+                                }`}
+                              >
+                                {label}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                      <div>
+                        <h4 className="text-black text-lg mb-2">
+                          Ecommerce Development
+                        </h4>
+                        <ul className="list-disc pl-5 marker:text-orange-600">
+                          {[
+                            {
+                              label: "Ecommerce Web Development",
+                              path: "/services/ecommerce-web-development",
+                            },
+                            {
+                              label: "B2B eCommerce Development",
+                              path: "/services/b2b-ecommerce-development",
+                            },
+                            {
+                              label: "B2C eCommerce Development",
+                              path: "/services/b2c-development",
+                            },
+                            {
+                              label: "Woocommerce Development",
+                              path: "/services/woocommerce-development",
+                            },
+                            {
+                              label: "Shopware Development",
+                              path: "/services/shopware-development",
                             },
                           ].map(({ label, path }) => (
                             <li key={path} className="custom-animate-link-h">
@@ -230,7 +280,7 @@ const Header = () => {
                       </div>
 
                       <div>
-                        <h4 className="text-black text-lg  mb-2">
+                        <h4 className="text-black text-lg mb-2">
                           Application Development
                         </h4>
                         <ul className="list-disc pl-5 marker:text-orange-600">
@@ -263,133 +313,197 @@ const Header = () => {
                             </li>
                           ))}
                         </ul>
+                        <h4 className="text-black text-lg mt-3">
+                          Graphic Designing
+                        </h4>
+                        <ul className="list-disc pl-5 marker:text-orange-600">
+                          {[
+                            {
+                              label: "UI/UX Design",
+                              path: "/services/ui-ux-design",
+                            },
+                            {
+                              label: "Figma Prototyping Services",
+                              path: "/services/figma-prototyping-service",
+                            },
+                            {
+                              label: "Custom Web Design",
+                              path: "/services/custom-web-design-service",
+                            },
+                          ].map(({ label, path }) => (
+                            <li key={path} className="custom-animate-link-h">
+                              <Link
+                                key={path}
+                                href={path}
+                                className={`block py-1 text-md ${
+                                  pathname === path
+                                    ? "text-orange-600 font-semibold"
+                                    : "text-gray-900 hover:text-orange-600"
+                                }`}
+                              >
+                                {label}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
                       </div>
                     </div>
                   )}
 
                   {/* Digital Marketing */}
                   {hoveredBox === "digital-marketing" && (
-                    <div>
-                      <h4 className="text-black text-lg mb-2">
-                        Search Engine Optimization (SEO)
-                      </h4>
-                      <ul className="list-disc pl-5 marker:text-orange-600">
-                        {[
-                          {
-                            label: "SEO (Search Engine Optimization)",
-                            path: "/services/search-engine-optimization",
-                          },
-                          {
-                            label: "SEM (Search Engine Marketing)",
-                            path: "/services/search-engine-marketing",
-                          },
-                          {
-                            label: "Social Media Management",
-                            path: "/services/social-media-management",
-                          },
-                          {
-                            label: "(CRO) Conversion Rate Optimization",
-                            path: "/services/conversion-rate-optimization",
-                          },
-                          {
-                            label: "Email Marketing Services",
-                            path: "/services/email-marketing-services",
-                          },
-                        ].map(({ label, path }) => (
-                          <li key={path} className="custom-animate-link-h">
-                            <Link
-                              key={path}
-                              href={path}
-                              className={`block py-1 text-md ${
-                                pathname === path
-                                  ? "text-orange-600 font-semibold"
-                                  : "text-gray-900 hover:text-orange-600"
-                              }`}
-                            >
-                              {label}
-                            </Link>
-                          </li>
-                        ))}
-                      </ul>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                      <div>
+                        <h4 className="text-black text-lg mb-2">
+                          Digital Marketing
+                        </h4>
+                        <ul className="list-disc pl-5 marker:text-orange-600">
+                          {[
+                            {
+                              label: "Search Engine Optimization",
+                              path: "/services/search-engine-optimization",
+                            },
+                            {
+                              label: "SEM (Search Engine Marketing)",
+                              path: "/services/search-engine-marketing",
+                            },
+                            {
+                              label: "Social Media Management",
+                              path: "/services/social-media-management",
+                            },
+                            {
+                              label: "(CRO) Conversion Rate Optimization",
+                              path: "/services/conversion-rate-optimization",
+                            },
+                            {
+                              label: "Email Marketing Services",
+                              path: "/services/email-marketing-services",
+                            },
+                          ].map(({ label, path }) => (
+                            <li key={path} className="custom-animate-link-h">
+                              <Link
+                                key={path}
+                                href={path}
+                                className={`block py-1 text-md ${
+                                  pathname === path
+                                    ? "text-orange-600 font-semibold"
+                                    : "text-gray-900 hover:text-orange-600"
+                                }`}
+                              >
+                                {label}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
                     </div>
                   )}
 
-                  {/* Graphic Designing */}
-                  {hoveredBox === "graphic-designing" && (
-                    <div>
-                      <h4 className="text-black text-lg mb-2">
-                        Graphic Designing
-                      </h4>
-                      <ul className="list-disc pl-5 marker:text-orange-600">
-                        {[
-                          {
-                            label: "UI / UX Design",
-                            path: "/services/ui-ux-design",
-                          },
-                          // {
-                          //   label: "Logo & Brand Identity",
-                          //   path: "/services/logo-brand-identity",
-                          // },
-                          // {
-                          //   label: "Web & App Design",
-                          //   path: "/services/web-app-design",
-                          // },
-                        ].map(({ label, path }) => (
-                          <li key={path} className="custom-animate-link-h">
-                            <Link
-                              key={path}
-                              href={path}
-                              className={`block py-1 text-md ${
-                                pathname === path
-                                  ? "text-orange-600 font-semibold"
-                                  : "text-gray-900 hover:text-orange-600"
-                              }`}
-                            >
-                              {label}
-                            </Link>
-                          </li>
-                        ))}
-                      </ul>
+                  {/* AI Solution */}
+                  {hoveredBox === "AI Solution" && (
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                      <div>
+                        <h4 className="text-black text-lg mb-2">AI Solution</h4>
+                        <ul className="list-disc pl-5 marker:text-orange-600">
+                          {[
+                            {
+                              label: "Process Automation Services",
+                              path: "/services/process-automation-services",
+                            },
+                            {
+                              label: "Natural Language Processing",
+                              path: "/services/natural-language-processing",
+                            },
+                            {
+                              label: "Generative AI",
+                              path: "/services/generative-ai",
+                            },
+                            {
+                              label: "AI Consulting & Assessment",
+                              path: "/services/ai-consulting-and-assessment-service",
+                            },
+                            // {
+                            //   label: "Machine Learning",
+                            //   path: "/services/ai-consulting-and-assessment-service",
+                            // },
+                            {
+                              label: "AI Agent Development ",
+                              path: "/services/ai-agent-development-service",
+                            },
+                          ].map(({ label, path }) => (
+                            <li key={path} className="custom-animate-link-h">
+                              <Link
+                                key={path}
+                                href={path}
+                                className={`block py-1 text-md ${
+                                  pathname === path
+                                    ? "text-orange-600 font-semibold"
+                                    : "text-gray-900 hover:text-orange-600"
+                                }`}
+                              >
+                                {label}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
                     </div>
                   )}
 
-                  {/* AI Solutions */}
-                  {hoveredBox === "Ai-solution" && (
-                    <div>
-                      <h4 className="text-black text-lg mb-2">AI Solutions</h4>
-                      <ul className="list-disc pl-5 marker:text-orange-600">
-                        {[
-                          {
-                            label: "Generative AI",
-                            path: "/services/generative-ai",
-                          },
-                          {
-                            label: "Natural Language Processing",
-                            path: "/services/natural-language-processing",
-                          },
-                          // {
-                          //   label: "Speech Recognition",
-                          //   path: "/services/speech-recognition",
-                          // },
-                        ].map(({ label, path }) => (
-                          <li key={path} className="custom-animate-link-h">
-                            <Link
-                              key={path}
-                              href={path}
-                              className={`block py-1 text-md ${
-                                pathname === path
-                                  ? "text-orange-600 font-semibold"
-                                  : "text-gray-900 hover:text-orange-600"
-                              }`}
-                            >
-                              {label}
-                            </Link>
-                          </li>
-                        ))}
-                      </ul>
+                  {/* Staff Augmentation
+                  {hoveredBox === "Staff Augmentation" && (
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                      <div>
+                        <h4 className="text-black text-lg mb-2">
+                          Staff Augmentation
+                        </h4>
+                        <ul className="list-disc pl-5 marker:text-orange-600">
+                          {[
+                            // {
+                            //   label: "Generative AI",
+                            //   path: "/services/generative-ai",
+                            // },
+                            // {
+                            //   label: "Natural Language Processing",
+                            //   path: "/services/natural-language-processing",
+                            // },
+                            // {
+                            //   label: "Speech Recognition",
+                            //   path: "/services/speech-recognition",
+                            // },
+                          ].map(({ label, path }) => (
+                            <li key={path} className="custom-animate-link-h">
+                              <Link
+                                key={path}
+                                href={path}
+                                className={`block py-1 text-md ${
+                                  pathname === path
+                                    ? "text-orange-600 font-semibold"
+                                    : "text-gray-900 hover:text-orange-600"
+                                }`}
+                              >
+                                {label}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
                     </div>
-                  )}
+                  )} */}
                 </div>
+
+                {/* Image Section - now always at the right */}
+                {shouldShowImage(hoveredBox) && (
+                  <div className="hidden md:flex w-1/4 pl-4">
+                    <Image
+                      width={300}
+                      height={300}
+                      src={getImageSrc(hoveredBox)}
+                      alt="Service"
+                      className="w-full h-auto rounded object-contain"
+                    />
+                  </div>
+                )}
               </div>
             )}
           </div>
@@ -527,22 +641,6 @@ const Header = () => {
                           </li>
                           <li className="custom-animate-link-h">
                             <Link
-                              href="/services/custom-website-development"
-                              onClick={() => setIsMenuOpen(false)}
-                            >
-                              Custom Web Development
-                            </Link>
-                          </li>
-                          <li className="custom-animate-link-h">
-                            <Link
-                              href="/services/ecommerce-web-development"
-                              onClick={() => setIsMenuOpen(false)}
-                            >
-                              Ecommerce Development
-                            </Link>
-                          </li>
-                          <li className="custom-animate-link-h">
-                            <Link
                               href="/services/shopify-development"
                               onClick={() => setIsMenuOpen(false)}
                             >
@@ -567,6 +665,14 @@ const Header = () => {
                           </li>
                           <li className="custom-animate-link-h">
                             <Link
+                              href="/services/custom-website-development"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              Custom Web Development
+                            </Link>
+                          </li>
+                          <li className="custom-animate-link-h">
+                            <Link
                               href="/services/web-portal-development"
                               onClick={() => setIsMenuOpen(false)}
                             >
@@ -581,7 +687,76 @@ const Header = () => {
                               React Web Development
                             </Link>
                           </li>
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/services/bigcommerce-development"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              Bigcommerce Development
+                            </Link>
+                          </li>
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/services/wix-development"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              Wix Development
+                            </Link>
+                          </li>
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/services/squarespace-development"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              Squarespace Development
+                            </Link>
+                          </li>
 
+                          <li>
+                            <h6 className="mt-3 font-bold border-b border-orange-600 pb-1">
+                              Ecommerce Development
+                            </h6>
+                          </li>
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/services/ecommerce-web-development"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              Ecommerce Web Development
+                            </Link>
+                          </li>
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/services/b2b-ecommerce-development"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              B2B eCommerce Development
+                            </Link>
+                          </li>
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/services/b2c-development"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              B2C eCommerce Development
+                            </Link>
+                          </li>
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/services/woocommerce-development"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              Woocommerce Development
+                            </Link>
+                          </li>
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/services/shopware-development"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              Shopware Development
+                            </Link>
+                          </li>
                           <li>
                             <h6 className="mt-3 font-bold border-b border-orange-600 pb-1">
                               Application Development
@@ -609,6 +784,35 @@ const Header = () => {
                               onClick={() => setIsMenuOpen(false)}
                             >
                               Flutter/ Cross-platform
+                            </Link>
+                          </li>
+                          <li>
+                            <h6 className="mt-3 font-bold border-b border-orange-600 pb-1">
+                              Graphic Designing
+                            </h6>
+                          </li>
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/services/ui-ux-design"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              UI/UX Design
+                            </Link>
+                          </li>
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/services/figma-prototyping-service"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              Figma Prototyping Services
+                            </Link>
+                          </li>
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/services/custom-web-design-service"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              Custom Web Design
                             </Link>
                           </li>
                         </ul>
@@ -681,7 +885,7 @@ const Header = () => {
                       )}
                     </div>
 
-                    {/* Graphic Designing */}
+                    {/* AI Solution */}
                     <div>
                       <button
                         className="flex justify-between items-center w-full"
@@ -691,7 +895,7 @@ const Header = () => {
                           )
                         }
                       >
-                        <span className="font-bold">Graphic Designing</span>
+                        <span className="font-bold">AI Solution</span>
                         <span className="text-orange-600 font-bold text-2xl">
                           {openServiceSub === "design" ? "−" : "+"}
                         </span>
@@ -700,15 +904,55 @@ const Header = () => {
                         <ul className="pl-4 mt-2 space-y-1">
                           <li>
                             <h6 className="mt-3 font-bold border-b border-orange-600 pb-1">
-                              Graphic Designing
+                              AI Solution
                             </h6>
                           </li>
                           <li>
                             <Link
-                              href="/services/ui-ux-design"
+                              href="/services/process-automation-services"
                               onClick={() => setIsMenuOpen(false)}
                             >
-                              UI / UX Design
+                              Process Automation Services
+                            </Link>
+                          </li>
+                          <li>
+                            <Link
+                              href="/services/natural-language-processing"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              Natural Language Processing
+                            </Link>
+                          </li>
+                          <li>
+                            <Link
+                              href="/services/generative-ai"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              Generative AI
+                            </Link>
+                          </li>
+                          <li>
+                            <Link
+                              href="/services/ai-consulting-and-assessment-service"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              AI Consulting & Assessment
+                            </Link>
+                          </li>
+                          <li>
+                            <Link
+                              href="/services/machine-learning-development-service"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              Machine Learning
+                            </Link>
+                          </li>
+                          <li>
+                            <Link
+                              href="/services/ai-agent-development-service"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                            AI Agent Development
                             </Link>
                           </li>
                           {/* <li>
@@ -721,8 +965,8 @@ const Header = () => {
                       )}
                     </div>
 
-                    {/* AI Solutions */}
-                    <div>
+                    {/* Staff Augmentation */}
+                    {/* <div>
                       <button
                         className="flex justify-between items-center w-full"
                         onClick={() =>
@@ -731,7 +975,7 @@ const Header = () => {
                           )
                         }
                       >
-                        <span className="font-bold">AI Solutions</span>
+                        <span className="font-bold">Staff Augmentation</span>
                         <span className="text-orange-600 font-bold text-2xl">
                           {openServiceSub === "ai" ? "−" : "+"}
                         </span>
@@ -759,12 +1003,9 @@ const Header = () => {
                               NLP
                             </Link>
                           </li>
-                          {/* <li className="custom-animate-link-h">
-                      <Link href="/services/speech-recognition" onClick={() => setIsMenuOpen(false)}>Speech Recognition</Link>
-                    </li> */}
                         </ul>
                       )}
-                    </div>
+                    </div> */}
                   </ul>
                 )}
               </div>

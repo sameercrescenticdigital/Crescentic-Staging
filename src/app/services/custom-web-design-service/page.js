@@ -40,11 +40,9 @@ export default function BigCommerceDevelopment() {
         paragraph="Transform your brand with our custom web design services that bring eye-catching visuals, smooth navigation, and smart features to boost growth, build trust, and attract more customers."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
-        headingClass="typewriter-effect"
         imageSrc="/imgs/services/title-30-1.png"
         imageAlt="Custom Contact"
         reverse={true}
-        useTypewriter={true}
       />
       <TwoColumnSection
         heading="Our Web Design Services"
@@ -150,26 +148,22 @@ export default function BigCommerceDevelopment() {
               "Professional custom web design services ensure scalability, branding consistency, and optimized performance. Unlike templates, they are tailored to your goals, delivering unique designs that stand out and support business growth.",
           },
           {
-            question:
-              "How long does it take to design a custom website?",
+            question: "How long does it take to design a custom website?",
             answer:
               "Timelines depend on complexity and features. Basic websites take 3–5 weeks, while advanced projects may require more. With our corporate website design expertise, we ensure realistic deadlines and regular updates throughout development.",
           },
           {
-            question:
-              "What’s included in your web design services?",
+            question: "What’s included in your web design services?",
             answer:
               "Our services cover strategy, responsive design, coding, SEO optimization, integrations, testing, and support. We deliver websites that meet your brand’s vision, including stunning portfolio website design to showcase creativity and provide excellent user experiences.",
           },
           {
-            question:
-              "Can I redesign my existing website with you?",
+            question: "Can I redesign my existing website with you?",
             answer:
               "Yes, our website redesign services modernize outdated websites with better performance, mobile responsiveness, and fresh layouts, ensuring your brand stays competitive and relevant in today’s market.",
           },
           {
-            question:
-              "Do you provide ongoing support after website launch?",
+            question: "Do you provide ongoing support after website launch?",
             answer:
               "Yes, we provide maintenance, updates, and support to keep your website secure, fast, and effective. Our user experience design focus ensures long-term success and peace of mind after launch.",
           },

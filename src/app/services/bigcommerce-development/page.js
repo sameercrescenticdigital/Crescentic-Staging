@@ -39,11 +39,9 @@ export default function BigCommerceDevelopment() {
         paragraph="Boost your online business with our BigCommerce Development Services that deliver scalable solutions and custom designs for maximum results."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
-        headingClass="typewriter-effect"
         imageSrc="/imgs/services/title-22-1.png"
         imageAlt="Custom Contact"
         reverse={true}
-        useTypewriter={true}
       />
       <TwoColumnSection
         heading="BigCommerce Services"

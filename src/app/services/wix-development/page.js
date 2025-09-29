@@ -40,11 +40,9 @@ export default function BigCommerceDevelopment() {
         paragraph="Transform your business using expert WIX development services that deliver stunning design, smooth performance and powerful features for lasting growth."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
-        headingClass="typewriter-effect"
         imageSrc="/imgs/services/title-23-1.png"
         imageAlt="Custom Contact"
         reverse={true}
-        useTypewriter={true}
       />
       <TwoColumnSection
         heading="Our WIX Services"

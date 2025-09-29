@@ -40,11 +40,9 @@ export default function BigCommerceDevelopment() {
         paragraph="Upgrade your store with our WooCommerce development services delivering sleek design, fast performance, and smart features to boost sales, customer trust, and lasting business growth."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
-        headingClass="typewriter-effect"
         imageSrc="/imgs/services/title-27-1.png"
         imageAlt="Custom Contact"
         reverse={true}
-        useTypewriter={true}
       />
       <TwoColumnSection
         heading="Our WooCommerce Services"
