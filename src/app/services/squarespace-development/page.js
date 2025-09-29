@@ -39,11 +39,9 @@ export default function BigCommerceDevelopment() {
         paragraph="Discover how our Squarespace development services transform your brand with beautiful design, flawless performance, and powerful features for growth."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
-        headingClass="typewriter-effect"
         imageSrc="/imgs/services/title-24-1.png"
         imageAlt="Custom Contact"
         reverse={true}
-        useTypewriter={true}
       />
       <TwoColumnSection
         heading="Our Squarespace Services"

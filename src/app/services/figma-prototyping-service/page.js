@@ -40,11 +40,9 @@ export default function BigCommerceDevelopment() {
         paragraph="Want to see how your design actually works before you build? Our Figma Prototyping Services turn flat visuals into clickable, real experiences you can test, update and launch with confidence."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
-        headingClass="typewriter-effect"
         imageSrc="/imgs/services/title-29-1.png"
         imageAlt="Custom Contact"
         reverse={true}
-        useTypewriter={true}
       />
       <TwoColumnSection
         heading="Our Prototyping Solutions"

@@ -41,11 +41,9 @@ export default function BigCommerceDevelopment() {
         paragraph="Grow your online store with our shopware development services, offering smooth design, smart features, and strong performance to drive lasting ecommerce success."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
-        headingClass="typewriter-effect"
         imageSrc="/imgs/services/title-28-1.png"
         imageAlt="Custom Contact"
         reverse={true}
-        useTypewriter={true}
       />
       <TwoColumnSection
         heading="Our Shopware Services"
