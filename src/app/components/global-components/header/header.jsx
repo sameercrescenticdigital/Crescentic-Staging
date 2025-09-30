@@ -139,7 +139,7 @@ const Header = () => {
             {/* Invisible buffer to prevent flicker */}
             {showMegaMenu && (
               <div
-                className={`absolute md:pt-4 pt-0 left-24 -translate-x-1/2 top-[35px] lg:w-[1100px] bg-white shadow-xl z-50 flex p-4 rounded-3xl transition-all duration-300 opacity-0 invisible group-hover:visible group-hover:opacity-100`}
+                className={`absolute md:pt-4 pt-0 left-24 -translate-x-1/2 top-[35px] lg:w-[1300px] bg-white shadow-xl z-50 flex p-4 rounded-3xl transition-all duration-300 opacity-0 invisible group-hover:visible group-hover:opacity-100`}
                 onMouseEnter={() => setShowMegaMenu(true)}
                 onMouseLeave={() => setShowMegaMenu(false)}
                 ref={megaMenuRef}
@@ -237,64 +237,24 @@ const Header = () => {
                       </div>
                       <div>
                         <h4 className="text-black text-lg mb-2">
-                          Ecommerce Development
-                        </h4>
-                        <ul className="list-disc pl-5 marker:text-orange-600">
-                          {[
-                            {
-                              label: "Ecommerce Web Development",
-                              path: "/services/ecommerce-web-development",
-                            },
-                            {
-                              label: "B2B eCommerce Development",
-                              path: "/services/b2b-ecommerce-development",
-                            },
-                            {
-                              label: "B2C eCommerce Development",
-                              path: "/services/b2c-development",
-                            },
-                            {
-                              label: "Woocommerce Development",
-                              path: "/services/woocommerce-development",
-                            },
-                            {
-                              label: "Shopware Development",
-                              path: "/services/shopware-development",
-                            },
-                          ].map(({ label, path }) => (
-                            <li key={path} className="custom-animate-link-h">
-                              <Link
-                                key={path}
-                                href={path}
-                                className={`block py-1 text-md  ${
-                                  pathname === path
-                                    ? "text-orange-600 font-semibold"
-                                    : "text-gray-900 hover:text-orange-600"
-                                }`}
-                              >
-                                {label}
-                              </Link>
-                            </li>
-                          ))}
-                        </ul>
-                      </div>
-
-                      <div>
-                        <h4 className="text-black text-lg mb-2">
                           Application Development
                         </h4>
                         <ul className="list-disc pl-5 marker:text-orange-600">
                           {[
                             {
-                              label: "Android App Development",
-                              path: "/services/android-app-development",
+                              label: "Mobile UI/UX Design",
+                              path: "#",
                             },
                             {
                               label: "IOS App Development",
                               path: "/services/ios-app-development",
                             },
                             {
-                              label: "Flutter/ Cross-platform",
+                              label: "Android App Development",
+                              path: "/services/android-app-development",
+                            },
+                            {
+                              label: "Cross-Platform (Flutter /React Native) ",
                               path: "/services/flutter-app-development",
                             },
                           ].map(({ label, path }) => (
@@ -336,6 +296,57 @@ const Header = () => {
                                 key={path}
                                 href={path}
                                 className={`block py-1 text-md ${
+                                  pathname === path
+                                    ? "text-orange-600 font-semibold"
+                                    : "text-gray-900 hover:text-orange-600"
+                                }`}
+                              >
+                                {label}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
+                      <div>
+                        <h4 className="text-black text-lg mb-2">
+                          Ecommerce Development
+                        </h4>
+                        <ul className="list-disc pl-5 marker:text-orange-600">
+                          {[
+                            {
+                              label: "Ecommerce Web Development",
+                              path: "/services/ecommerce-web-development",
+                            },
+                            {
+                              label: "B2B eCommerce Development",
+                              path: "/services/b2b-ecommerce-development",
+                            },
+                            {
+                              label: "B2C eCommerce Development",
+                              path: "/services/b2c-development",
+                            },
+                            {
+                              label: "Woocommerce Development",
+                              path: "/services/woocommerce-development",
+                            },
+                            {
+                              label: "Shopware Development",
+                              path: "/services/shopware-development",
+                            },
+                            {
+                              label: "Maintenance & Support",
+                              path: "/",
+                            },
+                            {
+                              label: "AI & ML Solutions",
+                              path: "#",
+                            },
+                          ].map(({ label, path }) => (
+                            <li key={path} className="custom-animate-link-h">
+                              <Link
+                                key={path}
+                                href={path}
+                                className={`block py-1 text-md  ${
                                   pathname === path
                                     ? "text-orange-600 font-semibold"
                                     : "text-gray-900 hover:text-orange-600"
@@ -714,51 +725,6 @@ const Header = () => {
 
                           <li>
                             <h6 className="mt-3 font-bold border-b border-orange-600 pb-1">
-                              Ecommerce Development
-                            </h6>
-                          </li>
-                          <li className="custom-animate-link-h">
-                            <Link
-                              href="/services/ecommerce-web-development"
-                              onClick={() => setIsMenuOpen(false)}
-                            >
-                              Ecommerce Web Development
-                            </Link>
-                          </li>
-                          <li className="custom-animate-link-h">
-                            <Link
-                              href="/services/b2b-ecommerce-development"
-                              onClick={() => setIsMenuOpen(false)}
-                            >
-                              B2B eCommerce Development
-                            </Link>
-                          </li>
-                          <li className="custom-animate-link-h">
-                            <Link
-                              href="/services/b2c-development"
-                              onClick={() => setIsMenuOpen(false)}
-                            >
-                              B2C eCommerce Development
-                            </Link>
-                          </li>
-                          <li className="custom-animate-link-h">
-                            <Link
-                              href="/services/woocommerce-development"
-                              onClick={() => setIsMenuOpen(false)}
-                            >
-                              Woocommerce Development
-                            </Link>
-                          </li>
-                          <li className="custom-animate-link-h">
-                            <Link
-                              href="/services/shopware-development"
-                              onClick={() => setIsMenuOpen(false)}
-                            >
-                              Shopware Development
-                            </Link>
-                          </li>
-                          <li>
-                            <h6 className="mt-3 font-bold border-b border-orange-600 pb-1">
                               Application Development
                             </h6>
                           </li>
@@ -813,6 +779,51 @@ const Header = () => {
                               onClick={() => setIsMenuOpen(false)}
                             >
                               Custom Web Design
+                            </Link>
+                          </li>
+                          <li>
+                            <h6 className="mt-3 font-bold border-b border-orange-600 pb-1">
+                              Ecommerce Development
+                            </h6>
+                          </li>
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/services/ecommerce-web-development"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              Ecommerce Web Development
+                            </Link>
+                          </li>
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/services/b2b-ecommerce-development"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              B2B eCommerce Development
+                            </Link>
+                          </li>
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/services/b2c-development"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              B2C eCommerce Development
+                            </Link>
+                          </li>
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/services/woocommerce-development"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              Woocommerce Development
+                            </Link>
+                          </li>
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/services/shopware-development"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              Shopware Development
                             </Link>
                           </li>
                         </ul>
@@ -952,7 +963,7 @@ const Header = () => {
                               href="/services/ai-agent-development-service"
                               onClick={() => setIsMenuOpen(false)}
                             >
-                            AI Agent Development
+                              AI Agent Development
                             </Link>
                           </li>
                           {/* <li>

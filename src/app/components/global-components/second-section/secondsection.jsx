@@ -15,7 +15,7 @@ const Secondsection = () => {
               Spotlight on Our Latest Blog
             </h2>
             <Image
-              src="/imgs/blog/card-img41.png"
+              src="/imgs/blog/image_360-1.png"
               width={630}
               height={394}
               alt="Hero Image"
@@ -26,12 +26,15 @@ const Secondsection = () => {
           {/* Right Column - Blog Details */}
           <div className="lg:w-1/2 w-full" data-aos="fade-left">
             <h2 className="text-white text-3xl font-bold mb-4">
-              Wix Vs WordPress Key Differences Every Business Should Know
+              React Native Development: Key Mistakes Every Dev Must Avoid
             </h2>
             <p className="text-white text-lg leading-relaxed mb-6">
-              Building a website in 2025 means choosing wisely between Wix vs
-              WordPress. Both platforms offer powerful tools, professional
-              designs, and millions of users worldwide.
+              Building mobile apps today is faster and more affordable thanks to
+              react native development, but many developers still fall into
+              common traps. Small mistakes can snowball into big issues,
+              affecting app quality and user satisfaction. Knowing what to avoid
+              early helps save time, money, and headaches during the development
+              process.
             </p>
             <Link
               href="/blog/wix-vs-wordpress-key-differences-every-business-should-know"

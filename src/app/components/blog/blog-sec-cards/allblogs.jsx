@@ -222,6 +222,16 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img44.png",
       link: "/blog/top-reasons-to-choose-a-hybrid-b2b-and-b2c-ecommerce-platform",
     },
+    {
+      title: "React Native Development: Key Mistakes Every Dev Must Avoid",
+      img: "/imgs/blog/card-img45.png",
+      link: "/blog/react-native-development-key-mistakes-every-dev-must-avoid",
+    },
+    {
+      title: "Top 5 UI Design Tools Every Designer Must Explore To Succeed",
+      img: "/imgs/blog/card-img46.png",
+      link: "/blog/top-5-ui-design-tools-every-designer-should-try-in-2025",
+    },
   ];
 
   return (
