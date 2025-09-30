@@ -335,7 +335,7 @@ const Header = () => {
                             },
                             {
                               label: "Maintenance & Support",
-                              path: "/",
+                              path: "",
                             },
                             {
                               label: "AI & ML Solutions",
