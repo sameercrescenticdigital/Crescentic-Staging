@@ -232,6 +232,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img46.png",
       link: "/blog/top-5-ui-design-tools-every-designer-should-try-in-2025",
     },
+    {
+      title: "UX Design Process: 7 Steps Every Designer Should Master",
+      img: "/imgs/blog/card-img47.png",
+      link: "/blog/ux-design-process-7-steps-every-designer-should-master",
+    },
   ];
 
   return (
