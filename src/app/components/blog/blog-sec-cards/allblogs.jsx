@@ -237,6 +237,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img47.png",
       link: "/blog/ux-design-process-7-steps-every-designer-should-master",
     },
+    {
+      title: "From Prompt to Platform: Transforming Ideas Into AI Solutions",
+      img: "/imgs/blog/card-img48.png",
+      link: "/blog/from-prompt-to-platform-transforming-ideas-into-ai-solutions",
+    },
   ];
 
   return (
