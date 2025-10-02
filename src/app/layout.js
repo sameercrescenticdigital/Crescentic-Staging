@@ -47,6 +47,74 @@ export default function RootLayout ({ children }) {
           href='https://fonts.gstatic.com'
           crossOrigin=''
         />
+        {/* SEO: JSON-LD Organization schema */}
+        <Script
+          id="crescentic-schema"
+          type="application/ld+json"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              "name": "Crescentic Digital",
+              "url": "https://crescenticdigital.com/",
+              "logo": "https://crescenticdigital.com/imgs/crescentic-logo.png",
+              "description":
+                "Digital commerce & growth studio—Shopify, Magento 2, headless builds, AI automations, and performance marketing.",
+              "sameAs": [
+                "https://www.facebook.com/crescenticdigital1",
+                "https://www.instagram.com/crescenticdigital/",
+                "https://www.behance.net/CrescenticDigital",
+                "https://www.pinterest.com/crescentic_digital/",
+                "https://clutch.co/profile/crescentic-digital",
+                "https://salikahmed.com/",
+                "https://www.upwork.com/freelancers/~01a89323988bf869f9"
+              ],
+              "contactPoint": [
+                {
+                  "@type": "ContactPoint",
+                  "telephone": "tel:+15125739735",
+                  "contactType": "customer service",
+                  "areaServed": "Global",
+                  "availableLanguage": ["en"]
+                },
+                {
+                  "@type": "ContactPoint",
+                  "telephone": "tel:+15125739735",
+                  "contactType": "sales",
+                  "email": "sales@crescenticdigital.com",
+                  "areaServed": "Global",
+                  "availableLanguage": ["en"]
+                }
+              ],
+              "location": [
+                {
+                  "@type": "Place",
+                  "name": "Singapore Office",
+                  "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "160 Robinson Road #14-04",
+                    "addressLocality": "Singapore",
+                    "postalCode": "068914",
+                    "addressCountry": "SG"
+                  }
+                },
+                {
+                  "@type": "Place",
+                  "name": "Austin, TX Office",
+                  "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "5011 Headway Cir Ste 9595",
+                    "addressLocality": "Austin",
+                    "addressRegion": "TX",
+                    "postalCode": "78754",
+                    "addressCountry": "US"
+                  }
+                }
+              ]
+            }),
+          }}
+        />
       </head>
       <body>
         {/* GTM noscript fallback */}
