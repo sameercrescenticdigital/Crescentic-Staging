@@ -15,7 +15,7 @@ const Secondsection = () => {
               Spotlight on Our Latest Blog
             </h2>
             <Image
-              src="/imgs/blog/image_360-1.png"
+              src="/imgs/blog/image_360-2.png"
               width={630}
               height={394}
               alt="Hero Image"
@@ -26,18 +26,18 @@ const Secondsection = () => {
           {/* Right Column - Blog Details */}
           <div className="lg:w-1/2 w-full" data-aos="fade-left">
             <h2 className="text-white text-3xl font-bold mb-4">
-              React Native Development: Key Mistakes Every Dev Must Avoid
+              Programmatic Campaign Tips to Win Big This Holiday Season
             </h2>
             <p className="text-white text-lg leading-relaxed mb-6">
-              Building mobile apps today is faster and more affordable thanks to
-              react native development, but many developers still fall into
-              common traps. Small mistakes can snowball into big issues,
-              affecting app quality and user satisfaction. Knowing what to avoid
-              early helps save time, money, and headaches during the development
-              process.
+              The holiday season is one of the busiest periods for online
+              shoppers, making it crucial to run effective campaigns. Brands
+              need to plan ahead, focus on targeted messaging, and optimize
+              their ads to stand out among competitors. With the right approach,
+              businesses can boost conversions and increase brand visibility
+              during this peak time.
             </p>
             <Link
-              href="/blog/wix-vs-wordpress-key-differences-every-business-should-know"
+              href="/blog/programmatic-campaign-tips-to-win-big-this-holiday-season"
               className="inline-block bg-transparent text-white border hover:border-orange-600 hover:bg-orange-600 transition px-6 py-3 rounded-full font-medium"
             >
               Read More
