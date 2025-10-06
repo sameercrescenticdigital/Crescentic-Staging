@@ -37,7 +37,7 @@ const Secondsection = () => {
               during this peak time.
             </p>
             <Link
-              href="/blog/wix-vs-wordpress-key-differences-every-business-should-know"
+              href="/blog/programmatic-campaign-tips-to-win-big-this-holiday-season"
               className="inline-block bg-transparent text-white border hover:border-orange-600 hover:bg-orange-600 transition px-6 py-3 rounded-full font-medium"
             >
               Read More
