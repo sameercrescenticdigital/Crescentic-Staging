@@ -242,6 +242,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img48.png",
       link: "/blog/from-prompt-to-platform-transforming-ideas-into-ai-solutions",
     },
+    {
+      title: "Programmatic Campaign Tips to Win Big This Holiday Season",
+      img: "/imgs/blog/card-img49.png",
+      link: "/blog/programmatic-campaign-tips-to-win-big-this-holiday-season",
+    },
   ];
 
   return (
