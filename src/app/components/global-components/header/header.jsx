@@ -730,13 +730,13 @@ const Header = () => {
                           </li>
                           <li className="custom-animate-link-h">
                             <Link
-                              href="/services/android-app-development"
+                              href="#"
                               onClick={() => setIsMenuOpen(false)}
                             >
-                              Android App Development
+                              Mobile UI/UX Design
                             </Link>
                           </li>
-                          <li className="custom-animate-link-h">
+                            <li className="custom-animate-link-h">
                             <Link
                               href="/services/ios-app-development"
                               onClick={() => setIsMenuOpen(false)}
@@ -744,6 +744,15 @@ const Header = () => {
                               IOS App Development
                             </Link>
                           </li>
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/services/android-app-development"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              Android App Development
+                            </Link>
+                          </li>
+
                           <li className="custom-animate-link-h">
                             <Link
                               href="/services/flutter-app-development"
@@ -824,6 +833,16 @@ const Header = () => {
                               onClick={() => setIsMenuOpen(false)}
                             >
                               Shopware Development
+                            </Link>
+                          </li>
+                          <li className="custom-animate-link-h">
+                            <Link href="" onClick={() => setIsMenuOpen(false)}>
+                              Maintenance & Support
+                            </Link>
+                          </li>
+                          <li className="custom-animate-link-h">
+                            <Link href="#" onClick={() => setIsMenuOpen(false)}>
+                              AI & ML Solutions
                             </Link>
                           </li>
                         </ul>

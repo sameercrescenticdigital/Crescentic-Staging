@@ -243,9 +243,14 @@ const BlogGridSection = () => {
       link: "/blog/from-prompt-to-platform-transforming-ideas-into-ai-solutions",
     },
     {
-      title: "Programmatic Campaign Tips to Win Big This Holiday Season",
-      img: "/imgs/blog/card-img49.png",
-      link: "/blog/programmatic-campaign-tips-to-win-big-this-holiday-season",
+      title: "How to Leverage the Holiday Period in Marketing Campaigns",
+      img: "/imgs/blog/card-img50.png",
+      link: "/blog/how-to-leverage-the-holiday-period-in-marketing-campaigns",
+    },
+    {
+      title: "3 Proven Graphic Designing Hacks for Black Friday Campaigns",
+      img: "/imgs/blog/card-img51.png",
+      link: "/blog/3-proven-graphic-designing-hacks-for-black-friday-campaigns",
     },
   ];
 
