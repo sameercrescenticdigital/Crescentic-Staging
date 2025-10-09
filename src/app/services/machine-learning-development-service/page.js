@@ -149,22 +149,26 @@ export default function BigCommerceDevelopment() {
               "Machine learning supports finance, healthcare, retail, logistics, and more. Businesses aiming for efficiency, predictive insights, or automation can benefit from ai powered automation, making operations smarter and more cost-effective across industries",
           },
           {
-            question: "How long does it take to develop a machine learning solution?",
+            question:
+              "How long does it take to develop a machine learning solution?",
             answer:
               "Timelines depend on project complexity, available data, and scope. Simple models may take weeks, while advanced projects require months. We provide clear schedules and progress updates, often including a tailored recommendation engine.",
           },
           {
-            question: "Do you offer custom machine learning models or pre-built solutions?",
+            question:
+              "Do you offer custom machine learning models or pre-built solutions?",
             answer:
               "We specialize in custom models designed around your data and goals. Unlike generic tools, custom solutions provide higher accuracy, relevance, and scalability by focusing on detailed customer behavior insights",
           },
           {
-            question: "Can machine learning solutions integrate with my existing systems?",
+            question:
+              "Can machine learning solutions integrate with my existing systems?",
             answer:
               "Yes. Our computer vision technology and models are built with flexibility, integrating seamlessly into existing software, APIs, or workflows. This ensures smooth adoption, strong compatibility, and reliable performance for every business.",
           },
           {
-            question: "Do you provide support and optimization after deployment?",
+            question:
+              "Do you provide support and optimization after deployment?",
             answer:
               "Absolutely. Our machine learning development services include continuous support, monitoring, and optimization. As your data grows, we refine models, update features, and ensure long-term accuracy and success for your business.",
           },

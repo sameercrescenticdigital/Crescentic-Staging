@@ -1,8 +1,8 @@
 export const metadata = {
   title:
-    "   Future-Ready Machine Learning Development Services for Business Growth | Crescentic Digital",
+    "   Maintenance and Support Services for Seamless Operations | Crescentic Digital",
   description:
-    "Unlock innovation with expert machine learning development and predictive analytics solutions to drive growth, automation, and actionable insights for your business.",
+    "Ensure seamless operations with our maintenance and support solutions. From security maintenance to 24/7 support, we keep your systems secure and optimized.",
   keywords: [
     "performance optimization",
     "user support",
