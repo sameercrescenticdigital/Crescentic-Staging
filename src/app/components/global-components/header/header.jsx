@@ -243,7 +243,7 @@ const Header = () => {
                           {[
                             {
                               label: "Mobile UI/UX Design",
-                              path: "#",
+                              path: "/services/mobile-ui-ux-design-service",
                             },
                             {
                               label: "IOS App Development",
@@ -335,11 +335,11 @@ const Header = () => {
                             },
                             {
                               label: "Maintenance & Support",
-                              path: "",
+                              path: "/services/maintenance-&-support",
                             },
                             {
                               label: "AI & ML Solutions",
-                              path: "#",
+                              path: "/services/ai-&-ml-solutions",
                             },
                           ].map(({ label, path }) => (
                             <li key={path} className="custom-animate-link-h">
@@ -433,10 +433,10 @@ const Header = () => {
                               label: "AI Consulting & Assessment",
                               path: "/services/ai-consulting-and-assessment-service",
                             },
-                            // {
-                            //   label: "Machine Learning",
-                            //   path: "/services/ai-consulting-and-assessment-service",
-                            // },
+                            {
+                              label: "Machine Learning Development",
+                              path: "/services/machine-learning-development-service",
+                            },
                             {
                               label: "AI Agent Development ",
                               path: "/services/ai-agent-development-service",
@@ -730,7 +730,7 @@ const Header = () => {
                           </li>
                           <li className="custom-animate-link-h">
                             <Link
-                              href="#"
+                              href="/services/mobile-ui-ux-design-service"
                               onClick={() => setIsMenuOpen(false)}
                             >
                               Mobile UI/UX Design
@@ -836,12 +836,12 @@ const Header = () => {
                             </Link>
                           </li>
                           <li className="custom-animate-link-h">
-                            <Link href="" onClick={() => setIsMenuOpen(false)}>
+                            <Link href="/services/maintenance-&-support" onClick={() => setIsMenuOpen(false)}>
                               Maintenance & Support
                             </Link>
                           </li>
                           <li className="custom-animate-link-h">
-                            <Link href="#" onClick={() => setIsMenuOpen(false)}>
+                            <Link href="/services/ai-&-ml-solutions" onClick={() => setIsMenuOpen(false)}>
                               AI & ML Solutions
                             </Link>
                           </li>

@@ -40,7 +40,7 @@ export default function BigCommerceDevelopment() {
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
         headingClass="typewriter-effect"
-        imageSrc="/imgs/services/title-35-1.png"
+        imageSrc="/imgs/services/title-39-1.png"
         imageAlt="Custom Contact"
         reverse={true}
         useTypewriter={true}
@@ -48,7 +48,7 @@ export default function BigCommerceDevelopment() {
       <TwoColumnSection
         heading="Our Machine Learning Services"
         paragraph="Our machine learning services handle data, build smart models, and optimize performance, delivering scalable solutions that grow with your business, improve decisions, and create seamless experiences users genuinely enjoy."
-        imageSrc="/imgs/services/img-35-1.png"
+        imageSrc="/imgs/services/img-39-1.png"
         imageAlt="E-commerce Illustration"
         backgroundImage="/imgs/3d-bg.png"
         cards={[
@@ -110,26 +110,26 @@ export default function BigCommerceDevelopment() {
         paragraph="Choose us for innovation, reliability, and end-to-end support. Our machine learning development expertise ensures scalable, secure, and business-focused solutions designed to deliver long-term value and competitive advantage."
         boxes={[
           {
-            image: "/imgs/circle/circle-icon-140.png",
+            image: "/imgs/circle/circle-icon-156.png",
             title: "Decade of Machine Learning Expertise",
             description:
               "With over ten years in delivering deep learning models, our machine learning development services provide accurate, adaptable, and reliable solutions that help businesses gain insights, achieve measurable growth, and remain competitive long-term.",
           },
           {
-            image: "/imgs/circle/circle-icon-141.png",
+            image: "/imgs/circle/circle-icon-157.png",
             title: " Data Security and Compliance Focus",
             description:
               "We protect your data while integrating fraud detection systems that ensure compliance, transparency, and security. Every machine learning project we deliver follows ethical practices, giving businesses safe, reliable, and future-ready digital solutions.",
             reverse: true,
           },
           {
-            image: "/imgs/circle/circle-icon-142.png",
+            image: "/imgs/circle/circle-icon-158.png",
             title: "Tailored, Scalable Architectures",
             description:
               "Every project is designed around your needs, from small apps to enterprise systems. Our scalable architectures incorporate predictive analytics solutions that grow with your company, making smarter decisions possible at every stage.",
           },
           {
-            image: "/imgs/circle/circle-icon-143.png",
+            image: "/imgs/circle/circle-icon-159.png",
             title: "Transparent Collaboration Approach",
             description:
               "We believe in open teamwork. From planning to launch, our process includes clear updates, agile steps, and ongoing communication. By combining natural language processing, we enhance collaboration and improve results you can trust.",
