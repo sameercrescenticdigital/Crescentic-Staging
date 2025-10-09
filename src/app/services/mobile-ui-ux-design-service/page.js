@@ -1,8 +1,8 @@
 export const metadata = {
   title:
-    "   Future-Ready Machine Learning Development Services for Business Growth | Crescentic Digital",
+    "   Mobile UI UX Design Services for Enhanced User Experience | Crescentic Digital",
   description:
-    "Unlock innovation with expert machine learning development and predictive analytics solutions to drive growth, automation, and actionable insights for your business.",
+    "Grow your app with our mobile app UI/UX design services. From stunning interfaces to app store optimization, we create user-friendly apps that drive engagement.",
   keywords: [
     "mobile ui ux design services",
     "mobile app design services",

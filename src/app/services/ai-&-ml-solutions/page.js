@@ -1,8 +1,8 @@
 export const metadata = {
   title:
-    "   Future-Ready Machine Learning Development Services for Business Growth | Crescentic Digital",
+    "   AI and ML Development Services for Business Innovation | Crescentic Digital",
   description:
-    "Unlock innovation with expert machine learning development and predictive analytics solutions to drive growth, automation, and actionable insights for your business.",
+    " Transform your business with our AI and ML solutions. From AI data analytics to custom models, we deliver scalable solutions to boost efficiency and growth.",
   keywords: [
     "ai recommendation systems",
     "ai data analytics",
@@ -157,7 +157,8 @@ Services"
               "The timeline for predictive analytics solutions depends on the complexity of your project. Typically, it takes 6 to 12 weeks. We ensure timely delivery while maintaining quality and scalability for your business.",
           },
           {
-            question: " Can AI and ML services be integrated with existing systems?",
+            question:
+              " Can AI and ML services be integrated with existing systems?",
             answer:
               "Yes, our AI chatbot development services ensure seamless integration with your current systems. We enhance functionality and performance, improving user interaction and automation without disrupting your existing workflows.",
           },
