@@ -252,6 +252,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img51.png",
       link: "/blog/3-proven-graphic-designing-hacks-for-black-friday-campaigns",
     },
+    {
+      title: "3 Proven Graphic Designing Hacks for Black Friday Campaigns",
+      img: "/imgs/blog/card-img52.png",
+      link: "/blog/email-marketing-tips-to-power-up-your-black-friday-campaign",
+    },
   ];
 
   return (
