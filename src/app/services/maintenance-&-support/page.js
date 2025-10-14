@@ -44,7 +44,6 @@ export default function BigCommerceDevelopment() {
         imageSrc="/imgs/services/title-37-1.png"
         imageAlt="Custom Contact"
         reverse={true}
-        useTypewriter={true}
       />
       <TwoColumnSection
         heading="Our Maintenance Services"

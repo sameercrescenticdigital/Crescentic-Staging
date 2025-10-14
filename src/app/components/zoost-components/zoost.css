@@ -1,0 +1,46 @@
+/* === BUTTON STYLES === */
+
+/* Book Demo Button */
+.btn-gradient {
+  position: relative;
+  background: linear-gradient(90deg, #7721C0, #00FCF4);
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  border-radius: 9999px;
+  padding: 0.75rem 2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 20px rgba(0, 252, 244, 0.3);
+}
+
+.btn-gradient:hover {
+  background: transparent;
+  /* border: 2px solid transparent; */
+  /* border-image: linear-gradient(90deg, #7721C0, #00FCF4) 1; */
+  box-shadow: 0 0 25px rgba(0, 252, 244, 0.5);
+}
+
+/* Get Started Button */
+.btn-outline {
+  background: transparent;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  /* border: 2px solid transparent; */
+  /* border-image: linear-gradient(90deg, #7721C0, #00FCF4) 1; */
+  border-radius: 9999px;
+  padding: 0.75rem 2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+box-shadow: 0 0 25px rgba(0, 252, 244, 0.5);
+}
+
+.btn-outline:hover {
+  background: linear-gradient(90deg, #7721C0, #00FCF4);
+    border: none    ;
+  color: #fff;
+  border-image: none;
+  /* box-shadow: 0 0 25px rgba(0, 252, 244, 0.4); */
+}

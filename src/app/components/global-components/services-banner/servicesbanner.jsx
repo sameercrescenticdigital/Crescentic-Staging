@@ -11,13 +11,16 @@ const ServicesBanner = ({
   imageSrc = "/imgs/contact/contact-main.png",
   imageAlt = "Contact Image",
   useTypewriter = false,
+  overlay = true,
 }) => {
   return (
     <section
       className="relative w-full overflow-hidden py-44 bg-center bg-cover bg-no-repeat"
       style={{ backgroundImage: `url('${bgImage}')` }}
     >
+      {overlay && 
       <div className="absolute inset-0 bg-black/90 z-10"></div>
+      }
 
       <div className="relative z-20 max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-center text-white">
         <div className="w-full md:w-1/2 mb-10 md:mb-0" data-aos="zoom-in-right">
@@ -42,7 +45,7 @@ const ServicesBanner = ({
 
         {imageSrc && (
           <div className="w-full md:w-1/2 flex justify-center md:justify-end" data-aos="zoom-in-left">
-            <Image src={imageSrc} alt={imageAlt} width={300} height={300} />
+            <Image src={imageSrc} alt={imageAlt} width={400} height={400} />
           </div>
         )}
       </div>

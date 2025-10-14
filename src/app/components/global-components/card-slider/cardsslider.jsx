@@ -1,37 +1,49 @@
 "use client";
 
-import React, { useRef, useEffect } from "react";
+import React, { useRef, useEffect, useState } from "react";
 import Image from "next/image";
 import { useKeenSlider } from "keen-slider/react";
 import "keen-slider/keen-slider.min.css";
 
 const SixCardSlider = ({ cards = [] }) => {
   const timerRef = useRef(null);
+  const [slidesPerGroup, setSlidesPerGroup] = useState(4);
+
+  // ✅ Responsive grouping logic
+  useEffect(() => {
+    const updateGroupCount = () => {
+      if (window.innerWidth < 640) setSlidesPerGroup(1); // mobile
+      else if (window.innerWidth < 1024) setSlidesPerGroup(2); // tablet
+      else setSlidesPerGroup(4); // desktop
+    };
+    updateGroupCount();
+    window.addEventListener("resize", updateGroupCount);
+    return () => window.removeEventListener("resize", updateGroupCount);
+  }, []);
 
   const [sliderRef] = useKeenSlider({
-    loop: false, // No infinite loop
+    loop: false,
     slides: { perView: 1, spacing: 24 },
     created(slider) {
       clearInterval(timerRef.current);
       timerRef.current = setInterval(() => {
-        //  Only slide forward if not on last slide
         if (slider.track.details.rel < slider.track.details.slides.length - 1) {
           slider.next();
         } else {
-          clearInterval(timerRef.current); // Stop autoplay
+          clearInterval(timerRef.current);
         }
       }, 8000);
     },
   });
 
   useEffect(() => {
-    return () => clearInterval(timerRef.current); // Clean up on unmount
+    return () => clearInterval(timerRef.current);
   }, []);
 
-  // Group cards in sets of 4 (no overlap)
+  // ✅ Group cards dynamically based on screen
   const grouped = [];
-  for (let i = 0; i < cards.length; i += 4) {
-    grouped.push(cards.slice(i, i + 4));
+  for (let i = 0; i < cards.length; i += slidesPerGroup) {
+    grouped.push(cards.slice(i, i + slidesPerGroup));
   }
 
   return (
@@ -39,11 +51,20 @@ const SixCardSlider = ({ cards = [] }) => {
       <div ref={sliderRef} className="keen-slider">
         {grouped.map((group, slideIndex) => (
           <div key={slideIndex} className="keen-slider__slide">
-            <div className="grid gap-6 grid-cols-1 sm:grid-cols-2 md:grid-cols-2 md:grid-rows-2">
+            <div
+              className={`grid gap-6 
+                ${
+                  slidesPerGroup === 4
+                    ? "grid-cols-2 md:grid-cols-2 md:grid-rows-2"
+                    : slidesPerGroup === 2
+                    ? "grid-cols-2"
+                    : "grid-cols-1"
+                }`}
+            >
               {group.map((card, index) => (
                 <div
                   key={index}
-                  className="bg-white p-6 rounded-md border border-black shadow h-full cursor-pointer"
+                  className="bg-white p-6 rounded-md border border-black shadow h-full"
                 >
                   {card.image && (
                     <div className="mb-4">
