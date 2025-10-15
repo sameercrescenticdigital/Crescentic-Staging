@@ -15,7 +15,7 @@ const Secondsection = () => {
               Spotlight on Our Latest Blog
             </h2>
             <Image
-              src="/imgs/blog/image_360-2.png"
+              src="/imgs/blog/image_360-3.png"
               width={630}
               height={394}
               alt="Hero Image"
@@ -26,18 +26,18 @@ const Secondsection = () => {
           {/* Right Column - Blog Details */}
           <div className="lg:w-1/2 w-full" data-aos="fade-left">
             <h2 className="text-white text-3xl font-bold mb-4">
-              Programmatic Campaign Tips to Win Big This Holiday Season
+              Holiday Season Campaign Tips to Prepare Your Shopify Store
             </h2>
             <p className="text-white text-lg leading-relaxed mb-6">
-              The holiday season is one of the busiest periods for online
-              shoppers, making it crucial to run effective campaigns. Brands
-              need to plan ahead, focus on targeted messaging, and optimize
-              their ads to stand out among competitors. With the right approach,
-              businesses can boost conversions and increase brand visibility
-              during this peak time.
+              Shopify store owners must start early when preparing for the
+              holiday season. Customers expect smooth navigation, fast-loading
+              pages, and compelling deals. Optimizing the store for mobile
+              devices, ensuring secure checkout, and offering flexible payment
+              options can significantly increase conversions during peak holiday
+              shopping traffic.
             </p>
             <Link
-              href="/blog/programmatic-campaign-tips-to-win-big-this-holiday-season"
+              href="/blog/holiday-season-campaign-tips-to-prepare-your-shopify-store"
               className="inline-block bg-transparent text-white border hover:border-orange-600 hover:bg-orange-600 transition px-6 py-3 rounded-full font-medium"
             >
               Read More

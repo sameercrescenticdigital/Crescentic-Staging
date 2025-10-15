@@ -253,9 +253,19 @@ const BlogGridSection = () => {
       link: "/blog/3-proven-graphic-designing-hacks-for-black-friday-campaigns",
     },
     {
-      title: "3 Proven Graphic Designing Hacks for Black Friday Campaigns",
+      title: "Email Marketing Tips to Power Up Your Black Friday Campaign",
       img: "/imgs/blog/card-img52.png",
       link: "/blog/email-marketing-tips-to-power-up-your-black-friday-campaign",
+    },
+    {
+      title: "Holiday Season Campaign Tips to Prepare Your Shopify Store",
+      img: "/imgs/blog/card-img53.png",
+      link: "/blog/holiday-season-campaign-tips-to-prepare-your-shopify-store",
+    },
+    {
+      title: "Black Friday Campaign Success With Magento Custom Development",
+      img: "/imgs/blog/card-img54.png",
+      link: "/blog/black-friday-campaign-success-with-magento-custom-development",
     },
   ];
 
