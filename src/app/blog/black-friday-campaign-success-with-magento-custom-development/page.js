@@ -18,7 +18,7 @@ export default function BlogInner() {
   return (
     <>
       <BlogDetailBanner
-        title="Holiday Season Campaign Tips to Prepare Your Shopify Store"
+        title="Black Friday Campaign Success With Magento Custom Development"
         description=""
         imagePath="/imgs/blogs/black-friday-campaign-success-with-magento-custom-development.png"
         link="#blog-section"

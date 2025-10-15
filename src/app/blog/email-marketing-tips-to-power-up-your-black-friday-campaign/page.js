@@ -20,7 +20,7 @@ export default function BlogInner() {
         title="Email Marketing Tips to Power Up Your Black Friday Campaign
 "
         description=""
-        imagePath="/imgs/blogs/holiday-season-campaign-tips-to-prepare-your-shopify-store.png"
+        imagePath="/imgs/blogs/email-marketing-tips-to-power-up-your-black-friday-campaign.png"
         link="#blog-section"
         containerClass=""
       />
