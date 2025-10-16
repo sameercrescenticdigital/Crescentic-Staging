@@ -1,6 +1,6 @@
 "use client";
 
-import React from "react";
+import React, { useMemo } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
@@ -32,6 +32,11 @@ const allCaseStudies = [
 const CasestudyBanner = () => {
   const pathname = usePathname();
 
+  // ✅ Shuffle logic using useMemo to avoid reshuffling on every render
+  const shuffledCaseStudies = useMemo(() => {
+    return [...allCaseStudies].sort(() => Math.random() - 0.5);
+  }, [pathname]); // reshuffle when page changes
+
   return (
     <section
       className="bg-black py-20"
@@ -52,7 +57,7 @@ const CasestudyBanner = () => {
 
         {/* Cards Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {allCaseStudies.slice(0, 2).map((item, idx) => (
+          {shuffledCaseStudies.slice(0, 2).map((item, idx) => (
             <div key={idx} className="lg:mt-5" data-aos="flip-up">
               <Image
                 src={item.img}
