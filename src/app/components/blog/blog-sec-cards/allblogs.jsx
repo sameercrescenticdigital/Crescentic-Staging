@@ -267,6 +267,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img54.png",
       link: "/blog/black-friday-campaign-success-with-magento-custom-development",
     },
+    {
+      title: "How AI in Marketing Transforms Holiday Season Campaigns",
+      img: "/imgs/blog/card-img55.png",
+      link: "/blog/how-ai-in-marketing-transforms-holiday-season-campaigns",
+    },
   ];
 
   return (
