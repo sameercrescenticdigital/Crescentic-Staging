@@ -272,6 +272,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img55.png",
       link: "/blog/how-ai-in-marketing-transforms-holiday-season-campaigns",
     },
+    {
+      title: "How AI in Supply Chain Powers Your Black Friday Campaign",
+      img: "/imgs/blog/card-img56.png",
+      link: "/blog/how-ai-in-supply-chain-powers-your-black-friday-campaign",
+    },
   ];
 
   return (
