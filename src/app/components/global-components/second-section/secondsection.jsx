@@ -38,7 +38,7 @@ const Secondsection = () => {
               confidently.
             </p>
             <Link
-              href="/blog/holiday-season-campaign-tips-to-prepare-your-shopify-store"
+              href="/blog/how-ongoing-website-maintenance-helps-you-stay-competitive"
               className="inline-block bg-transparent text-white border hover:border-orange-600 hover:bg-orange-600 transition px-6 py-3 rounded-full font-medium"
             >
               Read More
