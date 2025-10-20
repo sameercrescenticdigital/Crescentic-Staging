@@ -277,6 +277,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img56.png",
       link: "/blog/how-ai-in-supply-chain-powers-your-black-friday-campaign",
     },
+    {
+      title: "How Ongoing Website Maintenance Helps You Stay Competitive",
+      img: "/imgs/blog/card-img57.png",
+      link: "/blog/how-ongoing-website-maintenance-helps-you-stay-competitive",
+    },
   ];
 
   return (
