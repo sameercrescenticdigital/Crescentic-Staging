@@ -282,6 +282,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img57.png",
       link: "/blog/how-ongoing-website-maintenance-helps-you-stay-competitive",
     },
+    {
+      title: "Why Business Need a React Native App Development Company",
+      img: "/imgs/blog/card-img58.png",
+      link: "/blog/why-businesses-need-a-react-native-app-development-company",
+    },
   ];
 
   return (
