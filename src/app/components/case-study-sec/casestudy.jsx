@@ -47,12 +47,12 @@ const CasestudyBanner = () => {
       <div className="max-w-7xl mx-auto px-4">
         {/* Section Heading */}
         <div className="mb-12 text-center">
-          <h1
+          <h2
             className="text-white text-4xl md:text-6xl font-bold"
             data-aos="fade-up"
           >
             Our Digital Transformation <br /> Success Stories
-          </h1>
+          </h2>
         </div>
 
         {/* Cards Grid */}
