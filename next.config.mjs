@@ -38,7 +38,7 @@ const nextConfig = withBundleAnalyzer({
         ]
       },
       {
-        // ✅ Cache images (JPG, PNG, SVG, GIF, WebP, AVIF, etc.)
+        // Cache images (JPG, PNG, SVG, GIF, WebP, AVIF, etc.)
         source: '/:all*(png|jpg|jpeg|gif|svg|webp|avif|ico)',
         headers: [
           {
