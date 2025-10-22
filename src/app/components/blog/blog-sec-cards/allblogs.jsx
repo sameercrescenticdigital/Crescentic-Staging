@@ -7,6 +7,11 @@ import Link from "next/link";
 const BlogGridSection = () => {
   const blogs = [
     {
+      title: "Will AI Replace SEO Content Writers in the Future?",
+      img: "/imgs/blog/card-img0.png",
+      link: "/blog/will-ai-replace-seo-content-writers-in-the-future",
+    },
+    {
       title: "The Role of Staff Augmentation in Driving Business Growth",
       img: "/imgs/blog/card-img1.png",
       link: "/blog/the-role-of-staff-augmentation-in-driving-growth",
@@ -297,6 +302,11 @@ const BlogGridSection = () => {
       title: "Why Business Need a React Native App Development Company",
       img: "/imgs/blog/card-img58.png",
       link: "/blog/why-businesses-need-a-react-native-app-development-company",
+    },
+    {
+      title: "Wireframing and Prototyping Secrets Every UX Designer Needs",
+      img: "/imgs/blog/card-img59.png",
+      link: "/blog/wireframing-and-prototyping-secrets-every-ux-designer-needs",
     },
   ];
 
