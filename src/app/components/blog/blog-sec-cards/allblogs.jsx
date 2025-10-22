@@ -203,6 +203,11 @@ const BlogGridSection = () => {
       link: "/blog/5-social-media-management-tools-every-brand-needs-to-grow",
     },
     {
+      title: "8 Best Conversion Rate Optimization Tools Driving Results",
+      img: "/imgs/blog/card-img40.png",
+      link: "/blog/8-best-conversion-rate-optimization-tools-driving-results",
+    },
+    {
       title: "Wix vs WordPress: Key Differences Every Business Should Know",
       img: "/imgs/blog/image_360.png",
       link: "/blog/wix-vs-wordpress-key-differences-every-business-should-know",
@@ -232,6 +237,7 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img46.png",
       link: "/blog/top-5-ui-design-tools-every-designer-should-try-in-2025",
     },
+
     {
       title: "UX Design Process: 7 Steps Every Designer Should Master",
       img: "/imgs/blog/card-img47.png",
@@ -241,6 +247,11 @@ const BlogGridSection = () => {
       title: "From Prompt to Platform: Transforming Ideas Into AI Solutions",
       img: "/imgs/blog/card-img48.png",
       link: "/blog/from-prompt-to-platform-transforming-ideas-into-ai-solutions",
+    },
+    {
+      title: "Programmatic Campaign Tips to Win Big This Holiday Season",
+      img: "/imgs/blog/card-img49.png",
+      link: "/blog/programmatic-campaign-tips-to-win-big-this-holiday-season",
     },
     {
       title: "How to Leverage the Holiday Period in Marketing Campaigns",
