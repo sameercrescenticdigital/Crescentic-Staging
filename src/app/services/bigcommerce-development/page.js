@@ -2,6 +2,9 @@ export const metadata = {
   title: " Transform Your Store with BigCommerce Development Services | Crescentic Digital",
   description:
     " Boost sales with BigCommerce services. From store setup to BigCommerce API integration, delivering scalable, secure, and sales-driven solutions for success.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/services/bigcommerce-development/",
+  },
   keywords: [
     "bigcommerce development services ",
     "bigcommerce services ",

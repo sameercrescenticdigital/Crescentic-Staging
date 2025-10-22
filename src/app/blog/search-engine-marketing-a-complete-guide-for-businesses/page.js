@@ -9,6 +9,10 @@ export const metadata = {
   title: "Search Engine Marketing: A Complete Guide for Businesses",
   description:
     "Boost visibility with paid search and PPC campaigns that drive targeted traffic and measurable growth for your business.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blogs/search-engine-marketing-a-complete-guide-for-businesses/",
+  },
   keywords:
     "search engine marketing,what is sem ,sem vs seo ,paid search,ppc campaigns,digital advertising ",
 };

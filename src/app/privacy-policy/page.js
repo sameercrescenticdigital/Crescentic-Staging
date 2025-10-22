@@ -6,6 +6,9 @@ export const metadata = {
   title: "Privacy Policy | Crescentic Digital",
   description:
     "Learn how Crescentic Digital handles your personal data with care, transparency, and legal compliance. Read our full privacy policy to understand our principles and practices.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/privacy-policy/",
+  },
   keywords: [
     "Privacy Policy",
     "Crescentic Digital",

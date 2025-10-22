@@ -10,6 +10,10 @@ export const metadata = {
   title: "Why You Need an eCommerce Website to Sell Products in 2025",
   description:
     "Discover how having your own website can boost sales, build a strong brand identity and create a solid foundation for long-term eCommerce growth and success.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blogs/is-an-eCommerce-website-necessary-for-selling-your-products/",
+  },
   keywords:
     "eCommerce website, brand identity, ecommerce growth, digital agency, marketing strategies",
 };

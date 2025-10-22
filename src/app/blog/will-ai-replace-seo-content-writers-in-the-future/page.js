@@ -10,6 +10,12 @@ export const metadata = {
   title: "Will AI Replace SEO Content Writers in the Future?",
   description:
     "Will AI replace writers? Discover how human creativity and AI tools can work together to enhance seo content writing and deliver smarter, deeper content.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blogs/will-ai-replace-seo-content-writers-in-the-future/",
+  },
+  keywords:
+    "ai content writing,seo content writers,content creation,ai tools,creativity and technology,search engine optimization",
 };
 
 export default function BlogInner() {

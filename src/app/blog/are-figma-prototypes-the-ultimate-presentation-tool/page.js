@@ -10,6 +10,9 @@ export const metadata = {
   title: "Are Figma Prototypes the Ultimate Presentation Tool?",
   description:
     "Unlock the power of interactive design and usability testing with tools that enhance UX. Discover expert tips to optimize workflow and boost design success.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/blogs/are-figma-prototypes-the-ultimate-presentation-tool/",
+  },
   keywords:
     "figma prototypes, interactive design , user journey mapping,high fidelity mockups,usability testing",
 };

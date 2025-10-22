@@ -112,6 +112,7 @@ export default function Home() {
               width={500}
               height={500}
               data-aos="fade-right"
+              loading="lazy"
               className="md:w-40 w-sm lg:w-60 xl:w-72"
             />
           </div>
@@ -149,6 +150,7 @@ export default function Home() {
               width={500}
               height={500}
               alt="Right Side"
+              loading="lazy"
               className="md:w-40 w-sm lg:w-60 xl:w-72"
             />
           </div>

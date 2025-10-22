@@ -3,6 +3,9 @@ export const metadata = {
     " Launch Smarter with Expert Figma Prototyping Services | Crescentic Digital",
   description:
     "Bring your ideas to life with expert Figma Prototyping and prototyping solutions that create interactive, clickable designs for faster & smarter launches.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/services/figma-prototyping-services/",
+  },
   keywords: [
     "prototyping services ",
     "prototyping solutions",

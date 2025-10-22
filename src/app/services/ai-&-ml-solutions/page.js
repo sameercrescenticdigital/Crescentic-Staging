@@ -3,6 +3,9 @@ export const metadata = {
     "   AI and ML Development Services for Business Innovation | Crescentic Digital",
   description:
     " Transform your business with our AI and ML solutions. From AI data analytics to custom models, we deliver scalable solutions to boost efficiency and growth.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/services/ai-and-ml-solutions/",
+  },
   keywords: [
     "ai recommendation systems",
     "ai data analytics",

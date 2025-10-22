@@ -10,6 +10,16 @@ export const metadata = {
   title: " AveneDerm Scales B2B Skincare Sales with Magento",
   description:
     "Learn how AveneDerm built a secure Magento store for clinics and pharmacies, enabling role-based pricing, real-time stock and fast bulk ordering.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/case-studies/avenederm/",
+  },
+  keywords: [
+    "AveneDerm case study",
+    "Magento B2B store", 
+    "dermatology eCommerce",
+    "skincare supply chain",
+    "bulk ordering system",
+  ],
 };
 
 export default function CasestudyPage() {

@@ -10,6 +10,9 @@ export const metadata = {
   title: "Building WordPress Websites Using AI: A Step-by-Step Guide",
   description:
     "Learn how to make a WordPress website fast using smart tools like Divi and AI assistants. A beginner-friendly guide from setup to launch with Crescentic Digital.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/blogs/building-a-wordPress-website-using-ai-a-step-by-step-guide/",
+  },
   keywords:
     "divi,how to make a wordpress website,wordpress development services,what is divi,ai powered tools ",
 };

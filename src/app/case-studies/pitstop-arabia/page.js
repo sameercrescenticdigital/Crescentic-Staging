@@ -10,6 +10,16 @@ export const metadata = {
   title: " PitStopArabia Magento Store Scales Tire Sales in UAE ",
   description:
     "See how PitStopArabia built a fast, flexible Magento store with real-time inventory, smart filters and multi-vendor support to boost tire sales and trust.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/case-studies/pitstop-arabia/",
+  },
+  keywords: [
+    "PitStopArabia case study",
+    "Magento tire store",
+    "automotive eCommerce",
+    "multi-vendor marketplace",
+    "real-time inventory",
+  ],
 };
 
 export default function CasestudyPage() {

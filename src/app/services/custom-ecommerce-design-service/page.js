@@ -3,6 +3,9 @@ export const metadata = {
     "Drive Sales with Custom eCommerce Design Services | Crescentic Digital",
   description:
     "Enhance conversions with expert ecommerce design services and product page optimization to build engaging, user-friendly, and sales-driven online stores.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/services/custom-ecommerce-design-services/",
+  },
   keywords: [
     "ecommerce design services ",
     "ecommerce design",

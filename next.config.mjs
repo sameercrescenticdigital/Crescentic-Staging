@@ -18,17 +18,17 @@ const nextConfig = withBundleAnalyzer({
   // Avoid large source maps in production
   productionBrowserSourceMaps: false,
 
-  //  Strict mode helps detect issues (can remove in production if not needed)
+  // Strict mode helps detect issues (can remove in production if not needed)
   reactStrictMode: true,
 
   experimental: {
     scrollRestoration: true
   },
 
-  async headers () {
+  async headers() {
     return [
       {
-        // Cache static assets aggressively
+        // Cache static Next.js build files
         source: '/_next/static/(.*)',
         headers: [
           {
@@ -38,7 +38,21 @@ const nextConfig = withBundleAnalyzer({
         ]
       },
       {
-        // Apply security headers site-wide
+        // ✅ Cache images (JPG, PNG, SVG, GIF, WebP, AVIF, etc.)
+        source: '/:all*(png|jpg|jpeg|gif|svg|webp|avif|ico)',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: 'public, max-age=31536000, immutable' // 1 year cache
+          },
+          {
+            key: 'Expires',
+            value: new Date(Date.now() + 31536000000).toUTCString() // Adds "expires" header
+          }
+        ]
+      },
+      {
+        // Apply important security headers globally
         source: '/(.*)',
         headers: [
           {

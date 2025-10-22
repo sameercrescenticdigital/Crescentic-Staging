@@ -3,6 +3,9 @@ export const metadata = {
     "  Transform Your Brand with Powerful Custom Web Design Services | Crescentic Digital",
   description:
     " Boost your brand with expert web design services and responsive website design delivering engaging, user-friendly, and high-performing websites for success.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/services/custom-web-design/",
+  },
   keywords: [
     "web design services",
     "web design ",

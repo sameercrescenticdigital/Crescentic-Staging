@@ -103,6 +103,7 @@ export default function GalaxySection({
             width={1000}
             height={1000}
             unoptimized
+            loading="lazy"
           />
         </div>
       </div>

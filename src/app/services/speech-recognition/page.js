@@ -2,6 +2,9 @@ export const metadata = {
   title: ' NLP Development Services | Crescentic Digital',
   description:
     'Empower your applications with Natural Language Processing (NLP) capabilities including sentiment analysis, chatbots, and text classification.',
+  alternates: {
+    canonical: "https://crescenticdigital.com/services/natural-language-processing/",
+  },
   keywords: [
     'NLP services',
     'natural language processing',

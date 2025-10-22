@@ -10,6 +10,10 @@ export const metadata = {
   title: "Why Monthly Website Maintenance with Crescentic is Essential",
   description:
     "Discover why monthly website maintenance matters. Keep your site secure, fast, and error-free with Crescentic Digital’s expert ongoing care and support.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blogs/why-monthly-website-maintenance-with-crescentic-is-essential/",
+  },
   keywords:
     "website security,website maintenance services,what is website maintenance,website updates,website maintenance   ",
 };

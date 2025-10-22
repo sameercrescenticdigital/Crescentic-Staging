@@ -34,6 +34,7 @@ const TestimonialCarousel = () => {
               alt="Icon"
               width={10}
               height={10}
+              loading="lazy"
             />
             <h4 className="text-black text-2xl font-semibold">
               What Our Clients Say
@@ -74,6 +75,7 @@ const TestimonialCarousel = () => {
                   src={`/imgs/testimonial/person-${i}.png`}
                   alt={`Person ${i}`}
                   width={500}
+                  loading="lazy"
                   height={500}
                   className="w-full h-auto object-contain border border-black rounded-lg"
                 />

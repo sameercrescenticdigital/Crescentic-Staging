@@ -10,6 +10,9 @@ export const metadata = {
   title: "Staying Ahead: Magento eCommerce Trends to Watch in 2025",
   description:
     "Explore 2025’s top Magento eCommerce trends like PWAs, headless commerce, and voice shopping. Learn how to future-proof your store with expert insights.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/blogs/magento-ecommerce-trends-to-watch-in-2024/",
+  },
   keywords:
     "adobe magento,headless commerce,voice commerce,progressive web apps,magento development services,Magento eCommerce",
 };

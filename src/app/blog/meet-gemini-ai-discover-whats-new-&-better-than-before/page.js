@@ -10,6 +10,10 @@ export const metadata = {
   title: "Meet Gemini AI! Discover What’s New & Better Than Before",
   description:
     "Get to know Gemini and how it compares with Google Bard and Chat GPT 4. Learn what makes it better, easier to use, and perfect for your daily digital tasks.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blogs/meet-gemini-ai-discover-whats-new-&-better-than-before/",
+  },
   keywords:
     "gemini ai , chat gpt 4 , google bard,what is gemini,chat gpt microsoft",
 };

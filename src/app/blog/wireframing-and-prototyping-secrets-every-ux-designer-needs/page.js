@@ -9,6 +9,10 @@ export const metadata = {
   title: "  3 Proven Graphic Designing Hacks for Black Friday Campaigns",
   description:
     " Learn how creative design can transform Black Friday marketing campaigns. Explore the impact of bold typography and social media graphics to drive sales.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blog/wireframing-and-prototyping-secrets-every-ux-designer-needs/",
+  },
   keywords:
     "graphic designing,graphic design,bold typography,social media graphics,minimalist designs,black friday marketing campaigns,black friday marketing strategy",
 };

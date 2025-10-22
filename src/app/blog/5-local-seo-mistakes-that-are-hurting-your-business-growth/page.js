@@ -8,6 +8,9 @@ export const metadata = {
   title: "5 Local SEO Mistakes That Are Hurting Your Business Growth",
   description:
     "Discover five common mistakes blocking growth. Master Google Business Profile optimization and mobile optimization to improve visibility, attract local customers, and strengthen your digital presence today.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/blogs/5-local-seo-mistakes-that-are-hurting-your-business-growth/",
+  },
   keywords:
     "local seo,google business profile optimization,mobile optimization ,content strategy,reputation management,seo performance",
 };

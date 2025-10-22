@@ -3,6 +3,9 @@ export const metadata = {
     "   Maintenance and Support Services for Seamless Operations | Crescentic Digital",
   description:
     "Ensure seamless operations with our maintenance and support solutions. From security maintenance to 24/7 support, we keep your systems secure and optimized.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/services/maintenance-and-support/",
+  },
   keywords: [
     "performance optimization",
     "user support",

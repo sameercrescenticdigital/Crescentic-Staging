@@ -8,6 +8,9 @@ export const metadata = {
   title: " How a Modern WordPress Website Boosts Your Business Success",
   description:
     "Unlock growth with smart WordPress website design. Explore key SEO benefits that help your business rank higher, attract traffic, and build trust online.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/blogs/how-a-modern-wordpress-website-boosts-your-business-success/",
+  },
   keywords:
     "wordpress website ,wordpress website design ,user experience ,seo benefits ,wordpress design,wordpress web design",
 };

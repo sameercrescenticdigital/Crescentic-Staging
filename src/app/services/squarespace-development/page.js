@@ -3,6 +3,9 @@ export const metadata = {
     "Unlock Online Success with Squarespace Development Services | Crescentic Digital",
   description:
     "Empower your applications with Natural Language Processing (NLP) capabilities including sentiment analysis, chatbots, and text classification.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/services/squarespace-development/",
+  },
   keywords: [
     "squarespace services ",
     "squarespace development",

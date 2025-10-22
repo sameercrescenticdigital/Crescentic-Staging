@@ -3,6 +3,9 @@ export const metadata = {
     "Stop Losing, Start Converting with Zoost Assistant Services",
   description:
     "Boost conversions with Zoost AI services. Automate support, recover carts, and provide personalized product recommendations for a seamless shopping experience.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/services/zoost-ai/",
+  },
   keywords: [
     "virtual assistant services",
     "ai assistant",

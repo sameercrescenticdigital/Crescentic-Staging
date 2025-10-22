@@ -10,6 +10,16 @@ export const metadata = {
   title: "Personafyed Event Tech Website Boosts UX and Leads",
   description:
     "Discover how Personafyed’s custom site improved engagement, speed and conversions with interactive design and strong B2B and B2C lead tools.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/case-studies/personafyed/",
+  },
+  keywords: [
+    "Personafyed case study",
+    "event technology website",
+    "custom website design",
+    "B2B lead generation",
+    "B2C engagement",
+  ],
 };
 
 export default function CasestudyPage() {

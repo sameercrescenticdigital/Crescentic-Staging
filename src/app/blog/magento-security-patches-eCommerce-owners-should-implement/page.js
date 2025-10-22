@@ -10,6 +10,10 @@ export const metadata = {
   title: "Magento Security Patches eCommerce Owners Should Implement",
   description:
     "Protect your Adobe Magento store with key patches. Learn expert tips, real examples, and how a Magento developer keeps your site secure and running smoothly.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blogs/magento-security-patches-eCommerce-owners-should-implement/",
+  },
   keywords:
     "magento 2 ,magento developer,adobe magento ,adobe commerce,Magento security ",
 };

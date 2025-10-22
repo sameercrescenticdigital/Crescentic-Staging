@@ -2,6 +2,9 @@ export const metadata = {
   title: "Scalable Magento Development Services That Boost Growth",
   description:
     "Boost your store with expert Magento Services. As a certified Magento agency, we improve speed, UX, and sales with custom solutions that grow your business.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/services/magento-development/",
+  },
   keywords: [
     "Magento Services",
     "magento website development",

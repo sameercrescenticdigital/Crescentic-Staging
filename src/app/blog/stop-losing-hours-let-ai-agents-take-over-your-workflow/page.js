@@ -10,6 +10,10 @@ export const metadata = {
   title: " Stop Losing Hours: Let AI Agents Take Over Your Workflow",
   description:
     "Master effective time management with AI tools. Learn simple steps for seamless integration into your routine and boost productivity without overworking.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blogs/stop-losing-hours-let-ai-agents-take-over-your-workflow/",
+  },
   keywords:
     "ai agents,time management,ai automation,boosting productivity  ,seamless integration,ai and humans ",
 };

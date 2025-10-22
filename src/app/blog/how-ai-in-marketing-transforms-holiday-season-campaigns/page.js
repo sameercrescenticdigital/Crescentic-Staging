@@ -9,6 +9,9 @@ export const metadata = {
   title: "  How AI in Marketing Transforms Holiday Season Campaigns",
   description:
     "Boost your holiday campaigns by enhancing customer experiences and optimizing email marketing campaigns for higher engagement, conversions, and overall success.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/blogs/how-ai-in-marketing-transforms-holiday-season-campaigns/",
+  },
   keywords:
     "ai in marketing,holiday marketing,customer experiences,email marketing campaigns,social media strategies,predictive analytics,ai powered chatbots",
 };

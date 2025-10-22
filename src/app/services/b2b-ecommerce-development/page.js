@@ -3,6 +3,9 @@ export const metadata = {
     "Effective B2B eCommerce Development Services for Growth | Crescentic Digital",
   description:
     "Crescentic Digital delivers tailored B2B portals and powerful B2B eCommerce solutions, helping businesses streamline operations and achieve long-term growth.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/services/b2b-ecommerce-development/",
+  },
   keywords: [
     "b2b ecommerce development services",
     "b2b ecommerce services",

@@ -9,6 +9,10 @@ export const metadata = {
   title: "React Native Development: Key Mistakes Every Dev Must Avoid",
   description:
     " Avoid common mistakes like poor react state management and weak performance optimization. Learn smart fixes to build faster, smoother apps users truly enjoy. ",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blogs/react-native-development-key-mistakes-every-dev-must-avoid/",
+  },
   keywords:
     "React Native Development,react native,react native apps,react state management,performance optimization ,real device testing,react native navigation",
 };

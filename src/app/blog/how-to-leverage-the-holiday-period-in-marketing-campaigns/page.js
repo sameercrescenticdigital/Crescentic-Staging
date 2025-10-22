@@ -9,6 +9,10 @@ export const metadata = {
   title: "  How to Leverage the Holiday Period in Marketing Campaigns",
   description:
     " Unlock holiday campaign success with insights into consumer behavior. Learn simple tactics to engage shoppers, drive sales, and build lasting connections.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blogs/how-to-leverage-the-holiday-period-in-marketing-campaigns/",
+  },
   keywords:
     "marketing campaigns ,holiday season,consumer behavior,holiday promotions,social media,email marketing strategies,holiday campaign,",
 };

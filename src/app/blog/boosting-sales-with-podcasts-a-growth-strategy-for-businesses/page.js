@@ -10,6 +10,9 @@ export const metadata = {
   title: "Boost Sales with Podcasting: A Smart Business Growth Tool",
   description:
     "Explore how to start a podcast to grow your business, build audience trust and enhance your digital presence through podcasting and social media integration.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/blogs/boosting-sales-with-podcasts-a-growth-strategy-for-businesses/",
+  },
   keywords:
     "podcasting,what are podcasts,how to start a podcast,social media services,how to record a podcast ",
 };

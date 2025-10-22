@@ -3,6 +3,9 @@ export const metadata = {
     " Effective AI Consulting Services to Drive Innovation and Growth | Crescentic Digital",
   description:
     " Accelerate success with expert AI consulting and AI strategy development services delivering innovation, risk management, and impactful digital transformation for businesses.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/services/ai-consulting-and-assessment/",
+  },
   keywords: [
     "AI consulting services ",
     "consulting services ",

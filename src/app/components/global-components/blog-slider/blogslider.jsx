@@ -93,6 +93,7 @@ export default function BlogSlider() {
                   height={500}
                   src={card.img}
                   alt={card.title}
+                  loading="lazy"
                   className="object-cover object-center h-full w-full"
                 />
               </div>

@@ -10,6 +10,9 @@ export const metadata = {
   title: "Best Platforms & Approaches to Boost B2B Lead Generation",
   description:
     "Want more leads for your business? Discover top B2B Lead Generation platforms and custom marketing tips to reach the right audience and boost your results.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/blogs/best-platforms-&-approaches-to-boost-b2b-lead-generation/",
+  },
   keywords:
     "B2B Lead Generation , what is b2b lead generation,b2b lead generation platform,lead generation services,custom marketing,account based marketing",
 };
