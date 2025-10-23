@@ -1,5 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
-
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -12,7 +10,7 @@ export const metadata = {
     "Discover how staff augmentation services help growing businesses scale fast, boost agility, reduce costs and access top global talent for short-term needs.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blogs/the-role-of-staff-augmentation-in-driving-growth/",
+      "https://crescenticdigital.com/blog/the-role-of-staff-augmentation-in-driving-growth/",
   },
   keywords:
     "what is staff augmentation,staff augmentation meaning ,staff augmentation services,agility,talent sourcing,it staff augmentation,staff augmentation",

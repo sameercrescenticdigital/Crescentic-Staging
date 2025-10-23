@@ -4,7 +4,7 @@ export const metadata = {
   description:
     " Transform your operations with natural language processing. Automate content, analyze emotions and create smarter experiences that drive growth and loyalty.",
   alternates: {
-    canonical: "https://crescenticdigital.com/services/natural-language-processing/",
+    canonical: "https://crescenticdigital.com/services/natural-language-processing-service/",
   },
   keywords: [
     "natural language processing services ",

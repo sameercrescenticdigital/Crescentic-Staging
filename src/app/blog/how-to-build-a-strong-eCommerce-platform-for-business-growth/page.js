@@ -1,5 +1,3 @@
-
-
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -11,7 +9,7 @@ export const metadata = {
   description:
     "Ready to grow your business? Discover how the best ecommerce platform and ecommerce SEO strategies can boost online growth, drive traffic and maximize sales.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blogs/how-to-build-a-strong-eCommerce-platform-for-business-growth/",
+    canonical: "https://crescenticdigital.com/blog/how-to-build-a-strong-eCommerce-platform-for-business-growth/",
   },
   keywords:
     "ecommerce platform , ecommerce website builder , ecommerce seo,ecommerce marketing ,ecommerce fulfillment,best ecommerce platform ",

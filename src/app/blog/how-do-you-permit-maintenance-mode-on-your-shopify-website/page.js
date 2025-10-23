@@ -1,5 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
-
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import MiniForm from "@/app/components/mini-form/miniform";
 import Image from "next/image";
@@ -11,7 +9,7 @@ export const metadata = {
   description:
     "Learn how to activate maintenance mode on your Shopify website safely. Discover the ways to customize, secure and manage your online store while updating.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blogs/how-do-you-permit-maintenance-mode-on-your-shopify-website/",
+    canonical: "https://crescenticdigital.com/blog/how-do-you-permit-maintenance-mode-on-your-shopify-website/",
   },
   keywords:
     "maintenance mode ,shopify website,Password Protection,Site Access Control,Downtime,search visibility",

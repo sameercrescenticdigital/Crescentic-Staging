@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -11,7 +10,7 @@ export const metadata = {
   description:
     " Boost efficiency and ensure smooth operations during Black Friday campaigns by optimizing supply chain management and improving inventory management for better results.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blogs/how-ai-in-supply-chain-powers-your-black-friday-campaign/",
+    canonical: "https://crescenticdigital.com/blog/how-ai-in-supply-chain-powers-your-black-friday-campaign/",
   },
   keywords:
     "ai in supply chain ,supply chain management,ai demand forecasting,inventory management,order fulfillment ,supply chain risks,customer experience",

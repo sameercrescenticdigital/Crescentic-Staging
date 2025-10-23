@@ -9,7 +9,7 @@ export const metadata = {
   description:
     "Enhance online conversions with ai personalization and ai in digital marketing, using strategies to engage visitors, boost trust and drive relationships.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blogs/boost-conversions-with-cro-and-digital-marketing-strategies/",
+    canonical: "https://crescenticdigital.com/blog/boost-conversions-with-cro-and-digital-marketing-strategies/",
   },
   keywords:
     "digital marketing strategies,conversion rate optimization,user behavior analysis,cro tools ,ai personalization ,ai in digital marketing",

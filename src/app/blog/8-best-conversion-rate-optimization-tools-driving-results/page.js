@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -10,7 +9,7 @@ export const metadata = {
   description:
     "Maximize results with a/b testing and behavior analytics. Explore the tools helping brands boost engagement, refine strategies and grow conversions with ease.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blogs/8-best-conversion-rate-optimization-tools-driving-results/",
+    canonical: "https://crescenticdigital.com/blog/8-best-conversion-rate-optimization-tools-driving-results/",
   },
   keywords:
     "conversion rate optimization tools  ,a/b testing ,behavior analytics,testing software ,Conversion Optimization ,landing page optimization,cro software,marketing automation,feedback software",

@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -10,7 +9,7 @@ export const metadata = {
   description:
     "Boost your holiday campaigns by enhancing customer experiences and optimizing email marketing campaigns for higher engagement, conversions, and overall success.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blogs/how-ai-in-marketing-transforms-holiday-season-campaigns/",
+    canonical: "https://crescenticdigital.com/blog/how-ai-in-marketing-transforms-holiday-season-campaigns/",
   },
   keywords:
     "ai in marketing,holiday marketing,customer experiences,email marketing campaigns,social media strategies,predictive analytics,ai powered chatbots",

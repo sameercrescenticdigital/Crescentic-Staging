@@ -1,5 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
-
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -11,7 +9,7 @@ export const metadata = {
   description:
     "Unlock the power of interactive design and usability testing with tools that enhance UX. Discover expert tips to optimize workflow and boost design success.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blogs/are-figma-prototypes-the-ultimate-presentation-tool/",
+    canonical: "https://crescenticdigital.com/blog/are-figma-prototypes-the-ultimate-presentation-tool/",
   },
   keywords:
     "figma prototypes, interactive design , user journey mapping,high fidelity mockups,usability testing",

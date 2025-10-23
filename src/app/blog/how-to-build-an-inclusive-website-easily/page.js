@@ -1,5 +1,3 @@
-
-
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -11,7 +9,7 @@ export const metadata = {
   description:
     "Learn what accessibility means and how to create an accessible site using best practices like HTML, alt text, ARIA and color contrast for ADA compliance.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blogs/how-to-build-an-inclusive-website-easily/",
+    canonical: "https://crescenticdigital.com/blog/how-to-build-an-inclusive-website-easily/",
   },
   keywords:
     "web accessibility, ada compliant website , accessible website,alt text  ,semantic html,color contrast,aria",

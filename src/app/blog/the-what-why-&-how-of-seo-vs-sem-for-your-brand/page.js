@@ -1,5 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
-
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -12,7 +10,7 @@ export const metadata = {
     "Explore the differences between SEO and SEM to boost your brand visibility. Learn about SEO consulting services and smart digital strategies for online growth.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blogs/the-what-why-&-how-of-seo-vs-sem-for-your-brand/",
+      "https://crescenticdigital.com/blog/the-what-why-&-how-of-seo-vs-sem-for-your-brand/",
   },
   keywords:
     "what is seo, types of seo , what is sem,seo consulting services,technical seo,seo and sem,Seo vs SEM",

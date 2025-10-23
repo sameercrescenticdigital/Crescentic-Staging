@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -11,7 +10,7 @@ export const metadata = {
     " Win big this festive season with Crescentic Digital’s holiday campaign expertise. Discover how tailored programmatic ad solutions boost sales and maximize ROI.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blogs/programmatic-campaign-tips-to-win-big-this-holiday-season/",
+      "https://crescenticdigital.com/blog/programmatic-campaign-tips-to-win-big-this-holiday-season/",
   },
   keywords:
     "holiday season,programmatic advertising,holiday campaign,programmatic targeting,creative strategies,programmatic ad,continuous improvement,",

@@ -1,5 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
-
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import Image from "next/image";
 import MiniForm from "@/app/components/mini-form/miniform";
@@ -12,7 +10,7 @@ export const metadata = {
     "Discover how having your own website can boost sales, build a strong brand identity and create a solid foundation for long-term eCommerce growth and success.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blogs/is-an-eCommerce-website-necessary-for-selling-your-products/",
+      "https://crescenticdigital.com/blog/is-an-eCommerce-website-necessary-for-selling-your-products/",
   },
   keywords:
     "eCommerce website, brand identity, ecommerce growth, digital agency, marketing strategies",

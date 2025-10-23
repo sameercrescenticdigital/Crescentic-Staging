@@ -1,5 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
-
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import MiniForm from "@/app/components/mini-form/miniform";
 import Image from "next/image";
@@ -12,7 +10,7 @@ export const metadata = {
     "Discover why monthly website maintenance matters. Keep your site secure, fast, and error-free with Crescentic Digital’s expert ongoing care and support.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blogs/why-monthly-website-maintenance-with-crescentic-is-essential/",
+      "https://crescenticdigital.com/blog/why-monthly-website-maintenance-with-crescentic-is-essential/",
   },
   keywords:
     "website security,website maintenance services,what is website maintenance,website updates,website maintenance   ",

@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -10,7 +9,7 @@ export const metadata = {
   description:
     "See how Crescentic Digital uses AI research and AI implementation to transform ideas into scalable solutions that deliver impact and better user experiences.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blogs/from-prompt-to-platform-transforming-ideas-into-ai-solutions/",
+    canonical: "https://crescenticdigital.com/blog/from-prompt-to-platform-transforming-ideas-into-ai-solutions/",
   },
   keywords:
     "ai solutions,ai research,perfect prompt ,ai tool,iterative testing ,ai application,ai deployment ,ai implementation",

@@ -4,7 +4,7 @@ export const metadata = {
   description:
     " Boost your brand with expert web design services and responsive website design delivering engaging, user-friendly, and high-performing websites for success.",
   alternates: {
-    canonical: "https://crescenticdigital.com/services/custom-web-design/",
+    canonical: "https://crescenticdigital.com/services/custom-web-design-service/",
   },
   keywords: [
     "web design services",

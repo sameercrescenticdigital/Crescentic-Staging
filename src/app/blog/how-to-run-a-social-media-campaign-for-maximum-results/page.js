@@ -1,5 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
-
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -11,7 +9,7 @@ export const metadata = {
   description:
     "Learn how to run a successful social media marketing campaign! Explore tips on social media platforms and strategies to boost your brand’s online presence.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blogs/how-to-run-a-social-media-campaign-for-maximum-results/",
+    canonical: "https://crescenticdigital.com/blog/how-to-run-a-social-media-campaign-for-maximum-results/",
   },
   keywords:
     "social media campaign, what is social media marketing, social media services,social media marketing campaign,social media platforms ",

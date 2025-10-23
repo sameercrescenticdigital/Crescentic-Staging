@@ -1,5 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
-
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -12,7 +10,7 @@ export const metadata = {
     "Explore sustainable design and performance optimization techniques that reduce digital waste and support eco goals while enhancing overall user experience.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blogs/sustainable-and-eco-friendly-ui-ux-design-practices/",
+      "https://crescenticdigital.com/blog/sustainable-and-eco-friendly-ui-ux-design-practices/",
   },
   keywords:
     "ui ux design, green web design, low impact design, performance optimization,inclusive design ,ethical design,sustainable design  ",

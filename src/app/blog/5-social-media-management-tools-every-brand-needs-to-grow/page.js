@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -10,7 +9,7 @@ export const metadata = {
   description:
     "Boost your brand with powerful scheduling software and smart content planning. Save time, stay consistent, and grow a stronger online presence with ease.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blogs/5-social-media-management-tools-every-brand-needs-to-grow/",
+    canonical: "https://crescenticdigital.com/blog/5-social-media-management-tools-every-brand-needs-to-grow/",
   },
   keywords:
     "social media management tools ,scheduling software,content planning,social media analytics ,social listening tools ,paid advertising",

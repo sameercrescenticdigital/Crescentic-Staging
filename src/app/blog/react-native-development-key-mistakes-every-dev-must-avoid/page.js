@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -11,7 +10,7 @@ export const metadata = {
     " Avoid common mistakes like poor react state management and weak performance optimization. Learn smart fixes to build faster, smoother apps users truly enjoy. ",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blogs/react-native-development-key-mistakes-every-dev-must-avoid/",
+      "https://crescenticdigital.com/blog/react-native-development-key-mistakes-every-dev-must-avoid/",
   },
   keywords:
     "React Native Development,react native,react native apps,react state management,performance optimization ,real device testing,react native navigation",

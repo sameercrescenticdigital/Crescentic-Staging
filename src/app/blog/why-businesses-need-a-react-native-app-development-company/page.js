@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -11,7 +10,7 @@ export const metadata = {
     " Boost performance and enhance user experience with a React Native solution, delivering seamless results for modern businesses.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blogs/why-businesses-need-a-react-native-app-development-company/",
+      "https://crescenticdigital.com/blog/why-businesses-need-a-react-native-app-development-company/",
   },
   keywords:
     "app development company ,react native,react framework,cross platform app development ,speed optimization,user experience",

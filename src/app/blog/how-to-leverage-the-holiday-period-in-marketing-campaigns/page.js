@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -11,7 +10,7 @@ export const metadata = {
     " Unlock holiday campaign success with insights into consumer behavior. Learn simple tactics to engage shoppers, drive sales, and build lasting connections.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blogs/how-to-leverage-the-holiday-period-in-marketing-campaigns/",
+      "https://crescenticdigital.com/blog/how-to-leverage-the-holiday-period-in-marketing-campaigns/",
   },
   keywords:
     "marketing campaigns ,holiday season,consumer behavior,holiday promotions,social media,email marketing strategies,holiday campaign,",

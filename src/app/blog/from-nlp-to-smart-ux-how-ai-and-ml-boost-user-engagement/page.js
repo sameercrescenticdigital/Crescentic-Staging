@@ -1,5 +1,3 @@
-
-
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -11,7 +9,7 @@ export const metadata = {
   description:
     "Explore how UX machine learning and AI and machine learning trends boost user engagement with smarter design, predictive analytics and sentiment insights.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blogs/from-nlp-to-smart-ux-how-ai-and-ml-boost-user-engagement/",
+    canonical: "https://crescenticdigital.com/blog/from-nlp-to-smart-ux-how-ai-and-ml-boost-user-engagement/",
   },
   keywords:
     "ai and ml,What is ML, ux machine learning,ai and predictive analytics ,ai in ux design ,sentiment analysis ai ,ai and machine learning trends",

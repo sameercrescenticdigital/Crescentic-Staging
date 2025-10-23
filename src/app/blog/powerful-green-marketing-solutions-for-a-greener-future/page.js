@@ -1,5 +1,3 @@
-
-
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -12,7 +10,7 @@ export const metadata = {
     "Discover green marketing strategies that help brands grow while protecting the planet. Learn about sustainable practices, avoiding greenwashing, and driving impactful green initiatives for long-term success.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blogs/powerful-green-marketing-solutions-for-a-greener-future/",
+      "https://crescenticdigital.com/blog/powerful-green-marketing-solutions-for-a-greener-future/",
   },
   keywords:
     "green marketing , what is green marketing, green marketing strategies,sustainable marketing ,greenwashing,eco-friendly practices ,green initiatives ",

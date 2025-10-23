@@ -1,5 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
-
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -12,7 +10,7 @@ export const metadata = {
     " Explore how AI in UX design enhances digital experiences across industries, analyzing user behavior, overcoming challenges, and boosting user engagement.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blogs/optimizing-industry-specific-user-experience-design-with-ai/",
+      "https://crescenticdigital.com/blog/optimizing-industry-specific-user-experience-design-with-ai/",
   },
   keywords:
     "user experience design ,what is ux design, ai in ux design,user engagement ,user behavior analysis,ux design challenges",

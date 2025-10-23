@@ -1,16 +1,19 @@
 export const metadata = {
-  title: ' NLP Development Services | Crescentic Digital',
+  title: ' Speech Recognition That Boosts Efficiency | Crescentic Digital',
   description:
-    'Empower your applications with Natural Language Processing (NLP) capabilities including sentiment analysis, chatbots, and text classification.',
+    ' Our speech recognition technology converts spoken words into text, saving time, effort and simplifying daily activities.',
   alternates: {
-    canonical: "https://crescenticdigital.com/services/natural-language-processing/",
+    canonical: "https://crescenticdigital.com/services/speech-recognition/",
   },
   keywords: [
-    'NLP services',
-    'natural language processing',
-    'chatbot development',
-    'sentiment analysis',
-    'AI text analysis'
+    ' Speech Recognition services ',
+    ' speech to text ',
+    ' voice recognition ',
+    ' real-time captions ',
+    ' voice command control ',
+    ' call transcriptions ',
+    ' hands-free workflows ',
+    ' multi-language support ',
   ]
 }
 

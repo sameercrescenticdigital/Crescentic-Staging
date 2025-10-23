@@ -1,5 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
-
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -11,7 +9,7 @@ export const metadata = {
   description:
     "Explore effective ways to boost your online visibility using strategies like on page SEO techniques and link building to attract visitors and grow your brand.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blogs/best-approaches-to-increase-website-traffic-and-visibility/",
+    canonical: "https://crescenticdigital.com/blog/best-approaches-to-increase-website-traffic-and-visibility/",
   },
   keywords:
     "website traffic, on page seo techniques, keyword research,link building  ,content transformation ,social media platforms ",
