@@ -15,7 +15,7 @@ const Secondsection = () => {
               Spotlight on Our Latest Blog
             </h2>
             <Image
-              src="/imgs/blog/image_360-4.png"
+              src="/imgs/blog/image_360-5.png"
               width={630}
               height={394}
               alt="Hero Image"
@@ -26,16 +26,15 @@ const Secondsection = () => {
           {/* Right Column - Blog Details */}
           <div className="lg:w-1/2 w-full" data-aos="fade-left">
             <h2 className="text-white text-3xl font-bold mb-4">
-              How Ongoing Website Maintenance Helps You Stay Competitive
+              Future of SEO: How Generative Search Redefines Visibility
             </h2>
             <p className="text-white text-lg leading-relaxed mb-6">
-              It’s very easy to overlook the importance of website maintenance,
-              but if you want to stay ahead of the competition, you shouldn’t
-              neglect it. Your site needs to be frequently updated, optimized,
-              and monitored to keep it running smoothly, securely, and to keep
-              users satisfied. This helps your business improve and keeps you
-              from falling behind the competition. It helps you perform
-              confidently.
+              Ever noticed how search engines seem to know exactly what you
+              want? That’s because generative search is transforming how people
+              find information online. By using advanced AI to understand
+              context and intent, it delivers results that feel personal and
+              relevant, making every online experience faster, smarter, and far
+              more enjoyable for users.
             </p>
             <Link
               href="/blog/how-ongoing-website-maintenance-helps-you-stay-competitive"
