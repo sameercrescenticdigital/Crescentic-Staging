@@ -236,7 +236,7 @@ export default function Home() {
 
       {/* === Explore More / Resources Section === */}
       <section
-        className="relative w-0 h-0 bg-gradient-to-br from-black via-gray-900 to-black text-white overflow-hidden"
+        className="relative w-0 h-0 bg-black bg-gradient-to-br from-black via-gray-900 to-black text-white overflow-hidden"
         data-aos="fade-up"
       >
         {/* Decorative background overlay */}
@@ -263,15 +263,12 @@ export default function Home() {
                 Unlock tailored digital transformation, automation, and performance strategies built for business growth.
               </p>
               <div className="flex flex-col space-y-2 text-orange-400 font-medium">
-                <Link href="/services" className="hover:underline">
-                  Digital Transformation
-                </Link>
-                <Link href="/case-studies" className="hover:underline">
-                  Case Studies
-                </Link>
-                <Link href="/about" className="hover:underline">
-                  About Crescentic
-                </Link>
+                <Link href="/services" className="hover:underline">All Services</Link>
+                <Link href="/services/ecommerce-web-development" className="hover:underline">E‑commerce Services</Link>
+                <Link href="/services/zoost-ai" className="hover:underline">Zoost AI </Link>
+                <Link href="/services/ui-ux-design" className="hover:underline">UI / UX Design</Link>
+                <Link href="/services/search-engine-optimization" className="hover:underline">Revenue with Proven SEO</Link>
+                <Link href="/contact#contact-section" className="hover:underline">Request a Proposal</Link>
               </div>
             </div>
 
@@ -288,15 +285,12 @@ export default function Home() {
                 Read our latest insights, explore innovation ideas, and see how we help businesses grow through digital evolution.
               </p>
               <div className="flex flex-col space-y-2 text-orange-400 font-medium">
-                <Link href="/blog" className="hover:underline">
-                  Latest Blog Articles
-                </Link>
-                <Link href="/case-studies" className="hover:underline">
-                  Our Success Stories
-                </Link>
-                <Link href="/contact#contact-section" className="hover:underline">
-                  Contact & Consultation
-                </Link>
+                <Link href="/blog" className="hover:underline">Latest Blog Articles</Link>
+                <Link href="/blog/5-local-seo-mistakes-that-are-hurting-your-business-growth" className="hover:underline">5 Local SEO Mistakes</Link>
+                <Link href="/blog/why-white-label-services-might-be-the-best-investment-for-your-business" className="hover:underline">White‑Label Services</Link>
+                <Link href="/blog/wireframing-and-prototyping-secrets-every-ux-designer-needs" className="hover:underline">Wireframing and Prototyping Secrets Every UX Designer Needs</Link>
+                <Link href="/blog/how-ai-in-marketing-transforms-holiday-season-campaigns" className="hover:underline">How AI in Marketing Transforms Holiday Season Campaigns</Link>
+                <Link href="/case-studies" className="hover:underline">Our Success Stories</Link>
               </div>
             </div>
 
@@ -313,30 +307,11 @@ export default function Home() {
                 Stay updated with reliable resources from top global platforms covering performance, innovation, and web standards.
               </p>
               <div className="flex flex-col space-y-2 text-orange-400 font-medium">
-                <a
-                  href="https://developers.google.com/web/fundamentals"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:underline"
-                >
-                  Google Web Fundamentals
-                </a>
-                <a
-                  href="https://developer.mozilla.org/en-US/docs/Web/Performance"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:underline"
-                >
-                  MDN Performance Docs
-                </a>
-                <a
-                  href="https://nextjs.org/docs"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="hover:underline"
-                >
-                  Next.js Official Docs
-                </a>
+                <a href="https://developers.google.com/web/fundamentals" target="_blank" rel="noopener noreferrer" className="hover:underline">Google Web Fundamentals</a>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/Performance" target="_blank" rel="noopener noreferrer" className="hover:underline">MDN Performance Docs</a>
+                <a href="https://nextjs.org/docs" target="_blank" rel="noopener noreferrer" className="hover:underline">Next.js Official Docs</a>
+                <Link href="/about" className="hover:underline">About Crescentic</Link>
+                <Link href="/privacy-policy" className="hover:underline">Privacy & Terms</Link>
               </div>
             </div>
           </div>
