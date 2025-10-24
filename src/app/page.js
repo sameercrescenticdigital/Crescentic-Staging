@@ -8,6 +8,7 @@ import "./styles/globals.css";
 import Image from "next/image";
 import Link from "next/link";
 import TypewriterEffect from "@/app/components/global-components/typewriter-text/TypewriterText";
+import SpottedSlider from "@/app/components/global-components/spotted-slider/spottedslider";
 
 /*
   Dynamic imports — these reduce initial JS/requests by loading heavy components
@@ -17,10 +18,10 @@ const Slider1 = dynamic(
   () => import("./components/global-components/white-slider/slider1"),
   { ssr: false, loading: () => <div className="h-12" /> }
 );
-const SpottedSlider = dynamic(
-  () => import("./components/global-components/spotted-slider/spottedslider"),
-  { ssr: false, loading: () => <div className="h-12" /> }
-);
+// const SpottedSlider = dynamic(
+//   () => import("./components/global-components/spotted-slider/spottedslider"),
+//   { ssr: false, loading: () => <div className="h-12" /> }
+// );
 const OrangeBar = dynamic(
   () => import("./components/global-components/counter/Orangebar"),
   { ssr: false, loading: () => <div className="h-24" /> }
