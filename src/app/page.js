@@ -234,68 +234,115 @@ export default function Home() {
         <Contactsec />
       </section>
 
-      {/* Proper separate section for Resources */}
-      <section className=" h-0 w-0 overflow-hidden bg-white">
-        <div className="max-w-7xl mx-auto px-6 text-center" data-aos="fade-up">
-          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+      {/* === Explore More / Resources Section === */}
+      <section
+        className="relative w-0 h-0 bg-gradient-to-br from-black via-gray-900 to-black text-white overflow-hidden"
+        data-aos="fade-up"
+      >
+        {/* Decorative background overlay */}
+        <div className="absolute inset-0 bg-[url('/imgs/curve-bg.png')] bg-cover bg-center opacity-10"></div>
+
+        <div className="relative max-w-7xl mx-auto px-6 text-center">
+          <h2 className="text-3xl md:text-4xl font-bold mb-4">
             Explore More Resources
           </h2>
-          <p className="text-gray-600 text-base md:text-lg mb-12 max-w-2xl mx-auto">
-            Dive deeper into our services or explore trusted industry guides to stay ahead in your digital journey.
+          <p className="text-white/80 text-lg max-w-2xl mx-auto mb-14">
+            Discover more ways Crescentic drives digital success — explore our core services, success stories, and trusted global insights.
           </p>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 text-left">
-            {/* Left Column: Internal Resources */}
-            <div className="space-y-8">
-              <h3 className="text-xl font-semibold text-gray-800 mb-4">Our Resources</h3>
-              <ul className="space-y-4">
-                <li>
-                  <Link href="/services" className="group inline-block text-orange-600 hover:text-orange-700 transition">
-                    <span className="group-hover:underline">Digital Transformation Services</span>
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/case-studies" className="group inline-block text-orange-600 hover:text-orange-700 transition">
-                    <span className="group-hover:underline">Success Stories</span>
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/about" className="group inline-block text-orange-600 hover:text-orange-700 transition">
-                    <span className="group-hover:underline">About Crescentic</span>
-                  </Link>
-                </li>
-                <li>
-                  <Link href="/contact#contact-section" className="group inline-block text-orange-600 hover:text-orange-700 transition">
-                    <span className="group-hover:underline">Book a Consultation</span>
-                  </Link>
-                </li>
-              </ul>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {/* === Card 1 === */}
+            <div
+              className="group bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/10 hover:border-orange-500 transition-all hover:-translate-y-1"
+              data-aos="zoom-in"
+            >
+              <h3 className="text-xl font-semibold mb-3 text-white">
+                Our Core Services
+              </h3>
+              <p className="text-white/70 mb-6">
+                Unlock tailored digital transformation, automation, and performance strategies built for business growth.
+              </p>
+              <div className="flex flex-col space-y-2 text-orange-400 font-medium">
+                <Link href="/services" className="hover:underline">
+                  Digital Transformation
+                </Link>
+                <Link href="/case-studies" className="hover:underline">
+                  Case Studies
+                </Link>
+                <Link href="/about" className="hover:underline">
+                  About Crescentic
+                </Link>
+              </div>
             </div>
 
-            {/* Right Column: External Resources */}
-            <div className="space-y-8">
-              <h3 className="text-xl font-semibold text-gray-800 mb-4">Industry Insights</h3>
-              <ul className="space-y-4">
-                <li>
-                  <a href="https://developers.google.com/web/fundamentals" target="_blank" rel="noopener noreferrer" className="group inline-block text-orange-600 hover:text-orange-700 transition">
-                    <span className="group-hover:underline">Google Web Fundamentals</span>
-                  </a>
-                </li>
-                <li>
-                  <a href="https://developer.mozilla.org/en-US/docs/Web/Performance" target="_blank" rel="noopener noreferrer" className="group inline-block text-orange-600 hover:text-orange-700 transition">
-                    <span className="group-hover:underline">MDN Performance Docs</span>
-                  </a>
-                </li>
-                <li>
-                  <a href="https://nextjs.org/docs" target="_blank" rel="noopener noreferrer" className="group inline-block text-orange-600 hover:text-orange-700 transition">
-                    <span className="group-hover:underline">Next.js Official Docs</span>
-                  </a>
-                </li>
-              </ul>
+            {/* === Card 2 === */}
+            <div
+              className="group bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/10 hover:border-orange-500 transition-all hover:-translate-y-1"
+              data-aos="zoom-in"
+              data-aos-delay="100"
+            >
+              <h3 className="text-xl font-semibold mb-3 text-white">
+                Learn & Grow
+              </h3>
+              <p className="text-white/70 mb-6">
+                Read our latest insights, explore innovation ideas, and see how we help businesses grow through digital evolution.
+              </p>
+              <div className="flex flex-col space-y-2 text-orange-400 font-medium">
+                <Link href="/blog" className="hover:underline">
+                  Latest Blog Articles
+                </Link>
+                <Link href="/case-studies" className="hover:underline">
+                  Our Success Stories
+                </Link>
+                <Link href="/contact#contact-section" className="hover:underline">
+                  Contact & Consultation
+                </Link>
+              </div>
+            </div>
+
+            {/* === Card 3 === */}
+            <div
+              className="group bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/10 hover:border-orange-500 transition-all hover:-translate-y-1"
+              data-aos="zoom-in"
+              data-aos-delay="200"
+            >
+              <h3 className="text-xl font-semibold mb-3 text-white">
+                Trusted Industry Guides
+              </h3>
+              <p className="text-white/70 mb-6">
+                Stay updated with reliable resources from top global platforms covering performance, innovation, and web standards.
+              </p>
+              <div className="flex flex-col space-y-2 text-orange-400 font-medium">
+                <a
+                  href="https://developers.google.com/web/fundamentals"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:underline"
+                >
+                  Google Web Fundamentals
+                </a>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/Performance"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:underline"
+                >
+                  MDN Performance Docs
+                </a>
+                <a
+                  href="https://nextjs.org/docs"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:underline"
+                >
+                  Next.js Official Docs
+                </a>
+              </div>
             </div>
           </div>
         </div>
       </section>
+
 
       {/* Ensure AOS is initialized (keeps same behavior) */}
       <AOSInitializer />
