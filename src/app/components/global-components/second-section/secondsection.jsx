@@ -37,7 +37,7 @@ const Secondsection = () => {
               more enjoyable for users.
             </p>
             <Link
-              href="/blog/how-ongoing-website-maintenance-helps-you-stay-competitive"
+              href="/blog/future-of-seo-how-generative-search-redefines-visibility"
               className="inline-block bg-transparent text-white border hover:border-orange-600 hover:bg-orange-600 transition px-6 py-3 rounded-full font-medium"
             >
               Read More

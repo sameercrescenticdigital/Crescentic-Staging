@@ -290,6 +290,10 @@ const Header = () => {
                               label: "Custom Web Design",
                               path: "/services/custom-web-design-service",
                             },
+                            {
+                              label: "Custom Ecommerce Design Service",
+                              path: "/services/custom-ecommerce-design-service",
+                            },
                           ].map(({ label, path }) => (
                             <li key={path} className="custom-animate-link-h">
                               <Link
@@ -423,7 +427,7 @@ const Header = () => {
                             },
                             {
                               label: "Natural Language Processing",
-                              path: "/services/natural-language-processing",
+                              path: "/services/natural-language-processing-service",
                             },
                             {
                               label: "Generative AI",
@@ -761,7 +765,7 @@ const Header = () => {
                               Mobile UI/UX Design
                             </Link>
                           </li>
-                            <li className="custom-animate-link-h">
+                          <li className="custom-animate-link-h">
                             <Link
                               href="/services/ios-app-development"
                               onClick={() => setIsMenuOpen(false)}
@@ -815,6 +819,14 @@ const Header = () => {
                               Custom Web Design
                             </Link>
                           </li>
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/services/custom-ecommerce-design-service"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              Custom Ecommerce Design Service
+                            </Link>
+                          </li>
                           <li>
                             <h6 className="mt-3 font-bold border-b border-orange-600 pb-1">
                               Ecommerce Development
@@ -861,12 +873,18 @@ const Header = () => {
                             </Link>
                           </li>
                           <li className="custom-animate-link-h">
-                            <Link href="/services/maintenance-&-support" onClick={() => setIsMenuOpen(false)}>
+                            <Link
+                              href="/services/maintenance-&-support"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
                               Maintenance & Support
                             </Link>
                           </li>
                           <li className="custom-animate-link-h">
-                            <Link href="/services/ai-&-ml-solutions" onClick={() => setIsMenuOpen(false)}>
+                            <Link
+                              href="/services/ai-&-ml-solutions"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
                               AI & ML Solutions
                             </Link>
                           </li>
@@ -972,7 +990,7 @@ const Header = () => {
                           </li>
                           <li>
                             <Link
-                              href="/services/natural-language-processing"
+                              href="/services/natural-language-processing-service"
                               onClick={() => setIsMenuOpen(false)}
                             >
                               Natural Language Processing
