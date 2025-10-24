@@ -8,7 +8,6 @@ import "./styles/globals.css";
 import Image from "next/image";
 import Link from "next/link";
 import TypewriterEffect from "@/app/components/global-components/typewriter-text/TypewriterText";
-import SpottedSlider from "@/app/components/global-components/spotted-slider/spottedslider";
 
 /*
   Dynamic imports — these reduce initial JS/requests by loading heavy components
@@ -18,10 +17,10 @@ const Slider1 = dynamic(
   () => import("./components/global-components/white-slider/slider1"),
   { ssr: false, loading: () => <div className="h-12" /> }
 );
-// const SpottedSlider = dynamic(
-//   () => import("./components/global-components/spotted-slider/spottedslider"),
-//   { ssr: false, loading: () => <div className="h-12" /> }
-// );
+const SpottedSlider = dynamic(
+  () => import("./components/global-components/spotted-slider/spottedslider"),
+  { ssr: false, loading: () => <div className="h-12" /> }
+);
 const OrangeBar = dynamic(
   () => import("./components/global-components/counter/Orangebar"),
   { ssr: false, loading: () => <div className="h-24" /> }
@@ -233,6 +232,69 @@ export default function Home() {
       </section>
       <section>
         <Contactsec />
+      </section>
+
+      {/* Proper separate section for Resources */}
+      <section className=" h-0 w-0 overflow-hidden bg-white">
+        <div className="max-w-7xl mx-auto px-6 text-center" data-aos="fade-up">
+          <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+            Explore More Resources
+          </h2>
+          <p className="text-gray-600 text-base md:text-lg mb-12 max-w-2xl mx-auto">
+            Dive deeper into our services or explore trusted industry guides to stay ahead in your digital journey.
+          </p>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12 text-left">
+            {/* Left Column: Internal Resources */}
+            <div className="space-y-8">
+              <h3 className="text-xl font-semibold text-gray-800 mb-4">Our Resources</h3>
+              <ul className="space-y-4">
+                <li>
+                  <Link href="/services" className="group inline-block text-orange-600 hover:text-orange-700 transition">
+                    <span className="group-hover:underline">Digital Transformation Services</span>
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/case-studies" className="group inline-block text-orange-600 hover:text-orange-700 transition">
+                    <span className="group-hover:underline">Success Stories</span>
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/about" className="group inline-block text-orange-600 hover:text-orange-700 transition">
+                    <span className="group-hover:underline">About Crescentic</span>
+                  </Link>
+                </li>
+                <li>
+                  <Link href="/contact#contact-section" className="group inline-block text-orange-600 hover:text-orange-700 transition">
+                    <span className="group-hover:underline">Book a Consultation</span>
+                  </Link>
+                </li>
+              </ul>
+            </div>
+
+            {/* Right Column: External Resources */}
+            <div className="space-y-8">
+              <h3 className="text-xl font-semibold text-gray-800 mb-4">Industry Insights</h3>
+              <ul className="space-y-4">
+                <li>
+                  <a href="https://developers.google.com/web/fundamentals" target="_blank" rel="noopener noreferrer" className="group inline-block text-orange-600 hover:text-orange-700 transition">
+                    <span className="group-hover:underline">Google Web Fundamentals</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://developer.mozilla.org/en-US/docs/Web/Performance" target="_blank" rel="noopener noreferrer" className="group inline-block text-orange-600 hover:text-orange-700 transition">
+                    <span className="group-hover:underline">MDN Performance Docs</span>
+                  </a>
+                </li>
+                <li>
+                  <a href="https://nextjs.org/docs" target="_blank" rel="noopener noreferrer" className="group inline-block text-orange-600 hover:text-orange-700 transition">
+                    <span className="group-hover:underline">Next.js Official Docs</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
       </section>
 
       {/* Ensure AOS is initialized (keeps same behavior) */}
