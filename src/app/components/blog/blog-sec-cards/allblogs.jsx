@@ -308,6 +308,16 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img59.png",
       link: "/blog/wireframing-and-prototyping-secrets-every-ux-designer-needs",
     },
+    {
+      title: "Low Fidelity vs High Fidelity: Complete Guide To Prototyping",
+      img: "/imgs/blog/card-img60.png",
+      link: "/blog/low-fidelity-vs-high-fidelity-complete-guide-to-prototyping",
+    },
+        {
+      title: "Future of SEO: How Generative Search Redefines Visibility",
+      img: "/imgs/blog/card-img61.png",
+      link: "/blog/future-of-seo-how-generative-search-redefines-visibility",
+    },
   ];
 
   return (

@@ -11,7 +11,7 @@ export const metadata = {
   description:
     "Protect your Adobe Magento store with key patches. Learn expert tips, real examples, and how a Magento developer keeps your site secure and running smoothly.",
   keywords:
-    "magento 2 ,magento developer,adobe magento ,adobe commerce,Magento security ",
+    "Magento security,adobe commerce,adobe magento ,magento developer,magento 2 ",
 };
 
 export default function BlogInner() {
@@ -45,7 +45,7 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mb-3">
                   Let’s break it all down in simple terms.
                 </p>
-                {/* <div className="bg-[#f4f4f4] p-5 rounded-lg ">
+                <div className="bg-[#f4f4f4] p-5 rounded-lg ">
                   <h2 className="text-black mb-3 font-bold text-[34px]">
                     Key Takeaways
                   </h2>
@@ -107,7 +107,7 @@ export default function BlogInner() {
                       </span>
                     </li>
                   </ul>
-                </div> */}
+                </div>
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   Why Security Patches Matter in Adobe Commerce
                 </h2>
@@ -135,11 +135,13 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3 mb-5">
                   If you’re using Adobe Magento, the platform itself releases
                   frequent updates to address known threats. But it’s up to
-                  store owners or your developers to apply them. Even if your
-                  store seems to be running fine, it doesn’t mean it's safe.
-                  Some attacks run quietly in the background, stealing customer
-                  data or injecting malicious code. Adobe Magento updates help
-                  stop these threats before they do damage.
+                  store owners or your developers to apply them.
+                </p>
+                <p className="text-[19px] text-black mt-3 mb-5">
+                  Even if your store seems to be running fine, it doesn’t mean
+                  it's safe. Some attacks run quietly in the background,
+                  stealing customer data or injecting malicious code. Adobe
+                  Magento updates help stop these threats before they do damage.
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-5">
                   The{" "}
@@ -196,7 +198,7 @@ export default function BlogInner() {
                     Compliance updates
                     <span className="block text-base font-normal text-gray-700 mt-1">
                       Help your store stay aligned with regulations like PCI-DSS
-                      or
+                      or GDPR
                     </span>
                   </li>
                 </ul>
@@ -277,7 +279,7 @@ export default function BlogInner() {
                   beyond basic patching. We perform complete security audits to
                   protect your store from advanced threats. As Lounge Lizard
                   suggests, proactive maintenance helps you stay secure without
-                  waiting for problems to appear first. Explore{" "}
+                  waiting for problems to appear first. Explore our{" "}
                   <a
                     target="_blank"
                     rel="nofollow noopener noreferrer"
@@ -285,7 +287,7 @@ export default function BlogInner() {
                     href="https://www.crescenticdigital.com/services/magento-development"
                   >
                     {" "}
-                    our Magento development services
+                    Magento development services
                   </a>{" "}
                   to see how we can help.
                 </p>
