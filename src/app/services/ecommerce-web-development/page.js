@@ -2,6 +2,9 @@ export const metadata = {
   title: " Boost Conversions with Expert eCommerce Development Services",
   description:
     "Build your store with a trusted eCommerce web development partner. From web design to SEO, integrations & maintenance, we help brands launch and scale fast.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/services/ecommerce-web-development/",
+  },
   keywords: [
     "eCommerce website design",
     "platform migration",

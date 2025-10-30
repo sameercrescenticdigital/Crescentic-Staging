@@ -9,6 +9,16 @@ import Image from "next/image";
 export const metadata = {
   title: " Healthy Choices Case-Study",
   description: "Discover how healthy choices has been created with",
+  alternates: {
+    canonical: "https://crescenticdigital.com/case-studies/healthy-choices/",
+  },
+  keywords: [
+    "Healthy Choices case study",
+    "health & wellness app",
+    "meal prep delivery",
+    "mobile ordering system",
+    "custom meal plans",
+  ],
 };
 
 export default function CasestudyPage() {

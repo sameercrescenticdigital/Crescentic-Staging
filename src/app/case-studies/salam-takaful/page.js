@@ -12,6 +12,16 @@ export const metadata = {
   title: " Empowering Takaful Users with Custom Mobile Apps",
   description:
     "Discover how Salaam Takaful enhanced digital access with secure mobile apps, reducing support calls and speeding claims via real-time tracking and live chat.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/case-studies/salam-takaful/",
+  },
+  keywords: [
+    "Salam Takaful case study",
+    "Takaful mobile app",
+    "digital insurance access",
+    "real-time claim tracking",
+    "secure insurance app",
+  ],
 };
 
 export default function CasestudyPage() {

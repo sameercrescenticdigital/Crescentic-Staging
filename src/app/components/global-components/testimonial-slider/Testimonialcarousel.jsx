@@ -34,6 +34,7 @@ const TestimonialCarousel = ({ bgColor = "bg-white", textColor = "text-black" })
               alt="Icon"
               width={10}
               height={10}
+              loading="lazy"
             />
             <h4 className="text-2xl font-semibold">
               What Our Clients Say
@@ -77,6 +78,7 @@ const TestimonialCarousel = ({ bgColor = "bg-white", textColor = "text-black" })
                   src={`/imgs/testimonial/person-${i}.png`}
                   alt={`Person ${i}`}
                   width={500}
+                  loading="lazy"
                   height={500}
                   className="w-full h-auto object-contain border border-black rounded-lg"
                 />

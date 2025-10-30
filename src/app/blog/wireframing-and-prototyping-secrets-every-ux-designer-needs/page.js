@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,11 +5,15 @@ import BlogDetailBanner from "@/app/components/global-components/blog-banner/blo
 import React from "react";
 
 export const metadata = {
-  title: "  3 Proven Graphic Designing Hacks for Black Friday Campaigns",
+  title: "  Wireframing and Prototyping secrets Every UX Designer Needs ",
   description:
-    " Learn how creative design can transform Black Friday marketing campaigns. Explore the impact of bold typography and social media graphics to drive sales.",
+    "Learn how the UX design process and emerging UX design trends enhance wireframing and prototyping for better user experiences.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blog/wireframing-and-prototyping-secrets-every-ux-designer-needs/",
+  },
   keywords:
-    "graphic designing,graphic design,bold typography,social media graphics,minimalist designs,black friday marketing campaigns,black friday marketing strategy",
+    "UX design process, Low Fidelity vs High Fidelity, User Research, UX tools, design collaboration, UX design trends , wireframing and prototyping "
 };
 
 export default function BlogInner() {

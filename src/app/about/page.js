@@ -2,6 +2,9 @@ export const metadata = {
   title: " Get to Know Crescentic Digital: Where Ideas Drive Innovation",
   description:
     "Discover Crescentic Digital with 12+ years of innovation and strategy. We craft smart digital solutions and B2B/B2C stores that drive growth and real results.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/about/",
+  },
   keywords: [
     "about Crescentic Digital",
     "company overview",

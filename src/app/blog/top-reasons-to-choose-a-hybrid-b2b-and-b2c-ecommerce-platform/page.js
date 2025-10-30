@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -9,6 +8,10 @@ export const metadata = {
   title: " Top Reasons to Choose a Hybrid B2B & B2C eCommerce Platform",
   description:
     " Explore how hybrid platforms transform B2C eCommerce platforms by improving customer experiences and enabling centralized management for sustainable growth.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blog/top-reasons-to-choose-a-hybrid-b2b-and-b2c-ecommerce-platform/",
+  },
   keywords:
     "b2c ecommerce platform,hybrid platforms,customer experiences,centralized management,advanced analytics,cost efficiency,omnichannel integration",
 };

@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -9,6 +8,10 @@ export const metadata = {
   title: "Why Brands Are Adopting Modern B2B eCommerce Solutions ",
   description:
     "Unlock the power of modern B2B eCommerce to boost user experience and build customer loyalty, turning every interaction into lasting business success.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blog/why-brands-choose-modern-b2b-ecommerce-solutions-in-2025/",
+  },
   keywords:
     "b2b ecommerce solutions,user experience,seamless integration ,advanced analytics,customer loyalty,mobile optimized,b2b automation ",
 };

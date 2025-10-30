@@ -2,6 +2,9 @@ export const metadata = {
   title: "Transform Your Website with WordPress Development Services",
   description:
     "Work with a certified WordPress agency you can trust. Our expert WordPress Services cover development, design, security, smooth migration and ongoing support.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/services/wordpress-development/",
+  },
   keywords: [
     "WordPress Services",
     "Wordpress website development",

@@ -1,5 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
-
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -10,6 +8,9 @@ export const metadata = {
   title: "How UI/UX Design Best Practices Build Trust with Your Audience",
   description:
     "Learn how ux/ui design boosts trust, engagement, and loyalty. Discover expert tips, insights, and examples from skilled ui ux designers for small businesses.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/blog/how-can-ui-ux-design-best-practices-help-build-trust/",
+  },
   keywords:
     "ui/ux design , what is ui ux design , ux/ui design,ui ux designers,us jewelry",
 };

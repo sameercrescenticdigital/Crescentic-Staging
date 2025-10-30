@@ -64,6 +64,7 @@ const CasestudyBanner = () => {
                 alt={item.title}
                 width={500}
                 height={300}
+                loading="lazy"
                 className="w-full h-auto rounded-lg mb-4 object-cover"
               />
               <div className="flex items-center justify-between">

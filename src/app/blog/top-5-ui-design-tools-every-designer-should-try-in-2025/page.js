@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -9,6 +8,10 @@ export const metadata = {
   title: "Top 5 UI Design Tools Every Designer Must Explore To Succeed",
   description:
     "Unlock creativity with Figma updates and Canva design. Discover simple yet powerful ways to design faster, collaborate better, and impress every client.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blog/top-5-ui-design-tools-every-designer-should-try-in-2025/",
+  },
   keywords:
     "ui design tools  ,figma updates,adobe xd templates,sketch design tool ,canva design ,framer design ",
 };

@@ -12,6 +12,9 @@ export const metadata = {
   title: " Insights & Trends | Crescentic Digital Blog",
   description:
     "Stay ahead with Crescentic Digital’s blog—featuring the latest insights in web development, digital marketing, AI, and tech innovation.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/blog/",
+  },
   keywords: [
     "digital trends",
     "tech blog",

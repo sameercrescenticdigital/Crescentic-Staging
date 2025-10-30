@@ -8,6 +8,9 @@ export const metadata = {
   title: "How Generative AI Is Optimizing Web and App Development",
   description:
     "Unlock the power of generative ai automation and code generation to revolutionize web and app development, accelerating workflows and improving efficiency.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/blog/how-generative-ai-is-optimizing-web-and-app-development/",
+  },
   keywords:
     "generative ai,what is generative ai , code generation,AI wireframes ,generative ai automation,ai-driven personalization,ethical considerations in ai ",
 };

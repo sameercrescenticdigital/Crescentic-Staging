@@ -2,6 +2,9 @@ export const metadata = {
   title: " Boost Engagement and ROI with Email Marketing Services",
   description:
     "Drive ROI with expert email marketing. We craft high-performing emails with automation, content and strategy to convert, retain and grow loyal customers.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/services/email-marketing-services/",
+  },
   keywords: [
     "email marketing services",
     " email marketing",

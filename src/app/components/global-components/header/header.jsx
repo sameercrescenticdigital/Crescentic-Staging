@@ -462,6 +462,31 @@ const Header = () => {
                           ))}
                         </ul>
                       </div>
+                      <div>
+                        <h4 className="text-black text-lg mb-2">Crescentic AI Agents</h4>
+                        <ul className="list-disc pl-5 marker:text-orange-600">
+                          {[
+                            {
+                              label: "Zoost AI Ecommerce Solutions",
+                              path: "/services/zoost-ai",
+                            }
+                          ].map(({ label, path }) => (
+                            <li key={path} className="custom-animate-link-h">
+                              <Link
+                                key={path}
+                                href={path}
+                                className={`block py-1 text-md ${
+                                  pathname === path
+                                    ? "text-orange-600 font-semibold"
+                                    : "text-gray-900 hover:text-orange-600"
+                                }`}
+                              >
+                                {label}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      </div>
                     </div>
                   )}
 
@@ -1001,6 +1026,43 @@ const Header = () => {
                               onClick={() => setIsMenuOpen(false)}
                             >
                               AI Agent Development
+                            </Link>
+                          </li>
+                          
+                          {/* <li>
+                      <Link href="/services/logo-brand-identity" onClick={() => setIsMenuOpen(false)}>Logo & Brand Identity</Link>
+                    </li>
+                    <li>
+                      <Link href="/services/web-app-design" onClick={() => setIsMenuOpen(false)}>Web & App Design</Link>
+                    </li> */}
+                        </ul>
+                      )}
+                      {/* <button
+                        className="flex justify-between items-center w-full"
+                        onClick={() =>
+                          setOpenServiceSub(
+                            openServiceSub === "design" ? null : "design"
+                          )
+                        }
+                      >
+                        <span className="font-bold">AI Solution</span>
+                        <span className="text-orange-600 font-bold text-2xl">
+                          {openServiceSub === "design" ? "−" : "+"}
+                        </span>
+                      </button> */}
+                      {openServiceSub === "design" && (
+                        <ul className="pl-4 mt-2 space-y-1">
+                          <li>
+                            <h6 className="mt-3 font-bold border-b border-orange-600 pb-1">
+                              Crescentic AI Agents
+                            </h6>
+                          </li>
+                          <li>
+                            <Link
+                              href="/services/zoost-ai"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              Zoost AI Ecommerce Solutions
                             </Link>
                           </li>
                           {/* <li>

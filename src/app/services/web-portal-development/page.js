@@ -2,6 +2,9 @@ export const metadata = {
   title: "Build Smart with Our Web Portal Development Services",
   description:
     "Build smarter with Crescentic Digital. We deliver scalable web portal development for B2B, B2C, eLearning, healthcare, ecommerce and ongoing portal maintenance.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/services/web-portal-development/",
+  },
   keywords: [
     "Portal development Services",
     "web portal development",

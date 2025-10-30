@@ -10,6 +10,16 @@ export const metadata = {
   title: "R&F Salon Scales B2B Sales with Custom Magento Store",
   description:
     "Discover how R&F Salon streamlined bulk orders and tiered pricing using Magento, building a secure, scalable B2B platform for beauty professionals.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/case-studies/rfsalon/",
+  },
+  keywords: [
+    "RF Salon case study",
+    "Magento B2B store",
+    "beauty supply eCommerce",
+    "bulk ordering system",
+    "tiered pricing",
+  ],
 };
 
 export default function CasestudyPage() {

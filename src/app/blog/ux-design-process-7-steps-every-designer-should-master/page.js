@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -9,6 +8,10 @@ export const metadata = {
   title: " UX Design Process: 7 Steps Every Designer Should Master",
   description:
     " Discover how user research and usability testing help improve digital experiences, creating intuitive designs that delight users with Crescentic Digital.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blog/ux-design-process-7-steps-every-designer-should-master/",
+  },
   keywords:
     "ux design process,user research,user personas,user journey map,information architecture ,rapid prototyping,usability testing,continuous improvement",
 };

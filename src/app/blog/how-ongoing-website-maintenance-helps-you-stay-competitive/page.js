@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -9,6 +8,9 @@ export const metadata = {
   title: "  How Ongoing Website Maintenance Helps You Stay Competitive",
   description:
     " Improving website speed and enhancing user experience keeps your site optimized, attracting visitors and helping you gain a strong competitive edge.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/blog/how-ongoing-website-maintenance-helps-you-stay-competitive/",
+  },
   keywords:
     "website maintenance ,website speed ,user experience,web security,seo rankings,competitive advantage ",
 };

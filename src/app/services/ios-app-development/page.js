@@ -2,6 +2,9 @@ export const metadata = {
   title: "Boost Success with IOS App Development Services",
   description:
     " Power your mobile success with a top iOS App Development Agency. We design intuitive, secure apps and provide expert support to accelerate your business growth.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/services/ios-app-development/",
+  },
   keywords: [
     "IOS App Development",
     " Success strategy",

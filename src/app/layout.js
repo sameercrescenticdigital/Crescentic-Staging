@@ -22,6 +22,9 @@ export const metadata = {
   title: 'Innovation & Growth with Digital Transformation Consulting',
   description:
     'Accelerate growth with Crescentic Digital. From design to marketing & AI, our digital transformation solutions build smart strategies that drive real results.',
+  alternates: {
+    canonical: "https://crescenticdigital.com/",
+  },
   keywords:
     'Digital Innovation,Digital Transformation Solutions,Digital Transformation Services,digital growth,digital solutions,digital marketing,Graphic Designing,AI Solutions, Digital Transformation Consulting',
   icons: {
@@ -44,6 +47,94 @@ export default function RootLayout({ children }) {
         <link rel='preload' as='image' href='/imgs/stage-bg.png' />
         {/* Preconnect fonts */}
         <link rel='preconnect' href='https://fonts.gstatic.com' crossOrigin='' />
+        <link
+          rel='preconnect'
+          href='https://fonts.gstatic.com'
+          crossOrigin=''
+        />
+
+        {/* IMPORTANT: Inline JSON-LD so crawlers / AIOSEO detect schema immediately */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify([
+              {
+                "@context": "https://schema.org",
+                "@type": "Organization",
+                "name": "Crescentic Digital",
+                "url": metadata.alternates?.canonical || "https://crescenticdigital.com/",
+                "logo": "https://crescenticdigital.com/imgs/crescentic-logo.png",
+                "description": metadata.description,
+                "sameAs": [
+                  "https://www.facebook.com/crescenticdigital1",
+                  "https://www.instagram.com/crescenticdigital/",
+                  "https://www.behance.net/CrescenticDigital",
+                  "https://www.pinterest.com/crescentic_digital/",
+                  "https://clutch.co/profile/crescentic-digital",
+                  "https://salikahmed.com/",
+                  "https://www.upwork.com/freelancers/~01a89323988bf869f9"
+                ],
+                "contactPoint": [
+                  {
+                    "@type": "ContactPoint",
+                    "telephone": "+15125739735",
+                    "contactType": "customer service",
+                    "areaServed": "Global",
+                    "availableLanguage": ["en"]
+                  },
+                  {
+                    "@type": "ContactPoint",
+                    "telephone": "+15125739735",
+                    "contactType": "sales",
+                    "email": "sales@crescenticdigital.com",
+                    "areaServed": "Global",
+                    "availableLanguage": ["en"]
+                  }
+                ]
+              },
+              {
+                "@context": "https://schema.org",
+                "@type": "WebSite",
+                "url": metadata.alternates?.canonical || "https://crescenticdigital.com/",
+                "name": metadata.title,
+                "description": metadata.description,
+                "publisher": {
+                  "@type": "Organization",
+                  "name": "Crescentic Digital",
+                  "logo": {
+                    "@type": "ImageObject",
+                    "url": "https://crescenticdigital.com/imgs/crescentic-logo.png"
+                  }
+                }
+              },
+              {
+                "@context": "https://schema.org",
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "name": "Home",
+                    "item": metadata.alternates?.canonical || "https://crescenticdigital.com/"
+                  }
+                ]
+              }
+            ])
+          }}
+        />
+
+
+        {/* Open Graph / Twitter - defaults for site (override per page via page metadata) */}
+        <meta property="og:title" content={metadata.title} />
+        <meta property="og:type" content="website" />
+        <meta property="og:description" content={metadata.description} />
+        <meta property="og:url" content={metadata.alternates?.canonical || "https://crescenticdigital.com/"} />
+        <meta property="og:image" content="https://crescenticdigital.com/imgs/crescentic-logo.png" />
+        <meta property="og:site_name" content="Crescentic Digital" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content={metadata.title} />
+        <meta name="twitter:description" content={metadata.description} />
+        <meta name="twitter:image" content="https://crescenticdigital.com/imgs/crescentic-logo.png" />
       </head>
       <body>
         {/* GTM noscript fallback */}

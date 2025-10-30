@@ -1,7 +1,17 @@
 export const metadata = {
   title: 'Crescentic Digital Services – Where Strategy Meets Impact',
   description:
-    'Grow your business with Crescentic Digital’s development, Marketing, Design & AI solutions. Get smart strategies that make an impact and boost your brand.'
+    'Grow your business with Crescentic Digital’s development, Marketing, Design & AI solutions. Get smart strategies that make an impact and boost your brand.',
+  alternates: {
+    canonical: 'https://crescenticdigital.com/services/',
+  },
+  keywords: [
+    'Crescentic Digital services',
+    'digital solutions',
+    'web development',
+    'mobile app development',
+    'AI integration',
+  ],
 }
 
 import React from 'react'

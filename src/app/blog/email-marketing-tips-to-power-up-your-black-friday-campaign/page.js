@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -9,6 +8,9 @@ export const metadata = {
   title: "  Email Marketing Tips to Power Up Your Black Friday Campaign",
   description:
     " Boost Black Friday sales with a winning email marketing strategy. Craft subject lines, personalize content, optimize black friday emails, and track results.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/blog/email-marketing-tips-to-power-up-your-black-friday-campaign/",
+  },
   keywords:
     "black friday email marketing,email marketing strategy,black friday emails,email marketing ,email design,email marketing metrics,Email Marketing Tips",
 };

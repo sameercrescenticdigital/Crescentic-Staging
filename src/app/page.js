@@ -1,25 +1,61 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, useRef } from "react";
+import dynamic from "next/dynamic";
 import AOSInitializer from "./components/global-components/AOSInitializer";
-import AOS from "aos";
 import "aos/dist/aos.css";
 import "./styles/globals.css";
-import Slider1 from "./components/global-components/white-slider/slider1";
-import SpottedSlider from "./components/global-components/spotted-slider/spottedslider";
-import OrangeBar from "./components/global-components/counter/Orangebar";
-import TestimonialCarousel from "./components/global-components/testimonial-slider/Testimonialcarousel";
-import CaseStudyBanner from "./components/case-study-sec/casestudy";
-import BlogCards from "./components/global-components/recent-blogs/blogcards";
-import GalaxySection from "./components/global-components/galaxy-section/galaxysection";
-import Blogslider from "./components/global-components/blog-slider/blogslider";
-import Contactsec from "@/app/components/global-components/contact-section/contact";
-import TypewriterEffect from "@/app/components/global-components/typewriter-text/TypewriterText";
 import Image from "next/image";
 import Link from "next/link";
+import TypewriterEffect from "@/app/components/global-components/typewriter-text/TypewriterText";
+
+/*
+  Dynamic imports — these reduce initial JS/requests by loading heavy components
+  only when the client needs them. Keep the same visual layout and styles.
+*/
+const Slider1 = dynamic(
+  () => import("./components/global-components/white-slider/slider1"),
+  { ssr: false, loading: () => <div className="h-12" /> }
+);
+const SpottedSlider = dynamic(
+  () => import("./components/global-components/spotted-slider/spottedslider"),
+  { ssr: false, loading: () => <div className="h-12" /> }
+);
+const OrangeBar = dynamic(
+  () => import("./components/global-components/counter/Orangebar"),
+  { ssr: false, loading: () => <div className="h-24" /> }
+);
+const TestimonialCarousel = dynamic(
+  () => import("./components/global-components/testimonial-slider/Testimonialcarousel"),
+  { ssr: false, loading: () => <div className="h-40" /> }
+);
+const CaseStudyBanner = dynamic(
+  () => import("./components/case-study-sec/casestudy"),
+  { ssr: false, loading: () => <div className="h-28" /> }
+);
+const BlogCards = dynamic(
+  () => import("./components/global-components/recent-blogs/blogcards"),
+  { ssr: false, loading: () => <div className="h-28" /> }
+);
+const GalaxySection = dynamic(
+  () => import("./components/global-components/galaxy-section/galaxysection"),
+  { ssr: false, loading: () => <div className="h-28" /> }
+);
+const Blogslider = dynamic(
+  () => import("./components/global-components/blog-slider/blogslider"),
+  { ssr: false, loading: () => <div className="h-28" /> }
+);
+const Contactsec = dynamic(
+  () => import("@/app/components/global-components/contact-section/contact"),
+  { ssr: false, loading: () => <div className="h-40" /> }
+);
 
 export default function Home() {
   const [dir, setDir] = useState("ltr");
+
+  // Lazy-load hero video only when hero is near viewport
+  const heroRef = useRef(null);
+  const [loadVideo, setLoadVideo] = useState(false);
 
   useEffect(() => {
     setDir(document.documentElement.dir || "ltr");
@@ -33,22 +69,49 @@ export default function Home() {
     return () => observer.disconnect();
   }, []);
 
+  useEffect(() => {
+    const obs = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) {
+            setLoadVideo(true);
+            obs.disconnect();
+          }
+        });
+      },
+      { rootMargin: "400px" } // preload video when user approaches hero
+    );
+    if (heroRef.current) obs.observe(heroRef.current);
+    return () => obs.disconnect();
+  }, []);
+
   return (
     <main className="min-h-screen flex flex-col">
-      {/* === Hero Section with Background Video === */}
-      <section className="relative w-full h-screen overflow-hidden">
-        {/* Background Video with Poster */}
-        <video
-          autoPlay
-          muted
-          loop
-          playsInline
-          poster="/imgs/stage-bg.png" // <- Show instantly
-          className="absolute top-0 left-0 w-full h-full object-cover z-0"
-        >
-          <source src="/videos/optimized-video.mp4" type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
+      {/* === Hero Section with lazy background video === */}
+      <section ref={heroRef} className="relative w-full h-screen overflow-hidden">
+        {/*
+          Render a poster first (instant LCP). Only create the <video> element
+          (and download the mp4) after IntersectionObserver sets loadVideo=true.
+        */}
+        {!loadVideo ? (
+          <div
+            className="absolute top-0 left-0 w-full h-full object-cover z-0 bg-center bg-cover"
+            style={{ backgroundImage: "url('/imgs/stage-bg.png')" }}
+            aria-hidden
+          />
+        ) : (
+          <video
+            autoPlay
+            muted
+            loop
+            playsInline
+            poster="/imgs/stage-bg.png"
+            className="absolute top-0 left-0 w-full h-full object-cover z-0"
+          >
+            <source src="/videos/optimized-video.mp4" type="video/mp4" />
+            Your browser does not support the video tag.
+          </video>
+        )}
 
         {/* Overlay */}
         <div className="absolute inset-0 bg-black/50 z-10"></div>
@@ -56,7 +119,6 @@ export default function Home() {
         {/* LCP Elements: No AOS delay */}
         <div className="relative z-20 flex flex-col justify-center items-center h-full text-center text-white px-4">
           <h1 className="text-4xl md:text-6xl max-w-3xl font-bold mb-4 text-white">
-            {/* Hidden full text for instant LCP */}
             <span className="sr-only">
               Innovation & Growth with Digital Transformation Consulting
             </span>
@@ -82,19 +144,23 @@ export default function Home() {
         </div>
       </section>
 
-      {/* === White Badge Slider Section === */}
+      {/* === Defer heavy visual sections (dynamic components) === */}
       <section className="relative z-30">
         <Slider1 />
       </section>
+
       <section>
         <Blogslider />
       </section>
+
       <section>
         <CaseStudyBanner />
       </section>
+
       <section>
         <TestimonialCarousel />
       </section>
+
       <section>
         <SpottedSlider />
       </section>
@@ -104,7 +170,7 @@ export default function Home() {
         style={{ backgroundImage: "url('/imgs/3d-bg.png')" }}
       >
         <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-12 items-center gap-6">
-          {/* Left Image */}
+          {/* Left Image (non-LCP) */}
           <div className="flex col-span-12 sm:col-span-6 md:col-span-3 justify-center md:justify-start">
             <Image
               src="/imgs/section-left.png"
@@ -112,6 +178,7 @@ export default function Home() {
               width={500}
               height={500}
               data-aos="fade-right"
+              loading="lazy"
               className="md:w-40 w-sm lg:w-60 xl:w-72"
             />
           </div>
@@ -141,7 +208,7 @@ export default function Home() {
             </Link>
           </div>
 
-          {/* Right Image */}
+          {/* Right Image (non-LCP) */}
           <div className="flex col-span-12 sm:col-span-6 md:col-span-3 justify-center md:justify-end">
             <Image
               data-aos="fade-left"
@@ -149,6 +216,7 @@ export default function Home() {
               width={500}
               height={500}
               alt="Right Side"
+              loading="lazy"
               className="md:w-40 w-sm lg:w-60 xl:w-72"
             />
           </div>
@@ -165,6 +233,94 @@ export default function Home() {
       <section>
         <Contactsec />
       </section>
+
+      {/* === Explore More / Resources Section === */}
+      <section
+        className="relative w-0 h-0 bg-black bg-gradient-to-br from-black via-gray-900 to-black text-white overflow-hidden"
+        data-aos="fade-up"
+      >
+        {/* Decorative background overlay */}
+        <div className="absolute inset-0 bg-[url('/imgs/curve-bg.png')] bg-cover bg-center opacity-10"></div>
+
+        <div className="relative max-w-7xl mx-auto px-6 text-center">
+          <h2 className="text-3xl md:text-4xl font-bold mb-4">
+            Explore More Resources
+          </h2>
+          <p className="text-white/80 text-lg max-w-2xl mx-auto mb-14">
+            Discover more ways Crescentic drives digital success — explore our core services, success stories, and trusted global insights.
+          </p>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {/* === Card 1 === */}
+            <div
+              className="group bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/10 hover:border-orange-500 transition-all hover:-translate-y-1"
+              data-aos="zoom-in"
+            >
+              <h3 className="text-xl font-semibold mb-3 text-white">
+                Our Core Services
+              </h3>
+              <p className="text-white/70 mb-6">
+                Unlock tailored digital transformation, automation, and performance strategies built for business growth.
+              </p>
+              <div className="flex flex-col space-y-2 text-orange-400 font-medium">
+                <Link href="/services" className="hover:underline">All Services</Link>
+                <Link href="/services/ecommerce-web-development" className="hover:underline">E‑commerce Services</Link>
+                <Link href="/services/zoost-ai" className="hover:underline">Zoost AI </Link>
+                <Link href="/services/ui-ux-design" className="hover:underline">UI / UX Design</Link>
+                <Link href="/services/search-engine-optimization" className="hover:underline">Revenue with Proven SEO</Link>
+                <Link href="/contact#contact-section" className="hover:underline">Request a Proposal</Link>
+              </div>
+            </div>
+
+            {/* === Card 2 === */}
+            <div
+              className="group bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/10 hover:border-orange-500 transition-all hover:-translate-y-1"
+              data-aos="zoom-in"
+              data-aos-delay="100"
+            >
+              <h3 className="text-xl font-semibold mb-3 text-white">
+                Learn & Grow
+              </h3>
+              <p className="text-white/70 mb-6">
+                Read our latest insights, explore innovation ideas, and see how we help businesses grow through digital evolution.
+              </p>
+              <div className="flex flex-col space-y-2 text-orange-400 font-medium">
+                <Link href="/blog" className="hover:underline">Latest Blog Articles</Link>
+                <Link href="/blog/5-local-seo-mistakes-that-are-hurting-your-business-growth" className="hover:underline">5 Local SEO Mistakes</Link>
+                <Link href="/blog/why-white-label-services-might-be-the-best-investment-for-your-business" className="hover:underline">White‑Label Services</Link>
+                <Link href="/blog/wireframing-and-prototyping-secrets-every-ux-designer-needs" className="hover:underline">Wireframing and Prototyping Secrets Every UX Designer Needs</Link>
+                <Link href="/blog/how-ai-in-marketing-transforms-holiday-season-campaigns" className="hover:underline">How AI in Marketing Transforms Holiday Season Campaigns</Link>
+                <Link href="/case-studies" className="hover:underline">Our Success Stories</Link>
+              </div>
+            </div>
+
+            {/* === Card 3 === */}
+            <div
+              className="group bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/10 hover:border-orange-500 transition-all hover:-translate-y-1"
+              data-aos="zoom-in"
+              data-aos-delay="200"
+            >
+              <h3 className="text-xl font-semibold mb-3 text-white">
+                Trusted Industry Guides
+              </h3>
+              <p className="text-white/70 mb-6">
+                Stay updated with reliable resources from top global platforms covering performance, innovation, and web standards.
+              </p>
+              <div className="flex flex-col space-y-2 text-orange-400 font-medium">
+                <a href="https://developers.google.com/web/fundamentals" target="_blank" rel="noopener noreferrer" className="hover:underline">Google Web Fundamentals</a>
+                <a href="https://developer.mozilla.org/en-US/docs/Web/Performance" target="_blank" rel="noopener noreferrer" className="hover:underline">MDN Performance Docs</a>
+                <a href="https://nextjs.org/docs" target="_blank" rel="noopener noreferrer" className="hover:underline">Next.js Official Docs</a>
+                <Link href="/about" className="hover:underline">About Crescentic</Link>
+                <Link href="/privacy-policy" className="hover:underline">Privacy & Terms</Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+      {/* Ensure AOS is initialized (keeps same behavior) */}
+      <AOSInitializer />
     </main>
   );
 }

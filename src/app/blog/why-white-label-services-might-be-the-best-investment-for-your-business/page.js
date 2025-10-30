@@ -1,5 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
-
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import MiniForm from "@/app/components/mini-form/miniform";
 import Image from "next/image";
@@ -10,6 +8,10 @@ export const metadata = {
   title: "Why White Label Services Help Grow Your Company Fast",
   description:
     "Explore how white label services help businesses save costs, scale faster and expand offerings without investing in product development from scratch",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blog/why-white-label-services-might-be-the-best-investment-for-your-business/",
+  },
   keywords:
     "white label services ,white label solutions,white label service provider,what are white label services,staff augmentation,white label   ",
 };

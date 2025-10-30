@@ -1,5 +1,3 @@
-
-
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -10,6 +8,9 @@ export const metadata = {
   title: "Creating Scalable Mobile Apps with AI App Development",
   description:
     "Build scalable mobile apps with smart AI technologies and powerful AI development tools. Learn how to create apps that grow and perform smoothly over time.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/blog/creating-scalable-mobile-apps-with-ai-app-development/",
+  },
   keywords:
     "AI app development ,AI technologies, AI frameworks,AI wireframes ,AI automation ,AI architecture,mobile app security, Ai development tools",
 };

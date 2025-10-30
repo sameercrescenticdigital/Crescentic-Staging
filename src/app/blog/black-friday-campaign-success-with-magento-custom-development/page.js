@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -10,6 +9,9 @@ export const metadata = {
     "  Black Friday Campaign Success With Magento Custom Development | Crescentic Digital",
   description:
     "Boost holiday sales with an online store designed to reduce cart abandonment , improve customer satisfaction, and drive consistent shopping success.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/blog/black-friday-campaign-success-with-magento-custom-development/",
+  },
   keywords:
     "magento custom development,black friday campaigns,online store,personalized shopping experiences,cart abandonment,holiday promotions,campaign performance",
 };

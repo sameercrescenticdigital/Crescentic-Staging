@@ -2,6 +2,9 @@ export const metadata = {
   title: "Smart & Scalable React Web Development Services",
   description:
     "Accelerate growth with our trusted React development services. Custom UI/UX, headless CMS and React Native solutions designed with clean code for real results.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/services/react-web-development/",
+  },
   keywords: [
     "React development services",
     "React web development services",

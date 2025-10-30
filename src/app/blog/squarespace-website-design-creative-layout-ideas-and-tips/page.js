@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -9,6 +8,10 @@ export const metadata = {
   title: "Squarespace Website Design: Creative Layout Ideas and Tips",
   description:
     "Discover how modern web design can transform your site and learn easy tweaks to improve it, even without advanced coding skills, for stunning results.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blog/squarespace-website-design-creative-layout-ideas-and-tips/",
+  },
   keywords:
     "squarespace website design,creative design ,website layout ,coding skills,modern web design,mobile optimization,website performance ",
 };

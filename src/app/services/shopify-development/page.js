@@ -2,6 +2,9 @@ export const metadata = {
   title: "Grow Your Brand With Shopify Development Services",
   description:
     "Struggling to grow your store? Our expert Shopify Developers deliver great Shopify Services to design, optimize and scale your brand for more sales and success.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/services/shopify-development/",
+  },
   keywords: [
     "Shopify Development ",
     "Services",

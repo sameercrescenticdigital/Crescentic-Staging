@@ -1,5 +1,3 @@
-
-
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import Image from "next/image";
 import MiniForm from "@/app/components/mini-form/miniform";
@@ -10,6 +8,10 @@ export const metadata = {
   title: "Why Is Social Media Good for Customer Retention and Loyalty?",
   description:
     "Discover how social media boosts brand visibility, builds customer relationships and drives ongoing retention through engagement, loyalty programs, and UGC.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blog/why-is-social-media-good-for-customer-retention-and-loyalty/",
+  },
   keywords:
     "brand visibility, marketing strategies, loyalty program, user generated content, social media services, why is social media good",
 };

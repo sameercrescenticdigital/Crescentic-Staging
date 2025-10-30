@@ -1,5 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
-
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import Image from "next/image";
 import MiniForm from "@/app/components/mini-form/miniform";
@@ -10,6 +8,10 @@ export const metadata = {
   title: "The Impact of Digital Marketing on eCommerce Business",
   description:
     "Explore how digital marketing services grow companies, covering types of digital marketing, B2B and B2C strategies and tools like SEO, content and social media.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blog/the-impact-of-digital-marketing-on-eCommerce-business/",
+  },
   keywords:
     "types of digital marketing,Digital Marketing Services,b2b digital marketing,B2C Digital Marketing,what is digital marketing,why is digital marketing important,social media services,eCommerce Business",
 };

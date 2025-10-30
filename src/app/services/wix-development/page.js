@@ -3,6 +3,9 @@ export const metadata = {
     " Grow Online Faster with Expert WIX Development Services | Crescentic Digital",
   description:
     " Unlock growth with Crescentic Digital’s WIX SEO and WIX app integrations. We build scalable websites designed to attract visitors, boost sales and deliver results.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/services/wix-development/",
+  },
   keywords: [
     "wix development services ",
     "wix services",

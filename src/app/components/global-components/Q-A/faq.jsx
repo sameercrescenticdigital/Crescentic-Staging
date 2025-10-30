@@ -5,6 +5,7 @@ import React, { useState } from "react";
 const FaqSection = ({
   heading = "Frequently Asked Questions",
   faqs = [],
+  color = "bg-orange-600",
 }) => {
   const [activeIndex, setActiveIndex] = useState(null);
 
@@ -51,26 +52,23 @@ const FaqSection = ({
                 onClick={() => toggleAccordion(index)}
                 className="flex w-full justify-between items-center px-4 py-3 mb-0 text-left"
               >
-                <span className="text-base md:text-2xl font-medium text-black">
+                <span className="text-base md:text-2xl w-[85%] md:w-[90%] lg:w-[95%] font-medium text-black">
                   {faq.question}
                 </span>
-                <span className="w-10 h-10 flex items-center justify-center bg-brand-primary transition-transform duration-300">
-                  <span className="w-10 h-10 flex items-center justify-center bg-orange-600 rounded transition-transform duration-300">
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      fill="currentColor"
-                      viewBox="0 0 20 20"
-                      className={`w-5 h-5 text-white transform transition-transform duration-300 ${
-                        activeIndex === index ? "rotate-180" : ""
+                <span className={`w-10 h-10 flex items-center justify-center ${color} rounded transition-transform duration-300`}>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="currentColor"
+                    viewBox="0 0 20 20"
+                    className={`w-5 h-5 text-white transform transition-transform duration-300 ${activeIndex === index ? "rotate-180" : ""
                       }`}
-                    >
-                      <path
-                        fillRule="evenodd"
-                        clipRule="evenodd"
-                        d="M10 2a.75.75 0 01.75.75v12.59l1.95-2.1a.75.75 0 111.1 1.02l-3.25 3.5a.75.75 0 01-1.1 0l-3.25-3.5a.75.75 0 111.1-1.02l1.95 2.1V2.75A.75.75 0 0110 2z"
-                      />
-                    </svg>
-                  </span>
+                  >
+                    <path
+                      fillRule="evenodd"
+                      clipRule="evenodd"
+                      d="M10 2a.75.75 0 01.75.75v12.59l1.95-2.1a.75.75 0 111.1 1.02l-3.25 3.5a.75.75 0 01-1.1 0l-3.25-3.5a.75.75 0 111.1-1.02l1.95 2.1V2.75A.75.75 0 0110 2z"
+                    />
+                  </svg>
                 </span>
               </button>
               {activeIndex === index && (

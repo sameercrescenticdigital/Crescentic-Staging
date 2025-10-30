@@ -1,5 +1,3 @@
-
-
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -10,6 +8,9 @@ export const metadata = {
   title: "Creating the Future of User Interface with the Best Tools",
   description:
     "See how AI tools and design trends are changing user interface design by improving creativity, increasing speed and creating experiences that people love.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/blog/creating-the-future-of-user-interface-with-the-best-tools/",
+  },
   keywords:
     "user interface ,user interface design, ai-powered design tools,ai tools,machine learning and automation,ui trends ",
 };

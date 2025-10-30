@@ -1,4 +1,3 @@
-/* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -7,6 +6,9 @@ import React from "react";
 
 export const metadata = {
   title: "  3 Proven Graphic Designing Hacks for Black Friday Campaigns",
+  alternates: {
+    canonical: "https://crescenticdigital.com/blog/3-proven-graphic-designing-hacks-for-black-friday-campaigns/",
+  },
   description:
     " Learn how creative design can transform Black Friday marketing campaigns. Explore the impact of bold typography and social media graphics to drive sales.",
   keywords:

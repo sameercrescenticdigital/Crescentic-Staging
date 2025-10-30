@@ -2,6 +2,9 @@ export const metadata = {
   title: " Increase Sales & Revenue with Proven SEO Consulting Services",
   description:
     "Drive growth with Crescentic Digital, a trusted SEO consulting agency. From in-depth audits to content and link building, we help boost rankings and conversions.",
+  alternates: {
+    canonical: "https://crescenticdigital.com/services/search-engine-optimization/",
+  },
   keywords: [
     "SEO Consulting Services",
     "SEO development services",
