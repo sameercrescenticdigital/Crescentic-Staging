@@ -34,7 +34,7 @@ export default function CasestudyPage() {
         ctaLink="/contact#contact-section"
       />
       <>
-        <section className="bg-white py-16">
+        <section className="bg-gray-100 py-16">
           <div className="container mx-auto px-4">
             <div className="w-full text-black">
               {/* Heading */}
@@ -106,10 +106,7 @@ export default function CasestudyPage() {
             </div>
           </div>
         </section>
-      </>
-      <OrangeBar2 counters={customCounters} />
-      <>
-        <section className="bg-white py-16">
+        <section className="bg-white py-16"  style={{ backgroundImage: "url('/imgs/3d-bg-3.png')" }}>
           <div className="container mx-auto px-4">
             <div className="w-full text-center text-black">
               {/* Heading */}
@@ -166,7 +163,9 @@ export default function CasestudyPage() {
           </div>
         </section>
       </>
-      <TestimonialCarousel />
+
+      <OrangeBar2 counters={customCounters} />
+      <TestimonialCarousel bgColor="bg-black" textColor="text-white" />
       <BlogCards />
       <Contactsec />
     </>

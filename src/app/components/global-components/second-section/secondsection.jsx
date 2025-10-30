@@ -19,7 +19,7 @@ const Secondsection = () => {
               width={630}
               height={394}
               alt="Hero Image"
-              className="rounded-lg object-cover w-full"
+              className="rounded-lg object-cover  w-full"
             />
           </div>
 
@@ -33,7 +33,7 @@ const Secondsection = () => {
               want? That’s because generative search is transforming how people
               find information online. By using advanced AI to understand
               context and intent, it delivers results that feel personal and
-              relevant, making every online experience faster, smarter, and far
+              relevant, making every online exper.ience faster, smarter, and far
               more enjoyable for users.
             </p>
             <Link

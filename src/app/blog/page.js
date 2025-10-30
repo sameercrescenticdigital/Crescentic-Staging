@@ -5,6 +5,7 @@ import React from "react";
 import BlogBanner from "../components/global-components/blog-banner/blogbanner";
 import Secondsection from "../components/global-components/second-section/secondsection";
 import BlogCards from "../components/blog/blog-sec-cards/allblogs";
+import BlogPopupForm from "../components/blog-popup/blogpopup";
 
 
 export const metadata = {
@@ -23,6 +24,7 @@ export const metadata = {
 export default function BlogPage() {
   return (
     <>
+    <BlogPopupForm />
       <BlogBanner />
       <BlogBodyEffect />
       <Secondsection />

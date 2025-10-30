@@ -6,7 +6,7 @@ import "keen-slider/keen-slider.min.css";
 import Link from "next/link";
 import Image from "next/image";
 
-const TestimonialCarousel = () => {
+const TestimonialCarousel = ({ bgColor = "bg-white", textColor = "text-black" }) => {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [sliderRef, instanceRef] = useKeenSlider({
     loop: true,
@@ -24,7 +24,7 @@ const TestimonialCarousel = () => {
   }, [instanceRef]);
 
   return (
-    <section className="bg-white py-16">
+    <section className={`${bgColor} ${textColor} py-16`}>
       <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         {/* Left Text Content */}
         <div data-aos="fade-right">
@@ -35,21 +35,24 @@ const TestimonialCarousel = () => {
               width={10}
               height={10}
             />
-            <h4 className="text-black text-2xl font-semibold">
+            <h4 className="text-2xl font-semibold">
               What Our Clients Say
             </h4>
           </div>
-          <h2 className="text-black text-4xl md:text-5xl font-bold mb-4">
+
+          <h2 className="text-4xl md:text-5xl font-bold mb-4">
             Client Success Is Our Greatest Reward
           </h2>
-          <p className="text-black text-lg leading-relaxed">
+
+          <p className="text-lg leading-relaxed">
             At Crescentic Digital, our work is defined by the impact we make.
             From startups to enterprises, we’ve helped businesses streamline,
             scale, and succeed through tailored digital solutions. Our client
             partnerships are built on trust, transparency, and measurable
             results.
           </p>
-          <div className=" mt-6">
+
+          <div className="mt-6">
             <Link
               href="/contact#contact-section"
               className="bg-white text-gray-500 border border-gray-500 px-6 py-3 rounded-full font-semibold hover:border hover:border-orange-500 hover:text-white hover:bg-orange-500 transition"
