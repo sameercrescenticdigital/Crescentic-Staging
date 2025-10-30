@@ -2,6 +2,7 @@ import { Outfit, Cairo } from 'next/font/google'
 import Script from 'next/script'
 import './styles/globals.css'
 import LayoutUI from './LayoutUI'
+import ConditionalSenderScript from './ConditionalSenderScript'  // ✅ client component
 
 // Fonts — minimal subsets
 const outfit = Outfit({
@@ -45,6 +46,7 @@ export default function RootLayout({ children }) {
         {/* Preload hero image */}
         <link rel='preload' as='image' href='/imgs/stage-bg.png' />
         {/* Preconnect fonts */}
+        <link rel='preconnect' href='https://fonts.gstatic.com' crossOrigin='' />
         <link
           rel='preconnect'
           href='https://fonts.gstatic.com'
@@ -167,15 +169,8 @@ export default function RootLayout({ children }) {
             gtag('config', 'G-CMVSEDC2Z8');`}
         </Script>
 
-        {/* Sender.net */}
-        <Script id='sender-init' strategy='lazyOnload'>
-          {`(function(s,e,n,d,er){
-            s['Sender']=er;s[er]=s[er]||function(){(s[er].q=s[er].q||[]).push(arguments)},
-            s[er].l=1*new Date();var a=e.createElement(n),m=e.getElementsByTagName(n)[0];
-            a.async=1;a.src=d;m.parentNode.insertBefore(a,m)
-          })(window,document,'script','https://cdn.sender.net/accounts_resources/universal.js','sender');
-            sender('1aca57c4a45118');`}
-        </Script>
+        {/* ✅ Conditional Sender.net (Client Component) */}
+        <ConditionalSenderScript />
 
         {/* Layout UI (all client components) */}
         <LayoutUI>{children}</LayoutUI>

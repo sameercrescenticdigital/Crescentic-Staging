@@ -313,10 +313,31 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img60.png",
       link: "/blog/low-fidelity-vs-high-fidelity-complete-guide-to-prototyping",
     },
-        {
+    {
       title: "Future of SEO: How Generative Search Redefines Visibility",
       img: "/imgs/blog/card-img61.png",
       link: "/blog/future-of-seo-how-generative-search-redefines-visibility",
+    },
+    {
+      title: "AI in email marketing: The Secret to Higher Conversions",
+      img: "/imgs/blog/card-img62.png",
+      link: "/blog/ai-in-email-marketing-the-secret-to-higher-conversions",
+    },
+    {
+      title: "How AI consulting Transforms Business Strategy and Growth",
+      img: "/imgs/blog/card-img63.png",
+      link: "/blog/how-ai-consutling-transforms-business-strategy-and-growth",
+    },
+    {
+      title: "Payment gateway Setup for Shopify: A Step-by-Step Guide",
+      img: "/imgs/blog/card-img64.png",
+      link: "/blog/payment-gateway-setup-for-shopify-a-step-by-step-guide",
+    },
+
+    {
+      title: "The Power of eCommerce Web Development for Modern Retailers",
+      img: "/imgs/blog/card-img65.png",
+      link: "/blog/the-power-of-ecommerce-web-development-for-modern-retailers",
     },
   ];
 
