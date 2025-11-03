@@ -6,11 +6,9 @@ const BlogPopupForm = () => {
   const [showPopup, setShowPopup] = useState(false);
 
   useEffect(() => {
-    // Only show popup on /blog
-    if (window.location.pathname === "/blog") {
-      const timer = setTimeout(() => setShowPopup(true), 2000); // delay 2s
-      return () => clearTimeout(timer);
-    }
+    // Show popup on all pages after 2s
+    const timer = setTimeout(() => setShowPopup(true), 2000);
+    return () => clearTimeout(timer);
   }, []);
 
   if (!showPopup) return null;
@@ -21,7 +19,8 @@ const BlogPopupForm = () => {
       onClick={() => setShowPopup(false)} // close when background clicked
     >
       <div
-        className="relative rounded-2xl shadow-xl w-[90%] max-w-3xl p-4" style={{ backgroundColor: "#212121FF" }}
+        className="relative rounded-2xl shadow-xl w-[90%] max-w-3xl p-4"
+        style={{ backgroundColor: "#212121FF" }}
         onClick={(e) => e.stopPropagation()} // prevent closing when clicking inside
       >
         {/* Close button */}

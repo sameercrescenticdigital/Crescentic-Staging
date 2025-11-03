@@ -9,6 +9,10 @@ export const metadata = {
   title: "  The Power of Ecommerce Web Development for Modern Retailers",
   description:
     "Design a stunning online storefront  that combines creative website design elements with smooth functionality to boost engagement and drive conversions.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blog/the-power-of-ecommerce-web-development-for-modern-retailers/",
+  },
   keywords:
     "Ecommerce web development,online storefront,website design elements,Ecommerce Features,technical performance,Ecommerce solutions ",
 };

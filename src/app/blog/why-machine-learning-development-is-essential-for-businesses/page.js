@@ -1,10 +1,3 @@
-
-
-
-
-
-
-
 /* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
@@ -16,6 +9,10 @@ export const metadata = {
   title: "  Why machine learning development is Essential for Businesses",
   description:
     "Enhance business efficiency with machine learning techniques to improve decision-making, streamline operations, and deliver personalized customer experiences.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blog/why-machine-learning-development-is-essential-for-businesses/",
+  },
   keywords:
     "Machine Learning Development,predictive analytics,customer experiences,automating repetitive tasks,ai powered solutions,machine learning techniques,competitive advantage",
 };
