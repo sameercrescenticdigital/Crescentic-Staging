@@ -339,6 +339,16 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img65.png",
       link: "/blog/the-power-of-ecommerce-web-development-for-modern-retailers",
     },
+    {
+      title: "Why Machine Learning Development is Essential for Businesses",
+      img: "/imgs/blog/card-img66.png",
+      link: "/blog/why-machine-learning-development-is-essential-for-businesses",
+    },
+    {
+      title: "Boosting Conversion with Magento Payment Gateway Integration",
+      img: "/imgs/blog/card-img67.png",
+      link: "/blog/boosting-conversion-with-magento-payment-gateway-integration",
+    },
   ];
 
   return (
