@@ -9,6 +9,10 @@ export const metadata = {
   title: "  AI in email marketing: The Secret to Higher Conversions",
   description:
     " Discover how the role of artificial intelligence enhances email personalization, driving smarter campaigns, better engagement, and higher conversions effortlessly.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blog/ai-in-email-marketing-the-secret-to-higher-conversions/",
+  },
   keywords:
     "ai in email marketing​ ,role of artificial intelligence,email personalization,predictive analytics,email automation workflows,customer segmentation,continuous improvement",
 };
@@ -273,8 +277,6 @@ export default function BlogInner() {
                   </a>{" "}
                   page to get started today.
                 </p>
-
-
               </div>
               <div className="w-full lg:w-1/3 px-4" data-aos="fade-left">
                 <MiniForm />

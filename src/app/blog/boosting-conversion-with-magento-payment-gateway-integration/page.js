@@ -9,6 +9,9 @@ export const metadata = {
   title: "  Boosting Conversion with magento payment gateway integration",
   description:
     "Enhance customer trust and streamline checkout flow with advanced payment solutions that enhance shopping experiences and drive higher conversion rates effortlessly.",
+      alternates: {
+    canonical: "https://crescenticdigital.com/blog/boosting-conversion-with-magento-payment-gateway-integration/",
+  },
   keywords:
     "magento payment gateway integration ,payment solutions ,customer trust,checkout flow,multiple payment options,payment optimization,payment performance",
 };

@@ -9,6 +9,10 @@ export const metadata = {
   title: "  How AI consulting Transforms Business Strategy and Growth",
   description:
     " Unlock smarter success with AI transformation and data driven decisions that enhance efficiency, elevate customer experience, and fuel unstoppable business growth.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blog/how-ai-consutling-transforms-business-strategy-and-growth/",
+  },
   keywords:
     "ai consulting,ai transformation,data driven decisions,operational efficiency,customer experience ,competitive advantage,business growth",
 };

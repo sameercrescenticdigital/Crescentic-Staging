@@ -9,6 +9,10 @@ export const metadata = {
   title: "  Low Fidelity vs High Fidelity: Complete Guide To Prototyping",
   description:
     " Explore how low fidelity prototypes and high fidelity prototypes shape creative design workflows, speed up testing, and bring ideas to life seamlessly.",
+  alternates: {
+    canonical:
+      "https://crescenticdigital.com/blog/low-fidelity-vs-high-fidelity-complete-guide-to-prototyping/",
+  },
   keywords:
     "low fidelity vs high fidelity,low fidelity prototype,high fidelity prototype,prototype application ,prototyping tools,ux design challenge,prototyping evolution",
 };
