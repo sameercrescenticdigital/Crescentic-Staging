@@ -349,6 +349,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img67.png",
       link: "/blog/boosting-conversion-with-magento-payment-gateway-integration",
     },
+    {
+      title: "Driving Customer Engagement with Shopify Integration Features",
+      img: "/imgs/blog/card-img68.png",
+      link: "/blog/driving-customer-engagement-with-shopify-integration-features",
+    },
   ];
 
   return (
