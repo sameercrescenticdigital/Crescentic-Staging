@@ -205,7 +205,7 @@ export default function BlogInner() {
                     Enhances fraud detection and improves financial security.
                   </li>
                   <li className="text-lg mb-3">
-                    Enables personalized marketing through predictive modeling
+                    Enables personalized marketing through predictive modeling.
                   </li>
                   <li className="text-lg mb-3">
                     Machine learning techniques enhance business agility and
