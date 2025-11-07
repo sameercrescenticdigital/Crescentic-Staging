@@ -354,6 +354,16 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img68.png",
       link: "/blog/driving-customer-engagement-with-shopify-integration-features",
     },
+    {
+      title: "Accelerating Digital Growth Through Shopify Development",
+      img: "/imgs/blog/card-img69.png",
+      link: "/blog/accelerating-digital-growth-through-shopify-development",
+    },
+    {
+      title: "The Role of AI Video Analysis in Enhancing Marketing Strategies",
+      img: "/imgs/blog/card-img70.png",
+      link: "/blog/the-role-of-ai-video-analysis-in-enhancing-marketing-strategies",
+    },
   ];
 
   return (

@@ -15,7 +15,7 @@ const Secondsection = () => {
               Spotlight on Our Latest Blog
             </h2>
             <Image
-              src="/imgs/blog/image_360-5.png"
+              src="/imgs/blogs/blog70-1.png"
               width={630}
               height={394}
               alt="Hero Image"
@@ -26,18 +26,18 @@ const Secondsection = () => {
           {/* Right Column - Blog Details */}
           <div className="lg:w-1/2 w-full" data-aos="fade-left">
             <h2 className="text-white text-3xl font-bold mb-4">
-              Future of SEO: How Generative Search Redefines Visibility
+              Accelerating Digital Growth Through Shopify Development
             </h2>
             <p className="text-white text-lg leading-relaxed mb-6">
-              Ever noticed how search engines seem to know exactly what you
-              want? That’s because generative search is transforming how people
-              find information online. By using advanced AI to understand
-              context and intent, it delivers results that feel personal and
-              relevant, making every online exper.ience faster, smarter, and far
-              more enjoyable for users.
+              If you're ready to boost your online business, shopify development
+              is the game-changer you’ve been looking for. Imagine having a
+              platform that not only helps you build a sleek, high-performing
+              store but also grows with your business. Whether you're just
+              starting out or scaling up, Shopify makes it easy to turn your
+              ecommerce dreams into reality. Let's dive in and see how!
             </p>
             <Link
-              href="/blog/future-of-seo-how-generative-search-redefines-visibility"
+              href="/blog/accelerating-digital-growth-through-shopify-development"
               className="inline-block bg-transparent text-white border hover:border-orange-600 hover:bg-orange-600 transition px-6 py-3 rounded-full font-medium"
             >
               Read More
