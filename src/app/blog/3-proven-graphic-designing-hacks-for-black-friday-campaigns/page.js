@@ -7,7 +7,8 @@ import React from "react";
 export const metadata = {
   title: "  3 Proven Graphic Designing Hacks for Black Friday Campaigns",
   alternates: {
-    canonical: "https://crescenticdigital.com/blog/3-proven-graphic-designing-hacks-for-black-friday-campaigns/",
+    canonical:
+      "https://crescenticdigital.com/blog/3-proven-graphic-designing-hacks-for-black-friday-campaigns/",
   },
   description:
     " Learn how creative design can transform Black Friday marketing campaigns. Explore the impact of bold typography and social media graphics to drive sales.",
@@ -97,7 +98,7 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mb-5">
                   Key tips for impactful typography and color use:
                 </p>
-                <ul className="text-black list-disc list-inside">
+                <ol className="text-black list-decimal list-inside">
                   <li className="text-lg mb-3">
                     Highlight main offers with large, readable fonts.
                   </li>
@@ -114,7 +115,7 @@ export default function BlogInner() {
                   <li className="text-lg mb-3">
                     Use whitespace to avoid clutter and enhance focus.
                   </li>
-                </ul>
+                </ol>
                 <p className="text-[19px] text-black mb-5">
                   When used correctly, bold typography paired with strong color
                   contrast can make your campaign unforgettable. These
