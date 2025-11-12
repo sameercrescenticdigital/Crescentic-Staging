@@ -10,7 +10,7 @@ export const metadata = {
     "Learn how the UX design process and emerging UX design trends enhance wireframing and prototyping for better user experiences",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/wireframing-and-prototyping-secrets-every-ux-designer-needs/",
+      "https://www.crescenticdigital.com/blog/wireframing-and-prototyping-secrets-every-ux-designer-needs",
   },
   keywords:
     "UX design process, Low Fidelity vs High Fidelity, User Research, UX tools, design collaboration, UX design trends , wireframing and prototyping ",

@@ -3,7 +3,7 @@ export const metadata = {
   description:
     "Drive engagement and visibility with our social media services. From strategy to content, ads & management, we help your brand grow across every major platform.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/services/social-media-management/",
+    canonical: "https://www.crescenticdigital.com/services/social-media-management",
   },
   keywords: [
     "social media management",

@@ -10,7 +10,7 @@ export const metadata = {
   title: " Healthy Choices Case-Study",
   description: "Discover how healthy choices has been created with",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/case-studies/healthy-choices/",
+    canonical: "https://www.crescenticdigital.com/case-studies/healthy-choices",
   },
   keywords: [
     "Healthy Choices case study",

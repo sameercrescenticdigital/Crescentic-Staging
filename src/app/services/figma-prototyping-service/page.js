@@ -4,7 +4,7 @@ export const metadata = {
   description:
     "Bring your ideas to life with expert Figma Prototyping and prototyping solutions that create interactive, clickable designs for faster & smarter launches.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/services/figma-prototyping-service/",
+    canonical: "https://www.crescenticdigital.com/services/figma-prototyping-service",
   },
   keywords: [
     "prototyping services ",

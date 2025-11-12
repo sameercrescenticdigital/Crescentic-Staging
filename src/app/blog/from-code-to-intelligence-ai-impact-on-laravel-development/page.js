@@ -9,7 +9,7 @@ export const metadata = {
   description:
     "Explore how AI is transforming the Laravel framework. Learn about Laravel validation, CMS, migration and authentication for smarter, faster and secure web apps.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/blog/from-code-to-intelligence-ai-impact-on-laravel-development/",
+    canonical: "https://www.crescenticdigital.com/blog/from-code-to-intelligence-ai-impact-on-laravel-development",
   },
   keywords:
     "laravel framework,laravel php,laravel validation,laravel cms,laravel migration ,laravel authentication,laravel development ",

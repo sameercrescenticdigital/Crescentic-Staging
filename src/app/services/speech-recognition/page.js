@@ -3,7 +3,7 @@ export const metadata = {
   description:
     ' Our speech recognition technology converts spoken words into text, saving time, effort and simplifying daily activities.',
   alternates: {
-    canonical: "https://www.crescenticdigital.com/services/speech-recognition/",
+    canonical: "https://www.crescenticdigital.com/services/speech-recognition",
   },
   keywords: [
     ' Speech Recognition services ',

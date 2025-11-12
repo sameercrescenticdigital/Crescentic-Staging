@@ -11,7 +11,7 @@ export const metadata = {
     "Explore how low fidelity prototypes and high fidelity prototypes shape creative design workflows, speed up testing, and bring ideas to life seamlessly.  Discover the tools and strategies that make prototyping a game-changer in UX design.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/low-fidelity-vs-high-fidelity-complete-guide-to-prototyping/",
+      "https://www.crescenticdigital.com/blog/low-fidelity-vs-high-fidelity-complete-guide-to-prototyping",
   },
   keywords:
     "low fidelity vs high fidelity​,low fidelity prototype,high fidelity prototype,prototype application ,prototyping tools,ux design challenge,prototyping evolution",

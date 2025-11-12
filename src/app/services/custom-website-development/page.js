@@ -3,7 +3,7 @@ export const metadata = {
   description:
     " Maximize your growth with Crescentic Digital’s custom web development. Get fast, scalable and tailored websites that enhance your brand and drive real results.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/services/custom-website-development/",
+    canonical: "https://www.crescenticdigital.com/services/custom-website-development",
   },
   keywords: [
     "Custom web development services ",

@@ -9,7 +9,7 @@ export const metadata = {
   description:
     "Learn how ux/ui design boosts trust, engagement, and loyalty. Discover expert tips, insights, and examples from skilled ui ux designers for small businesses.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/blog/how-can-ui-ux-design-best-practices-help-build-trust/",
+    canonical: "https://www.crescenticdigital.com/blog/how-can-ui-ux-design-best-practices-help-build-trust",
   },
   keywords:
     "ui/ux design , what is ui ux design , ux/ui design,ui ux designers,us jewelry",

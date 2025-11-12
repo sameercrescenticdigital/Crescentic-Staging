@@ -9,7 +9,7 @@ export const metadata = {
   description:
     "Learn how to activate maintenance mode on your Shopify website safely. Discover the ways to customize, secure and manage your online store while updating.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/blog/how-do-you-permit-maintenance-mode-on-your-shopify-website/",
+    canonical: "https://www.crescenticdigital.com/blog/how-do-you-permit-maintenance-mode-on-your-shopify-website",
   },
   keywords:
     "maintenance mode ,shopify website,Password Protection,Site Access Control,Downtime,search visibility",

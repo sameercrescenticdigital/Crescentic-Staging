@@ -3,7 +3,7 @@ export const metadata = {
   description:
     "Partner with our reliable Flutter app development agency, delivering scalable, secure and beautifully designed cross-platform apps backed by expert support.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/services/flutter-app-development/",
+    canonical: "https://www.crescenticdigital.com/services/flutter-app-development",
   },
   keywords: [
     " Flutter App Development",

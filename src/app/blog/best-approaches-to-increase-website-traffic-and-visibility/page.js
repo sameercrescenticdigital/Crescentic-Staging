@@ -9,7 +9,7 @@ export const metadata = {
   description:
     "Explore effective ways to boost your online visibility using strategies like on page SEO techniques and link building to attract visitors and grow your brand.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/blog/best-approaches-to-increase-website-traffic-and-visibility/",
+    canonical: "https://www.crescenticdigital.com/blog/best-approaches-to-increase-website-traffic-and-visibility",
   },
   keywords:
     "website traffic, on page seo techniques, keyword research,link building  ,content transformation ,social media platforms ",

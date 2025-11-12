@@ -9,7 +9,7 @@ export const metadata = {
   description:
     " Improving website speed and enhancing user experience keeps your site optimized, attracting visitors and helping you gain a strong competitive edge.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/blog/how-ongoing-website-maintenance-helps-you-stay-competitive/",
+    canonical: "https://www.crescenticdigital.com/blog/how-ongoing-website-maintenance-helps-you-stay-competitive",
   },
   keywords:
     "website maintenance ,website speed ,user experience,web security,seo rankings,competitive advantage ",

@@ -10,7 +10,7 @@ export const metadata = {
     "Discover how modern web design can transform your site and learn easy tweaks to improve it, even without advanced coding skills, for stunning results.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/squarespace-website-design-creative-layout-ideas-and-tips/",
+      "https://www.crescenticdigital.com/blog/squarespace-website-design-creative-layout-ideas-and-tips",
   },
   keywords:
     "squarespace website design,creative design ,website layout ,coding skills,modern web design,mobile optimization,website performance ",

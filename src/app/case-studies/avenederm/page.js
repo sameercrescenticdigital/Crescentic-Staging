@@ -11,7 +11,7 @@ export const metadata = {
   description:
     "Learn how AveneDerm built a secure Magento store for clinics and pharmacies, enabling role-based pricing, real-time stock and fast bulk ordering.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/case-studies/avenederm/",
+    canonical: "https://www.crescenticdigital.com/case-studies/avenederm",
   },
   keywords: [
     "AveneDerm case study",

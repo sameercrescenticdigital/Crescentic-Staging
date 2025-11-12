@@ -11,7 +11,7 @@ export const metadata = {
   description:
     "Discover how Personafyed’s custom site improved engagement, speed and conversions with interactive design and strong B2B and B2C lead tools.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/case-studies/personafyed/",
+    canonical: "https://www.crescenticdigital.com/case-studies/personafyed",
   },
   keywords: [
     "Personafyed case study",

@@ -10,7 +10,7 @@ export const metadata = {
     "Explore sustainable design and performance optimization techniques that reduce digital waste and support eco goals while enhancing overall user experience.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/sustainable-and-eco-friendly-ui-ux-design-practices/",
+      "https://www.crescenticdigital.com/blog/sustainable-and-eco-friendly-ui-ux-design-practices",
   },
   keywords:
     "ui ux design, green web design, low impact design, performance optimization,inclusive design ,ethical design,sustainable design  ",

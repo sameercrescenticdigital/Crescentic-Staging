@@ -11,7 +11,7 @@ export const metadata = {
     "Enhance business efficiency with machine learning techniques to improve decision-making, streamline operations, and deliver personalized customer experiences.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/why-machine-learning-development-is-essential-for-businesses/",
+      "https://www.crescenticdigital.com/blog/why-machine-learning-development-is-essential-for-businesses",
   },
   keywords:
     "Machine Learning Development,predictive analytics,customer experiences,automating repetitive tasks,ai powered solutions,machine learning techniques,competitive advantage",

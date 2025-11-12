@@ -3,7 +3,7 @@ export const metadata = {
   description:
     "Boost your store with expert Magento Services. As a certified Magento agency, we improve speed, UX, and sales with custom solutions that grow your business.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/services/magento-development/",
+    canonical: "https://www.crescenticdigital.com/services/magento-development",
   },
   keywords: [
     "Magento Services",

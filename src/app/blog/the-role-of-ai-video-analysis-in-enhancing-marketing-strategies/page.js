@@ -11,7 +11,7 @@ export const metadata = {
     "Discover how AI is transforming video marketing trends, unlocking insights, driving personalized campaigns, and using smart analytics for future-ready brands.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/the-role-of-ai-video-analysis-in-enhancing-marketing-strategies/",
+      "https://www.crescenticdigital.com/blog/the-role-of-ai-video-analysis-in-enhancing-marketing-strategies",
   },
   keywords:
     "AI Video Analysis,artificial intelligence in marketing,video marketing trends ,machine learning,visual performance,personalized marketing ,video insights,smart analytics",

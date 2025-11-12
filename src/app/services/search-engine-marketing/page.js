@@ -3,7 +3,7 @@ export const metadata = {
   description:
     "Unlock higher traffic and ROI with Crescentic Digital’s SEM services. As a reliable search engine marketing agency, we design expert campaigns that fuel growth.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/services/search-engine-marketing/",
+    canonical: "https://www.crescenticdigital.com/services/search-engine-marketing",
   },
   keywords: [
     "Search Engine Marketing services ",

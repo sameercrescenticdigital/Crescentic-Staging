@@ -3,7 +3,7 @@ export const metadata = {
   description:
     "Transform your digital strategy with generative AI solutions. We deliver AI tools that automate tasks, create visuals and engage customers like never before.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/services/generative-ai/",
+    canonical: "https://www.crescenticdigital.com/services/generative-ai",
   },
   keywords: [
     " generative AI services",

@@ -9,7 +9,7 @@ export const metadata = {
   description:
     "Learn how to run a successful social media marketing campaign! Explore tips on social media platforms and strategies to boost your brand’s online presence.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/blog/how-to-run-a-social-media-campaign-for-maximum-results/",
+    canonical: "https://www.crescenticdigital.com/blog/how-to-run-a-social-media-campaign-for-maximum-results",
   },
   keywords:
     "social media campaign, what is social media marketing, social media services,social media marketing campaign,social media platforms ",

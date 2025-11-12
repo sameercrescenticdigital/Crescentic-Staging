@@ -10,7 +10,7 @@ export const metadata = {
     " Explore how hybrid platforms transform B2C eCommerce platforms by improving customer experiences and enabling centralized management for sustainable growth.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/top-reasons-to-choose-a-hybrid-b2b-and-b2c-ecommerce-platform/",
+      "https://www.crescenticdigital.com/blog/top-reasons-to-choose-a-hybrid-b2b-and-b2c-ecommerce-platform",
   },
   keywords:
     "b2c ecommerce platform,hybrid platforms,customer experiences,centralized management,advanced analytics,cost efficiency,omnichannel integration",

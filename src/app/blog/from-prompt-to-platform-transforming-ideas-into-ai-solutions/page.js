@@ -9,7 +9,7 @@ export const metadata = {
   description:
     "See how Crescentic Digital uses AI research and AI implementation to transform ideas into scalable solutions that deliver impact and better user experiences.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/blog/from-prompt-to-platform-transforming-ideas-into-ai-solutions/",
+    canonical: "https://www.crescenticdigital.com/blog/from-prompt-to-platform-transforming-ideas-into-ai-solutions",
   },
   keywords:
     "ai solutions,ai research,perfect prompt ,ai tool,iterative testing ,ai application,ai deployment ,ai implementation",

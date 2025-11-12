@@ -9,7 +9,7 @@ export const metadata = {
   description:
     "Learn how to make a WordPress website fast using smart tools like Divi and AI assistants. A beginner-friendly guide from setup to launch with Crescentic Digital.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/blog/building-a-wordPress-website-using-ai-a-step-by-step-guide/",
+    canonical: "https://www.crescenticdigital.com/blog/building-a-wordPress-website-using-ai-a-step-by-step-guide",
   },
   keywords:
     "divi,how to make a wordpress website,wordpress development services,what is divi,ai powered tools ",

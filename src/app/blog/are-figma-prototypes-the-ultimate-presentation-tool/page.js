@@ -9,7 +9,7 @@ export const metadata = {
   description:
     "Unlock the power of interactive design and usability testing with tools that enhance UX. Discover expert tips to optimize workflow and boost design success.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/blog/are-figma-prototypes-the-ultimate-presentation-tool/",
+    canonical: "https://www.crescenticdigital.com/blog/are-figma-prototypes-the-ultimate-presentation-tool",
   },
   keywords:
     "figma prototypes, interactive design , user journey mapping,high fidelity mockups,usability testing",

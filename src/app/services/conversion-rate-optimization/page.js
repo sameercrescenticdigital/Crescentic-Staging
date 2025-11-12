@@ -3,7 +3,7 @@ export const metadata = {
   description:
     "Turn clicks into customers with our CRO services. From A/B testing to landing page and mobile optimization, we help you grow sales without increasing ad spend.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/services/conversion-rate-optimization/",
+    canonical: "https://www.crescenticdigital.com/services/conversion-rate-optimization",
   },
   keywords: [
     "conversion rate optimization",

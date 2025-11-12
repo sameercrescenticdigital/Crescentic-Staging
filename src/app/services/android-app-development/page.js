@@ -3,7 +3,7 @@ export const metadata = {
   description:
     " Partner with our certified Android App Development Agency. We deliver secure, scalable apps with ongoing support to boost your business growth and success.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/services/android-app-development/",
+    canonical: "https://www.crescenticdigital.com/services/android-app-development",
   },
   keywords: [
     "Android App Development Services",

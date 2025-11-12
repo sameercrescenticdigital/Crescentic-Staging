@@ -4,7 +4,7 @@ export const metadata = {
   description:
     "Boost sales with Crescentic Digital’s B2C eCommerce solutions, web design, mobile apps, and performance optimization for scalable and engaging online growth.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/services/b2c-development/",
+    canonical: "https://www.crescenticdigital.com/services/b2c-development",
   },
   keywords: [
     "B2C eCommerce development",
