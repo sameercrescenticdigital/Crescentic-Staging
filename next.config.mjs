@@ -18,11 +18,22 @@ const nextConfig = withBundleAnalyzer({
   // Avoid large source maps in production
   productionBrowserSourceMaps: false,
 
-  // Strict mode helps detect issues (can remove in production if not needed)
+  // Strict mode helps detect issues
   reactStrictMode: true,
 
   experimental: {
     scrollRestoration: true
+  },
+
+  async redirects() {
+    return [
+      {
+        source: '/:path*',
+        has: [{ type: 'host', value: 'crescenticdigital.com' }],
+        destination: 'https://www.crescenticdigital.com/:path*',
+        permanent: true
+      }
+    ]
   },
 
   async headers() {
@@ -43,11 +54,11 @@ const nextConfig = withBundleAnalyzer({
         headers: [
           {
             key: 'Cache-Control',
-            value: 'public, max-age=31536000, immutable' // 1 year cache
+            value: 'public, max-age=31536000, immutable'
           },
           {
             key: 'Expires',
-            value: new Date(Date.now() + 31536000000).toUTCString() // Adds "expires" header
+            value: new Date(Date.now() + 31536000000).toUTCString()
           }
         ]
       },
