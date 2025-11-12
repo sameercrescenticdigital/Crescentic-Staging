@@ -3,7 +3,7 @@ export const metadata = {
   description:
     "Build a lasting impression with Crescentic Digital’s logo design and brand identity services—crafted for recognition, trust, and visual appeal.",
   alternates: {
-    canonical: "https://crescenticdigital.com/services/logo-brand-identity/",
+    canonical: "https://www.crescenticdigital.com/services/logo-brand-identity/",
   },
   keywords: [
     "logo design",

@@ -4,7 +4,7 @@ export const metadata = {
   description:
     "Get expert woocommerce development and woocommerce website design services to build fast, secure, and scalable online stores that drive sales.",
   alternates: {
-    canonical: "https://crescenticdigital.com/services/woocommerce-development/",
+    canonical: "https://www.crescenticdigital.com/services/woocommerce-development/",
   },
   keywords: [
     "woocommerce development services ",

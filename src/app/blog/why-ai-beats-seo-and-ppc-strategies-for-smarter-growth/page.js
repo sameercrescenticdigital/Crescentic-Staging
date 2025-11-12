@@ -10,7 +10,7 @@ export const metadata = {
     "Discover how Ranked AI transforms digital marketing strategies, helping businesses grow smarter and faster with Crescentic Digital’s innovative approach.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blog/why-ai-beats-seo-and-ppc-strategies-for-smarter-growth/",
+      "https://www.crescenticdigital.com/blog/why-ai-beats-seo-and-ppc-strategies-for-smarter-growth/",
   },
   keywords:
     "SEO and PPC,digital marketing strategies ,ranked ai ,intelligent marketing ,ai tools,Customer Insights ",
@@ -50,7 +50,7 @@ export default function BlogInner() {
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     target="_blank"
                     rel="nofollow noopener noreferrer"
-                    href="https://crescenticdigital.com/services/search-engine-optimization"
+                    href="https://www.crescenticdigital.com/services/search-engine-optimization"
                   >
                     {" "}
                     SEO consulting services

@@ -10,7 +10,7 @@ export const metadata = {
     "Explore how white label services help businesses save costs, scale faster and expand offerings without investing in product development from scratch",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blog/why-white-label-services-might-be-the-best-investment-for-your-business/",
+      "https://www.crescenticdigital.com/blog/why-white-label-services-might-be-the-best-investment-for-your-business/",
   },
   keywords:
     "white label services ,white label solutions,white label service provider,what are white label services,staff augmentation,white label   ",

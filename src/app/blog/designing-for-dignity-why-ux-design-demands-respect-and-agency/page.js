@@ -9,7 +9,7 @@ export const metadata = {
   description:
     "Explore how ethical and inclusive design by an agency creates digital experiences that respect users, build trust, and boost satisfaction and engagement.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blog/designing-for-dignity-why-ux-design-demands-respect-and-agency/",
+    canonical: "https://www.crescenticdigital.com/blog/designing-for-dignity-why-ux-design-demands-respect-and-agency/",
   },
   keywords:
     "UX Design,ethical design,user interfaces,inclusive design ,user engagement,usability testing,digital experiences ",

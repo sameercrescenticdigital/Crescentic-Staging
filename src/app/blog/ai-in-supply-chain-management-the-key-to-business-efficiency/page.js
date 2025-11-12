@@ -9,7 +9,7 @@ export const metadata = {
   description:
     "Explore how ai in supply chain improves efficiency, streamlines inventory management and helps businesses grow with Crescentic Digital’s smart solutions.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blog/ai-in-supply-chain-management-the-key-to-business-efficiency/",
+    canonical: "https://www.crescenticdigital.com/blog/ai-in-supply-chain-management-the-key-to-business-efficiency/",
   },
   keywords:
     "ai in supply chain management,supply chains ,supply chain operations,inventory management ,ai automation,ai in supply chain",

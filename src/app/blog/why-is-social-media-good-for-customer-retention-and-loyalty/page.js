@@ -10,7 +10,7 @@ export const metadata = {
     "Discover how social media boosts brand visibility, builds customer relationships and drives ongoing retention through engagement, loyalty programs, and UGC.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blog/why-is-social-media-good-for-customer-retention-and-loyalty/",
+      "https://www.crescenticdigital.com/blog/why-is-social-media-good-for-customer-retention-and-loyalty/",
   },
   keywords:
     "brand visibility, marketing strategies, loyalty program, user generated content, social media services, why is social media good",

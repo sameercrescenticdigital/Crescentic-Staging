@@ -3,7 +3,7 @@ export const metadata = {
   description:
     'Grow your business with Crescentic Digital’s development, Marketing, Design & AI solutions. Get smart strategies that make an impact and boost your brand.',
   alternates: {
-    canonical: 'https://crescenticdigital.com/services/',
+    canonical: 'https://www.crescenticdigital.com/services/',
   },
   keywords: [
     'Crescentic Digital services',

@@ -11,7 +11,7 @@ export const metadata = {
   description:
     " Discover how Eskills Academy launched a fast, secure website with lifetime course access, global enrollment and seamless video learning for all devices.",
   alternates: {
-    canonical: "https://crescenticdigital.com/case-studies/eskills-academy/",
+    canonical: "https://www.crescenticdigital.com/case-studies/eskills-academy/",
   },
   keywords: [
     "Eskills Academy case study",

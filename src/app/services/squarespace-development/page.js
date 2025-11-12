@@ -4,7 +4,7 @@ export const metadata = {
   description:
     "Empower your applications with Natural Language Processing (NLP) capabilities including sentiment analysis, chatbots, and text classification.",
   alternates: {
-    canonical: "https://crescenticdigital.com/services/squarespace-development/",
+    canonical: "https://www.crescenticdigital.com/services/squarespace-development/",
   },
   keywords: [
     "squarespace services ",

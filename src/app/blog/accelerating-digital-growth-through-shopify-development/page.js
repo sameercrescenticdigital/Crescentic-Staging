@@ -11,7 +11,7 @@ export const metadata = {
     " Unlock your business potential with Shopify. Boost your digital growth through a scalable ecommerce platform, optimized mobile shopping, and payment solutions.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blog/accelerating-digital-growth-through-shopify-development/",
+      "https://www.crescenticdigital.com/blog/accelerating-digital-growth-through-shopify-development/",
   },
   keywords:
     "shopify developmen,ecommerce platform,online store ,ecommerce customization,advanced payment solutions,data analytics ,mobile shopping",

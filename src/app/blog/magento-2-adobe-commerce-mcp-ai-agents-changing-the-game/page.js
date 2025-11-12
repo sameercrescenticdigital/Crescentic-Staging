@@ -10,7 +10,7 @@ export const metadata = {
     "Discover how MCP is changing Magento 2 Commerce with smarter tools for customer behavior analysis, decision making, and better online shopping experiences.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blog/magento-2-adobe-commerce-mcp-ai-agents-changing-the-game/",
+      "https://www.crescenticdigital.com/blog/magento-2-adobe-commerce-mcp-ai-agents-changing-the-game/",
   },
   keywords:
     "MCP ai,adobe commerce development,magento commerce,customer behavior analysis,data driven decision making,adobe commerce magento,Magento 2 Commerce",
@@ -244,7 +244,7 @@ export default function BlogInner() {
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     target="_blank"
                     rel="nofollow noopener noreferrer"
-                    href="https://crescenticdigital.com/services/magento-development"
+                    href="https://www.crescenticdigital.com/services/magento-development"
                   >
                     {" "}
                     Magento development services

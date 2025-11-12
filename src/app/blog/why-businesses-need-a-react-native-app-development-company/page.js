@@ -10,7 +10,7 @@ export const metadata = {
     " Boost performance and enhance user experience with a React Native solution, delivering seamless results for modern businesses.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blog/why-businesses-need-a-react-native-app-development-company/",
+      "https://www.crescenticdigital.com/blog/why-businesses-need-a-react-native-app-development-company/",
   },
   keywords:
     "app development company ,react native,react framework,cross platform app development ,speed optimization,user experience",

@@ -4,7 +4,7 @@ export const metadata = {
   description:
     " Drive growth with expert shopware development and performance optimization services to build scalable, high-performing, and SEO-friendly online stores.",
   alternates: {
-    canonical: "https://crescenticdigital.com/services/shopware-development/",
+    canonical: "https://www.crescenticdigital.com/services/shopware-development/",
   },
   keywords: [
     "shopware development services ",

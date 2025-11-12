@@ -9,7 +9,7 @@ export const metadata = {
   description:
     "Discover how to customize squarespace fonts and add custom styles in just a few steps. Explore Squarespace 7.1 tips and font styling for a better website look.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blog/how-to-change-font-on-squarespace-&-add-custom-font/",
+    canonical: "https://www.crescenticdigital.com/blog/how-to-change-font-on-squarespace-&-add-custom-font/",
   },
   keywords:
     "how to change font on squarespace, squarespace fonts, squarespace website, website colors,squarespace 7.1 ,squarespace development  ",

@@ -23,7 +23,7 @@ export const metadata = {
   description:
     "Accelerate growth with Crescentic Digital. From design to marketing & AI, our digital transformation solutions build smart strategies that drive real results.",
   alternates: {
-    canonical: "https://crescenticdigital.com/",
+    canonical: "https://www.crescenticdigital.com/",
   },
   keywords:
     "Digital Innovation,Digital Transformation Solutions,Digital Transformation Services,digital growth,digital solutions,digital marketing,Graphic Designing,AI Solutions, Digital Transformation Consulting",
@@ -68,8 +68,8 @@ export default function RootLayout({ children }) {
                 name: "Crescentic Digital",
                 url:
                   metadata.alternates?.canonical ||
-                  "https://crescenticdigital.com/",
-                logo: "https://crescenticdigital.com/imgs/crescentic-logo.png",
+                  "https://www.crescenticdigital.com/",
+                logo: "https://www.crescenticdigital.com/imgs/crescentic-logo.png",
                 description: metadata.description,
                 sameAs: [
                   "https://www.facebook.com/crescenticdigital1",
@@ -103,7 +103,7 @@ export default function RootLayout({ children }) {
                 "@type": "WebSite",
                 url:
                   metadata.alternates?.canonical ||
-                  "https://crescenticdigital.com/",
+                  "https://www.crescenticdigital.com/",
                 name: metadata.title,
                 description: metadata.description,
                 publisher: {
@@ -111,7 +111,7 @@ export default function RootLayout({ children }) {
                   name: "Crescentic Digital",
                   logo: {
                     "@type": "ImageObject",
-                    url: "https://crescenticdigital.com/imgs/crescentic-logo.png",
+                    url: "https://www.crescenticdigital.com/imgs/crescentic-logo.png",
                   },
                 },
               },
@@ -125,7 +125,7 @@ export default function RootLayout({ children }) {
                     name: "Home",
                     item:
                       metadata.alternates?.canonical ||
-                      "https://crescenticdigital.com/",
+                      "https://www.crescenticdigital.com/",
                   },
                 ],
               },
@@ -140,12 +140,12 @@ export default function RootLayout({ children }) {
         <meta
           property="og:url"
           content={
-            metadata.alternates?.canonical || "https://crescenticdigital.com/"
+            metadata.alternates?.canonical || "https://www.crescenticdigital.com/"
           }
         />
         <meta
           property="og:image"
-          content="https://crescenticdigital.com/imgs/crescentic-logo.png"
+          content="https://www.crescenticdigital.com/imgs/crescentic-logo.png"
         />
         <meta property="og:site_name" content="Crescentic Digital" />
         <meta name="twitter:card" content="summary_large_image" />
@@ -153,7 +153,7 @@ export default function RootLayout({ children }) {
         <meta name="twitter:description" content={metadata.description} />
         <meta
           name="twitter:image"
-          content="https://crescenticdigital.com/imgs/crescentic-logo.png"
+          content="https://www.crescenticdigital.com/imgs/crescentic-logo.png"
         />
       </head>
       <body>

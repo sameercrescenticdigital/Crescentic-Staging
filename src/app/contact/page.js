@@ -6,7 +6,7 @@ export const metadata = {
   description:
     "Ready to grow your business? Contact Crescentic Digital for expert digital solutions, from web and mobile apps to AI integration and more.",
   alternates: {
-    canonical: "https://crescenticdigital.com/contact/",
+    canonical: "https://www.crescenticdigital.com/contact/",
   },
   keywords: [
     "contact Crescentic Digital",

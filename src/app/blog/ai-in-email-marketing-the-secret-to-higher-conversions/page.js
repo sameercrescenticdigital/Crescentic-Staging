@@ -11,7 +11,7 @@ export const metadata = {
     " Discover how the role of artificial intelligence enhances email personalization, driving smarter campaigns, better engagement, and higher conversions effortlessly.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blog/ai-in-email-marketing-the-secret-to-higher-conversions/",
+      "https://www.crescenticdigital.com/blog/ai-in-email-marketing-the-secret-to-higher-conversions/",
   },
   keywords:
     "ai in email marketing​ ,role of artificial intelligence,email personalization,predictive analytics,email automation workflows,customer segmentation,continuous improvement",

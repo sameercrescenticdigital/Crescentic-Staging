@@ -7,7 +7,7 @@ export const metadata = {
   description:
     "Read the Terms and Conditions for using Crescentic Digital’s website and services. Understand your rights, responsibilities, and our commitments.",
   alternates: {
-    canonical: "https://crescenticdigital.com/terms-and-conditions/",
+    canonical: "https://www.crescenticdigital.com/terms-and-conditions/",
   },
   keywords: [
     "Terms and Conditions",

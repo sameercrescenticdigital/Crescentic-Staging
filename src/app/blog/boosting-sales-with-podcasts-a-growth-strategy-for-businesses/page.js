@@ -9,7 +9,7 @@ export const metadata = {
   description:
     "Explore how to start a podcast to grow your business, build audience trust and enhance your digital presence through podcasting and social media integration.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blog/boosting-sales-with-podcasts-a-growth-strategy-for-businesses/",
+    canonical: "https://www.crescenticdigital.com/blog/boosting-sales-with-podcasts-a-growth-strategy-for-businesses/",
   },
   keywords:
     "podcasting,what are podcasts,how to start a podcast,social media services,how to record a podcast ",
@@ -332,7 +332,7 @@ export default function BlogInner() {
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     target="_blank"
                     rel="nofollow noopener noreferrer"
-                    href="https://crescenticdigital.com/"
+                    href="https://www.crescenticdigital.com/"
                   >
                     {" "}
                     Crescentic Digital

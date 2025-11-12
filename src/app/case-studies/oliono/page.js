@@ -13,7 +13,7 @@ export const metadata = {
   description:
     "See how OLIONO’s modern website improved UX, boosted leads and simplified content updates with responsive design and a powerful custom CMS.",
   alternates: {
-    canonical: "https://crescenticdigital.com/case-studies/oliono/",
+    canonical: "https://www.crescenticdigital.com/case-studies/oliono/",
   },
   keywords: [
     "OLIONO case study",

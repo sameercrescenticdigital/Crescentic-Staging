@@ -7,7 +7,7 @@ export const metadata = {
   description:
     "Discover how Crescentic Digital has helped global brands with scalable digital solutions through real-life case studies and proven ROI.",
   alternates: {
-    canonical: "https://crescenticdigital.com/case-studies/",
+    canonical: "https://www.crescenticdigital.com/case-studies/",
   },
   keywords: [
     "case studies",

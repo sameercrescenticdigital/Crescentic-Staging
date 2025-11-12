@@ -3,7 +3,7 @@ export const metadata = {
   description:
     " Unlock high-converting digital experiences with our expert UI/UX design services. We design smooth, user-focused designs that drive clicks, loyalty and ROI.",
   alternates: {
-    canonical: "https://crescenticdigital.com/services/ui-ux-design/",
+    canonical: "https://www.crescenticdigital.com/services/ui-ux-design/",
   },
   keywords: [
     "UI and UX design services",

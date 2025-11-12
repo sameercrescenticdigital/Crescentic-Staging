@@ -11,7 +11,7 @@ export const metadata = {
     " Set up your Shopify store effortlessly with expert guidance on Payment Integration and choosing the right Payment Processor for secure, seamless transactions.",
       alternates: {
     canonical:
-      "https://crescenticdigital.com/blog/payment-gateway-setup-for-shopify-a-step-by-step-guide/",
+      "https://www.crescenticdigital.com/blog/payment-gateway-setup-for-shopify-a-step-by-step-guide/",
   },
   keywords:
     "payment gateway ,Payment Processor,Payment Integration,Merchant Account,Payment Provider,payment methods,Payment System",

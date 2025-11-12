@@ -10,7 +10,7 @@ export const metadata = {
   description:
     " Get your store ready for the holidays. Discover key holiday shopping trends and learn how to optimize product pages to boost sales this festive season.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blog/holiday-season-campaign-tips-to-prepare-your-shopify-store/",
+    canonical: "https://www.crescenticdigital.com/blog/holiday-season-campaign-tips-to-prepare-your-shopify-store/",
   },
   keywords:
     "shopify store,holiday shopping trends,product pages,holiday promotions,email marketing strategies,social media,website performance",

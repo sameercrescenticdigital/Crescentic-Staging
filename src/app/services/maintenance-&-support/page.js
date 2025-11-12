@@ -4,7 +4,7 @@ export const metadata = {
   description:
     "Ensure seamless operations with our maintenance and support solutions. From security maintenance to 24/7 support, we keep your systems secure and optimized.",
   alternates: {
-    canonical: "https://crescenticdigital.com/services/maintenance-&-support/",
+    canonical: "https://www.crescenticdigital.com/services/maintenance-&-support/",
   },
   keywords: [
     "performance optimization",

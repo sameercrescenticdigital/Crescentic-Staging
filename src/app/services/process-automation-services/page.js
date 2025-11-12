@@ -4,7 +4,7 @@ export const metadata = {
   description:
     "  Accelerate your business with our robotic process automation and RPA services that streamline workflows, reduce errors, and boost productivity seamlessly.",
   alternates: {
-    canonical: "https://crescenticdigital.com/services/process-automation-services/",
+    canonical: "https://www.crescenticdigital.com/services/process-automation-services/",
   },
   keywords: [
     "robotic process automation services ",

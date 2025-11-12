@@ -9,7 +9,7 @@ export const metadata = {
   description:
     " Boost Black Friday sales with a winning email marketing strategy. Craft subject lines, personalize content, optimize black friday emails, and track results.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blog/email-marketing-tips-to-power-up-your-black-friday-campaign/",
+    canonical: "https://www.crescenticdigital.com/blog/email-marketing-tips-to-power-up-your-black-friday-campaign/",
   },
   keywords:
     "black friday email marketing,email marketing strategy,black friday emails,email marketing ,email design,email marketing metrics,Email Marketing Tips",

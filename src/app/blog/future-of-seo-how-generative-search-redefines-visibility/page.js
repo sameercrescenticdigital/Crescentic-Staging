@@ -11,7 +11,7 @@ export const metadata = {
     " Discover how AI search engines and personalized search results are transforming SEO, improving rankings, and enhancing user experiences",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blog/future-of-seo-how-generative-search-redefines-visibility/",
+      "https://www.crescenticdigital.com/blog/future-of-seo-how-generative-search-redefines-visibility/",
   },
   keywords:
     "generative search​ ,ai search engines,search engine algorithms,machine learning in seo,natural language processing,personalized search results,contextual understanding",

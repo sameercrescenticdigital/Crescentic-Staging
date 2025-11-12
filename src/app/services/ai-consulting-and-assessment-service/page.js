@@ -4,7 +4,7 @@ export const metadata = {
   description:
     " Accelerate success with expert AI consulting and AI strategy development services delivering innovation, risk management, and impactful digital transformation for businesses.",
   alternates: {
-    canonical: "https://crescenticdigital.com/services/ai-consulting-and-assessment-service/",
+    canonical: "https://www.crescenticdigital.com/services/ai-consulting-and-assessment-service/",
   },
   keywords: [
     "AI consulting services ",

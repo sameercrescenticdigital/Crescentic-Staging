@@ -10,7 +10,7 @@ export const metadata = {
     "Struggling to choose between Wix and WordPress? Discover which platform offers better ease of use and standout website design for your business in 2025.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blog/wix-vs-wordpress-key-differences-every-business-should-know/",
+      "https://www.crescenticdigital.com/blog/wix-vs-wordpress-key-differences-every-business-should-know/",
   },
   keywords:
     "wix vs wordpress ,ease of use,customization options,website design ,seo and marketing,ecommerce capabilities,website performance",

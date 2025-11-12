@@ -9,7 +9,7 @@ export const metadata = {
   description:
     "See how AI tools and design trends are changing user interface design by improving creativity, increasing speed and creating experiences that people love.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blog/creating-the-future-of-user-interface-with-the-best-tools/",
+    canonical: "https://www.crescenticdigital.com/blog/creating-the-future-of-user-interface-with-the-best-tools/",
   },
   keywords:
     "user interface ,user interface design, ai-powered design tools,ai tools,machine learning and automation,ui trends ",

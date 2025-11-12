@@ -10,7 +10,7 @@ export const metadata = {
   description:
     "Boost holiday sales with an online store designed to reduce cart abandonment , improve customer satisfaction, and drive consistent shopping success.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blog/black-friday-campaign-success-with-magento-custom-development/",
+    canonical: "https://www.crescenticdigital.com/blog/black-friday-campaign-success-with-magento-custom-development/",
   },
   keywords:
     "magento custom development,black friday campaigns,online store,personalized shopping experiences,cart abandonment,holiday promotions,campaign performance",

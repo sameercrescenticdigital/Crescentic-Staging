@@ -4,7 +4,7 @@ export const metadata = {
   description:
     "Grow your app with our mobile app UI/UX design services. From stunning interfaces to app store optimization, we create user-friendly apps that drive engagement.",
   alternates: {
-    canonical: "https://crescenticdigital.com/services/mobile-ui-ux-design-service/",
+    canonical: "https://www.crescenticdigital.com/services/mobile-ui-ux-design-service/",
   },
   keywords: [
     "mobile ui ux design services",

@@ -11,7 +11,7 @@ export const metadata = {
   description:
     "Discover how R&F Salon streamlined bulk orders and tiered pricing using Magento, building a secure, scalable B2B platform for beauty professionals.",
   alternates: {
-    canonical: "https://crescenticdigital.com/case-studies/rfsalon/",
+    canonical: "https://www.crescenticdigital.com/case-studies/rfsalon/",
   },
   keywords: [
     "RF Salon case study",

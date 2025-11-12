@@ -9,7 +9,7 @@ export const metadata = {
   description:
     "Maximize results with a/b testing and behavior analytics. Explore the tools helping brands boost engagement, refine strategies and grow conversions with ease.",
   alternates: {
-    canonical: "https://crescenticdigital.com/blog/8-best-conversion-rate-optimization-tools-driving-results/",
+    canonical: "https://www.crescenticdigital.com/blog/8-best-conversion-rate-optimization-tools-driving-results/",
   },
   keywords:
     "conversion rate optimization tools  ,a/b testing ,behavior analytics,testing software ,Conversion Optimization ,landing page optimization,cro software,marketing automation,feedback software",
