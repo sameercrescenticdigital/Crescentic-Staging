@@ -10,7 +10,7 @@ export const metadata = {
     "Unlock creativity with Figma updates and Canva design. Discover simple yet powerful ways to design faster, collaborate better, and impress every client.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/top-5-ui-design-tools-every-designer-should-try-in-2025/",
+      "https://www.crescenticdigital.com/blog/top-5-ui-design-tools-every-designer-should-try-in-2025",
   },
   keywords:
     "ui design tools  ,figma updates,adobe xd templates,sketch design tool ,canva design ,framer design ",
