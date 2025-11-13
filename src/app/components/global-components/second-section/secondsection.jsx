@@ -15,7 +15,7 @@ const Secondsection = () => {
               Spotlight on Our Latest Blog
             </h2>
             <Image
-              src="/imgs/blogs/blog70-1.png"
+              src="/imgs/blog/image_360-6.png"
               width={630}
               height={394}
               alt="Hero Image"
@@ -26,18 +26,18 @@ const Secondsection = () => {
           {/* Right Column - Blog Details */}
           <div className="lg:w-1/2 w-full" data-aos="fade-left">
             <h2 className="text-white text-3xl font-bold mb-4">
-              Accelerating Digital Growth Through Shopify Development
+              Silent Revolution WordPress Performance Optimization Secrets
             </h2>
             <p className="text-white text-lg leading-relaxed mb-6">
-              If you're ready to boost your online business, shopify development
-              is the game-changer you’ve been looking for. Imagine having a
-              platform that not only helps you build a sleek, high-performing
-              store but also grows with your business. Whether you're just
-              starting out or scaling up, Shopify makes it easy to turn your
-              ecommerce dreams into reality. Let's dive in and see how!
+              When it comes to WordPress performance, even small delays can
+              frustrate visitors and make them leave. Imagine clicking a page
+              that takes ages to load. Fast websites keep people exploring,
+              improve trust, and encourage engagement. By focusing on speed, you
+              create experiences that make visitors stay longer and enjoy your
+              content.
             </p>
             <Link
-              href="/blog/accelerating-digital-growth-through-shopify-development"
+              href="/blog/silent-revolution-wordpress-performance-optimization-secrets"
               className="inline-block bg-transparent text-white border hover:border-orange-600 hover:bg-orange-600 transition px-6 py-3 rounded-full font-medium"
             >
               Read More
