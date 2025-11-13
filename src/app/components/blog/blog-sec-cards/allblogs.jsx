@@ -364,6 +364,21 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img70.png",
       link: "/blog/the-role-of-ai-video-analysis-in-enhancing-marketing-strategies",
     },
+    {
+      title: "Top 6 AI Marketing Tools Every Marketer Should Know in 2026",
+      img: "/imgs/blog/card-img71.png",
+      link: "/blog/top-6-ai-marketing-tools-every-marketer-should-know-in-2026",
+    },
+    {
+      title: "AI in Retail How Smart Insights Are Shaping Shopping Behavior",
+      img: "/imgs/blog/card-img72.png",
+      link: "/blog/ai-in-retail-how-smart-insights-are-shaping-shopping-behavior",
+    },
+    {
+      title: "Silent Revolution: WordPress Performance Optimization Secrets",
+      img: "/imgs/blog/card-img73.png",
+      link: "/blog/silent-revolution-wordpress-performance-optimization-secrets",
+    },
   ];
 
   return (
