@@ -379,6 +379,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img73.png",
       link: "/blog/silent-revolution-wordpress-performance-optimization-secrets",
     },
+    {
+      title: "Building Intelligent Virtual Assistants with AI Technology",
+      img: "/imgs/blog/card-img74.png",
+      link: "/blog/building-intelligent-virtual-assistants-with-ai-technology",
+    },
   ];
 
   return (
