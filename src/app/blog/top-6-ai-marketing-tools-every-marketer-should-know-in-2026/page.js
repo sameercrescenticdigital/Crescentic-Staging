@@ -79,7 +79,7 @@ export default function BlogInner() {
                     informed choices.
                   </li>
                 </ul>
-                <h3 className="text-black font-bold mb-3 text-2xl">
+                <h3 className="text-black font-bold mb-5 text-2xl">
                   Quick checklist when choosing a platform
                 </h3>
                 <Image
@@ -293,7 +293,7 @@ export default function BlogInner() {
                   width={850}
                   height={400}
                   className="object-fit-cover main-cs-img2 rounded"
-                  alt="Hero Image"
+                  alt="Herso Image"
                 />
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   Tool #6: AI Analytics Dashboards for Marketing Insights
