@@ -37,7 +37,7 @@ const BlogGridSection = () => {
       link: "/blog/is-an-eCommerce-website-necessary-for-selling-your-products",
     },
     {
-      title: "Boosting Sales with Podcasts: A Growth Strategy for Businesses",
+      title: "Boosting Sales with Podcasting: A Smart Business Growth Tool",
       img: "/imgs/blog/card-img6.png",
       link: "/blog/boosting-sales-with-podcasts-a-growth-strategy-for-businesses",
     },
