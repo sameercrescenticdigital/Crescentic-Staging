@@ -192,12 +192,12 @@ export default function BlogInner() {
                   className="object-fit-cover main-cs-img2 rounded"
                   alt="Hero Image"
                 />
-                <p className="text-[19px] text-black mb-5">
+                <p className="text-[19px] mt-3 text-black mb-5">
                   As seen above, assistants go far beyond simple chatbots. They
                   can manage product recommendations, handle refunds, or even
                   perform data entry while maintaining brand tone and user
                   comfort.
-                </p>
+                </p>-[]
                 <p className="text-[19px] text-black mb-5">
                   According to a report from{" "}
                   <a

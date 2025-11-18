@@ -380,9 +380,19 @@ const BlogGridSection = () => {
       link: "/blog/silent-revolution-wordpress-performance-optimization-secrets",
     },
     {
+      title: "AI Innovation Beyond Code: A Study in Emotion and Insight",
+      img: "/imgs/blog/card-img75.png",
+      link: "/blog/ai-innovation-beyond-code-a-study-in-emotion-and-insight",
+    },
+    {
       title: "Building Intelligent Virtual Assistants with AI Technology",
       img: "/imgs/blog/card-img74.png",
       link: "/blog/building-intelligent-virtual-assistants-with-ai-technology",
+    },
+    {
+      title: "Adaptive WordPress Design: Building for Every Screen And Mind",
+      img: "/imgs/blog/card-img76.png",
+      link: "/blog/adaptive-wordpress-design-building-for-every-screen-and-mind",
     },
   ];
 
