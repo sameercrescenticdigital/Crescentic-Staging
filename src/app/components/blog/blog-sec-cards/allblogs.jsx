@@ -212,11 +212,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img40.png",
       link: "/blog/8-best-conversion-rate-optimization-tools-driving-results",
     },
-    {
-      title: "Wix vs WordPress: Key Differences Every Business Should Know",
-      img: "/imgs/blog/image_360.png",
-      link: "/blog/wix-vs-wordpress-key-differences-every-business-should-know",
-    },
+    // {
+    //   title: "Wix vs WordPress: Key Differences Every Business Should Know",
+    //   img: "/imgs/blog/image_360.png",
+    //   link: "/blog/wix-vs-wordpress-key-differences-every-business-should-know",
+    // },
     {
       title: "Squarespace Website Design: Creative Layout Ideas and Tips",
       img: "/imgs/blog/card-img42.png",
