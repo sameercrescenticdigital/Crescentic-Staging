@@ -36,7 +36,7 @@ const Secondsection = () => {
               white space instead of connecting with a story or message.
             </p>
             <Link
-              href="/blog/silent-revolution-wordpress-performance-optimization-secrets"
+              href="/blog/the-hidden-drawbacks-behind-minimalist-web-design-trends"
               className="inline-block bg-transparent text-white border hover:border-orange-600 hover:bg-orange-600 transition px-6 py-3 rounded-full font-medium"
             >
               Read More
