@@ -394,6 +394,16 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img76.png",
       link: "/blog/adaptive-wordpress-design-building-for-every-screen-and-mind",
     },
+    {
+      title: "The Hidden Drawbacks Behind Minimalist Web Design Trends",
+      img: "/imgs/blog/card-img77.png",
+      link: "/blog/the-hidden-drawbacks-behind-minimalist-web-design-trends",
+    },
+    {
+      title: "The Silent Shift: Why Context Now Beats Keywords in Modern SEO",
+      img: "/imgs/blog/card-img78.png",
+      link: "/blog/the-silent-shift-why-context-now-beats-keywords-in-modern-seo",
+    },
   ];
 
   return (
