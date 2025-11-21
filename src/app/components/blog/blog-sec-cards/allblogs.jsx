@@ -404,6 +404,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img78.png",
       link: "/blog/the-silent-shift-why-context-now-beats-keywords-in-modern-seo",
     },
+    {
+      title: "Beyond Keywords: How Human Intent Is Redefining SEO Strategy",
+      img: "/imgs/blog/card-img79.png",
+      link: "/blog/beyond-keywords-how-human-intent-is-redefining-seo-strategy",
+    },
   ];
 
   return (
