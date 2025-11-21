@@ -21,7 +21,7 @@ export default function BlogInner() {
   return (
     <>
       <BlogDetailBanner
-        title="TBeyond Keywords: How Human Intent Is Redefining SEO Strategy"
+        title="Beyond Keywords: How Human Intent Is Redefining SEO Strategy"
         description=""
         imagePath="/imgs/blogs/beyond-keywords-how-human-intent-is-redefining-seo-strategy.png"
         link="#blog-section"
