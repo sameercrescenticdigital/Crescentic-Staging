@@ -11,7 +11,7 @@ export const metadata = {
     "Customer experience thrives with automated marketing and customer loyalty strategies, fostering deeper connections and long-term engagement with every interaction.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/boosting-conversion-with-magento-payment-gateway-integration",
+      "https://www.crescenticdigital.com/blog/driving-customer-engagement-with-shopify-integration-features",
   },
   keywords:
     "Shopify Integration ,customer experience,advanced analytics tools,automated marketing ,customer behavior analytics,customer loyalty,email marketing automation",
