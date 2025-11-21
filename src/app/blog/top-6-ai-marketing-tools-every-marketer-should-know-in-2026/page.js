@@ -11,7 +11,7 @@ export const metadata = {
     "Explore the best tools every marketer needs in 2026. Learn how predictive analytics platforms, chatbots, and email personalization can boost your campaigns.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blog/top-6-ai-marketing-tools-every-marketer-should-know-in-2026",
+      "https://www.crescenticdigital.com/blog/top-6-ai-marketing-tools-every-marketer-should-know-in-2026",
   },
   keywords:
     "ai marketing tools ,predictive analytics platforms,conversational ai and chatbots,AI content generation,social media automation ,email personalization,ai analytics",

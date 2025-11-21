@@ -11,7 +11,7 @@ export const metadata = {
     "Discover how AI-powered Assistants enhance automation, personalization, and customer experience using NLP, ML, and Cognitive Computing for smarter interactions.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blog/building-intelligent-virtual-assistants-with-ai-technology",
+      "https://www.crescenticdigital.com/blog/building-intelligent-virtual-assistants-with-ai-technology",
   },
   keywords:
     "Virtual Assistants,Intelligent Automation,Natural Language Processing,Machine Learning ,Cognitive Computing,Customer Experience,Ethical Concerns",

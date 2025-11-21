@@ -11,7 +11,7 @@ export const metadata = {
     "User Experience Design and Content Strategy guide smarter decisions, improving engagement, readability, and audience satisfaction while shaping effective digital experiences.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blog/beyond-keywords-how-human-intent-is-redefining-seo-strategy",
+      "https://www.crescenticdigital.com/blog/beyond-keywords-how-human-intent-is-redefining-seo-strategy",
   },
   keywords:
     "SEO Strategy ,Customer Behavior Analytics,UI Design,Optimization Techniques,User Experiences,Mobile Responsiveness,Monitoring Tools ",

@@ -11,7 +11,7 @@ export const metadata = {
     "Discover how UI design and content strategy impact simplicity, usability, and engagement, revealing the challenges behind sleek modern website aesthetics.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blog/the-hidden-drawbacks-behind-minimalist-web-design-trends",
+      "https://www.crescenticdigital.com/blog/the-hidden-drawbacks-behind-minimalist-web-design-trends",
   },
   keywords:
     "Web Design Trends ,ui design,user experience design,visual hierarchy,performance issues ,web accessibility,content strategy",

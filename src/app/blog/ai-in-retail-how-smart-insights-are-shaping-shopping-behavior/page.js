@@ -11,7 +11,7 @@ export const metadata = {
     "See how AI is revolutionizing retail shopping with customer data analytics, insights, and automation, boosting engagement, efficiency, and the future of retail.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blog/ai-in-retail-how-smart-insights-are-shaping-shopping-behavior",
+      "https://www.crescenticdigital.com/blog/ai-in-retail-how-smart-insights-are-shaping-shopping-behavior",
   },
   keywords:
     "AI in Retail ,customer data analytics,predictive analytics,customer engagement,supply chain efficiency,retail innovation,future of retail ",
