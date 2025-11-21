@@ -11,7 +11,7 @@ export const metadata = {
     "Enhance digital experiences with adaptive web design and website performance, creating fast, accessible, and seamless interfaces for every user and device.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blog/adaptive-wordpress-design-building-for-every-screen-and-mind",
+      "https://www.crescenticdigital.com/blog/adaptive-wordpress-design-building-for-every-screen-and-mind",
   },
   keywords:
     "WordPress Design,adaptive web design,mobile responsiveness,website performance,web accessibility ,website design tools,usability testing",

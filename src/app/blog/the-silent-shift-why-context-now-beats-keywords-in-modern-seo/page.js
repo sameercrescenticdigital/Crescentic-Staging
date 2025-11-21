@@ -11,7 +11,7 @@ export const metadata = {
     "User Experience Design and Advanced Analytics Tools boost engagement, enhance insights, and strengthen website performance for smarter audience targeting and improved digital visibility.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blog/the-silent-shift-why-context-now-beats-keywords-in-modern-seo",
+      "https://www.crescenticdigital.com/blog/the-silent-shift-why-context-now-beats-keywords-in-modern-seo",
   },
   keywords:
     "Modern SEO,User Experience Design,Content Strategy,Advanced Analytics Tools ,Website Performance,Web Accessibility ,UI Design",

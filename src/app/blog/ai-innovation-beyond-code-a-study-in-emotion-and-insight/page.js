@@ -11,7 +11,7 @@ export const metadata = {
     "Feel the power of AI and Generative AI as they blend emotion, intelligence, and data driven insights to create human-centered technology with Crescentic Digital.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blog/ai-innovation-beyond-code-a-study-in-emotion-and-insight",
+      "https://www.crescenticdigital.com/blog/ai-innovation-beyond-code-a-study-in-emotion-and-insight",
   },
   keywords:
     "AI Innovation,emotional intelligence,machine learning models,data driven insights,ai algorithms,Generative AI,AI Progress",

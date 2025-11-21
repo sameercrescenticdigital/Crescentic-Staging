@@ -11,7 +11,7 @@ export const metadata = {
     "Boost your website speed and user experience with expert WordPress tips. Improve page load time, optimize site performance, caching, and monitor effectively.",
   alternates: {
     canonical:
-      "https://crescenticdigital.com/blog/silent-revolution-wordpress-performance-optimization-secrets",
+      "https://www.crescenticdigital.com/blog/silent-revolution-wordpress-performance-optimization-secrets",
   },
   keywords:
     "wordpress performance,page load time ,site performance,lightweight design,caching solutions,image optimization,website monitoring",
