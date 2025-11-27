@@ -15,7 +15,7 @@ const Secondsection = () => {
               Spotlight on Our Latest Blog
             </h2>
             <Image
-              src="/imgs/blog/image_360-7.png"
+              src="/imgs/blog/image_360-8.png"
               width={630}
               height={394}
               alt="Hero Image"
@@ -26,17 +26,17 @@ const Secondsection = () => {
           {/* Right Column - Blog Details */}
           <div className="lg:w-1/2 w-full" data-aos="fade-left">
             <h2 className="text-white text-3xl font-bold mb-4">
-              The Hidden Drawbacks Behind Minimalist Web Design Trends
+              Next-Gen UI UX Tools Transforming Creative Design Workflows
             </h2>
             <p className="text-white text-lg leading-relaxed mb-6">
-              Ever feel like every website looks the same lately? That’s the
-              trap of minimalism in web design trends. Sure, clean layouts look
-              sleek, but sometimes they’re too clean. Brands chasing simplicity
-              often lose personality, leaving users scrolling through empty
-              white space instead of connecting with a story or message.
+              Think about how quickly designs come to life today. That’s because
+              UI UX tools are revolutionizing the creative process. They take
+              care of the heavy lifting, from prototyping to delivery, letting
+              designers focus on crafting experiences that look stunning and
+              feel seamless across every device.
             </p>
             <Link
-              href="/blog/the-hidden-drawbacks-behind-minimalist-web-design-trends"
+              href="/blog/next-gen-ui-ux-tools-transforming-creative-design-workflows"
               className="inline-block bg-transparent text-white border hover:border-orange-600 hover:bg-orange-600 transition px-6 py-3 rounded-full font-medium"
             >
               Read More
