@@ -409,6 +409,16 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img79.png",
       link: "/blog/beyond-keywords-how-human-intent-is-redefining-seo-strategy",
     },
+    {
+      title: "How Storytelling Is Bringing New Life to Email Marketing",
+      img: "/imgs/blog/card-img80.png",
+      link: "/blog/how-storytelling-is-bringing-new-life-to-email-marketing",
+    },
+    {
+      title: "Next-Gen UI UX Tools Transforming Creative Design Workflows",
+      img: "/imgs/blog/card-img81.png",
+      link: "/blog/next-gen-ui-ux-tools-transforming-creative-design-workflows",
+    },
   ];
 
   return (
