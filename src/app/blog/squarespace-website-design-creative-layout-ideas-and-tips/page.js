@@ -150,7 +150,10 @@ export default function BlogInner() {
                   visual appeal and usability. For example, a grid layout for
                   portfolios paired with full-width sections for calls-to-action
                   balances structure with creativity. Using squarespace website
-                  design tools, you can implement these
+                  design tools, you can implement these layouts easily, keeping
+                  your pages engaging while making key information stand out,
+                  ensuring visitors enjoy a seamless experience from start to
+                  finish.
                 </p>
                 <p className="text-[19px] text-black mb-5">
                   Combining different website layout styles can enhance both
@@ -334,8 +337,7 @@ export default function BlogInner() {
                   </a>{" "}
                   directly to discuss your needs. Additionally, reviewing best
                   practices for web performance ensures your site stays fast,
-                  efficient, and enjoyable for all visitors. to start creating
-                  your perfect site today.{" "}
+                  efficient, and enjoyable for all visitors.
                 </p>
               </div>
               <div className="w-full lg:w-1/3 px-4" data-aos="fade-left">

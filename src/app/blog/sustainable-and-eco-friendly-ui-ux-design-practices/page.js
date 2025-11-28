@@ -123,13 +123,31 @@ export default function BlogInner() {
                   </ul>
                 </div> */}
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
-                  Embracing Low Impact Design for Digital Products
+                  What Does Green Web Design Really Mean?
                 </h2>
                 <p className="text-[19px] text-black mb-5">
-                  Low impact design isn’t just about color palettes. It’s a
-                  design philosophy. Digital goods that follow this approach
-                  prioritize efficiency at every stage, from coding to content
-                  loading. Here's what it involves:
+                  Green web design reduces the environmental impact of digital
+                  products while keeping them functional and appealing. UI UX
+                  design supports this by creating user-friendly, efficient
+                  experiences that load faster, use fewer resources, and promote
+                  responsible digital behavior.
+                </p>
+                <p className="text-[19px] text-black mb-5">
+                  Eco-conscious websites that load quickly, use optimized
+                  assets, and feature simplified navigation can cut energy usage
+                  by up to 70%. These green web design practices, as highlighted
+                  by{" "}
+                  <a
+                    target="_blank"
+                    rel="nofollow noopener noreferrer"
+                    style={{ color: "#ff7200", fontWeight: "bold" }}
+                    href="https://uxplanet.org/sustainability-in-ui-design-0c643965c100"
+                  >
+                    {" "}
+                    UX Planet
+                  </a>
+                  , boost performance, improve usability, and promote
+                  sustainable user behavior.
                 </p>
                 <ul className="text-black space-y-4 list-disc pl-5">
                   <li className="text-lg">
@@ -145,6 +163,13 @@ export default function BlogInner() {
                     Cutting down on pop-ups and auto-play videos
                   </li>
                 </ul>
+                <p className="text-[19px] text-black mb-5">
+                  Companies like Codup recommend building low impact design
+                  frameworks early in the project to reduce later revisions and
+                  improve long-term performance. Clean design is not only more
+                  eco-friendly but also delivers faster, more efficient user
+                  experiences.
+                </p>
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   Why Website Performance Optimization Matters
                 </h2>
@@ -398,7 +423,7 @@ export default function BlogInner() {
                         alt="Hero Image"
                       />
                       <h5 className="text-black text-lg">
-                     Meet Gemini AI Discover Whats New & Better Than Before..
+                        Meet Gemini AI Discover Whats New & Better Than Before..
                       </h5>
                     </div>
                   </Link>
@@ -415,7 +440,8 @@ export default function BlogInner() {
                         alt="Hero Image"
                       />
                       <h5 className="text-black text-lg">
-                       How to Build a Strong eCommerce Platform for Business Growth..
+                        How to Build a Strong eCommerce Platform for Business
+                        Growth..
                       </h5>
                     </div>
                   </Link>
@@ -432,7 +458,8 @@ export default function BlogInner() {
                         alt="Hero Image"
                       />
                       <h5 className="text-black text-lg">
-                       Powerful Green Marketing Solutions For A Greener Future...
+                        Powerful Green Marketing Solutions For A Greener
+                        Future...
                       </h5>
                     </div>
                   </Link>

@@ -19,7 +19,7 @@ export default function BlogInner() {
   return (
     <>
       <BlogDetailBanner
-        title="How Can UI/UX Design Best Practices Help Build Trust?"
+        title="How UI/UX Design Best Practices Build Trust with Your Audience"
         description=""
         imagePath="/imgs/blogs/how-can-ui-ux-design-best-practices-help-build-trust.png"
         link="#blog-section"

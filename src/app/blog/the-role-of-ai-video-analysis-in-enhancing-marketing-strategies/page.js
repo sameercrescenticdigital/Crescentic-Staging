@@ -255,8 +255,8 @@ export default function BlogInner() {
                   >
                     {" "}
                     AI consulting services
-                  </a>
-                  for customized marketing solutions
+                  </a>{" "}
+                  for customized marketing solutions.
                 </p>
 
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">

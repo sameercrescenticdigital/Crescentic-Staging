@@ -41,20 +41,20 @@ export default function BlogInner() {
                   innovation across diverse industries.
                 </p>
                 <p className="text-[19px] text-black mb-5">
-                  By adopting machine learning development, companies can
-                  deliver tailored customer experiences. Algorithms learn from
-                  individual behaviors, helping refine marketing approaches,
-                  personalize pricing, and uncover emerging opportunities. This
-                  responsiveness allows businesses to outpace competitors and
-                  adapt effectively in a rapidly evolving marketplace.
-                </p>
-                <p className="text-[19px] text-black mb-5">
                   Machine learning development enhances agility and resilience.
                   From predictive maintenance to risk analysis and performance
                   refinement, it empowers organizations to make data-driven
                   decisions faster, minimize inefficiencies, and nurture
                   innovation fueling growth that’s both intelligent and
                   sustainable.
+                </p>
+                <p className="text-[19px] text-black mb-5">
+                  By adopting machine learning development, companies can
+                  deliver tailored customer experiences. Algorithms learn from
+                  individual behaviors, helping refine marketing approaches,
+                  personalize pricing, and uncover emerging opportunities. This
+                  responsiveness allows businesses to outpace competitors and
+                  adapt effectively in a rapidly evolving marketplace.
                 </p>
 
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">

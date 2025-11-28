@@ -328,6 +328,9 @@ export default function BlogInner() {
                   designed to protect your site, not just a basic once-a-month
                   checklist or quick fix.
                 </p>
+                <p className="text-[19px] text-black mt-3 mb-3">
+                 You get
+                </p>
                 <ul className="text-black list-disc pl-5 space-y-2">
                   <li className="text-lg font-semibold">
                     24/7 uptime monitoring

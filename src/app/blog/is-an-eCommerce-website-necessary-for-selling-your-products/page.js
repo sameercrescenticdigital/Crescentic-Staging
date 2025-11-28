@@ -5,7 +5,7 @@ import React from "react";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Why You Need an eCommerce Website to Sell Products in 2025",
+  title: "Is an eCommerce Website Necessary for Selling Your Products?",
   description:
     "Discover how having your own website can boost sales, build a strong brand identity and create a solid foundation for long-term eCommerce growth and success.",
   alternates: {
