@@ -5,7 +5,7 @@ import BlogDetailBanner from "@/app/components/global-components/blog-banner/blo
 import React from "react";
 
 export const metadata = {
-  title: " Why Ranked AI Beats SEO and PPC Strategies for Smarter Growth",
+  title: " Why AI Beats SEO and PPC Strategies for Smarter Growth",
   description:
     "Discover how Ranked AI transforms digital marketing strategies, helping businesses grow smarter and faster with Crescentic Digital’s innovative approach.",
   alternates: {

@@ -9,7 +9,7 @@ export const metadata = {
   title: "  Payment gateway Setup for Shopify: A Step-by-Step Guide",
   description:
     " Set up your Shopify store effortlessly with expert guidance on Payment Integration and choosing the right Payment Processor for secure, seamless transactions.",
-      alternates: {
+  alternates: {
     canonical:
       "https://www.crescenticdigital.com/blog/payment-gateway-setup-for-shopify-a-step-by-step-guide",
   },
@@ -263,8 +263,8 @@ export default function BlogInner() {
                   Proper planning, testing, and integration create a scalable
                   framework, allowing Shopify businesses to reduce errors,
                   enhance checkout experience, and achieve long-term growth
-                  while maintaining reliable and secure financial processes.To
-                  get expert assistance with setup and integration, Contact us{" "}
+                  while maintaining reliable and secure financial processes. To
+                  get expert assistance with setup and integration,{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     target="_blank"

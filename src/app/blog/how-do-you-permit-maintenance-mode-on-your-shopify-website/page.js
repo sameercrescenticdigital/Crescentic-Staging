@@ -9,7 +9,8 @@ export const metadata = {
   description:
     "Learn how to activate maintenance mode on your Shopify website safely. Discover the ways to customize, secure and manage your online store while updating.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/blog/how-do-you-permit-maintenance-mode-on-your-shopify-website",
+    canonical:
+      "https://www.crescenticdigital.com/blog/how-do-you-permit-maintenance-mode-on-your-shopify-website",
   },
   keywords:
     "maintenance mode ,shopify website,Password Protection,Site Access Control,Downtime,search visibility",
@@ -367,9 +368,8 @@ export default function BlogInner() {
                 </ul>
                 <p className="text-[19px] text-black mt-3 mb-2">
                   These tools add value even while you’re not actively selling.
-                  As Folio3 explains, having a pre-launch checklist and
-                  engagement plan makes your relaunch stronger and more
-                  impactful.
+                  Having a pre-launch checklist and engagement plan makes your
+                  relaunch stronger and more impactful.
                 </p>
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   Final Thoughts

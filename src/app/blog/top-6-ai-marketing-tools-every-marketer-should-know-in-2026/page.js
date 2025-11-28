@@ -369,7 +369,9 @@ export default function BlogInner() {
                     {" "}
                     contact us
                   </a>{" "}
-                  page to start a conversation with our team.
+                  page to start a conversation with our team. With the right
+                  tools and strategy, your marketing in 2026 can be more
+                  intelligent, efficient, and impactful than ever before.
                 </p>
               </div>
               <div className="w-full lg:w-1/3 px-4" data-aos="fade-left">
