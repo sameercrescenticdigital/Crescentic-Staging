@@ -63,7 +63,7 @@ const BlogGridSection = () => {
       link: "/blog/magento-security-patches-eCommerce-owners-should-implement",
     },
     {
-      title: "How do you permit maintenance mode on your Shopify website?",
+      title: "How do you permit maintenance mode on your website?",
       img: "/imgs/blog/card-img11.png",
       link: "/blog/how-do-you-permit-maintenance-mode-on-your-shopify-website",
     },
@@ -83,7 +83,7 @@ const BlogGridSection = () => {
       link: "/blog/are-figma-prototypes-the-ultimate-presentation-tool",
     },
     {
-      title: "How can UI/UX design best practices help build trust ",
+      title: "How UI/UX Design Best Practices Build Trust with Your Audience",
       img: "/imgs/blog/card-img15.png",
       link: "/blog/how-can-ui-ux-design-best-practices-help-build-trust",
     },
@@ -228,7 +228,7 @@ const BlogGridSection = () => {
       link: "/blog/why-brands-choose-modern-b2b-ecommerce-solutions-in-2025",
     },
     {
-      title: "Top Reasons to Choose a Hybrid B2B and B2C eCommerce Platform",
+      title: "Top Reasons to Choose a Hybrid B2B & B2C eCommerce Platform",
       img: "/imgs/blog/card-img44.png",
       link: "/blog/top-reasons-to-choose-a-hybrid-b2b-and-b2c-ecommerce-platform",
     },
@@ -418,6 +418,21 @@ const BlogGridSection = () => {
       title: "Next-Gen UI UX Tools Transforming Creative Design Workflows",
       img: "/imgs/blog/card-img81.png",
       link: "/blog/next-gen-ui-ux-tools-transforming-creative-design-workflows",
+    },
+    {
+      title: "From Data to Decisions: Machine Learning for Business Strategy",
+      img: "/imgs/blog/card-img82.png",
+      link: "/blog/from-data-to-decisions-machine-learning-for-business-strategy",
+    },
+    {
+      title: "AI Engineers: Strategies for Deploying Scalable AI Systems",
+      img: "/imgs/blog/card-img83.png",
+      link: "/blog/ai-engineers-strategies-for-deploying-scalable-ai-systems",
+    },
+    {
+      title: "Chatbots vs Conversational AI: Finding the Best for Growth",
+      img: "/imgs/blog/card-img84.png",
+      link: "/blog/chatbots-vs-conversational-ai-finding-the-best-for-growth",
     },
   ];
 

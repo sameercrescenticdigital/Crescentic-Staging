@@ -52,7 +52,7 @@ export default function GalaxySection({
     <section
       className="relative bg-black text-white py-48 overflow-hidden pt-16"
       style={{
-        backgroundImage: "url('/imgs/galaxy-bg.png')",
+        backgroundImage: "url('/imgs/galaxy-bg.avif')",
         backgroundSize: "cover",
         backgroundRepeat: "no-repeat",
         backgroundPosition: "center",

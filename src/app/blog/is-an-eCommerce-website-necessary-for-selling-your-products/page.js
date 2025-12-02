@@ -158,10 +158,6 @@ export default function BlogInner() {
                 </p>
                 <p className="text-black text-[19px] mt-3 mb-5">
                   Need help defining your brand’s digital presence? Explore our
-                  Website Design Services to see how we bring ideas to life.
-                </p>
-                <p className="text-black text-[19px] mt-3 mb-5">
-                  Need help defining your brand’s digital presence? Explore our
                   <a
                     target="_blank"
                     rel="nofollow noopener noreferrer"
@@ -235,21 +231,7 @@ export default function BlogInner() {
                   everything simpler and more efficient, from sponsored ads to
                   content production.
                 </p>
-                <p className="text-black text-[19px] mt-3 mb-2">
-                  At Crescentic Digital, we work with businesses to create
-                  <a
-                    target="_blank"
-                    rel="nofollow noopener noreferrer"
-                    style={{ color: "#ff7200", fontWeight: "bold" }}
-                    href="https://www.crescenticdigital.com/services"
-                  >
-                    {" "}
-                    marketing strategies
-                  </a>{" "}
-                  that convert. Driving traffic to your own website makes
-                  everything simpler and more efficient, from sponsored ads to
-                  content production.
-                </p>
+
                 <p className="text-black text-[19px] mt-3 mb-2">
                   Plus, with tools like Google Analytics and Meta Pixel, you can
                   see exactly what’s working and what’s not, and adjust your

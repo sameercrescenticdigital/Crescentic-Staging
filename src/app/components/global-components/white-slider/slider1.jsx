@@ -6,16 +6,16 @@ import { useKeenSlider } from "keen-slider/react";
 import "keen-slider/keen-slider.min.css";
 
 const sliderImages = [
-  { src: "/imgs/slider1/company1.png", alt: "Brands" },
-  { src: "/imgs/slider1/company2.png", alt: "Brands" },
-  { src: "/imgs/slider1/company3.png", alt: "Brands" },
-  { src: "/imgs/slider1/company4.png", alt: "Brands" },
-  { src: "/imgs/slider1/company5.png", alt: "Brands" },
-  { src: "/imgs/slider1/company6.png", alt: "Brands" },
-  { src: "/imgs/slider1/company7.png", alt: "Brands" },
-  { src: "/imgs/slider1/company8.png", alt: "Brands" },
-  { src: "/imgs/slider1/company9.png", alt: "Brands" },
-  { src: "/imgs/slider1/company10.png", alt: "Brands" },
+  { src: "/imgs/slider1/company1.avif", alt: "Brands" },
+  { src: "/imgs/slider1/company2.avif", alt: "Brands" },
+  { src: "/imgs/slider1/company3.avif", alt: "Brands" },
+  { src: "/imgs/slider1/company4.avif", alt: "Brands" },
+  { src: "/imgs/slider1/company5.avif", alt: "Brands" },
+  { src: "/imgs/slider1/company6.avif", alt: "Brands" },
+  { src: "/imgs/slider1/company7.avif", alt: "Brands" },
+  { src: "/imgs/slider1/company8.avif", alt: "Brands" },
+  { src: "/imgs/slider1/company9.avif", alt: "Brands" },
+  { src: "/imgs/slider1/company10.avif", alt: "Brands" },
 ];
 
 const Slider = () => {

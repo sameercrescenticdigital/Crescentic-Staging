@@ -17,11 +17,11 @@ const allCaseStudies = [
     img: "/imgs/case-study/cs7-img1.png",
     link: "/case-studies/avenederm",
   },
-  {
-    title: "Salam Takaful",
-    img: "/imgs/case-study/takaful.png",
-    link: "/case-studies/salam-takaful",
-  },
+  // {
+  //   title: "Salam Takaful",
+  //   img: "/imgs/case-study/takaful.png",
+  //   link: "/case-studies/salam-takaful",
+  // },
   {
     title: "Healthy Choices",
     img: "/imgs/case-study/cs8-img3.png",
@@ -41,7 +41,7 @@ const CasestudyBanner = () => {
     <section
       className="bg-black py-20"
       style={{
-        backgroundImage: "url('/imgs/spotted-slider/spotted-bg.png')",
+        backgroundImage: "url('/imgs/spotted-slider/spotted-bg.avif')",
       }}
     >
       <div className="max-w-7xl mx-auto px-4">
