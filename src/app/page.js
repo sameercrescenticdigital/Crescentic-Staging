@@ -173,7 +173,7 @@ export default function Home() {
           {/* Left Image (non-LCP) */}
           <div className="flex col-span-12 sm:col-span-6 md:col-span-3 justify-center md:justify-start">
             <Image
-              src="/imgs/section-left.png"
+              src="/imgs/section-left.avif"
               alt="Left Side"
               width={500}
               height={500}
@@ -212,7 +212,7 @@ export default function Home() {
           <div className="flex col-span-12 sm:col-span-6 md:col-span-3 justify-center md:justify-end">
             <Image
               data-aos="fade-left"
-              src="/imgs/section-right.png"
+              src="/imgs/section-right.avif"
               width={500}
               height={500}
               alt="Right Side"

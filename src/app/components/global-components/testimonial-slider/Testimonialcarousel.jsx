@@ -9,19 +9,19 @@ import Image from "next/image";
 const TestimonialCarousel = ({ bgColor = "bg-white", textColor = "text-black" }) => {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [sliderRef, instanceRef] = useKeenSlider({
-    loop: true,
+    loop: false,
     slideChanged(slider) {
       setCurrentSlide(slider.track.details.rel);
     },
   });
 
-  // Autoplay every 10 seconds
-  useEffect(() => {
-    const interval = setInterval(() => {
-      instanceRef.current?.next();
-    }, 10000);
-    return () => clearInterval(interval);
-  }, [instanceRef]);
+  // // Autoplay every 10 seconds
+  // useEffect(() => {
+  //   const interval = setInterval(() => {
+  //     instanceRef.current?.next();
+  //   },5000000000);
+  //   return () => clearInterval(interval);
+  // }, [instanceRef]);
 
   return (
     <section className={`${bgColor} ${textColor} py-16`}>

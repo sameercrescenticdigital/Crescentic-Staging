@@ -51,11 +51,6 @@ export default function RootLayout({ children }) {
           href="https://fonts.gstatic.com"
           crossOrigin=""
         />
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin=""
-        />
 
         {/* IMPORTANT: Inline JSON-LD so crawlers / AIOSEO detect schema immediately */}
         <script
@@ -188,11 +183,6 @@ export default function RootLayout({ children }) {
             gtag('js', new Date());
             gtag('config', 'G-CMVSEDC2Z8');`}
         </Script>
-
-        <>
-          <BlogPopupForm />
-        </>
-
         {/* Layout UI (all client components) */}
         <LayoutUI>{children}</LayoutUI>
 

@@ -54,7 +54,7 @@ const Slider = () => {
     <section
       className="py-20"
       style={{
-        backgroundImage: "url('/imgs/spotted-slider/spotted-bg.png')",
+        backgroundImage: "url('/imgs/spotted-slider/spotted-bg.avif')",
       }}
     >
       <div
