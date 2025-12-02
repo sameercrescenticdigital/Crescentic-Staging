@@ -26,7 +26,6 @@ export const metadata = {
 export default function BlogPage() {
   return (
     <>
-    <BlogPopupForm />
       <BlogBanner />
       <BlogBodyEffect />
       <Secondsection />
