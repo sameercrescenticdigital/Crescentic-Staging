@@ -35,7 +35,7 @@ export default function IOSAppDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Boost Success with IOS App Development Services"
         paragraph="Increase your company’s revenue with IOS app development services that combine sleek design, smooth performance and powerful features."
         buttonText="Request a Custom Quote"

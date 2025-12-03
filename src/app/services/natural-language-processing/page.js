@@ -35,7 +35,7 @@ export default function NaturalLanguageProcessing() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Analyze and Act with Natural Language Processing Services"
         paragraph="Transform language into powerful results with our Natural Language Processing Services. Uncover insights, automate workflows and create smarter user experiences effortlessly."
         buttonText="Request a Custom Quote"

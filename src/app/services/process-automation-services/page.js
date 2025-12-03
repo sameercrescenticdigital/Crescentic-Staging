@@ -36,7 +36,7 @@ export default function BigCommerceDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Optimize and Scale with Robotic Process Automation Services"
         paragraph="We offer Robotic Process Automation Services that eliminate bottlenecks, reduce manual effort and accelerate productivity through smart, scalable and streamlined workflow solutions."
         buttonText="Request a Custom Quote"

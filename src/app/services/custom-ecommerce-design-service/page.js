@@ -38,7 +38,7 @@ export default function BigCommerceDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Drive Sales with Custom eCommerce Design Services"
         paragraph="Drive sales with our custom ecommerce design services, creating attractive, easy-to-use, mobile-ready online stores that boost conversions, engage customers, and grow your business effortlessly."
         buttonText="Request a Custom Quote"

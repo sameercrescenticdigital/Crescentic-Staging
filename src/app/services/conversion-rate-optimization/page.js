@@ -37,7 +37,7 @@ export default function ConversionRateOptimization() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Drive Sales with Conversion Rate Optimization Services"
         paragraph="Our conversion rate optimization services boost conversions, increase engagement, and turn your existing traffic into consistent, high-value sales."
         buttonText="Request a Custom Quote"

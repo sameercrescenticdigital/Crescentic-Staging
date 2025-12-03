@@ -38,7 +38,7 @@ export default function BigCommerceDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Launch Smarter with Expert Figma Prototyping Services"
         paragraph="Want to see how your design actually works before you build? Our Figma Prototyping Services turn flat visuals into clickable, real experiences you can test, update and launch with confidence."
         buttonText="Request a Custom Quote"

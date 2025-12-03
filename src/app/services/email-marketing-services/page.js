@@ -36,7 +36,7 @@ export default function EmailMarketing() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Boost Engagement and ROI with Email Marketing Services"
         paragraph="Grow your business with email marketing services that build real connections, boost loyalty, and turn every email into profit."
         buttonText="Request a Custom Quote"

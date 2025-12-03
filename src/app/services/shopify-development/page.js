@@ -33,7 +33,7 @@ export default function ShopifyDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading=" Grow Your Brand With Shopify Development Services"
         paragraph="Our Shopify Development Services are built to transform your online store into a high-converting digital shopping experience."
         buttonText="Request a Custom Quote"

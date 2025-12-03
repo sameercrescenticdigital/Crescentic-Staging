@@ -36,7 +36,7 @@ export default function UiUxDesign() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Power Your Digital Success with UI UX Design Services"
         paragraph="Deliver unforgettable digital experiences with our UI UX Design Services that captivate users, boost traffic and turn visitors into loyal customers."
         buttonText="Request a Custom Quote"

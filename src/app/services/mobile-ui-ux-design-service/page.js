@@ -40,7 +40,7 @@ export default function BigCommerceDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Mobile UI UX Design Services for Enhanced User Experience"
         paragraph="Transform your business with our mobile UI UX design services! We create sleek, user-friendly apps that captivate users, boost engagement, and drive lasting success."
         buttonText="Request a Custom Quote"

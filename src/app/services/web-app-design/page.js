@@ -31,7 +31,7 @@ export default function WebAppDesign() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Impressive Web & App Design Solutions"
         paragraph="Using our skills, we develop simple, intuitive designs that keep users interested and convert clicks into devoted clients."
         buttonText="Request a Custom Quote"

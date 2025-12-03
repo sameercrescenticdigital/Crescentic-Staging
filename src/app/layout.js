@@ -2,7 +2,6 @@ import { Outfit, Cairo } from "next/font/google";
 import Script from "next/script";
 import "./styles/globals.css";
 import LayoutUI from "./LayoutUI";
-import BlogPopupForm from "./components/blog-popup/blogpopup";
 
 // Fonts — minimal subsets
 const outfit = Outfit({
@@ -51,6 +50,7 @@ export default function RootLayout({ children }) {
           href="https://fonts.gstatic.com"
           crossOrigin=""
         />
+        <Script src="https://js.stripe.com/v3/" strategy="lazyOnload" />
 
         {/* IMPORTANT: Inline JSON-LD so crawlers / AIOSEO detect schema immediately */}
         <script
@@ -135,7 +135,8 @@ export default function RootLayout({ children }) {
         <meta
           property="og:url"
           content={
-            metadata.alternates?.canonical || "https://www.crescenticdigital.com/"
+            metadata.alternates?.canonical ||
+            "https://www.crescenticdigital.com/"
           }
         />
         <meta

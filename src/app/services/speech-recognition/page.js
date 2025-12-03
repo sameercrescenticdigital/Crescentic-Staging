@@ -34,7 +34,7 @@ export default function SpeechRecognition () {
   return (
     <>
       <ServicesBanner
-        bgImage='/imgs/services/services-main.png'
+        bgImage='/imgs/services/services-main.avif'
         heading='Speech Recognition That Boosts Efficiency'
         paragraph='Our speech recognition technology converts spoken words into text, saving time, effort and simplifying daily activities.'
         buttonText='Request a Custom Quote'

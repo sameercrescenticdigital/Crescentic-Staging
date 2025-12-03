@@ -36,7 +36,7 @@ export default function MagentoDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Scalable Magento Development Services That Boost Growth"
         paragraph="Maximize your online success with Magento development services built to enhance speed, scalability and user experience."
         buttonText="Request a Custom Quote"

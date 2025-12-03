@@ -36,7 +36,7 @@ export default function ReactWebDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Smart & Scalable React Web Development Services"
         paragraph="Our React Web Development Services deliver fast, scalable and user-friendly websites designed to support your business growth."
         buttonText="Request a Custom Quote"

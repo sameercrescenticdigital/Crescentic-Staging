@@ -38,7 +38,7 @@ export default function BigCommerceDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Transform Your Store with WooCommerce Development Services"
         paragraph="Upgrade your store with our WooCommerce development services delivering sleek design, fast performance, and smart features to boost sales, customer trust, and lasting business growth."
         buttonText="Request a Custom Quote"

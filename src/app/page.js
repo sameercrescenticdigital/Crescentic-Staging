@@ -26,7 +26,10 @@ const OrangeBar = dynamic(
   { ssr: false, loading: () => <div className="h-24" /> }
 );
 const TestimonialCarousel = dynamic(
-  () => import("./components/global-components/testimonial-slider/Testimonialcarousel"),
+  () =>
+    import(
+      "./components/global-components/testimonial-slider/Testimonialcarousel"
+    ),
   { ssr: false, loading: () => <div className="h-40" /> }
 );
 const CaseStudyBanner = dynamic(
@@ -88,7 +91,10 @@ export default function Home() {
   return (
     <main className="min-h-screen flex flex-col">
       {/* === Hero Section with lazy background video === */}
-      <section ref={heroRef} className="relative w-full h-screen overflow-hidden">
+      <section
+        ref={heroRef}
+        className="relative w-full h-screen overflow-hidden"
+      >
         {/*
           Render a poster first (instant LCP). Only create the <video> element
           (and download the mp4) after IntersectionObserver sets loadVideo=true.
@@ -167,7 +173,7 @@ export default function Home() {
 
       <section
         className="relative w-full py-14 bg-white bg-cover bg-center overflow-hidden"
-        style={{ backgroundImage: "url('/imgs/3d-bg.png')" }}
+        data-lazy-bg="/imgs/3d-bg.png"
       >
         <div className="max-w-7xl mx-auto px-4 grid grid-cols-1 sm:grid-cols-12 items-center gap-6">
           {/* Left Image (non-LCP) */}
@@ -247,7 +253,8 @@ export default function Home() {
             Explore More Resources
           </h2>
           <p className="text-white/80 text-lg max-w-2xl mx-auto mb-14">
-            Discover more ways Crescentic drives digital success — explore our core services, success stories, and trusted global insights.
+            Discover more ways Crescentic drives digital success — explore our
+            core services, success stories, and trusted global insights.
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -260,15 +267,37 @@ export default function Home() {
                 Our Core Services
               </h3>
               <p className="text-white/70 mb-6">
-                Unlock tailored digital transformation, automation, and performance strategies built for business growth.
+                Unlock tailored digital transformation, automation, and
+                performance strategies built for business growth.
               </p>
               <div className="flex flex-col space-y-2 text-orange-400 font-medium">
-                <Link href="/services" className="hover:underline">All Services</Link>
-                <Link href="/services/ecommerce-web-development" className="hover:underline">E‑commerce Services</Link>
-                <Link href="/services/zoost-ai" className="hover:underline">Zoost AI </Link>
-                <Link href="/services/ui-ux-design" className="hover:underline">UI / UX Design</Link>
-                <Link href="/services/search-engine-optimization" className="hover:underline">Revenue with Proven SEO</Link>
-                <Link href="/contact#contact-section" className="hover:underline">Request a Proposal</Link>
+                <Link href="/services" className="hover:underline">
+                  All Services
+                </Link>
+                <Link
+                  href="/services/ecommerce-web-development"
+                  className="hover:underline"
+                >
+                  E‑commerce Services
+                </Link>
+                <Link href="/services/zoost-ai" className="hover:underline">
+                  Zoost AI{" "}
+                </Link>
+                <Link href="/services/ui-ux-design" className="hover:underline">
+                  UI / UX Design
+                </Link>
+                <Link
+                  href="/services/search-engine-optimization"
+                  className="hover:underline"
+                >
+                  Revenue with Proven SEO
+                </Link>
+                <Link
+                  href="/contact#contact-section"
+                  className="hover:underline"
+                >
+                  Request a Proposal
+                </Link>
               </div>
             </div>
 
@@ -282,15 +311,40 @@ export default function Home() {
                 Learn & Grow
               </h3>
               <p className="text-white/70 mb-6">
-                Read our latest insights, explore innovation ideas, and see how we help businesses grow through digital evolution.
+                Read our latest insights, explore innovation ideas, and see how
+                we help businesses grow through digital evolution.
               </p>
               <div className="flex flex-col space-y-2 text-orange-400 font-medium">
-                <Link href="/blog" className="hover:underline">Latest Blog Articles</Link>
-                <Link href="/blog/5-local-seo-mistakes-that-are-hurting-your-business-growth" className="hover:underline">5 Local SEO Mistakes</Link>
-                <Link href="/blog/why-white-label-services-might-be-the-best-investment-for-your-business" className="hover:underline">White‑Label Services</Link>
-                <Link href="/blog/wireframing-and-prototyping-secrets-every-ux-designer-needs" className="hover:underline">Wireframing and Prototyping Secrets Every UX Designer Needs</Link>
-                <Link href="/blog/how-ai-in-marketing-transforms-holiday-season-campaigns" className="hover:underline">How AI in Marketing Transforms Holiday Season Campaigns</Link>
-                <Link href="/case-studies" className="hover:underline">Our Success Stories</Link>
+                <Link href="/blog" className="hover:underline">
+                  Latest Blog Articles
+                </Link>
+                <Link
+                  href="/blog/5-local-seo-mistakes-that-are-hurting-your-business-growth"
+                  className="hover:underline"
+                >
+                  5 Local SEO Mistakes
+                </Link>
+                <Link
+                  href="/blog/why-white-label-services-might-be-the-best-investment-for-your-business"
+                  className="hover:underline"
+                >
+                  White‑Label Services
+                </Link>
+                <Link
+                  href="/blog/wireframing-and-prototyping-secrets-every-ux-designer-needs"
+                  className="hover:underline"
+                >
+                  Wireframing and Prototyping Secrets Every UX Designer Needs
+                </Link>
+                <Link
+                  href="/blog/how-ai-in-marketing-transforms-holiday-season-campaigns"
+                  className="hover:underline"
+                >
+                  How AI in Marketing Transforms Holiday Season Campaigns
+                </Link>
+                <Link href="/case-studies" className="hover:underline">
+                  Our Success Stories
+                </Link>
               </div>
             </div>
 
@@ -304,20 +358,45 @@ export default function Home() {
                 Trusted Industry Guides
               </h3>
               <p className="text-white/70 mb-6">
-                Stay updated with reliable resources from top global platforms covering performance, innovation, and web standards.
+                Stay updated with reliable resources from top global platforms
+                covering performance, innovation, and web standards.
               </p>
               <div className="flex flex-col space-y-2 text-orange-400 font-medium">
-                <a href="https://developers.google.com/web/fundamentals" target="_blank" rel="noopener noreferrer" className="hover:underline">Google Web Fundamentals</a>
-                <a href="https://developer.mozilla.org/en-US/docs/Web/Performance" target="_blank" rel="noopener noreferrer" className="hover:underline">MDN Performance Docs</a>
-                <a href="https://nextjs.org/docs" target="_blank" rel="noopener noreferrer" className="hover:underline">Next.js Official Docs</a>
-                <Link href="/about" className="hover:underline">About Crescentic</Link>
-                <Link href="/privacy-policy" className="hover:underline">Privacy & Terms</Link>
+                <a
+                  href="https://developers.google.com/web/fundamentals"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:underline"
+                >
+                  Google Web Fundamentals
+                </a>
+                <a
+                  href="https://developer.mozilla.org/en-US/docs/Web/Performance"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:underline"
+                >
+                  MDN Performance Docs
+                </a>
+                <a
+                  href="https://nextjs.org/docs"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:underline"
+                >
+                  Next.js Official Docs
+                </a>
+                <Link href="/about" className="hover:underline">
+                  About Crescentic
+                </Link>
+                <Link href="/privacy-policy" className="hover:underline">
+                  Privacy & Terms
+                </Link>
               </div>
             </div>
           </div>
         </div>
       </section>
-
 
       {/* Ensure AOS is initialized (keeps same behavior) */}
       <AOSInitializer />

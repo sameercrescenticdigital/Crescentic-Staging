@@ -15,7 +15,7 @@ const Secondsection = () => {
               Spotlight on Our Latest Blog
             </h2>
             <Image
-              src="/imgs/blog/image_360-8.png"
+              src="/imgs/blog/image_360-9.png"
               width={630}
               height={394}
               alt="Hero Image"
@@ -26,17 +26,14 @@ const Secondsection = () => {
           {/* Right Column - Blog Details */}
           <div className="lg:w-1/2 w-full" data-aos="fade-left">
             <h2 className="text-white text-3xl font-bold mb-4">
-              Next-Gen UI UX Tools Transforming Creative Design Workflows
+            How Visual Search is Transforming the Future of Online Shopping
             </h2>
             <p className="text-white text-lg leading-relaxed mb-6">
-              Think about how quickly designs come to life today. That’s because
-              UI UX tools are revolutionizing the creative process. They take
-              care of the heavy lifting, from prototyping to delivery, letting
-              designers focus on crafting experiences that look stunning and
-              feel seamless across every device.
+            The way we shop online is changing, and visual search is at the forefront of this transformation. Instead of typing keywords, shoppers can now simply upload a photo to find similar products. This shift makes shopping faster and easier, creating a more intuitive, visual-driven experience. With this, customers enjoy a seamless, engaging journey, making online shopping feel more personal and efficient.
+
             </p>
             <Link
-              href="/blog/next-gen-ui-ux-tools-transforming-creative-design-workflows"
+              href="/blog/how-visual-search-is-transforming-the-future-of-online-shopping"
               className="inline-block bg-transparent text-white border hover:border-orange-600 hover:bg-orange-600 transition px-6 py-3 rounded-full font-medium"
             >
               Read More

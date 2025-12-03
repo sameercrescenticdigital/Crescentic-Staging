@@ -434,6 +434,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img84.png",
       link: "/blog/chatbots-vs-conversational-ai-finding-the-best-for-growth",
     },
+    {
+      title: "How Visual Search is Transforming the Future of Online Shopping",
+      img: "/imgs/blog/card-img85.png",
+      link: "/blog/how-visual-search-is-transforming-the-future-of-online-shopping",
+    },
   ];
 
   return (

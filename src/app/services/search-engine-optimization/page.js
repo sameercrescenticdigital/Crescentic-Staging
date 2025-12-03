@@ -37,7 +37,7 @@ export default function SearchEngineOptimization() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Increase Sales & Revenue with Proven SEO Consulting Services"
         paragraph="Grow traffic, increase conversions, and drive real revenue growth with Crescentic Digital’s expert SEO consulting services."
         buttonText="Request a Custom Quote"

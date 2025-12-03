@@ -36,7 +36,7 @@ export default function EcommerceWebDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Boost Conversions with Expert eCommerce Development Services"
         paragraph="Build a stunning online store with eCommerce development services that deliver sleek design, smart functionality and seamless shopping experiences."
         buttonText="Request a Custom Quote"

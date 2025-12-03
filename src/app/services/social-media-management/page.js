@@ -35,7 +35,7 @@ export default function SocialMediaManagement() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Maximize Reach with Social Media Management Services"
         paragraph="Fuel your brand’s growth with powerful social media management services that spark engagement, build loyalty and dominate online visibility."
         buttonText="Request a Custom Quote"
