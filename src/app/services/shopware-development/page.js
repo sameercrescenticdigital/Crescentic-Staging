@@ -39,7 +39,7 @@ export default function BigCommerceDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Build, Scale, and Succeed with Shopware Development Services"
         paragraph="Grow your online store with our shopware development services, offering smooth design, smart features, and strong performance to drive lasting ecommerce success."
         buttonText="Request a Custom Quote"

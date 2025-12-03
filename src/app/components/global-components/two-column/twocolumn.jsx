@@ -15,9 +15,7 @@ const TwoColumnSection = ({
   return (
     <section
       className="py-16 bg-cover bg-no-repeat bg-center"
-      style={{
-        backgroundImage: `url('${backgroundImage}')`,
-      }}
+      data-lazy-bg={backgroundImage} // lazy background
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">

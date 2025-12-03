@@ -37,7 +37,7 @@ export default function SearchEngineMarekting() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Maximize ROI With Expert Search Engine Marketing Services"
         paragraph="Ready to dominate search results? Fuel growth and visibility with Crescentic Digital’s search engine marketing services that deliver real results."
         buttonText="Request a Custom Quote"

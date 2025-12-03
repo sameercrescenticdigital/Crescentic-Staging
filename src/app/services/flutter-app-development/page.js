@@ -36,7 +36,7 @@ export default function FLutterAppDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Build Powerful Apps Faster with Flutter Development Services"
         paragraph="Boost your reach and efficiency with our Flutter development services, creating fast, engaging cross-platform mobile apps that users love."
         buttonText="Request a Custom Quote"

@@ -37,7 +37,7 @@ export default function BigCommerceDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Smart AI Agent Development Services to Drive Growth and Innovation"
         paragraph="Boost your business with smart AI agent development services that simplify tasks, spark innovation, and create seamless experiences, helping your company grow faster and smarter."
         buttonText="Request a Custom Quote"

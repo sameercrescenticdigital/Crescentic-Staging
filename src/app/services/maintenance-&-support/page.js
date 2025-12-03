@@ -38,7 +38,7 @@ export default function BigCommerceDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Maintenance and Support Services for Seamless Operations"
         paragraph="Keep your systems running smoothly with our maintenance and support services. We offer continuous updates, optimization, and support to keep your business secure, and always up-to-date."
         buttonText="Request a Custom Quote"

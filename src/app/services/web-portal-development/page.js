@@ -36,7 +36,7 @@ export default function WebPortalDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Build Smart with Our Web Portal Development Services"
         paragraph="Achieve growth with our web portal development services that turn complexity into powerful, scalable and future-ready platforms."
         buttonText="Request a Custom Quote"

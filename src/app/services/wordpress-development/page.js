@@ -36,7 +36,7 @@ export default function WordPressDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Transform Your Website with WordPress Development Services"
         paragraph="Enjoy real results with our WordPress development services, offering speed, style, better conversions and tailored growth solutions."
         buttonText="Request a Custom Quote"

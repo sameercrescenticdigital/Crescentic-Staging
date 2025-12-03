@@ -38,7 +38,7 @@ export default function CustomWebsiteDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Smart, Scalable Custom Web Development Services That Deliver"
         paragraph="Transform your digital presence with custom web development services that offer tailored functionality, seamless user experiences and lasting impact."
         buttonText="Request a Custom Quote"
@@ -50,7 +50,7 @@ export default function CustomWebsiteDevelopment() {
       <TwoColumnSection
         heading="Our Custom web development services"
         paragraph="Bring your vision to life with our custom web development services including front-end, back-end development to maintenance and website migration tailored to your business needs."
-        imageSrc="/imgs/services/img-2-1.png"
+        imageSrc="/imgs/services/img-2-1.avif"
         imageAlt="E-commerce Illustration"
         backgroundImage="/imgs/3d-bg.png"
         cards={[

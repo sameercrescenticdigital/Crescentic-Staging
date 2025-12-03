@@ -37,7 +37,7 @@ export default function AndroidAppDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Effective Android App Development Services for Growth"
         paragraph="Boost your business with our Android App Development services that deliver beautiful design, fast performance and powerful features."
         buttonText="Request a Custom Quote"

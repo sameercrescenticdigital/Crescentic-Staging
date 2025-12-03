@@ -37,7 +37,7 @@ export default function BigCommerceDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Effective AI Consulting Services to Drive Innovation and Growth"
         paragraph="Drive innovation and growth with our AI consulting services. We deliver smart strategies, streamlined processes, and powerful solutions that help businesses achieve lasting success."
         buttonText="Request a Custom Quote"

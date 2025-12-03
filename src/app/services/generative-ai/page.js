@@ -36,7 +36,7 @@ export default function GenerativeAI() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Boost Your Workflow with Generative AI Development Services"
         paragraph="Unlock the power of generative AI development services to automate content, captivate users, optimize workflows and drive next-level business innovation.
 "

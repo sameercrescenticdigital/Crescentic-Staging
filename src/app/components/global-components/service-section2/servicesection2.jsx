@@ -70,9 +70,7 @@ const ServicesSection2 = () => {
       className="py-20 bg-gray-200"
       id="digital-solutions"
       data-aos="fade-up"
-      style={{
-        backgroundImage: "url('/imgs/3d-bg.png')",
-      }}
+      data-lazy-bg="/imgs/3d-bg.png"
     >
       <div className="keen-slider" ref={sliderRef}>
         {services.map((service, index) => (

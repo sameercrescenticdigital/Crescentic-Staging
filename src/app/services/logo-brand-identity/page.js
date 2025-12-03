@@ -31,7 +31,7 @@ export default function LogoBrandIdentity() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Design Logos That Drive Conversions"
         paragraph="Your first impression is your logo.  Our branding services provide striking, enduring designs that set you apart.  Together, let's create something incredible!"
         buttonText="Request a Custom Quote"

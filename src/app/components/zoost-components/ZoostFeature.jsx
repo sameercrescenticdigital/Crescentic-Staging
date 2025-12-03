@@ -3,7 +3,8 @@ import Image from "next/image";
 export default function ZoostFeature() {
   return (
     <section
-      className="w-full bg-[url('/imgs/3d-bg.png')] bg-cover bg-center py-12"
+      className="w-full bg-cover bg-center py-12"
+      data-lazy-bg="/imgs/3d-bg.png"
       data-aos="fade-up"
       data-aos-duration="900"
     >
@@ -44,21 +45,29 @@ export default function ZoostFeature() {
             </span>
           </h2>
           <p className="text-base text-gray-800 mb-2">
-            Shoppers don’t wait, and abandoned carts don’t return. With Zoost AI Assistant, growth requires more than just another plugin. It’s the essential solution that drives sales and increases conversions.
+            Shoppers don’t wait, and abandoned carts don’t return. With Zoost AI
+            Assistant, growth requires more than just another plugin. It’s the
+            essential solution that drives sales and increases conversions.
           </p>
-          <div className="font-semibold text-base mb-1">Zoost AI Assistant for E-commerce</div>
+          <div className="font-semibold text-base mb-1">
+            Zoost AI Assistant for E-commerce
+          </div>
           <ul className="list-disc pl-5 text-gray-800 text-base space-y-2 mb-3">
             <li>
-              Guides shoppers in real-time, boosting conversions and helping close more sales instantly.
+              Guides shoppers in real-time, boosting conversions and helping
+              close more sales instantly.
             </li>
             <li>
-              Smart upsells and bundles drive higher basket sizes, maximizing revenue from each shopper.
+              Smart upsells and bundles drive higher basket sizes, maximizing
+              revenue from each shopper.
             </li>
             <li>
-              Automates shipping, returns, and sizing inquiries, reducing support tickets and improving efficiency.
+              Automates shipping, returns, and sizing inquiries, reducing
+              support tickets and improving efficiency.
             </li>
             <li>
-              Seamlessly integrates with Shopify, Adobe Commerce, BigCommerce, and WooCommerce for compatibility.
+              Seamlessly integrates with Shopify, Adobe Commerce, BigCommerce,
+              and WooCommerce for compatibility.
             </li>
           </ul>
           <div className="font-semibold text-base text-gray-900">

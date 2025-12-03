@@ -38,7 +38,7 @@ export default function BigCommerceDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Grow Online Faster with Expert WIX Development Services"
         paragraph="Transform your business using expert WIX development services that deliver stunning design, smooth performance and powerful features for lasting growth."
         buttonText="Request a Custom Quote"

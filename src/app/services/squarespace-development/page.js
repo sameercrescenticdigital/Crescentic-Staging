@@ -37,7 +37,7 @@ export default function BigCommerceDevelopment() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/services-main.png"
+        bgImage="/imgs/services/services-main.avif"
         heading="Unlock Online Success with Squarespace Development Services"
         paragraph="Discover how our Squarespace development services transform your brand with beautiful design, flawless performance, and powerful features for growth."
         buttonText="Request a Custom Quote"

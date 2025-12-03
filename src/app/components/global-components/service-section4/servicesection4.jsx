@@ -7,9 +7,9 @@ import Link from "next/link";
 const ServiceSection4 = () => {
   return (
     <section
-    id="graphic-designing"
+      id="graphic-designing"
       className="bg-white py-20"
-      style={{ backgroundImage: "url('/imgs/3d-bg.png')" }}
+      data-lazy-bg="/imgs/3d-bg.png"
     >
       <div className="max-w-7xl mx-auto px-4">
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 items-center">
