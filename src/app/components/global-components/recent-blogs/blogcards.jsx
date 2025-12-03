@@ -29,7 +29,7 @@ const BlogCards = () => {
   return (
     <section
       className="body-font bg-white bg-no-repeat bg-cover bg-center"
-      data-lazy-bg="/imgs/shaded-bg.avif"
+      style={{ backgroundImage: "url('/imgs/shaded-bg.png')" }}
     >
       <div className="container px-5 py-24 mx-auto">
         <h2
