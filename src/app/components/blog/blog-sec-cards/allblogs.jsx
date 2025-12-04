@@ -439,6 +439,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img85.png",
       link: "/blog/how-visual-search-is-transforming-the-future-of-online-shopping",
     },
+    {
+      title: "How Online Businesses Create Loyal Customers Without Discounts",
+      img: "/imgs/blog/card-img86.png",
+      link: "/blog/how-online-businesses-create-loyal-customers-without-discounts",
+    },
   ];
 
   return (
