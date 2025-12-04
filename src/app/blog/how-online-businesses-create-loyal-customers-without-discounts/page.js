@@ -234,7 +234,7 @@ export default function BlogInner() {
                   </li>
                 </ul>
 
-                <p className="text-[19px] text-black mb-5">
+                <p className="text-[19px] text-black mb-5 mt-3">
                   At Crescentic Digital, we know that content marketing is the
                   secret to keeping your audience engaged. By creating content
                   that speaks to your customers' needs, we help online
