@@ -444,6 +444,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img86.png",
       link: "/blog/how-online-businesses-create-loyal-customers-without-discounts",
     },
+    {
+      title: "Shopify vs eBay: Why Ownership Drives Real Business Growth",
+      img: "/imgs/blog/card-img87.png",
+      link: "/blog/shopify-vs-eBay-why-ownership-drives-real-business-growth",
+    },
   ];
 
   return (
