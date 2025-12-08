@@ -449,6 +449,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img87.png",
       link: "/blog/shopify-vs-eBay-why-ownership-drives-real-business-growth",
     },
+    {
+      title: "Why AWS Certification in GenAI Pro Matters for Developers",
+      img: "/imgs/blog/card-img89.png",
+      link: "/blog/why-aws-certification-in-genAI-pro-matters-for-developers",
+    },
   ];
 
   return (
