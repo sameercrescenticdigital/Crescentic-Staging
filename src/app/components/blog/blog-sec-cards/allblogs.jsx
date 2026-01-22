@@ -1,4 +1,4 @@
-"use client";
+// "use client";
 
 import React from "react";
 import Image from "next/image";
@@ -454,12 +454,35 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-img89.png",
       link: "/blog/why-aws-certification-in-genAI-pro-matters-for-developers",
     },
+    {
+      title: "Pomelli by Google Labs Powerful AI Marketing Tool from Google",
+      img: "/imgs/blog/card-91.png",
+      link: "/blog/pomelli-by-google-labs-powerful-ai-marketing-tool-from-google",
+    },
+    {
+      title: "Aardvark OpenAI Agent Built to Advance Security Research",
+      img: "/imgs/blog/card-92.png",
+      link: "/blog/aardvark-openai-agent-built-to-advance-security-research",
+    },
+    {
+      title: "6 Best AI SEO Tools for Tracking Search Ranking Gains in 2026",
+      img: "/imgs/blog/card-93.png",
+      link: "/blog/6-best-ai-seo-tools-for-tracking-search-ranking-gains-in-2026",
+    },
+    {
+      title: "Key Stats on IT Outsourcing and How to Hire Expert Partners",
+      img: "/imgs/blog/card-94.png",
+      link: "/blog/key-stats-on-it-outsourcing-and-how-to-hire-expert-partners",
+    },
+
   ];
+
 
   return (
     <section className="py-20">
       <div className="max-w-7xl mx-auto px-4">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 mt-8">
+
           {[...blogs].reverse().map((item, idx) => (
             <Link
               href={item.link}
