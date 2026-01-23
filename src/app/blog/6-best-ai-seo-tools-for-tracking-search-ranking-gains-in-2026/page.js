@@ -75,8 +75,9 @@ export default function BlogInner() {
                     href="https://www.crescenticdigital.com/services/search-engine-optimization"
                   >
                     {" "}
-                    SEO Consulting Services.{" "}
+                    SEO Consulting Services
                   </a>
+                  .
                 </p>
 
                 <Image
@@ -139,7 +140,7 @@ export default function BlogInner() {
                     href="https://trends.google.com/"
                   >
                     {" "}
-                    check out Google Trends{" "}
+                    check out Google Trends
                   </a>
                   .
                 </p>
@@ -238,8 +239,9 @@ export default function BlogInner() {
                     href="https://www.searchenginejournal.com/"
                   >
                     {" "}
-                    Visit this resource{" "}
-                  </a>.
+                    Visit this resource
+                  </a>
+                  .
                 </p>
 
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
@@ -288,7 +290,7 @@ export default function BlogInner() {
                     href="https://www.crescenticdigital.com/contact#contact-section"
                   >
                     {" "}
-                    contact us{" "}
+                    contact us
                   </a>.
                 </p>
               </div>

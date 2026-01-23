@@ -10,7 +10,7 @@ const ContactCards = () => {
           Expanding Our Global Footprint Across Key Markets
         </h2>
         <div className="flex flex-wrap sm:-m-4 -mx-4 -mb-10 -mt-4">
-          <div className="p-4 md:w-1/3 sm:mb-0 mb-6" data-aos="flip-right">
+          <div className="p-4 w-full md:w-1/2 lg:w-1/4 sm:mb-0 mb-6" data-aos="flip-right">
             <div className="rounded overflow-hidden border text-center border-gray-400 p-10 h-full">
               <div className="flex flex-wrap">
                 <div className="w-full flex justify-center mb-4">
@@ -33,7 +33,7 @@ const ContactCards = () => {
               </div>
             </div>
           </div>
-          <div className="p-4 md:w-1/3 sm:mb-0 mb-6" data-aos="flip-up">
+          <div className="p-4 w-full md:w-1/2 lg:w-1/4 sm:mb-0 mb-6" data-aos="flip-up">
             <div className="rounded overflow-hidden border text-center border-gray-400 p-10 h-full content-around">
               <div className="flex flex-wrap">
                 <div className="w-full flex justify-center mb-4">
@@ -56,7 +56,30 @@ const ContactCards = () => {
               </div>
             </div>
           </div>
-          <div className="p-4 md:w-1/3 sm:mb-0 mb-6" data-aos="flip-left">
+          <div className="p-4 w-full md:w-1/2 lg:w-1/4 sm:mb-0 mb-6" data-aos="flip-up">
+            <div className="rounded overflow-hidden border text-center border-gray-400 p-10 h-full content-around">
+              <div className="flex flex-wrap">
+                <div className="w-full flex justify-center mb-4">
+                  <Image
+                    src="/imgs/contact/contact-icon4.png"
+                    alt="Contact Icon"
+                    width={120}
+                    height={120}
+                    className="object-cover object-center"
+                  />
+                </div>
+              </div>
+              <div className="text-center justify-between px-4 gap-3 mt-5">
+                <h2 className="text-2xl font-medium title-font text-black">
+                 UAE
+                </h2>
+                <p className="leading-relaxed px-4 text-black mt-2 text-lg">
+                  Building A1, Dubai Digital Park, Dubai Silicon Oasis, Dubai, United Arab Emirates
+                </p>
+              </div>
+            </div>
+          </div>
+          <div className="p-4 w-full md:w-1/2 lg:w-1/4 sm:mb-0 mb-6" data-aos="flip-left">
             <div className="rounded overflow-hidden border text-center border-gray-400 p-10 h-full content-baseline">
               <div className="flex flex-wrap">
                 <div className="w-full flex justify-center mb-4">
