@@ -190,8 +190,7 @@ export default function BlogInner() {
                   >
                     {" "}
                     comprehensive guide on selection of vendor
-                  </a>
-                  .
+                  </a>.
                 </p>
 
                 <Image

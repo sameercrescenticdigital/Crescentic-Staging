@@ -191,7 +191,7 @@ export default function BlogInner() {
                     href="https://www.crescenticdigital.com/services/ai-agent-development-service"
                   >
                     {" "}
-                    AI agent development services{" "}
+                    AI agent development services
                   </a>.
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-2">
@@ -248,8 +248,8 @@ export default function BlogInner() {
                     href="https://www.crescenticdigital.com/contact#contact-section"
                   >
                     {" "}
-                    Contact us{" "}
-                  </a> Contact us, and our team will guide you in implementing these solutions effectively.
+                    Contact us
+                  </a>, and our team will guide you in implementing these solutions effectively.
                 </p>
 
               </div>
