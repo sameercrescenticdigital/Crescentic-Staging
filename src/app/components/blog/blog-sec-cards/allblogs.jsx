@@ -494,6 +494,36 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-98.png",
       link: "/blog/sms-marketing-plan-turn-buyers-into-loyal-customers-in-90-days",
     },
+    {
+      title: "Level Up Your Loyalty Program: VIP Tiers Beyond Discounts",
+      img: "/imgs/blog/card-99.png",
+      link: "/blog/level-up-your-loyalty-program-vip-tiers-beyond-discounts",
+    },
+    {
+      title: "Product Page SEO: Boost Rankings with AI Copy Optimization",
+      img: "/imgs/blog/card-100.png",
+      link: "/blog/product-page-seo-boost-rankings-with-ai-copy-optimization",
+    },
+    {
+      title: "Affiliate Marketing Strategy: Boost ROI with Micro-Influencers",
+      img: "/imgs/blog/card-101.png",
+      link: "/blog/affiliate-marketing-strategy-boost-roi-with-micro-influencers",
+    },
+    {
+      title: "Email Deliverability Secrets to Boost Ecommerce Inboxing!",
+      img: "/imgs/blog/card-102.png",
+      link: "/blog/email-deliverability-secrets-to-boost-ecommerce-inboxing",
+    },
+    {
+      title: "High-Impact Ecommerce Return Policy Turning Returns to Sales!",
+      img: "/imgs/blog/card-103.png",
+      link: "/blog/high-impact-ecommerce-return-policy-turning-returns-to-sales!",
+    },
+    {
+      title: " Conversion Copywriting: Fixing Checkout Microcopy to Boost Sales",
+      img: "/imgs/blog/card-104.png",
+      link: "/blog/conversion-copywriting-fixing-checkout-microcopy-to-boost-sales",
+    },
 
   ];
 
