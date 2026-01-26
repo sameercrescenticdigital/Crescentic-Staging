@@ -1,8 +1,10 @@
+
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import Image from "next/image";
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import React from "react";
+import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
   title: "Building WordPress Websites Using AI: A Step-by-Step Guide",
@@ -430,159 +432,8 @@ export default function BlogInner() {
                   to guide your next digital move.
                 </p>
               </div>
-              <div className="w-full lg:w-1/3 px-4" data-aos="fade-left">
-                <MiniForm />
-                <div className="bg-[#f4f4f4] rounded-lg p-5 mt-5">
-                  <h2 className="text-lg font-bold mb-3">Trending Posts</h2>
-                  <Link
-                    href="/blog/the-role-of-staff-augmentation-in-driving-growth"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/blog-main.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black fw-medium text-lg">
-                        Will AI Replace SEO Content Writers in the Future?..
-                      </h5>
-                    </div>
-                  </Link>
-                  <Link
-                    href="/blog/the-role-of-staff-augmentation-in-driving-growth"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/card-img1.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black fw-medium text-lg">
-                        The Role of Staff Augmentation in Driving Business
-                        Growth...
-                      </h5>
-                    </div>
-                  </Link>
-                  <Link
-                    href="/blog/magento-ecommerce-trends-to-watch-in-2024"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/card-img2.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black fw-medium text-lg">
-                        Staying Ahead: Magento eCommerce Trends to Watch in
-                        2024... Social...
-                      </h5>
-                    </div>
-                  </Link>
-                  <Link
-                    href="/blog/why-monthly-website-maintenance-with-crescentic-is-essential"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/card-img3.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black fw-medium text-lg">
-                        Why Monthly Website Maintenance with Crescentic is
-                        Essential...
-                      </h5>
-                    </div>
-                  </Link>
-                </div>
-                <div
-                  className="bg-[#f4f4f4] rounded-lg p-5 mt-5"
-                  data-aos="fade-left"
-                >
-                  <h2 className="text-lg font-bold mb-3">Related Blogs</h2>
-                  <Link
-                    href="/blog/is-an-eCommerce-website-necessary-for-selling-your-products"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/card-img5.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black fw-medium text-lg">
-                        Is an eCommerce Website Necessary for Selling Your
-                        Products...
-                      </h5>
-                    </div>
-                  </Link>
-                  <Link
-                    href="/blog/boosting-sales-with-podcasts-a-growth-strategy-for-businesses"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/card-img6.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black fw-medium text-lg">
-                        Boosting Sales with Podcasts: A Growth Strategy for
-                        Businesses...
-                      </h5>
-                    </div>
-                  </Link>
-                  <Link
-                    href="/blog/the-impact-of-digital-marketing-on-eCommerce-business"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/card-img7.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black fw-medium text-lg">
-                        The Impact of Digital Marketing on eCommerce Business..
-                      </h5>
-                    </div>
-                  </Link>
-                  <Link
-                    href="/blog/magento-ecommerce-trends-to-watch-in-2024"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/card-img2.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black fw-medium text-lg">
-                        Staying Ahead: Magento eCommerce Trends to Watch in
-                        2024... Social...
-                      </h5>
-                    </div>
-                  </Link>
-                </div>
+              <div className="w-full lg:w-1/3 px-4">
+                <BlogInnerRightSide />
               </div>
             </div>
           </div>
