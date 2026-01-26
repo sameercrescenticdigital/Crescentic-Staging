@@ -474,6 +474,26 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-94.png",
       link: "/blog/key-stats-on-it-outsourcing-and-how-to-hire-expert-partners",
     },
+    {
+      title: "Why Animation Captivates Audiences in Influencer Campaigns!",
+      img: "/imgs/blog/card-95.png",
+      link: "/blog/why-animation-captivates-audiences-in-influencer-campaigns",
+    },
+    {
+      title: "Top Project Management Apps and Tools Teams Will Love in 2026",
+      img: "/imgs/blog/card-96.png",
+      link: "/blog/top-project-management-apps-and-tools-teams-will-love-in-2026",
+    },
+    {
+      title: "Unlock Hidden Profit: 3-Step Post Purchase Email Audit Strategy",
+      img: "/imgs/blog/card-97.png",
+      link: "/blog/unlock-hidden-profit-3-step-post-purchase-email-audit-strategy",
+    },
+    {
+      title: "SMS Marketing Plan: Turn Buyers into Loyal Customers in 90 Days",
+      img: "/imgs/blog/card-98.png",
+      link: "/blog/sms-marketing-plan-turn-buyers-into-loyal-customers-in-90-days",
+    },
 
   ];
 
