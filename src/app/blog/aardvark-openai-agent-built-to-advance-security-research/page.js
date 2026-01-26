@@ -1,8 +1,7 @@
-import MiniForm from "@/app/components/mini-form/miniform";
-import Link from "next/link";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
+import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
   title: "Aardvark: OpenAI Agent Built to Advance Security Research",
@@ -171,7 +170,13 @@ export default function BlogInner() {
                   and stay up-to-date with the latest research.
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-2">
-                  With its smarter security features, Aardvark can quickly identify vulnerabilities and respond accordingly. Powered by advanced machine learning, it detects anomalies, making it a powerful tool for protecting digital assets. Aardvark is setting a new standard, ensuring businesses have the best protection against the ever-evolving landscape of security challenges.
+                  With its smarter security features, Aardvark can quickly
+                  identify vulnerabilities and respond accordingly. Powered by
+                  advanced machine learning, it detects anomalies, making it a
+                  powerful tool for protecting digital assets. Aardvark is
+                  setting a new standard, ensuring businesses have the best
+                  protection against the ever-evolving landscape of security
+                  challenges.
                 </p>
                 <Image
                   src="/imgs/blogs/blog92-3.png"
@@ -181,10 +186,19 @@ export default function BlogInner() {
                   alt="Hero Image"
                 />
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
-                  Aardvark Defending Against Emerging Cyber Threats in Real-World
+                  Aardvark Defending Against Emerging Cyber Threats in
+                  Real-World
                 </h2>
                 <p className="text-[19px] text-black mt-3 mb-2">
-                  Cyber threats are evolving at an unprecedented pace, and staying ahead of them is crucial for any business or individual. With phishing attacks, ransomware, and malware on the rise, it’s no surprise that many traditional security systems are struggling to keep up. That’s where Aardvark steps in, designed to adapt in real-time and offer proactive, AI-driven protection against these emerging threats. If you want to safeguard your digital assets, explore our <a
+                  Cyber threats are evolving at an unprecedented pace, and
+                  staying ahead of them is crucial for any business or
+                  individual. With phishing attacks, ransomware, and malware on
+                  the rise, it’s no surprise that many traditional security
+                  systems are struggling to keep up. That’s where Aardvark steps
+                  in, designed to adapt in real-time and offer proactive,
+                  AI-driven protection against these emerging threats. If you
+                  want to safeguard your digital assets, explore our{" "}
+                  <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     target="_blank"
                     rel="nofollow noopener noreferrer"
@@ -192,13 +206,21 @@ export default function BlogInner() {
                   >
                     {" "}
                     AI agent development services
-                  </a>.
+                  </a>
+                  .
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-2">
-                  When it comes to cyber threats, responding quickly and accurately can make all the difference. Aardvark, powered by OpenAI, continuously monitors your systems and learns from new data, ensuring it’s always one step ahead. Unlike traditional systems that often react too slowly, Aardvark takes immediate action, neutralizing risks before they can do real damage.
+                  When it comes to cyber threats, responding quickly and
+                  accurately can make all the difference. Aardvark, powered by
+                  OpenAI, continuously monitors your systems and learns from new
+                  data, ensuring it’s always one step ahead. Unlike traditional
+                  systems that often react too slowly, Aardvark takes immediate
+                  action, neutralizing risks before they can do real damage.
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-2">
-                  Let’s take a closer look at how Aardvark stacks up against traditional cybersecurity systems in terms of defending against real-world cyber threats:
+                  Let’s take a closer look at how Aardvark stacks up against
+                  traditional cybersecurity systems in terms of defending
+                  against real-world cyber threats:
                 </p>
 
                 <Image
@@ -212,10 +234,20 @@ export default function BlogInner() {
                   Balancing Security and Privacy with Aardvark’s Ethical Design
                 </h2>
                 <p className="text-[19px] text-black mt-3 mb-2">
-                  Balancing security and privacy is no easy feat, but Aardvark's ethical design ensures both are prioritized. As an OpenAI agent, Aardvark makes sure that protecting your information doesn't come at the cost of powerful cybersecurity. In a world where personal data is constantly at risk, this balance offers peace of mind for both businesses and individuals.
+                  Balancing security and privacy is no easy feat, but Aardvark's
+                  ethical design ensures both are prioritized. As an OpenAI
+                  agent, Aardvark makes sure that protecting your information
+                  doesn't come at the cost of powerful cybersecurity. In a world
+                  where personal data is constantly at risk, this balance offers
+                  peace of mind for both businesses and individuals.
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-2">
-                  Due to Aardvark's ethical design, you no longer have to choose between privacy and security. While the system actively detects and prevents threats, it ensures sensitive data remains protected. This thoughtful approach allows Aardvark to provide robust protection without violating user trust, making it a reliable tool in today's digital landscape.
+                  Due to Aardvark's ethical design, you no longer have to choose
+                  between privacy and security. While the system actively
+                  detects and prevents threats, it ensures sensitive data
+                  remains protected. This thoughtful approach allows Aardvark to
+                  provide robust protection without violating user trust, making
+                  it a reliable tool in today's digital landscape.
                 </p>
                 <Image
                   src="/imgs/blogs/blog92-5.png"
@@ -225,23 +257,48 @@ export default function BlogInner() {
                   alt="Hero Image"
                 />
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
-                The Future of AI in Cyber security: Aardvark’s Influence
+                  The Future of AI in Cyber security: Aardvark’s Influence
                 </h2>
                 <p className="text-[19px] text-black mt-3 mb-2">
-                  The future of AI in cyber security holds immense promise, with Aardvark leading the charge. As threats become more sophisticated, AI-powered systems like Aardvark will be critical in staying ahead of them. With smarter threat detection and automated responses, Aardvark is shaping what’s to come in cybersecurity technology. To further explore how AI is transforming various industries, check out TechCrunch for the latest advancements in AI technology.
+                  The future of AI in cyber security holds immense promise, with
+                  Aardvark leading the charge. As threats become more
+                  sophisticated, AI-powered systems like Aardvark will be
+                  critical in staying ahead of them. With smarter threat
+                  detection and automated responses, Aardvark is shaping what’s
+                  to come in cybersecurity technology. To further explore how AI
+                  is transforming various industries, check out TechCrunch for
+                  the latest advancements in AI technology.
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-2">
-                 As we look to the future of AI in cyber security, the possibilities are limitless. Agents like Aardvark will evolve to become even more autonomous, reducing the need for manual oversight. This shift will empower businesses and individuals with stronger, more proactive defenses, ensuring they’re always ready for emerging threats.
+                  As we look to the future of AI in cyber security, the
+                  possibilities are limitless. Agents like Aardvark will evolve
+                  to become even more autonomous, reducing the need for manual
+                  oversight. This shift will empower businesses and individuals
+                  with stronger, more proactive defenses, ensuring they’re
+                  always ready for emerging threats.
                 </p>
 
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
-                   Conclusion
+                  Conclusion
                 </h2>
                 <p className="text-[19px] text-black mt-3 mb-2">
-                  The OpenAI agent, Aardvark, is revolutionizing cybersecurity by offering an intelligent, proactive approach to digital security. It goes beyond traditional methods, providing businesses and individuals with powerful, real-time protection. Aardvark’s capabilities are a game-changer, setting a new standard for how cybersecurity systems should operate in the modern world.
+                  The OpenAI agent, Aardvark, is revolutionizing cybersecurity
+                  by offering an intelligent, proactive approach to digital
+                  security. It goes beyond traditional methods, providing
+                  businesses and individuals with powerful, real-time
+                  protection. Aardvark’s capabilities are a game-changer,
+                  setting a new standard for how cybersecurity systems should
+                  operate in the modern world.
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-2">
-                  As the digital landscape continues to evolve, the OpenAI agent, Aardvark, is paving the way for the future of secure online environments. With its focus on ethical design and innovative features, Aardvark ensures businesses stay one step ahead of emerging threats. Adopting this technology will be key to maintaining a secure digital future. For personalized support, don’t hesitate to<a
+                  As the digital landscape continues to evolve, the OpenAI
+                  agent, Aardvark, is paving the way for the future of secure
+                  online environments. With its focus on ethical design and
+                  innovative features, Aardvark ensures businesses stay one step
+                  ahead of emerging threats. Adopting this technology will be
+                  key to maintaining a secure digital future. For personalized
+                  support, don’t hesitate to
+                  <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     target="_blank"
                     rel="nofollow noopener noreferrer"
@@ -249,162 +306,13 @@ export default function BlogInner() {
                   >
                     {" "}
                     Contact us
-                  </a>, and our team will guide you in implementing these solutions effectively.
+                  </a>
+                  , and our team will guide you in implementing these solutions
+                  effectively.
                 </p>
-
               </div>
-              <div className="w-full lg:w-1/3 px-4" data-aos="fade-left">
-                <MiniForm />
-                <div className="bg-[#f4f4f4] rounded-lg p-5 mt-5">
-                  <h2 className="font-bold text-lg mb-3">Trending Posts</h2>
-                  <Link
-                    href="/blog/the-role-of-staff-augmentation-in-driving-growth"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/blog-main.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black text-lg">
-                        Will AI Replace SEO Content Writers in the Future...
-                      </h5>
-                    </div>
-                  </Link>
-                  <Link
-                    href="/blog/magento-ecommerce-trends-to-watch-in-2024"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/card-img2.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black text-lg">
-                        Staying Ahead: Magento eCommerce Trends to Watch in
-                        2024... Social...
-                      </h5>
-                    </div>
-                  </Link>
-                  <Link
-                    href="/blog/why-monthly-website-maintenance-with-crescentic-is-essential"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/card-img3.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black text-lg">
-                        Why Monthly Website Maintenance with Crescentic is
-                        Essential...
-                      </h5>
-                    </div>
-                  </Link>
-                  <Link
-                    href="/blog/building-a-wordPress-website-using-ai-a-step-by-step-guide"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/card-img4.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black text-lg">
-                        Building a WordPress Website Using AI: A Step-by-Step
-                        Guide...
-                      </h5>
-                    </div>
-                  </Link>
-                </div>
-                <div
-                  className="bg-[#f4f4f4] rounded-lg p-5 mt-5"
-                  data-aos="fade-left"
-                >
-                  <h2 className="font-bold text-lg mb-3">Related Blogs</h2>
-                  <Link
-                    href="/blog/meet-gemini-ai-discover-whats-new-&-better-than-before"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/card-img18.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black text-lg">
-                        Meet Gemini AI Discover Whats New & Better Than Before..
-                      </h5>
-                    </div>
-                  </Link>
-                  <Link
-                    href="/blog/how-to-build-a-strong-eCommerce-platform-for-business-growth"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/card-img20.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black text-lg">
-                        How to Build a Strong eCommerce Platform for Business
-                        Growth..
-                      </h5>
-                    </div>
-                  </Link>
-                  <Link
-                    href="/blog/powerful-green-marketing-solutions-for-a-greener-future"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/card-img23.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black text-lg">
-                        Powerful Green Marketing Solutions For A Greener
-                        Future...
-                      </h5>
-                    </div>
-                  </Link>
-                  <Link
-                    href="/blog/from-nlp-to-smart-ux-how-ai-and-ml-boost-user-engagement"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/card-img26.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black text-lg">
-                        From NLP To Smart UX How AI & ML Boots User Engagement
-                      </h5>
-                    </div>
-                  </Link>
-                </div>
+              <div className="w-full lg:w-1/3 px-4">
+                <BlogInnerRightSide />
               </div>
             </div>
           </div>

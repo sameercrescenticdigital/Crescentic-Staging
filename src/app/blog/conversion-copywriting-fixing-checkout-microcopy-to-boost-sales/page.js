@@ -1,8 +1,7 @@
-import MiniForm from "@/app/components/mini-form/miniform";
-import Link from "next/link";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
+import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
   title: " Conversion Copywriting: Fixing Checkout Microcopy to Boost Sales",
@@ -130,22 +129,22 @@ export default function BlogInner() {
                   transparency, and control, such as:
                 </p>
                 <ul className="text-black space-y-4 list-disc pl-5">
-                    <li className="text-lg">
-                      Clear refund or return policies displayed before payment
-                    </li>
+                  <li className="text-lg">
+                    Clear refund or return policies displayed before payment
+                  </li>
 
-                    <li className="text-lg">
-                      Privacy statements that explain how user data is protected
-                    </li>
+                  <li className="text-lg">
+                    Privacy statements that explain how user data is protected
+                  </li>
 
-                    <li className="text-lg">
-                      Security confirmations near card input fields
-                    </li>
-                    <li className="text-lg">
-                      Simple guarantees that remove fear of making the wrong
-                      choice
-                    </li>
-                  </ul>
+                  <li className="text-lg">
+                    Security confirmations near card input fields
+                  </li>
+                  <li className="text-lg">
+                    Simple guarantees that remove fear of making the wrong
+                    choice
+                  </li>
+                </ul>
                 <p className="text-[19px] text-black mt-3 mb-5">
                   These subtle cues, known as trust signals, build confidence
                   without pulling attention away during checkout. Studies from
@@ -273,13 +272,20 @@ export default function BlogInner() {
                   now.
                 </p>
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
-                 Conclusion
+                  Conclusion
                 </h2>
                 <p className="text-[19px] text-black mt-3 mb-5">
-                  Even small checkout details matter, and conversion copywriting helps turn hesitation into confidence. Clear, friendly language removes friction at the final step. When buyers understand what is happening and feel safe, they move forward naturally, complete purchases easily, and leave with a positive feeling overall about the brand today.
+                  Even small checkout details matter, and conversion copywriting
+                  helps turn hesitation into confidence. Clear, friendly
+                  language removes friction at the final step. When buyers
+                  understand what is happening and feel safe, they move forward
+                  naturally, complete purchases easily, and leave with a
+                  positive feeling overall about the brand today.
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-5">
-                  With the right approach, conversion copywriting allows brands to guide users instead of pushing them. Crescentic Digital supports growth through clear checkout messaging on our
+                  With the right approach, conversion copywriting allows brands
+                  to guide users instead of pushing them. Crescentic Digital
+                  supports growth through clear checkout messaging on our
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     target="_blank"
@@ -289,7 +295,6 @@ export default function BlogInner() {
                     {" "}
                     conversion rate optimization services{" "}
                   </a>
-
                   and
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
@@ -300,161 +305,13 @@ export default function BlogInner() {
                     {" "}
                     contact us options
                   </a>
-                  , and turn more abandoned carts into completed sales confidently for long-term business success online today now here always.
+                  , and turn more abandoned carts into completed sales
+                  confidently for long-term business success online today now
+                  here always.
                 </p>
               </div>
-              <div className="w-full lg:w-1/3 px-4" data-aos="fade-left">
-                <MiniForm />
-                <div className="bg-[#f4f4f4] rounded-lg p-5 mt-5">
-                  <h2 className="font-bold text-lg mb-3">Trending Posts</h2>
-                  <Link
-                    href="/blog/the-role-of-staff-augmentation-in-driving-growth"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/blog-main.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black text-lg">
-                        Will AI Replace SEO Content Writers in the Future...
-                      </h5>
-                    </div>
-                  </Link>
-                  <Link
-                    href="/blog/magento-ecommerce-trends-to-watch-in-2024"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/card-img2.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black text-lg">
-                        Staying Ahead: Magento eCommerce Trends to Watch in
-                        2024... Social...
-                      </h5>
-                    </div>
-                  </Link>
-                  <Link
-                    href="/blog/why-monthly-website-maintenance-with-crescentic-is-essential"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/card-img3.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black text-lg">
-                        Why Monthly Website Maintenance with Crescentic is
-                        Essential...
-                      </h5>
-                    </div>
-                  </Link>
-                  <Link
-                    href="/blog/building-a-wordPress-website-using-ai-a-step-by-step-guide"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/card-img4.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black text-lg">
-                        Building a WordPress Website Using AI: A Step-by-Step
-                        Guide...
-                      </h5>
-                    </div>
-                  </Link>
-                </div>
-                <div
-                  className="bg-[#f4f4f4] rounded-lg p-5 mt-5"
-                  data-aos="fade-left"
-                >
-                  <h2 className="font-bold text-lg mb-3">Related Blogs</h2>
-                  <Link
-                    href="/blog/meet-gemini-ai-discover-whats-new-&-better-than-before"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/card-img18.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black text-lg">
-                        Meet Gemini AI Discover Whats New & Better Than Before..
-                      </h5>
-                    </div>
-                  </Link>
-                  <Link
-                    href="/blog/how-to-build-a-strong-eCommerce-platform-for-business-growth"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/card-img20.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black text-lg">
-                        How to Build a Strong eCommerce Platform for Business
-                        Growth..
-                      </h5>
-                    </div>
-                  </Link>
-                  <Link
-                    href="/blog/powerful-green-marketing-solutions-for-a-greener-future"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/card-img23.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black text-lg">
-                        Powerful Green Marketing Solutions For A Greener
-                        Future...
-                      </h5>
-                    </div>
-                  </Link>
-                  <Link
-                    href="/blog/from-nlp-to-smart-ux-how-ai-and-ml-boost-user-engagement"
-                    className="text-decoration-none"
-                  >
-                    <div className="flex items-center gap-4">
-                      <Image
-                        src="/imgs/blog/card-img26.png"
-                        width={120}
-                        height={120}
-                        className="object-fit-cover rounded mb-3"
-                        alt="Hero Image"
-                      />
-                      <h5 className="text-black text-lg">
-                        From NLP To Smart UX How AI & ML Boots User Engagement
-                      </h5>
-                    </div>
-                  </Link>
-                </div>
+              <div className="w-full lg:w-1/3 px-4">
+                <BlogInnerRightSide />
               </div>
             </div>
           </div>
