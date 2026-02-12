@@ -97,8 +97,7 @@ const ContactCards = () => {
                   Pakistan
                 </h2>
                 <p className="leading-relaxed px-4 text-black mt-2 text-lg">
-                  Business Center, Shahra-e-Faisal, Block 6 PECHS, Karachi,
-                  74600
+                  Hill Trade Center, Shaheed-e-Millat Rd, Block-7/8 Block 6 KAECHS, Karachi, 74600
                 </p>
               </div>
             </div>
