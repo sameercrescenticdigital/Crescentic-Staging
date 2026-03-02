@@ -234,7 +234,7 @@ export default function Footer() {
             </Link>
           </div>
           <div className="text-center md:text-right">
-            © 2025 Crescentic Digital.
+            © 2026 Crescentic Digital.
           </div>
         </div>
       </div>
