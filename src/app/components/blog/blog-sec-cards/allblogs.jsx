@@ -524,6 +524,16 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-104.png",
       link: "/blog/conversion-copywriting-fixing-checkout-microcopy-to-boost-sales",
     },
+    {
+      title: " Handle Web Development Projects Facing High Traffic Loads",
+      img: "/imgs/blog/card-105.png",
+      link: "/blog/handle-web-development-projects-facing-high-traffic-loads",
+    },
+    {
+      title: " Ecommerce growth secrets the top brands use now",
+      img: "/imgs/blog/card-106.png",
+      link: "/blog/ecommerce-growth-secrets-the-top-brands-use-now",
+    },
 
   ];
 
