@@ -51,7 +51,7 @@ export default function BlogInner() {
                   Use AI Personalization To Boost Total Sales
                 </h2>
                 <p className="text-[19px] text-black mb-5">
-                  AI personalization allows brands to deliver highly relevant
+                  <strong>AI personalization</strong> allows brands to deliver highly relevant
                   product recommendations based on the unique browsing history
                   of every individual visitor. This level of customization
                   significantly increases the likelihood of a sale by showing
@@ -111,6 +111,9 @@ export default function BlogInner() {
                   <li className="text-lg">
                     Encourage user-generated content to show real people using
                     your unique products.
+                  </li>
+                  <li className="text-lg">
+                    Offer exclusive social-only discounts to reward your most loyal followers and fans.
                   </li>
                 </ul>
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
