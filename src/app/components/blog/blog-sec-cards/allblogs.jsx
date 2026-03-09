@@ -520,7 +520,8 @@ const BlogGridSection = () => {
       link: "/blog/high-impact-ecommerce-return-policy-turning-returns-to-sales!",
     },
     {
-      title: " Conversion Copywriting: Fixing Checkout Microcopy to Boost Sales",
+      title:
+        " Conversion Copywriting: Fixing Checkout Microcopy to Boost Sales",
       img: "/imgs/blog/card-104.png",
       link: "/blog/conversion-copywriting-fixing-checkout-microcopy-to-boost-sales",
     },
@@ -534,15 +535,45 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-106.png",
       link: "/blog/ecommerce-growth-secrets-the-top-brands-use-now",
     },
-
+    {
+      title: " How Smart Automation Saves Hours Of Manual Work",
+      img: "/imgs/blog/card-107.png",
+      link: "/blog/how-smart-automation-saves-hours-of-manual-work",
+    },
+    {
+      title: " How Protected Web Apps Build Strong User Trust",
+      img: "/imgs/blog/card-108.png",
+      link: "/blog/how-protected-web-apps-build-strong-user-trust",
+    },
+    {
+      title: "Secure ecommerce Sites Against Modern Online Data Threats",
+      img: "/imgs/blog/card-109.png",
+      link: "/blog/secure-ecommerce-sites-against-modern-online-data-threats",
+    },
+    {
+      title:
+        "Website Speed Optimization Techniques: Build Fast, High-Performance Sites",
+      img: "/imgs/blog/card-110.png",
+      link: "/blog/website-speed-optimization-techniques-building-fast-&-high-performance-websites",
+    },
+    {
+      title:
+        "Unlocking the Future: How AI and Machine Learning Are Changing Industries in Ways You Can't Imagine",
+      img: "/imgs/blog/card-111.png",
+      link: "/blog/unlocking-the-future-how-ai-and-machine-learning-are-revolutionizing-industries-beyond-imagination",
+    },
+    {
+      title:
+        "How to Increase E-Commerce Sales with AI Chatbots and Website Optimization",
+      img: "/imgs/blog/card-112.png",
+      link: "/blog/how-to-increase-e-commerce-sales-with-website-optimization-and-ai-chatbots",
+    },
   ];
-
 
   return (
     <section className="py-20">
       <div className="max-w-7xl mx-auto px-4">
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-10 mt-8">
-
           {[...blogs].reverse().map((item, idx) => (
             <Link
               href={item.link}

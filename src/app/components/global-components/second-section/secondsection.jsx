@@ -15,7 +15,7 @@ const Secondsection = () => {
               Spotlight on Our Latest Blog
             </h2>
             <Image
-              src="/imgs/blog/card105-banner.png"
+              src="/imgs/blogs/blog-108-banner.png"
               width={630}
               height={394}
               alt="Hero Image"
@@ -26,14 +26,14 @@ const Secondsection = () => {
           {/* Right Column - Blog Details */}
           <div className="lg:w-1/2 w-full" data-aos="fade-left">
             <h2 className="text-white text-3xl font-bold mb-4">
-           High-Impact Ecommerce Return Policy Turning Returns to Sales!
+          How Protected Web Apps Build Strong User Trust
             </h2>
             <p className="text-white text-lg leading-relaxed mb-6">
-            Online shopping makes returns unavoidable, and a clear ecommerce return policy helps customers feel confident from the start. Sometimes sizes feel wrong or expectations miss the mark, but what separates strong brands is how they respond, turning frustrating moments into calm experiences that leave shoppers feeling heard and valued.
+           Web apps are the backbone of modern digital interaction, providing essential services to millions of global users every single day. To succeed, you must prioritize security frameworks that protect sensitive information from falling into the wrong hands at any cost.
 
             </p>
             <Link
-              href="/blog/high-impact-ecommerce-return-policy-turning-returns-to-sales!"
+              href="/blog/how-protected-web-apps-build-strong-user-trust"
               className="inline-block bg-transparent text-white border hover:border-orange-600 hover:bg-orange-600 transition px-6 py-3 rounded-full font-medium"
             >
               Read More
