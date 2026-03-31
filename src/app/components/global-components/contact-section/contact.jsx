@@ -9,14 +9,16 @@ import { yupResolver } from "@hookform/resolvers/yup";
 import { validationSchema } from "../../../utils/validation-schema";
 
 const Contactsec = () => {
-  // const { register, handleSubmit, reset } = useForm();
   const {
-       register, handleSubmit, formState: { errors }, reset, setValue, trigger,
-   } = useForm({
-       resolver: yupResolver(validationSchema(true)),
-   });  
- 
-
+    register,
+    handleSubmit,
+    formState: { errors },
+    reset,
+    setValue,
+    trigger,
+  } = useForm({
+    resolver: yupResolver(validationSchema(true)),
+  });
 
   const [status, setStatus] = useState("");
   const [recaptchaValue, setRecaptchaValue] = useState(null);
@@ -59,7 +61,7 @@ const Contactsec = () => {
       }
 
       window.Calendly.initInlineWidget({
-        url: "https://calendly.com/crescenticdigital-sales",
+        url: "https://calendly.com/crescenticdigital/30min", // your new link
         parentElement: calendlyWidgetRef.current,
         prefill: {},
         utm: {},
@@ -156,7 +158,6 @@ const Contactsec = () => {
                   <p className="text-sm text-red-300">{errors.message.message}</p>
                 )}
               </div>
-
 
               <div className="mb-3">
                 {process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY && (
