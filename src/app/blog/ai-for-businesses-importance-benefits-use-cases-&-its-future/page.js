@@ -23,7 +23,7 @@ export default function BlogInner() {
       <BlogDetailBanner
         title="AI for Businesses: What It Is and Why It Matters Today"
         description=""
-        imagePath="/imgs/blogs/ai-for-businesses-importance-benefits-use-cases-&-it’s-future.png"
+        imagePath="/imgs/blogs/ai-for-businesses-importance-benefits-use-cases-its-future.png"
         link="#blog-section"
         containerClass=""
       />
