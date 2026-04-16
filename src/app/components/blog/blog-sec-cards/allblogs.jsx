@@ -568,6 +568,66 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-112.png",
       link: "/blog/how-to-increase-e-commerce-sales-with-website-optimization-and-ai-chatbots",
     },
+    {
+      title:
+        "5 Secrets to Successful Shopify Development That Unlock Your E-Commerce Potential",
+      img: "/imgs/blog/card-113.png",
+      link: "/blog/5-secrets-to-successful-shopify-development-that-unlock-your-e-commerce-potential",
+    },
+    {
+      title:
+        " Why Every E-commerce Needs a Professional business Website in 2026",
+      img: "/imgs/blog/card-114.png",
+      link: "/blog/unlock-shopify-development-sales-boosting-secrets",
+    },
+    {
+      title:
+        "Why Choose Magento for Your E-commerce Store?",
+      img: "/imgs/blog/card-115.png",
+      link: "/blog/why-choose-magento-for-your-e-commerce-store",
+    },
+    {
+      title:
+        " AI for Businesses: What It Is and Why It Matters Today",
+      img: "/imgs/blog/card-116.png",
+      link: "/blog/ai-for-businesses-importance-benefits-use-cases-&-its-future",
+    },
+    {
+      title:
+        "Building End-to-End Intelligent Workflows with AI Automation Systems",
+      img: "/imgs/blog/card-117.png",
+      link: "/blog/building-end-to-end-intelligent-workflows-with-ai-automation-systems",
+    },
+    {
+      title:
+        "The Rise of Agentic AI: Beyond Chatbots",
+      img: "/imgs/blog/card-118.png",
+      link: "/blog/the-rise-of-agentic-ai-beyond-chatbots",
+    },
+     {
+      title:
+        "AI Ethics: Who Is Responsible for Machine Bias?",
+      img: "/imgs/blog/card-119.png",
+      link: "/blog/ai-ethics-who-is-responsible-for-machine-bias",
+    },
+    {
+      title:
+        "How AI Models Work: From Data to Decision-Making",
+      img: "/imgs/blog/card-120.png",
+      link: "/blog/how-ai-models-work-from-data-to-decision-making",
+    },
+    {
+      title:
+        "The Power of Edge AI: Fast Intelligence Without Internet",
+      img: "/imgs/blog/card-121.png",
+      link: "/blog/the-power-of-edge-ai-fast-intelligence-without-internet",
+    },
+    {
+      title:
+        "Algorithmic Consumption: Smart AI Is Buying Your Groceries",
+      img: "/imgs/blog/card-122.png",
+      link: "/blog/algorithmic-consumption-smart-ai-is-buying-your-groceries",
+    },
   ];
 
   return (
