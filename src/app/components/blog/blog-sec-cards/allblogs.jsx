@@ -628,6 +628,12 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-122.png",
       link: "/blog/algorithmic-consumption-smart-ai-is-buying-your-groceries",
     },
+    {
+      title:
+        " Vector Databases and Embeddings: Powering Modern AI Search Systems",
+      img: "/imgs/blog/card-123.png",
+      link: "/blog/vector-databases-and-embeddings-powering-modern-ai-search-systems",
+    },
   ];
 
   return (
