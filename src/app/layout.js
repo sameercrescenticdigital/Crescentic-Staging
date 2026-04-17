@@ -78,14 +78,14 @@ export default function RootLayout({ children }) {
                 contactPoint: [
                   {
                     "@type": "ContactPoint",
-                    telephone: "+15125739735",
+                    telephone: "+15127312805",
                     contactType: "customer service",
                     areaServed: "Global",
                     availableLanguage: ["en"],
                   },
                   {
                     "@type": "ContactPoint",
-                    telephone: "+15125739735",
+                    telephone: "+15127312805",
                     contactType: "sales",
                     email: "sales@crescenticdigital.com",
                     areaServed: "Global",
