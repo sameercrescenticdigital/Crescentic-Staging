@@ -69,7 +69,7 @@ export default function OrangeBar2({ counters }) {
         </div>
 
         {/* Flex Row for Counters */}
-        <div className="flex flex-col sm:flex-row flex-nowrap sm:overflow-x-auto lg:overflow-visible gap-6">
+        <div className="flex flex-col sm:flex-row flex-nowrap sm:overflow-x-auto lg:overflow-visible gap-6 justify-center">
           {displayCounters.map((item, idx) => (
             <div
               key={idx}
