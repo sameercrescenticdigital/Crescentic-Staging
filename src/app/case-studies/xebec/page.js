@@ -107,7 +107,7 @@ They were paying a fee on every single order for something that sat right in the
             <div className="w-full  text-black">
               {/* Heading */}
               <h2
-                className="text-3xl md:text-4xl font-bold mb-6 text-center"
+                className="text-3xl md:text-4xl font-bold mb-6"
                 data-aos="fade-up"
               >
                 Solution
@@ -117,7 +117,7 @@ They were paying a fee on every single order for something that sat right in the
               <p className="mt-2 text-base md:text-lg mb-4" data-aos="fade-up">
               As order volume increased, those per-order fees added up fast. The team wanted:
               </p>
-              <ul className="text-black space-y-4 list-disc pl-5 mb-3">
+              <ul className="text-black space-y-4 list-disc pl-5 mb-3" data-aos="fade-up">
                 <li className="text-lg">
     Full ownership of their insurance logic
                 </li>
@@ -158,7 +158,7 @@ In short, they didn’t want a “plugin workaround” for a critical part of th
               <p className="text-base md:text-lg mb-5" data-aos="fade-up">
                The impact was immediate and measurable:
               </p>
-               <ul className="text-black space-y-4 list-disc pl-5 mb-3">
+               <ul className="text-black space-y-4 list-disc pl-5 mb-3" data-aos="fade-up">
                 <li className="text-lg">
 100% elimination of third-party insurance fees on every order
                 </li>
