@@ -72,7 +72,7 @@ export default function CasestudyPage() {
               <p className="text-base md:text-lg mb-6" data-aos="fade-up">
                This created a complex situation:
               </p>
-                <ul className="text-black space-y-4 list-disc pl-5 mb-3">
+                <ul className="text-black space-y-4 list-disc pl-5 mb-3" data-aos="fade-up">
                 <li className="text-lg">
 Bundled products couldn’t display combined warranty options correctly, limiting upsell opportunities
                 </li>
@@ -120,7 +120,7 @@ They needed a solution that could handle multi-product logic, backend API constr
             <div className="w-full  text-black">
               {/* Heading */}
               <h2
-                className="text-3xl md:text-4xl font-bold mb-6 text-center"
+                className="text-3xl md:text-4xl font-bold mb-6"
                 data-aos="fade-up"
               >
                 Solution
@@ -155,7 +155,7 @@ Designed a custom modal that opens automatically when qualifying products or bun
               </h2>
 
 
-               <ul className="text-black space-y-4 list-disc pl-5 mb-3">
+               <ul className="text-black space-y-4 list-disc pl-5 mb-3" data-aos="fade-up">
                 <li className="text-lg">
 Bundles and individual products fully supported for protection plans
                 </li>

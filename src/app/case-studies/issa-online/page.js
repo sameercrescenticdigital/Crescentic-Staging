@@ -116,7 +116,7 @@ export default function CasestudyPage() {
             <div className="w-full  text-black">
               {/* Heading */}
               <h2
-                className="text-3xl md:text-4xl font-bold mb-6 text-center"
+                className="text-3xl md:text-4xl font-bold mb-6"
                 data-aos="fade-up"
               >
                 Solution
@@ -128,7 +128,7 @@ export default function CasestudyPage() {
                 strong Conversion Rate Optimization (CRO) approach and
                 mobile-first responsiveness.
               </p>
-              <ul className="text-black space-y-4 list-disc pl-5 mb-3">
+              <ul className="text-black space-y-4 list-disc pl-5 mb-3" data-aos="fade-up">
                 <li className="text-lg">
                   Creating a clear user flow to guide visitors toward enrollment
                 </li>

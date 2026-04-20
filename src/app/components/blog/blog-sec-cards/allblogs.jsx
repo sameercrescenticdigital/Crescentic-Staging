@@ -634,6 +634,12 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-123.png",
       link: "/blog/vector-databases-and-embeddings-powering-modern-ai-search-systems",
     },
+    {
+      title:
+        "The Rise Of Multimodal AI: Seeing And Hearing",
+      img: "/imgs/blog/card-124.png",
+      link: "/blog/the-rise-of-multimodal-ai-seeing-and-hearing",
+    },
   ];
 
   return (

@@ -106,7 +106,7 @@ export default function CasestudyPage() {
             <div className="w-full  text-black">
               {/* Heading */}
               <h2
-                className="text-3xl md:text-4xl font-bold mb-6 text-center"
+                className="text-3xl md:text-4xl font-bold mb-6"
                 data-aos="fade-up"
               >
                 Solution
