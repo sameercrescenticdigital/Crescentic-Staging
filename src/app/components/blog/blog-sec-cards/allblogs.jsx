@@ -640,6 +640,18 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-124.png",
       link: "/blog/the-rise-of-multimodal-ai-seeing-and-hearing",
     },
+    {
+      title:
+        "The Essential Guide To Implementing AI Cybersecurity Strategies",
+      img: "/imgs/blog/card-125.png",
+      link: "/blog/the-essential-guide-to-implementing-ai-cybersecurity-strategies",
+    },
+    //  {
+    //   title:
+    //     "Building High Performance Websites Using Modern React Frameworks",
+    //   img: "/imgs/blog/card-126.png",
+    //   link: "/blog/building-high-performance-websites-using-modern-react-frameworks",
+    // },
   ];
 
   return (
