@@ -17,6 +17,10 @@ const Slider1 = dynamic(
   () => import("./components/global-components/white-slider/slider1"),
   { ssr: false, loading: () => <div className="h-12" /> }
 );
+const Slider2 = dynamic(
+  () => import("./components/global-components/white-slider/slider2"),
+  { ssr: false, loading: () => <div className="h-12" /> }
+);
 const SpottedSlider = dynamic(
   () => import("./components/global-components/spotted-slider/spottedslider"),
   { ssr: false, loading: () => <div className="h-12" /> }
@@ -126,10 +130,10 @@ export default function Home() {
         <div className="relative z-20 flex flex-col justify-center items-center h-full text-center text-white px-4">
           <h1 className="text-4xl md:text-6xl max-w-3xl font-bold mb-4 text-white">
             <span className="sr-only">
-              Innovation & Growth with Digital Transformation Consulting
+              Scaling E-commerce is hard We make the tech part easy
             </span>
             <TypewriterEffect
-              text="Innovation & Growth with Digital Transformation Consulting"
+              text="Scaling E-commerce is hard We make the tech part easy"
               speed={60}
               pause={8000}
             />
@@ -141,13 +145,32 @@ export default function Home() {
             world.
           </p>
 
-          <Link
-            href="/services"
-            className="bg-orange-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-transparent hover:border hover:text-orange-600 transition"
-          >
-            Explore Services
-          </Link>
+          <div className="flex gap-4">
+            <Link
+              href="/contact"
+              className="bg-orange-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-transparent hover:border hover:text-orange-600 transition"
+            >
+              Schedule a call
+            </Link>
+            <Link
+              href="/services"
+              className="bg-orange-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-transparent hover:border hover:text-orange-600 transition"
+            >
+              See our work
+            </Link>
+          </div>
         </div>
+      </section>
+
+      <section className="relative z-20 pt-16 pb-10 text-center">
+        <h2 className="text-3xl md:text-4xl font-bold mb-4">Our Client</h2>
+        <p className="text-lg md:text-xl max-w-2xl mx-auto text-gray-600">
+          Trusted by $10M+ brands with high-performance ecommerce solutions.
+        </p>
+      </section>
+
+      <section>
+        <Slider2 />
       </section>
 
       {/* === Defer heavy visual sections (dynamic components) === */}
