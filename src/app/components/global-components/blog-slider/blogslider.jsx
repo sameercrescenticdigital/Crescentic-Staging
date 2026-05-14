@@ -78,10 +78,10 @@ export default function BlogSlider() {
     >
       <div className="container px-5 py-24 mx-auto">
         <h2
-          className="text-3xl max-w-3xl mx-auto text-center mb-10 md:text-5xl font-bold text-gray-900"
+          className="text-3xl max-w-4xl mx-auto text-center mb-10 md:text-5xl font-bold text-gray-900"
           data-aos="zoom-in-down"
         >
-          Digital Transformation Services <br /> That Drive Real Business Growth
+          We Offer Top Digital Transformation <br/> Services in the US
         </h2>
 
         <div ref={sliderRef} className="keen-slider">

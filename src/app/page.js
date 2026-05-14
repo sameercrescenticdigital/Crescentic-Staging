@@ -173,6 +173,10 @@ export default function Home() {
         <Slider2 />
       </section>
 
+      <section>
+        <CaseStudyBanner />
+      </section>
+
       {/* === Defer heavy visual sections (dynamic components) === */}
       <section className="relative z-30">
         <Slider1 />
@@ -180,10 +184,6 @@ export default function Home() {
 
       <section>
         <Blogslider />
-      </section>
-
-      <section>
-        <CaseStudyBanner />
       </section>
 
       <section>
