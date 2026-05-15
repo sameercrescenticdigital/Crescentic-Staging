@@ -1,9 +1,8 @@
 "use client";
 
-import React, { useMemo } from "react";
+import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { usePathname } from "next/navigation";
 
 const CASE_STUDIES_TO_SHOW = 3;
 
@@ -45,29 +44,22 @@ const allCaseStudies = [
   },
 ];
 
-const getSeed = (value) => {
-  return value.split("").reduce((seed, char) => seed + char.charCodeAt(0), 0);
-};
-
-const getStableShuffledStudies = (seedValue) => {
-  const seed = getSeed(seedValue || "/");
-
-  return [...allCaseStudies]
-    .map((study, index) => ({
-      ...study,
-      order: (seed + index * 37) % allCaseStudies.length,
-    }))
-    .sort((a, b) => a.order - b.order)
-    .slice(0, CASE_STUDIES_TO_SHOW);
-};
-
 const CasestudyBanner = () => {
-  const pathname = usePathname();
+  const [displayedCaseStudies, setDisplayedCaseStudies] = useState([]);
 
-  const displayedCaseStudies = useMemo(
-    () => getStableShuffledStudies(pathname),
-    [pathname]
-  );
+  useEffect(() => {
+    const seed = Math.floor(Math.random() * 10000);
+    const shuffled = [...allCaseStudies]
+      .map((study, index) => ({
+        ...study,
+        order: (seed + index * 37) % allCaseStudies.length,
+      }))
+      .sort((a, b) => a.order - b.order)
+      .slice(0, CASE_STUDIES_TO_SHOW);
+    setDisplayedCaseStudies(shuffled);
+  }, []);
+
+  if (displayedCaseStudies.length === 0) return null;
 
   return (
     <section
