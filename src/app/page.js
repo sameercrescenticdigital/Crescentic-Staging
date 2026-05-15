@@ -2,12 +2,11 @@
 
 import { useEffect, useState, useRef } from "react";
 import dynamic from "next/dynamic";
-import AOSInitializer from "./components/global-components/AOSInitializer";
-import "aos/dist/aos.css";
 import "./styles/globals.css";
 import Image from "next/image";
 import Link from "next/link";
 import TypewriterEffect from "@/app/components/global-components/typewriter-text/TypewriterText";
+import CaseStudyBanner from "./components/case-study-sec/casestudy";
 
 /*
   Dynamic imports — these reduce initial JS/requests by loading heavy components
@@ -35,10 +34,6 @@ const TestimonialCarousel = dynamic(
       "./components/global-components/testimonial-slider/Testimonialcarousel"
     ),
   { ssr: false, loading: () => <div className="h-40" /> }
-);
-const CaseStudyBanner = dynamic(
-  () => import("./components/case-study-sec/casestudy"),
-  { ssr: false, loading: () => <div className="h-28" /> }
 );
 const BlogCards = dynamic(
   () => import("./components/global-components/recent-blogs/blogcards"),
@@ -420,9 +415,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      {/* Ensure AOS is initialized (keeps same behavior) */}
-      <AOSInitializer />
     </main>
   );
 }

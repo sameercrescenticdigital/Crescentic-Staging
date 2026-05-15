@@ -98,13 +98,14 @@ const Header = () => {
         <div className="flex-1">
           <Link href="/" className="shrink-0">
             <Image
-              width={150}
-              height={100}
+              width={240}
+              height={60}
               src="/imgs/crescentic-logo.png"
               alt="Crescentic Digital"
               className={`transition-all duration-700 ${
                 scrolled ? "w-32" : "w-44"
               } h-auto`}
+              style={{ height: "auto" }}
             />
           </Link>
         </div>

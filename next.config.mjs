@@ -3,6 +3,7 @@ import bundleAnalyzer from '@next/bundle-analyzer'
 const withBundleAnalyzer = bundleAnalyzer({
   enabled: process.env.ANALYZE === 'true'
 })
+const isProduction = process.env.NODE_ENV === 'production'
 
 /** @type {import('next').NextConfig} */
 const nextConfig = withBundleAnalyzer({
@@ -37,31 +38,28 @@ const nextConfig = withBundleAnalyzer({
   },
 
   async headers() {
+    const productionCacheHeaders = isProduction
+      ? [
+          {
+            // Cache public images in production only. Next manages _next/static
+            // assets itself; overriding them can break dev/HMR hydration.
+            source: '/:all*(png|jpg|jpeg|gif|svg|webp|avif|ico)',
+            headers: [
+              {
+                key: 'Cache-Control',
+                value: 'public, max-age=31536000, immutable'
+              },
+              {
+                key: 'Expires',
+                value: new Date(Date.now() + 31536000000).toUTCString()
+              }
+            ]
+          }
+        ]
+      : []
+
     return [
-      {
-        // Cache static Next.js build files
-        source: '/_next/static/(.*)',
-        headers: [
-          {
-            key: 'Cache-Control',
-            value: 'public, max-age=31536000, immutable'
-          }
-        ]
-      },
-      {
-        // Cache images (JPG, PNG, SVG, GIF, WebP, AVIF, etc.)
-        source: '/:all*(png|jpg|jpeg|gif|svg|webp|avif|ico)',
-        headers: [
-          {
-            key: 'Cache-Control',
-            value: 'public, max-age=31536000, immutable'
-          },
-          {
-            key: 'Expires',
-            value: new Date(Date.now() + 31536000000).toUTCString()
-          }
-        ]
-      },
+      ...productionCacheHeaders,
       {
         // Apply important security headers globally
         source: '/(.*)',

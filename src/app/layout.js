@@ -186,20 +186,6 @@ export default function RootLayout({ children }) {
         </Script>
         {/* Layout UI (all client components) */}
         <LayoutUI>{children}</LayoutUI>
-
-        {/* Lazy background video */}
-        <Script id="lazy-video-loader" strategy="afterInteractive">
-          {`document.addEventListener('DOMContentLoaded', function(){
-              const video = document.createElement('video');
-              video.src = '/videos/optimized-video.mp4';
-              video.autoplay = true;
-              video.muted = true;
-              video.loop = true;
-              video.playsInline = true;
-              video.className = 'video-bg';
-              document.querySelector('.main-wrapper')?.prepend(video);
-          });`}
-        </Script>
       </body>
     </html>
   );

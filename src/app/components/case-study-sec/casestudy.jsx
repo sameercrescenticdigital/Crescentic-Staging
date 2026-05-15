@@ -5,7 +5,8 @@ import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
 
-// Full case study list
+const CASE_STUDIES_TO_SHOW = 3;
+
 const allCaseStudies = [
   {
     title: "RF Salon’s",
@@ -17,25 +18,56 @@ const allCaseStudies = [
     img: "/imgs/case-study/cs7-img1.png",
     link: "/case-studies/avenederm",
   },
-  // {
-  //   title: "Salam Takaful",
-  //   img: "/imgs/case-study/takaful.png",
-  //   link: "/case-studies/salam-takaful",
-  // },
   {
     title: "Healthy Choices",
     img: "/imgs/case-study/cs8-img3.png",
     link: "/case-studies/healthy-choices",
   },
+  {
+    title: "Issa Online",
+    img: "/imgs/case-study/Issa-Online-img.png",
+    link: "/case-studies/issa-online",
+  },
+  {
+    title: "Tailwind",
+    img: "/imgs/case-study/Tailwind-img.png",
+    link: "/case-studies/tailwind",
+  },
+  {
+    title: "Xebec",
+    img: "/imgs/case-study/cs11-img4.png",
+    link: "/case-studies/xebec",
+  },
+  {
+    title: "Xebec Extend",
+    img: "/imgs/case-study/xebec-extend-img.png",
+    link: "/case-studies/xebec-extend",
+  },
 ];
+
+const getSeed = (value) => {
+  return value.split("").reduce((seed, char) => seed + char.charCodeAt(0), 0);
+};
+
+const getStableShuffledStudies = (seedValue) => {
+  const seed = getSeed(seedValue || "/");
+
+  return [...allCaseStudies]
+    .map((study, index) => ({
+      ...study,
+      order: (seed + index * 37) % allCaseStudies.length,
+    }))
+    .sort((a, b) => a.order - b.order)
+    .slice(0, CASE_STUDIES_TO_SHOW);
+};
 
 const CasestudyBanner = () => {
   const pathname = usePathname();
 
-  // ✅ Shuffle logic using useMemo to avoid reshuffling on every render
-  const shuffledCaseStudies = useMemo(() => {
-    return [...allCaseStudies].sort(() => Math.random() - 0.5);
-  }, [pathname]); // reshuffle when page changes
+  const displayedCaseStudies = useMemo(
+    () => getStableShuffledStudies(pathname),
+    [pathname]
+  );
 
   return (
     <section
@@ -56,9 +88,9 @@ const CasestudyBanner = () => {
         </div>
 
         {/* Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {shuffledCaseStudies.slice(0, 2).map((item, idx) => (
-            <div key={idx} className="lg:mt-5" data-aos="flip-up">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {displayedCaseStudies.map((item) => (
+            <div key={item.link} className="lg:mt-5" data-aos="flip-up">
               <Image
                 src={item.img}
                 alt={item.title}

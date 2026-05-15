@@ -117,10 +117,11 @@ export default function Footer() {
           <div className="flex flex-col items-start">
             <Link href="/" className="inline-block mb-4">
               <Image
-                width={160}
-                height={160}
+                width={240}
+                height={60}
                 src="/imgs/crescentic-logo.png"
-                className="mb-4"
+                className="mb-4 w-40 h-auto"
+                style={{ height: "auto" }}
                 alt="Crescentic Digital"
               />
             </Link>
