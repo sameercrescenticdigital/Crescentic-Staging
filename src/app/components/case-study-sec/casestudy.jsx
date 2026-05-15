@@ -1,10 +1,8 @@
 "use client";
 
-import React, { useState, useEffect } from "react";
+import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-
-const CASE_STUDIES_TO_SHOW = 3;
 
 const allCaseStudies = [
   {
@@ -45,32 +43,15 @@ const allCaseStudies = [
 ];
 
 const CasestudyBanner = () => {
-  const [displayedCaseStudies, setDisplayedCaseStudies] = useState([]);
-
-  useEffect(() => {
-    const seed = Math.floor(Math.random() * 10000);
-    const shuffled = [...allCaseStudies]
-      .map((study, index) => ({
-        ...study,
-        order: (seed + index * 37) % allCaseStudies.length,
-      }))
-      .sort((a, b) => a.order - b.order)
-      .slice(0, CASE_STUDIES_TO_SHOW);
-    setDisplayedCaseStudies(shuffled);
-  }, []);
-
-  if (displayedCaseStudies.length === 0) return null;
-
   return (
     <section
-      className="bg-black py-20"
+      className="bg-black py-20 overflow-hidden"
       style={{
         backgroundImage: "url('/imgs/spotted-slider/spotted-bg.avif')",
       }}
     >
-      <div className="max-w-7xl mx-auto px-4">
-        {/* Section Heading */}
-        <div className="mb-12 text-center">
+      <div className="max-w-7xl mx-auto px-4 mb-14">
+        <div className="text-center">
           <h2
             className="text-white text-4xl md:text-6xl font-bold"
             data-aos="fade-up"
@@ -78,36 +59,60 @@ const CasestudyBanner = () => {
             Our Digital Transformation <br /> Success Stories
           </h2>
         </div>
+      </div>
 
-        {/* Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {displayedCaseStudies.map((item) => (
-            <div key={item.link} className="lg:mt-5" data-aos="flip-up">
-              <Image
-                src={item.img}
-                alt={item.title}
-                width={500}
-                height={300}
-                loading="lazy"
-                className="w-full h-auto rounded-lg mb-4 object-cover"
-              />
-              <div className="flex items-center justify-between">
-                <h4 className="text-white text-2xl font-semibold">
-                  {item.title}
-                </h4>
-                <Link
-                  href={item.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-white bg-orange-600 hover:bg-transparent hover:bg-white hover:text-orange-600 px-5 py-2 rounded-full transition whitespace-nowrap"
-                >
-                  View Case Study
-                </Link>
-              </div>
+      <div className="overflow-hidden w-full">
+        <div className="marquee-track flex">
+          {[...allCaseStudies, ...allCaseStudies].map((item, i) => (
+            <div
+              key={`${item.link}-${i}`}
+              className="flex-shrink-0 px-4"
+              style={{ width: "calc(100vw / 3)" }}
+            >
+            <Image
+              src={item.img}
+              alt={item.title}
+              width={500}
+              height={300}
+              loading="lazy"
+              className="w-full h-auto rounded-lg mb-4 object-cover"
+            />
+            <div className="flex items-center justify-between">
+              <h4 className="text-white text-2xl font-semibold">
+                {item.title}
+              </h4>
+              <Link
+                href={item.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-white bg-orange-600 hover:bg-transparent hover:bg-white hover:text-orange-600 px-5 py-2 rounded-full transition whitespace-nowrap"
+              >
+                View Case Study
+              </Link>
             </div>
+          </div>
           ))}
         </div>
       </div>
+
+      <style jsx>{`
+        .marquee-track {
+          animation: scrollRTL 40s linear infinite;
+        }
+
+        .marquee-track:hover {
+          animation-play-state: paused;
+        }
+
+        @keyframes scrollRTL {
+          0% {
+            transform: translateX(0);
+          }
+          100% {
+            transform: translateX(-50%);
+          }
+        }
+      `}</style>
     </section>
   );
 };

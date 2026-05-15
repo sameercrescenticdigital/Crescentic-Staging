@@ -69,6 +69,12 @@ export default function BlogSlider() {
       link: "/services#ai-solutions",
       desc: `AI-powered tools, seamless workflows and real-time insights. Our AI solutions use Generative AI, NLP and Robotic Process Automation to simplify work, boost efficiency and spark innovation across your business.`,
     },
+    {
+      title: "Custom Web Development",
+      img: "/imgs/customwebd.avif",
+      link: "/services/custom-website-development",
+      desc: `Our Custom Web Development Solutions for Enterprises are designed to provide secure, scalable, and responsive websites that cater to large-scale operations, ensuring your business achieves high performance and seamless user engagement.`,
+    },
   ];
 
   return (
