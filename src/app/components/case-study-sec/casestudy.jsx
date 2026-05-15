@@ -1,6 +1,8 @@
 "use client";
 
-import React from "react";
+import { useKeenSlider } from "keen-slider/react";
+import "keen-slider/keen-slider.min.css";
+import { useEffect, useRef } from "react";
 import Link from "next/link";
 import Image from "next/image";
 
@@ -43,6 +45,43 @@ const allCaseStudies = [
 ];
 
 const CasestudyBanner = () => {
+  const [sliderRef, instanceRef] = useKeenSlider({
+    loop: true,
+    mode: "snap",
+    slides: {
+      perView: 3,
+      spacing: 20,
+    },
+    breakpoints: {
+      "(max-width: 1023px)": {
+        slides: {
+          perView: 2,
+          spacing: 15,
+        },
+      },
+      "(max-width: 639px)": {
+        slides: {
+          perView: 1,
+          spacing: 10,
+        },
+      },
+    },
+  });
+
+  const timerRef = useRef(null);
+
+  useEffect(() => {
+    if (instanceRef.current) {
+      timerRef.current = setInterval(() => {
+        instanceRef.current?.next();
+      }, 5000);
+    }
+
+    return () => {
+      if (timerRef.current) clearInterval(timerRef.current);
+    };
+  }, [instanceRef]);
+
   return (
     <section
       className="bg-black py-20 overflow-hidden"
@@ -61,14 +100,10 @@ const CasestudyBanner = () => {
         </div>
       </div>
 
-      <div className="overflow-hidden w-full">
-        <div className="marquee-track flex">
-          {[...allCaseStudies, ...allCaseStudies].map((item, i) => (
-            <div
-              key={`${item.link}-${i}`}
-              className="flex-shrink-0 px-4"
-              style={{ width: "calc(100vw / 3)" }}
-            >
+      <div className="max-w-7xl mx-auto px-4">
+        <div ref={sliderRef} className="keen-slider">
+        {allCaseStudies.map((item, i) => (
+          <div key={`${item.link}-${i}`} className="keen-slider__slide px-4">
             <Image
               src={item.img}
               alt={item.title}
@@ -91,28 +126,9 @@ const CasestudyBanner = () => {
               </Link>
             </div>
           </div>
-          ))}
-        </div>
+        ))}
       </div>
-
-      <style jsx>{`
-        .marquee-track {
-          animation: scrollRTL 40s linear infinite;
-        }
-
-        .marquee-track:hover {
-          animation-play-state: paused;
-        }
-
-        @keyframes scrollRTL {
-          0% {
-            transform: translateX(0);
-          }
-          100% {
-            transform: translateX(-50%);
-          }
-        }
-      `}</style>
+      </div>
     </section>
   );
 };
