@@ -47,13 +47,13 @@ const TestimonialCarousel = ({ bgColor = "bg-white", textColor = "text-black" })
       }
     `}</style>
       <section className={`${bgColor} ${textColor} py-16`}>
-        <div className="max-w-7xl mx-auto px-4">
+        <div className="max-w-7xl mx-auto px-4 md:px-4">
           {/* Main Slider with 2 Carts */}
-          <div ref={mainSliderRef} className="keen-slider h-[480px] max-md:h-auto rounded-lg overflow-hidden">
-            
+          <div ref={mainSliderRef} className="keen-slider md:h-[480px] rounded-lg overflow-hidden">
+
             {/* Cart 1 — Pierre Fabre Case Study */}
-            <div className="keen-slider__slide h-full max-md:h-auto">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start h-full min-w-0">
+            <div className="keen-slider__slide md:h-full">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12 items-start md:h-full min-w-0 md:overflow-y-auto overflow-visible">
 
                 {/* Left — Company Info */}
                 <div data-aos="fade-right">
@@ -78,12 +78,12 @@ const TestimonialCarousel = ({ bgColor = "bg-white", textColor = "text-black" })
                   </p>
 
                   {/* Heading */}
-                  <h2 className="text-3xl md:text-4xl font-bold mb-4 leading-tight">
+                  <h2 className="text-xl sm:text-2xl md:text-4xl font-bold mb-3 leading-tight">
                     10+ Years of Trusted Digital Partnership with Pierre Fabre USA
                   </h2>
 
                   {/* Description */}
-                  <p className="text-base leading-relaxed text-gray-700 mb-6">
+                  <p className="text-sm md:text-base leading-relaxed text-gray-700 mb-4">
                     Pierre Fabre USA is the American subsidiary of the global French healthcare
                     and dermo-cosmetics group founded by Pierre Fabre. In the United States,
                     the company focuses primarily on dermatology-driven skincare and specialty
@@ -91,17 +91,17 @@ const TestimonialCarousel = ({ bgColor = "bg-white", textColor = "text-black" })
                   </p>
 
                   {/* Brand Logos */}
-                  <div className="flex flex-wrap items-center gap-4">
-                    <Image src="/imgs/testimonial/avene.png" alt="Avène" width={90} height={40} loading="lazy" className="object-contain" />
-                    <Image src="/imgs/testimonial/ducray.png" alt="Ducray" width={90} height={40} loading="lazy" className="object-contain" />
-                    <Image src="/imgs/testimonial/Klorane.png" alt="Klorane" width={90} height={40} loading="lazy" className="object-contain" />
-                    <Image src="/imgs/testimonial/Furterer.png" alt="Furterer" width={90} height={40} loading="lazy" className="object-contain" />
+                  <div className="flex flex-wrap items-center gap-2 md:gap-4">
+                    <Image src="/imgs/testimonial/avene.png" alt="Avène" width={70} height={30} loading="lazy" className="object-contain w-[60px] md:w-[90px]" />
+                    <Image src="/imgs/testimonial/ducray.png" alt="Ducray" width={70} height={30} loading="lazy" className="object-contain w-[60px] md:w-[90px]" />
+                    <Image src="/imgs/testimonial/Klorane.png" alt="Klorane" width={70} height={30} loading="lazy" className="object-contain w-[60px] md:w-[90px]" />
+                    <Image src="/imgs/testimonial/Furterer.png" alt="Furterer" width={70} height={30} loading="lazy" className="object-contain w-[60px] md:w-[90px]" />
                   </div>
                 </div>
 
                 {/* Right — Testimonial Card */}
                 <div data-aos="fade-left">
-                  <div className="border border-gray-200 rounded-2xl p-8 shadow-sm">
+                  <div className="border border-gray-200 rounded-2xl p-4 md:p-8 shadow-sm">
                     {/* Stars */}
                     <div className="flex justify-center gap-1 mb-4">
                       {[...Array(5)].map((_, i) => (
@@ -139,10 +139,10 @@ const TestimonialCarousel = ({ bgColor = "bg-white", textColor = "text-black" })
             </div>
 
             {/* Cart 2 — Existing Testimonial Content with Nested Slider */}
-            <div className="keen-slider__slide h-full max-md:h-auto">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start h-full min-w-0">
+            <div className="keen-slider__slide md:h-full">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12 items-start md:h-full min-w-0 md:overflow-y-auto overflow-visible">
                 {/* Left Text */}
-                <div data-aos="fade-right" className="h-full overflow-y-auto">
+                <div data-aos="fade-right" className="md:h-full md:overflow-y-auto overflow-visible">
                   <div className="flex items-center gap-2 mb-3">
                     <Image
                       src="/imgs/testimonial/dot-bullet.png"
@@ -155,7 +155,7 @@ const TestimonialCarousel = ({ bgColor = "bg-white", textColor = "text-black" })
                       What Our Clients Say
                     </h4>
                   </div>
-                  <h2 className="text-4xl md:text-5xl font-bold mb-4">
+                  <h2 className="text-2xl sm:text-3xl md:text-5xl font-bold mb-4">
                     Client Success Is Our Greatest Reward
                   </h2>
                   <p className="text-lg leading-relaxed">
@@ -175,69 +175,64 @@ const TestimonialCarousel = ({ bgColor = "bg-white", textColor = "text-black" })
                   </div>
                 </div>
 
+                
                 {/* Right Nested Person Slider */}
-                <div data-aos="fade-left" className="flex flex-col min-w-0">
-                  <div
-                    ref={sliderRef}
-                    className="keen-slider h-[340px] rounded-lg overflow-hidden max-w-[600px] mx-auto"
-                  >
-                    {[1, 2, 3, 4].map((i) => (
-                      <div
-                        key={i}
-                        className="keen-slider__slide h-full flex justify-center items-center"
-                      >
-                        <div className="px-3 pt-2 pb-1 w-full h-full max-h-full">
-                          <Image
-                            src={`/imgs/testimonial/person-${i}.png`}
-                            alt={`Person ${i}`}
-                            width={100}
-                            loading="lazy"
-                            height={500}
-                            className="max-h-full w-[100%] object-contain border border-black rounded-lg"
-                          />
+                <div data-aos="fade-left" className="flex flex-col min-w-0 pb-0">
+                  <div className="relative">
+                    {/* Left Arrow — sits on top of slider left edge */}
+                    <button
+                      onClick={() => instanceRef.current?.prev()}
+                      className="absolute left-2 top-1/2 -translate-y-1/2 z-10 w-9 h-9 flex items-center justify-center rounded-full bg-gray-500 text-white hover:bg-orange-500 transition md:hidden"
+                    >
+                      <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
+                      </svg>
+                    </button>
+
+                    <div ref={sliderRef} className="keen-slider h-[220px] md:h-[340px] rounded-lg overflow-hidden mx-auto">
+                      {[1, 2, 3, 4].map((i) => (
+                        <div key={i} className="keen-slider__slide h-full flex justify-center items-center">
+                          <div className="px-3 pt-2 pb-1 w-full h-full max-h-full">
+                            <Image
+                              src={`/imgs/testimonial/person-${i}.png`}
+                              alt={`Person ${i}`}
+                              width={100}
+                              loading="lazy"
+                              height={500}
+                              className="max-h-full w-[100%] object-contain border border-black rounded-lg"
+                            />
+                          </div>
                         </div>
-                      </div>
-                    ))}
+                      ))}
+                    </div>
+
+                    {/* Right Arrow — sits on top of slider right edge */}
+                    <button
+                      onClick={() => instanceRef.current?.next()}
+                      className="absolute right-2 top-1/2 -translate-y-1/2 z-10 w-9 h-9 flex items-center justify-center rounded-full bg-gray-500 text-white hover:bg-orange-500 transition md:hidden"
+                    >
+                      <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                      </svg>
+                    </button>
                   </div>
 
-                  {/* Nested Slider Arrows */}
-                  <div className="flex justify-center gap-4 mt-2">
+                  {/* Desktop arrows — below slider, hidden on mobile */}
+                  <div className="hidden md:flex justify-center gap-4 mt-4">
                     <button
                       onClick={() => instanceRef.current?.prev()}
                       className="w-10 h-10 flex items-center justify-center rounded-full bg-gray-500 text-white hover:bg-orange-500 hover:text-white transition"
                     >
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        className="w-5 h-5"
-                        fill="none"
-                        viewBox="0 0 24 24"
-                        stroke="currentColor"
-                      >
-                        <path
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          strokeWidth={2}
-                          d="M15 19l-7-7 7-7"
-                        />
+                      <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
                       </svg>
                     </button>
                     <button
                       onClick={() => instanceRef.current?.next()}
                       className="w-10 h-10 flex items-center justify-center rounded-full bg-gray-500 text-white hover:bg-orange-500 hover:text-white transition"
                     >
-                      <svg
-                        xmlns="http://www.w3.org/2000/svg"
-                        className="w-5 h-5"
-                        fill="none"
-                        viewBox="0 0 24 24"
-                        stroke="currentColor"
-                      >
-                        <path
-                          strokeLinecap="round"
-                          strokeLinejoin="round"
-                          strokeWidth={2}
-                          d="M9 5l7 7-7 7"
-                        />
+                      <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                       </svg>
                     </button>
                   </div>
@@ -247,7 +242,7 @@ const TestimonialCarousel = ({ bgColor = "bg-white", textColor = "text-black" })
           </div>
 
           {/* Main Slider Arrows */}
-          <div className="flex justify-center gap-4 mt-8">
+          <div className="flex justify-center gap-4 mt-2 md:mt-8">
             <button
               onClick={() => {
                 if (mainCurrentSlide > 0) {
@@ -255,8 +250,8 @@ const TestimonialCarousel = ({ bgColor = "bg-white", textColor = "text-black" })
                 }
               }}
               className={`w-10 h-10 flex items-center justify-center rounded-full transition ${mainCurrentSlide === 0
-                  ? "bg-gray-300 text-gray-400 cursor-not-allowed"
-                  : "bg-gray-500 text-white hover:bg-orange-500 hover:text-white"
+                ? "bg-gray-300 text-gray-400 cursor-not-allowed"
+                : "bg-gray-500 text-white hover:bg-orange-500 hover:text-white"
                 }`}
             >
               <svg
@@ -281,8 +276,8 @@ const TestimonialCarousel = ({ bgColor = "bg-white", textColor = "text-black" })
                 }
               }}
               className={`w-10 h-10 flex items-center justify-center rounded-full transition ${mainCurrentSlide === 1
-                  ? "bg-gray-300 text-gray-400 cursor-not-allowed"
-                  : "bg-gray-500 text-white hover:bg-orange-500 hover:text-white"
+                ? "bg-gray-300 text-gray-400 cursor-not-allowed"
+                : "bg-gray-500 text-white hover:bg-orange-500 hover:text-white"
                 }`}
             >
               <svg
