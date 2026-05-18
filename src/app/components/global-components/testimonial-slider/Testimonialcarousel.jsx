@@ -21,40 +21,122 @@ const TestimonialCarousel = ({ bgColor = "bg-white", textColor = "text-black" })
 
   const [mainCurrentSlide, setMainCurrentSlide] = useState(0);
   const [mainSliderRef, mainInstanceRef] = useKeenSlider({
-  loop: false,
-  drag: false,
-  slides: {
-    perView: 1,
-    spacing: 0,
-  },
-  slideChanged(slider) {
-    setMainCurrentSlide(slider.track.details.rel);
-  },
-  animationEnded(slider) {
-    if (slider.track.details.rel === 1) {
-      instanceRef.current?.update();
-    }
-  },
-});
+    loop: false,
+    drag: false,
+    slides: {
+      perView: 1,
+      spacing: 0,
+    },
+    slideChanged(slider) {
+      setMainCurrentSlide(slider.track.details.rel);
+    },
+    animationEnded(slider) {
+      if (slider.track.details.rel === 1) {
+        instanceRef.current?.update();
+      }
+    },
+  });
 
-  
+
 
   return (
     <>
-    <style jsx>{`
+      <style jsx>{`
       .keen-slider__slide {
         height: 100% !important;
       }
     `}</style>
-    <section className={`${bgColor} ${textColor} py-16`}>
-      <div className="max-w-7xl mx-auto px-4">
-        {/* Main Slider with 2 Carts */}
-        <div ref={mainSliderRef} className="keen-slider h-[480px] max-md:h-auto rounded-lg overflow-hidden">
-          {/* Cart 1 — Outline Placeholder */}
-          <div className="keen-slider__slide h-full max-md:h-auto">
-            <div className="border-2 border-dashed border-gray-300 rounded-2xl h-full p-8 flex items-center justify-center">
+      <section className={`${bgColor} ${textColor} py-16`}>
+        <div className="max-w-7xl mx-auto px-4">
+          {/* Main Slider with 2 Carts */}
+          <div ref={mainSliderRef} className="keen-slider h-[480px] max-md:h-auto rounded-lg overflow-hidden">
+            
+            {/* Cart 1 — Pierre Fabre Case Study */}
+            <div className="keen-slider__slide h-full max-md:h-auto">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-start h-full min-w-0">
+
+                {/* Left — Company Info */}
+                <div data-aos="fade-right">
+                  {/* Pierre Fabre Logo */}
+                  <div className="flex items-center gap-3 mb-4">
+                    <Image
+                      src="/imgs/testimonial/PF.png"
+                      alt="Pierre Fabre"
+                      width={40}
+                      height={40}
+                      loading="lazy"
+                      className="object-contain"
+                    />
+                  </div>
+
+                  {/* Tag */}
+                  <p className="text-xs tracking-widest uppercase text-gray-800 mb-1 text-[9px]">
+                    Laboratoires
+                  </p>
+                  <p className="text-xs font-bold tracking-widest uppercase text-gray-700 mb-2">
+                    Long-Term Partnership
+                  </p>
+
+                  {/* Heading */}
+                  <h2 className="text-3xl md:text-4xl font-bold mb-4 leading-tight">
+                    10+ Years of Trusted Digital Partnership with Pierre Fabre USA
+                  </h2>
+
+                  {/* Description */}
+                  <p className="text-base leading-relaxed text-gray-700 mb-6">
+                    Pierre Fabre USA is the American subsidiary of the global French healthcare
+                    and dermo-cosmetics group founded by Pierre Fabre. In the United States,
+                    the company focuses primarily on dermatology-driven skincare and specialty
+                    pharmaceuticals, bringing science-backed French formulations to the U.S. market.
+                  </p>
+
+                  {/* Brand Logos */}
+                  <div className="flex flex-wrap items-center gap-4">
+                    <Image src="/imgs/testimonial/avene.png" alt="Avène" width={90} height={40} loading="lazy" className="object-contain" />
+                    <Image src="/imgs/testimonial/ducray.png" alt="Ducray" width={90} height={40} loading="lazy" className="object-contain" />
+                    <Image src="/imgs/testimonial/Klorane.png" alt="Klorane" width={90} height={40} loading="lazy" className="object-contain" />
+                    <Image src="/imgs/testimonial/Furterer.png" alt="Furterer" width={90} height={40} loading="lazy" className="object-contain" />
+                  </div>
+                </div>
+
+                {/* Right — Testimonial Card */}
+                <div data-aos="fade-left">
+                  <div className="border border-gray-200 rounded-2xl p-8 shadow-sm">
+                    {/* Stars */}
+                    <div className="flex justify-center gap-1 mb-4">
+                      {[...Array(5)].map((_, i) => (
+                        <svg key={i} className="w-6 h-6 text-orange-500 fill-orange-500" viewBox="0 0 20 20">
+                          <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                        </svg>
+                      ))}
+                    </div>
+
+                    {/* Quote */}
+                    <p className="text-center text-gray-700 text-base leading-relaxed mb-6">
+                      Thanks to Crescentic Digital&apos;s efforts, the client has grown and maintained
+                      a high-converting eight-figure DTC and B2B e-commerce business with no meaningful
+                      downtime over ten years. Crescentic Digital communicates clearly and is proactive.
+                      The team&apos;s technical expertise is commendable.
+                    </p>
+
+                    {/* Person */}
+                    <div className="flex flex-col items-center gap-2">
+                      <Image
+                        src="/imgs/testimonial/JF.png"
+                        alt="Jeffrey Petrosillo"
+                        width={64}
+                        height={64}
+                        loading="lazy"
+                        className="rounded-full object-cover w-16 h-16 border-2 border-gray-200"
+                      />
+                      <p className="font-bold text-gray-900">Jeffrey Petrosillo</p>
+                      <p className="text-sm text-gray-500">CCO E-Commerce, Pierre Fabre</p>
+                    </div>
+                  </div>
+                </div>
+
+              </div>
             </div>
-          </div>
 
             {/* Cart 2 — Existing Testimonial Content with Nested Slider */}
             <div className="keen-slider__slide h-full max-md:h-auto">
@@ -164,65 +246,63 @@ const TestimonialCarousel = ({ bgColor = "bg-white", textColor = "text-black" })
             </div>
           </div>
 
-        {/* Main Slider Arrows */}
-        <div className="flex justify-center gap-4 mt-8">
-          <button
-            onClick={() => {
-              if (mainCurrentSlide > 0) {
-                mainInstanceRef.current?.prev();
-              }
-            }}
-            className={`w-10 h-10 flex items-center justify-center rounded-full transition ${
-              mainCurrentSlide === 0
-                ? "bg-gray-300 text-gray-400 cursor-not-allowed"
-                : "bg-gray-500 text-white hover:bg-orange-500 hover:text-white"
-            }`}
-          >
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              className="w-5 h-5"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
+          {/* Main Slider Arrows */}
+          <div className="flex justify-center gap-4 mt-8">
+            <button
+              onClick={() => {
+                if (mainCurrentSlide > 0) {
+                  mainInstanceRef.current?.prev();
+                }
+              }}
+              className={`w-10 h-10 flex items-center justify-center rounded-full transition ${mainCurrentSlide === 0
+                  ? "bg-gray-300 text-gray-400 cursor-not-allowed"
+                  : "bg-gray-500 text-white hover:bg-orange-500 hover:text-white"
+                }`}
             >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M15 19l-7-7 7-7"
-              />
-            </svg>
-          </button>
-          <button
-            onClick={() => {
-              if (mainCurrentSlide < 1) {
-                mainInstanceRef.current?.next();
-              }
-            }}
-            className={`w-10 h-10 flex items-center justify-center rounded-full transition ${
-              mainCurrentSlide === 1
-                ? "bg-gray-300 text-gray-400 cursor-not-allowed"
-                : "bg-gray-500 text-white hover:bg-orange-500 hover:text-white"
-            }`}
-          >
-            <svg
-              xmlns="http://www.w3.org/2000/svg"
-              className="w-5 h-5"
-              fill="none"
-              viewBox="0 0 24 24"
-              stroke="currentColor"
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                className="w-5 h-5"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M15 19l-7-7 7-7"
+                />
+              </svg>
+            </button>
+            <button
+              onClick={() => {
+                if (mainCurrentSlide < 1) {
+                  mainInstanceRef.current?.next();
+                }
+              }}
+              className={`w-10 h-10 flex items-center justify-center rounded-full transition ${mainCurrentSlide === 1
+                  ? "bg-gray-300 text-gray-400 cursor-not-allowed"
+                  : "bg-gray-500 text-white hover:bg-orange-500 hover:text-white"
+                }`}
             >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                strokeWidth={2}
-                d="M9 5l7 7-7 7"
-              />
-            </svg>
-          </button>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                className="w-5 h-5"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M9 5l7 7-7 7"
+                />
+              </svg>
+            </button>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
     </>
   );
 };
