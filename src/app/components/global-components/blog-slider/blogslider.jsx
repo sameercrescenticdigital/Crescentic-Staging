@@ -82,7 +82,7 @@ export default function BlogSlider() {
       className="body-font bg-white bg-no-repeat bg-cover bg-center"
       style={{ backgroundImage: "url('/imgs/curve-bg.png')" }}
     >
-      <div className="container px-5 py-24 mx-auto">
+      <div className="max-w-7xl mx-auto px-4 py-24">
         <h2
           className="text-3xl max-w-4xl mx-auto text-center mb-10 md:text-5xl font-bold text-gray-900"
           data-aos="zoom-in-down"
