@@ -37,7 +37,7 @@ export default function CasestudyPage() {
         subtitle="Case Study"
         industry="Industry: Online Training , Fitness Certification"
         description="We redesigned the ISSA Online website with a strong CRO strategy to improve user flow, clarity, and engagement."
-        imageSrc="/imgs/case-study/Issa-Online-img.png"
+        imageSrc="/imgs/case-study/Issa-title.png"
         ctaText="Contact Us"
         ctaLink="/contact#contact-section"
       />

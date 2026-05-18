@@ -37,7 +37,7 @@ export default function CasestudyPage() {
         subtitle="Case Study"
         industry="Industry: SaaS (Software as a Service) / Fintech"
         description="We Transforming a high-fidelity Figma dashboard into a responsive, high-performance Webflow platform."
-        imageSrc="/imgs/case-study/Tailwind-img.png"
+        imageSrc="/imgs/case-study/Tailwind-title.png"
         ctaText="Contact Us"
         ctaLink="/contact#contact-section"
       />

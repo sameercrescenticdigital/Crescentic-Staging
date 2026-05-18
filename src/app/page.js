@@ -149,7 +149,7 @@ export default function Home() {
             </Link>
             <Link
               href="/services"
-              className="bg-orange-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-transparent hover:border hover:text-orange-600 transition"
+              className=" text-white px-6 py-3 rounded-full font-semibold bg-transparent border hover:text-orange-600 transition"
             >
               See our work
             </Link>

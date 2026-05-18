@@ -37,7 +37,7 @@ export default function CasestudyPage() {
         subtitle="Case Study"
         industry="Industry: E-Commerce (Retail / DTC Brands)"
         description="Custom Extend API Integration for Shopify Plus Bundles for Seamless Shipping Protection."
-        imageSrc="/imgs/case-study/xebec-extend-img.png"
+        imageSrc="/imgs/case-study/xebec-extend-title.png"
         ctaText="Contact Us"
         ctaLink="/contact#contact-section"
       />
