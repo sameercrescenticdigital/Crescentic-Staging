@@ -47,12 +47,12 @@ const TestimonialCarousel = ({ bgColor = "bg-white", textColor = "text-black" })
       }
     `}</style>
       <section className={`${bgColor} ${textColor} py-16`}>
-        <div className="max-w-7xl mx-auto px-4 md:px-4">
+        <div className="max-w-7xl mx-auto px-4 md:px-4 pt-16 pb-24 max-md:pb-0">
           {/* Main Slider with 2 Carts */}
           <div ref={mainSliderRef} className="keen-slider md:h-[480px] rounded-lg overflow-hidden">
 
             {/* Cart 1 — Pierre Fabre Case Study */}
-            <div className="keen-slider__slide md:h-full">
+            <div className="keen-slider__slide md:h-full p-4">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12 items-start md:h-full min-w-0 md:overflow-y-auto overflow-visible">
 
                 {/* Left — Company Info */}
@@ -139,7 +139,7 @@ const TestimonialCarousel = ({ bgColor = "bg-white", textColor = "text-black" })
             </div>
 
             {/* Cart 2 — Existing Testimonial Content with Nested Slider */}
-            <div className="keen-slider__slide md:h-full">
+            <div className="keen-slider__slide md:h-full p-4">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12 items-start md:h-full min-w-0 md:overflow-y-auto overflow-visible">
                 {/* Left Text */}
                 <div data-aos="fade-right" className="md:h-full md:overflow-y-auto overflow-visible">

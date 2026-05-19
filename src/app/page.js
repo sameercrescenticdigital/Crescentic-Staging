@@ -157,7 +157,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="relative z-20 pt-16 pb-10 text-center">
+      <section className="relative z-20 pt-10 pb-6 text-center">
         <h2 className="text-3xl md:text-4xl font-bold mb-4">Our Client</h2>
         <p className="text-lg md:text-xl max-w-2xl mx-auto text-gray-600">
           Trusted by $10M+ brands with high-performance ecommerce solutions.
