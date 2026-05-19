@@ -4,6 +4,20 @@ import Link from "next/link";
 import Image from "next/image";
 import { MapPin, Phone, Mail } from "lucide-react";
 
+const UpworkIcon = () => (
+  <svg viewBox="0 0 32 32" className="w-8 h-8" fill="white">
+    <circle cx="16" cy="16" r="14" fill="#14A800" />
+    <path d="M22.5 11.5a3.5 3.5 0 0 0-3.5 3.5v1.5h-1V11h-1.5v5.5a2 2 0 0 1-4 0V11H11v5.5a3.5 3.5 0 0 0 7 0v-1.5a2 2 0 0 1 4 0v5H23.5v-5a3.5 3.5 0 0 0-1-2.5Z" />
+  </svg>
+)
+
+const ClutchIcon = () => (
+  <svg viewBox="0 0 32 32" className="w-8 h-8" fill="white">
+    <circle cx="16" cy="16" r="14" fill="#FF5A00" />
+    <path d="M20.5 11h-9v10h9v-3.5h-5.5v-3h5.5V11Z" />
+  </svg>
+)
+
 const addresses = [
   {
     icon: <MapPin size={20} className="text-primary mt-1" />,
@@ -58,14 +72,14 @@ const socialLinks = [
     alt: "LinkedIn",
   },
   {
-    href: "https://www.behance.net/CrescenticDigital",
-    img: "/imgs/contact2.png",
-    alt: "Behance",
+    href: "https://www.upwork.com/freelancers/saliksaeedahmed",
+    img: "/imgs/contact8.png",
+    alt: "Upwork",
   },
   {
-    href: "https://www.pinterest.com/crescentic_digital",
-    img: "/imgs/contact6.png",
-    alt: "Pinterest",
+    href: "https://clutch.co/profile/crescentic-digital#review-367696",
+    img: "/imgs/contact9.png",
+    alt: "Clutch",
   },
 ];
 
@@ -150,7 +164,7 @@ export default function Footer() {
                   rel="noopener noreferrer"
                   className="hover:bg-orange-600 rounded-full transition"
                 >
-                  <Image width={32} height={32} src={s.img} alt={s.alt} />
+                  {s.icon ? s.icon : <Image width={32} height={32} src={s.img} alt={s.alt} />}
                 </Link>
               ))}
             </div>
