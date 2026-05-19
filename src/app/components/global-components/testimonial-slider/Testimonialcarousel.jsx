@@ -47,7 +47,7 @@ const TestimonialCarousel = ({ bgColor = "bg-white", textColor = "text-black" })
       }
     `}</style>
       <section className={`${bgColor} ${textColor} py-16`}>
-        <div className="max-w-7xl mx-auto px-4 md:px-4 pt-16 pb-24 max-md:pb-0">
+        <div className="max-w-7xl mx-auto px-4 md:px-4 pt-10 pb-16 max-md:pb-0">
           {/* Main Slider with 2 Carts */}
           <div ref={mainSliderRef} className="keen-slider md:h-[480px] rounded-lg overflow-hidden">
 
@@ -101,18 +101,18 @@ const TestimonialCarousel = ({ bgColor = "bg-white", textColor = "text-black" })
 
                 {/* Right — Testimonial Card */}
                 <div data-aos="fade-left">
-                  <div className="border border-gray-200 rounded-2xl p-4 md:p-8 shadow-sm">
+                  <div className="border border-gray-200 rounded-2xl p-1.5 md:p-8 shadow-sm">
                     {/* Stars */}
-                    <div className="flex justify-center gap-1 mb-4">
+                    <div className="flex justify-center max-md:gap-0.5 max-md:mb-2 gap-1 mb-4">
                       {[...Array(5)].map((_, i) => (
-                        <svg key={i} className="w-6 h-6 text-orange-500 fill-orange-500" viewBox="0 0 20 20">
+                        <svg key={i} className="w-6 h-6 max-md:w-3.5 max-md:h-3.5 text-orange-500 fill-orange-500" viewBox="0 0 20 20">
                           <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
                         </svg>
                       ))}
                     </div>
 
                     {/* Quote */}
-                    <p className="text-center text-gray-700 text-base leading-relaxed mb-6">
+                    <p className="text-center text-gray-700 max-md:text-xs text-base leading-relaxed max-md:mb-3 mb-6">
                       Thanks to Crescentic Digital&apos;s efforts, the client has grown and maintained
                       a high-converting eight-figure DTC and B2B e-commerce business with no meaningful
                       downtime over ten years. Crescentic Digital communicates clearly and is proactive.
@@ -120,17 +120,17 @@ const TestimonialCarousel = ({ bgColor = "bg-white", textColor = "text-black" })
                     </p>
 
                     {/* Person */}
-                    <div className="flex flex-col items-center gap-2">
+                    <div className="flex flex-col items-center max-md:gap-1 gap-2">
                       <Image
                         src="/imgs/testimonial/JF.png"
                         alt="Jeffrey Petrosillo"
                         width={64}
                         height={64}
                         loading="lazy"
-                        className="rounded-full object-cover w-16 h-16 border-2 border-gray-200"
+                        className="rounded-full object-cover max-md:w-10 max-md:h-10 w-16 h-16 border-2 border-gray-200"
                       />
-                      <p className="font-bold text-gray-900">Jeffrey Petrosillo</p>
-                      <p className="text-sm text-gray-500">CCO E-Commerce, Pierre Fabre</p>
+                      <p className="max-md:text-xs font-bold text-gray-900">Jeffrey Petrosillo</p>
+                      <p className="max-md:text-xs text-sm text-gray-500">CCO E-Commerce, Pierre Fabre</p>
                     </div>
                   </div>
                 </div>
