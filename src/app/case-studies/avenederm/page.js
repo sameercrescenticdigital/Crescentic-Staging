@@ -2,7 +2,7 @@ import HeroCaseBanner from "@/app/components/global-components/hero-case-banner/
 import React from "react";
 import OrangeBar2 from "@/app/components/global-components/orange-bar2/orangebar2";
 import Image from "next/image";
-import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
+
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
 
@@ -175,7 +175,74 @@ export default function CasestudyPage() {
         </section>
       </>
       <OrangeBar2 counters={customCounters} />
-      <TestimonialCarousel bgColor="bg-black" textColor="text-white" />
+      <section className="bg-black text-white py-16">
+        <div className="max-w-7xl mx-auto px-4 md:px-4 pt-10 pb-16 max-md:pb-0">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12 items-start">
+            <div data-aos="fade-right">
+              <div className="flex items-center gap-3 mb-4">
+                <Image
+                  src="/imgs/testimonial/PF.png"
+                  alt="Pierre Fabre"
+                  width={40}
+                  height={40}
+                  loading="lazy"
+                  className="object-contain"
+                />
+              </div>
+              <p className="text-xs tracking-widest uppercase text-white mb-1 text-[9px]">
+                Laboratoires
+              </p>
+              <p className="text-xs font-bold tracking-widest uppercase text-white mb-2">
+                Long-Term Partnership
+              </p>
+              <h2 className="text-xl sm:text-2xl md:text-4xl font-bold mb-3 leading-tight">
+                10+ Years of Trusted Digital Partnership with Pierre Fabre USA
+              </h2>
+              <p className="text-sm md:text-base leading-relaxed text-white mb-4">
+                Pierre Fabre USA is the American subsidiary of the global French healthcare
+                and dermo-cosmetics group founded by Pierre Fabre. In the United States,
+                the company focuses primarily on dermatology-driven skincare and specialty
+                pharmaceuticals, bringing science-backed French formulations to the U.S. market.
+              </p>
+              <div className="flex flex-wrap items-center gap-2 md:gap-4">
+                <Image src="/imgs/testimonial/avene.png" alt="Avène" width={70} height={30} loading="lazy" className="object-contain w-[60px] md:w-[90px]" />
+                <Image src="/imgs/testimonial/ducray.png" alt="Ducray" width={70} height={30} loading="lazy" className="object-contain w-[60px] md:w-[90px]" />
+                <Image src="/imgs/testimonial/Klorane.png" alt="Klorane" width={70} height={30} loading="lazy" className="object-contain w-[60px] md:w-[90px]" />
+                <Image src="/imgs/testimonial/Furterer.png" alt="Furterer" width={70} height={30} loading="lazy" className="object-contain w-[60px] md:w-[90px] brightness-125 saturate-150" />
+              </div>
+            </div>
+            <div data-aos="fade-left">
+              <div className="border border-gray-200 rounded-2xl p-1.5 md:p-8 shadow-sm">
+                <div className="flex justify-center max-md:gap-0.5 max-md:mb-2 gap-1 mb-4">
+                  {[...Array(5)].map((_, i) => (
+                    <svg key={i} className="w-6 h-6 max-md:w-3.5 max-md:h-3.5 text-orange-500 fill-orange-500" viewBox="0 0 20 20">
+                      <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
+                    </svg>
+                  ))}
+                </div>
+                <p className="text-center text-white max-md:text-xs text-base leading-relaxed max-md:mb-3 mb-6">
+                  Thanks to Crescentic Digital&apos;s efforts, the client has grown and maintained
+                  a high-converting eight-figure DTC and B2B e-commerce business with no meaningful
+                  downtime over ten years. Crescentic Digital communicates clearly and is proactive.
+                  The team&apos;s technical expertise is commendable.
+                </p>
+                <div className="flex flex-col items-center max-md:gap-1 gap-2">
+                  <Image
+                    src="/imgs/testimonial/JF.png"
+                    alt="Jeffrey Petrosillo"
+                    width={64}
+                    height={64}
+                    loading="lazy"
+                    className="rounded-full object-cover max-md:w-10 max-md:h-10 w-16 h-16 border-2 border-gray-200"
+                  />
+                  <p className="max-md:text-xs font-bold text-white">Jeffrey Petrosillo</p>
+                  <p className="max-md:text-xs text-sm text-white">CCO E-Commerce, Pierre Fabre</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
       <BlogCards />
       <Contactsec />
     </>

@@ -1,7 +1,7 @@
 import HeroCaseBanner from "@/app/components/global-components/hero-case-banner/herobanner";
 import React from "react";
 import OrangeBar2 from "@/app/components/global-components/orange-bar2/orangebar2";
-import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
+import Testimonials from "@/app/components/global-components/Testimonials/Testimonials";
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
 import Image from "next/image";
@@ -182,7 +182,7 @@ export default function CasestudyPage() {
         </section>
       </>
       <OrangeBar2 counters={customCounters} />
-      <TestimonialCarousel bgColor="bg-black" textColor="text-white" />
+      <Testimonials bgColor="bg-black" textColor="text-white" imgSrc="/imgs/testimonial/person-10.png" />
       <BlogCards />
       <Contactsec />
     </>
