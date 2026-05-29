@@ -142,13 +142,13 @@ export default function Home() {
 
           <div className="flex gap-4">
             <Link
-              href="/contact"
+              href="https://calendly.com/crescenticdigital/30min"
               className="bg-orange-600 text-white px-6 py-3 rounded-full font-semibold border border-transparent hover:bg-transparent hover:border-white hover:text-orange-600 transition"
             >
               Schedule a call
             </Link>
             <Link
-              href="/services"
+              href="/case-studies"
               className=" text-white px-6 py-3 rounded-full font-semibold bg-transparent border hover:text-orange-600 transition"
             >
               See our work
