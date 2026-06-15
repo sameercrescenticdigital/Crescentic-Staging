@@ -646,6 +646,12 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-125.png",
       link: "/blog/the-essential-guide-to-implementing-ai-cybersecurity-strategies",
     },
+    {
+      title:
+        "Improve Website Authority With Technical SEO Strategies",
+      img: "/imgs/blog/card-126.png",
+      link: "/blog/improve-website-authority-with-technical-seo-strategies",
+    },
     //  {
     //   title:
     //     "Building High Performance Websites Using Modern React Frameworks",
