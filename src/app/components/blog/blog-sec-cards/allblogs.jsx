@@ -652,6 +652,18 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-126.png",
       link: "/blog/improve-website-authority-with-technical-seo-strategies",
     },
+    {
+      title:
+        "Web Security Best Practices: Protecting Modern Websites from Cyber Threats",
+      img: "/imgs/blog/card-127.png",
+      link: "/blog/web-security-best-practices-protecting-modern-websites-from-cyber-threats",
+    },
+     {
+      title:
+        "Modern Frontend Frameworks: React vs Vue vs Angular",
+      img: "/imgs/blog/card-128.png",
+      link: "/blog/modern-frontend-frameworks-react-vs-vue-vs-angular",
+    },
     //  {
     //   title:
     //     "Building High Performance Websites Using Modern React Frameworks",
