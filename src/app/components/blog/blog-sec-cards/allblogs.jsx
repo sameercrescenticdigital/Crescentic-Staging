@@ -664,6 +664,36 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-128.png",
       link: "/blog/modern-frontend-frameworks-react-vs-vue-vs-angular",
     },
+     {
+      title:
+        "API Gateway Architecture for Modern Web Applications",
+      img: "/imgs/blog/card-129.png",
+      link: "/blog/api-gateway-architecture-for-modern-web-applications",
+    },
+    {
+      title:
+        "Frontend Architecture: Folder Structure, Patterns, and Best Practices for Scalable Web Applications",
+      img: "/imgs/blog/card-130.png",
+      link: "/blog/frontend-architecture-folder-structure-patterns-and-best-practices-for-scalable-web-applications",
+    },
+     {
+      title:
+        "Web Performance Engineering: Beyond Core Web Vitals Optimization",
+      img: "/imgs/blog/card-131.png",
+      link: "/blog/web-performance-engineering-beyond-core-web-vitals-optimization",
+    },
+         {
+      title:
+        "Authentication Systems in Modern Web Apps: JWT, OAuth, Session Management",
+      img: "/imgs/blog/card-133.png",
+      link: "/blog/authentication-systems-in-modern-web-apps-JWT-oauth-session-management",
+    },
+             {
+      title:
+        "Building Multi-Tenant SaaS Applications: Architecture and Scalability",
+      img: "/imgs/blog/card-134.png",
+      link: "/blog/building-multi-tenant-saas-applications-architecture-and-scalability",
+    },
     //  {
     //   title:
     //     "Building High Performance Websites Using Modern React Frameworks",
