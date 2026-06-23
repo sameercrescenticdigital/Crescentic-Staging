@@ -664,6 +664,66 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-128.png",
       link: "/blog/modern-frontend-frameworks-react-vs-vue-vs-angular",
     },
+     {
+      title:
+        "API Gateway Architecture for Modern Web Applications",
+      img: "/imgs/blog/card-129.png",
+      link: "/blog/api-gateway-architecture-for-modern-web-applications",
+    },
+    {
+      title:
+        "Frontend Architecture: Folder Structure, Patterns, and Best Practices for Scalable Web Applications",
+      img: "/imgs/blog/card-130.png",
+      link: "/blog/frontend-architecture-folder-structure-patterns-and-best-practices-for-scalable-web-applications",
+    },
+     {
+      title:
+        "Web Performance Engineering: Beyond Core Web Vitals Optimization",
+      img: "/imgs/blog/card-131.png",
+      link: "/blog/web-performance-engineering-beyond-core-web-vitals-optimization",
+    },
+         {
+      title:
+        "Authentication Systems in Modern Web Apps: JWT, OAuth, Session Management",
+      img: "/imgs/blog/card-133.png",
+      link: "/blog/authentication-systems-in-modern-web-apps-JWT-oauth-session-management",
+    },
+             {
+      title:
+        "Building Multi-Tenant SaaS Applications: Architecture and Scalability",
+      img: "/imgs/blog/card-134.png",
+      link: "/blog/building-multi-tenant-saas-applications-architecture-and-scalability",
+    },
+                 {
+      title:
+        "The Benefits of Responsive Web Design for User Experience and SEO",
+      img: "/imgs/blog/card-135.jpg",
+      link: "/blog/the-benefits-of-responsive-web-design-for-user-experience-and-seo",
+    },
+                     {
+      title:
+        "Interactive Web Animation Increases User Engagement and Retention",
+      img: "/imgs/blog/card-136.jpg",
+      link: "/blog/interactive-web-animation-increases-user-engagement-and-retention",
+    },
+                         {
+      title:
+        "Mobile First Development Improves global search rankings",
+      img: "/imgs/blog/card-137.jpg",
+      link: "/blog/mobile-first-development-improves-global-search-rankings",
+    },
+                             {
+      title:
+        "Why Businesses Should Use Custom Web Development Instead of Website Templates",
+      img: "/imgs/blog/card-138.png",
+      link: "/blog/why-businesses-should-use-custom-web-development-instead-of-website-templates",
+    },
+                                 {
+      title:
+        "Important Web Security Protocols To Safeguard User Information",
+      img: "/imgs/blog/card-139.png",
+      link: "/blog/important-web-security-protocols-to-safeguard-user-information",
+    },
     //  {
     //   title:
     //     "Building High Performance Websites Using Modern React Frameworks",
