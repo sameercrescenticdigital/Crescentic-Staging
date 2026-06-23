@@ -694,6 +694,36 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-134.png",
       link: "/blog/building-multi-tenant-saas-applications-architecture-and-scalability",
     },
+                 {
+      title:
+        "The Benefits of Responsive Web Design for User Experience and SEO",
+      img: "/imgs/blog/card-135.jpg",
+      link: "/blog/the-benefits-of-responsive-web-design-for-user-experience-and-seo",
+    },
+                     {
+      title:
+        "Interactive Web Animation Increases User Engagement and Retention",
+      img: "/imgs/blog/card-136.jpg",
+      link: "/blog/interactive-web-animation-increases-user-engagement-and-retention",
+    },
+                         {
+      title:
+        "Mobile First Development Improves global search rankings",
+      img: "/imgs/blog/card-137.jpg",
+      link: "/blog/mobile-first-development-improves-global-search-rankings",
+    },
+                             {
+      title:
+        "Why Businesses Should Use Custom Web Development Instead of Website Templates",
+      img: "/imgs/blog/card-138.png",
+      link: "/blog/why-businesses-should-use-custom-web-development-instead-of-website-templates",
+    },
+                                 {
+      title:
+        "Important Web Security Protocols To Safeguard User Information",
+      img: "/imgs/blog/card-139.png",
+      link: "/blog/important-web-security-protocols-to-safeguard-user-information",
+    },
     //  {
     //   title:
     //     "Building High Performance Websites Using Modern React Frameworks",
