@@ -581,14 +581,12 @@ const BlogGridSection = () => {
       link: "/blog/unlock-shopify-development-sales-boosting-secrets",
     },
     {
-      title:
-        "Why Choose Magento for Your E-commerce Store?",
+      title: "Why Choose Magento for Your E-commerce Store?",
       img: "/imgs/blog/card-115.png",
       link: "/blog/why-choose-magento-for-your-e-commerce-store",
     },
     {
-      title:
-        " AI for Businesses: What It Is and Why It Matters Today",
+      title: " AI for Businesses: What It Is and Why It Matters Today",
       img: "/imgs/blog/card-116.png",
       link: "/blog/ai-for-businesses-importance-benefits-use-cases-&-its-future",
     },
@@ -599,32 +597,27 @@ const BlogGridSection = () => {
       link: "/blog/building-end-to-end-intelligent-workflows-with-ai-automation-systems",
     },
     {
-      title:
-        "The Rise of Agentic AI: Beyond Chatbots",
+      title: "The Rise of Agentic AI: Beyond Chatbots",
       img: "/imgs/blog/card-118.png",
       link: "/blog/the-rise-of-agentic-ai-beyond-chatbots",
     },
-     {
-      title:
-        "AI Ethics: Who Is Responsible for Machine Bias?",
+    {
+      title: "AI Ethics: Who Is Responsible for Machine Bias?",
       img: "/imgs/blog/card-119.png",
       link: "/blog/ai-ethics-who-is-responsible-for-machine-bias",
     },
     {
-      title:
-        "How AI Models Work: From Data to Decision-Making",
+      title: "How AI Models Work: From Data to Decision-Making",
       img: "/imgs/blog/card-120.png",
       link: "/blog/how-ai-models-work-from-data-to-decision-making",
     },
     {
-      title:
-        "The Power of Edge AI: Fast Intelligence Without Internet",
+      title: "The Power of Edge AI: Fast Intelligence Without Internet",
       img: "/imgs/blog/card-121.png",
       link: "/blog/the-power-of-edge-ai-fast-intelligence-without-internet",
     },
     {
-      title:
-        "Algorithmic Consumption: Smart AI Is Buying Your Groceries",
+      title: "Algorithmic Consumption: Smart AI Is Buying Your Groceries",
       img: "/imgs/blog/card-122.png",
       link: "/blog/algorithmic-consumption-smart-ai-is-buying-your-groceries",
     },
@@ -635,20 +628,17 @@ const BlogGridSection = () => {
       link: "/blog/vector-databases-and-embeddings-powering-modern-ai-search-systems",
     },
     {
-      title:
-        "The Rise Of Multimodal AI: Seeing And Hearing",
+      title: "The Rise Of Multimodal AI: Seeing And Hearing",
       img: "/imgs/blog/card-124.png",
       link: "/blog/the-rise-of-multimodal-ai-seeing-and-hearing",
     },
     {
-      title:
-        "The Essential Guide To Implementing AI Cybersecurity Strategies",
+      title: "The Essential Guide To Implementing AI Cybersecurity Strategies",
       img: "/imgs/blog/card-125.png",
       link: "/blog/the-essential-guide-to-implementing-ai-cybersecurity-strategies",
     },
     {
-      title:
-        "Improve Website Authority With Technical SEO Strategies",
+      title: "Improve Website Authority With Technical SEO Strategies",
       img: "/imgs/blog/card-126.png",
       link: "/blog/improve-website-authority-with-technical-seo-strategies",
     },
@@ -658,15 +648,13 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-127.png",
       link: "/blog/web-security-best-practices-protecting-modern-websites-from-cyber-threats",
     },
-     {
-      title:
-        "Modern Frontend Frameworks: React vs Vue vs Angular",
+    {
+      title: "Modern Frontend Frameworks: React vs Vue vs Angular",
       img: "/imgs/blog/card-128.png",
       link: "/blog/modern-frontend-frameworks-react-vs-vue-vs-angular",
     },
-     {
-      title:
-        "API Gateway Architecture for Modern Web Applications",
+    {
+      title: "API Gateway Architecture for Modern Web Applications",
       img: "/imgs/blog/card-129.png",
       link: "/blog/api-gateway-architecture-for-modern-web-applications",
     },
@@ -676,53 +664,65 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-130.png",
       link: "/blog/frontend-architecture-folder-structure-patterns-and-best-practices-for-scalable-web-applications",
     },
-     {
-      title:
-        "Web Performance Engineering: Beyond Core Web Vitals Optimization",
+    {
+      title: "Web Performance Engineering: Beyond Core Web Vitals Optimization",
       img: "/imgs/blog/card-131.png",
       link: "/blog/web-performance-engineering-beyond-core-web-vitals-optimization",
     },
-         {
+    {
       title:
         "Authentication Systems in Modern Web Apps: JWT, OAuth, Session Management",
       img: "/imgs/blog/card-133.png",
       link: "/blog/authentication-systems-in-modern-web-apps-JWT-oauth-session-management",
     },
-             {
+    {
       title:
         "Building Multi-Tenant SaaS Applications: Architecture and Scalability",
       img: "/imgs/blog/card-134.png",
       link: "/blog/building-multi-tenant-saas-applications-architecture-and-scalability",
     },
-                 {
+    {
       title:
         "The Benefits of Responsive Web Design for User Experience and SEO",
       img: "/imgs/blog/card-135.jpg",
       link: "/blog/the-benefits-of-responsive-web-design-for-user-experience-and-seo",
     },
-                     {
+    {
       title:
         "Interactive Web Animation Increases User Engagement and Retention",
       img: "/imgs/blog/card-136.jpg",
       link: "/blog/interactive-web-animation-increases-user-engagement-and-retention",
     },
-                         {
-      title:
-        "Mobile First Development Improves global search rankings",
+    {
+      title: "Mobile First Development Improves global search rankings",
       img: "/imgs/blog/card-137.jpg",
       link: "/blog/mobile-first-development-improves-global-search-rankings",
     },
-                             {
+    {
       title:
         "Why Businesses Should Use Custom Web Development Instead of Website Templates",
       img: "/imgs/blog/card-138.png",
       link: "/blog/why-businesses-should-use-custom-web-development-instead-of-website-templates",
     },
-                                 {
-      title:
-        "Important Web Security Protocols To Safeguard User Information",
+    {
+      title: "Important Web Security Protocols To Safeguard User Information",
       img: "/imgs/blog/card-139.png",
       link: "/blog/important-web-security-protocols-to-safeguard-user-information",
+    },
+    {
+      title: "Database Optimization Techniques for High-Traffic Web Applications",
+      img: "/imgs/blog/card-140.png",
+      link: "/blog/database-optimization-techniques-for-high-traffic-web-applications",
+    },
+     {
+      title: "Design Systems in Modern UI/UX: Building Scalable Visual Consistency",
+      img: "/imgs/blog/card-141.png",
+      link: "/blog/design-systems-in-modern-uiux-building-scalable-visual-consistency",
+    },
+    {
+      title: "Typography and Digital Design: Readability Hierarchy and User Experience",
+      img: "/imgs/blog/card-142.png",
+      link: "/blog/typography-and-digital-design-readability-hierarchy-and-user-experience",
     },
     //  {
     //   title:
