@@ -724,6 +724,21 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-142.png",
       link: "/blog/typography-and-digital-design-readability-hierarchy-and-user-experience",
     },
+    {
+      title: "UI/UX Design Principles For High-Converting Digital Products",
+      img: "/imgs/blog/card-143.png",
+      link: "/blog/uiux-design-principles-for-high-converting-digital-products",
+    },
+    {
+      title: "Responsive Design,ui/ux ,Grid Systems,Breakpoints,Typography, Performance Optimization",
+      img: "/imgs/blog/card-144.png",
+      link: "/blog/responsive-design-systems-creating-consistent-experiences-across-devices",
+    },
+    {
+      title: "Designing for cognitive load: simplifying complex user interfaces",
+      img: "/imgs/blog/card-145.png",
+      link: "/blog/designing-for-cognitive-load-simplifying-complex-user-interfaces",
+    },
     //  {
     //   title:
     //     "Building High Performance Websites Using Modern React Frameworks",
