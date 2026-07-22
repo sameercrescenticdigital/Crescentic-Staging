@@ -739,6 +739,31 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-145.png",
       link: "/blog/designing-for-cognitive-load-simplifying-complex-user-interfaces",
     },
+    {
+      title: "Data visualization design: Presenting complex information clearly",
+      img: "/imgs/blog/card-146.png",
+      link: "/blog/data-visualization-design-presenting-complex-information-clearly",
+    },
+    {
+      title: "Interaction Design Principles for Modern Web and Mobile Interfaces",
+      img: "/imgs/blog/card-147.png",
+      link: "/blog/interaction-design-principles-for-modern-web-and-mobile-interfaces",
+    },
+    {
+      title: "Ecommerce Technical SEO: Improving Crawlability and Indexation",
+      img: "/imgs/blog/card-148.png",
+      link: "/blog/ecommerce-technical-seo-improving-crawlability-and-indexation",
+    },
+    {
+      title: "Conversion Rate Optimization (CRO): Data-Driven Strategies for Higher Conversions",
+      img: "/imgs/blog/card-149.png",
+      link: "/blog/conversion-rate-optimization-cro-data-driven-strategies-for-higher-conversions",
+    },
+    {
+      title: " Data Driven Content Marketing: Using Analytics to Guide Content Strategy",
+      img: "/imgs/blog/card-150.png",
+      link: "/blog/data-driven-content-marketing-using-analytics-to-guide-content-strategy",
+    },
     //  {
     //   title:
     //     "Building High Performance Websites Using Modern React Frameworks",
