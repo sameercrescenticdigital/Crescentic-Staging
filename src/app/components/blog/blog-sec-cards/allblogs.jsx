@@ -764,6 +764,11 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-150.png",
       link: "/blog/data-driven-content-marketing-using-analytics-to-guide-content-strategy",
     },
+    {
+      title: " project-management-software-choosing-the-right-tool-for-agile-development",
+      img: "/imgs/blog/card-151.png",
+      link: "/blog/project-management-software-choosing-the-right-tool-for-agile-development",
+    },
     //  {
     //   title:
     //     "Building High Performance Websites Using Modern React Frameworks",
