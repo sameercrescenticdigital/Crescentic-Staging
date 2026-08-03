@@ -765,9 +765,24 @@ const BlogGridSection = () => {
       link: "/blog/data-driven-content-marketing-using-analytics-to-guide-content-strategy",
     },
     {
-      title: " project-management-software-choosing-the-right-tool-for-agile-development",
+      title: " Project Management Software: Choosing the Right Tool for Agile Development",
       img: "/imgs/blog/card-151.png",
       link: "/blog/project-management-software-choosing-the-right-tool-for-agile-development",
+    },
+    {
+      title: " Website Analytics Tools: Measuring User Behavior and Performance",
+      img: "/imgs/blog/card-152.png",
+      link: "/blog/website-analytics-tools-measuring-user-behavior-and-performance",
+    },
+    {
+      title: "Build Scalable Applications Using Cloud Based Software",
+      img: "/imgs/blog/card-153.png",
+      link: "/blog/build-scalable-applications-using-cloud-based-software",
+    },
+    {
+      title:"What Are Low Code and No Code Platforms and How It Accelerates Digital Transformation",
+      img: "/imgs/blog/card-154.png",
+      link: "/blog/what-are-low-code-and-no-code-platforms-and-how-it-accelerates-digital-transformation",
     },
     //  {
     //   title:
