@@ -42,6 +42,21 @@ const allCaseStudies = [
     img: "/imgs/case-study/xebec-extend-img.png",
     link: "/case-studies/xebec-extend",
   },
+  {
+    title: "ThreadMug",
+    img: "/imgs/case-study/thread_mug_cs_slidder.png",
+    link: "/case-studies/threadmug",
+  },
+{
+    title: "Heddels Shop",
+    img: "/imgs/case-study/heddle_cs_thumbnail.png",
+    link: "/case-studies/heddels-shop",
+  },
+  {
+    title: "Olaroma",
+    img: "/imgs/case-study/Olaroma_thumbnail.png",
+    link: "/case-studies/olaroma",
+  },
 ];
 
 const CasestudyBanner = () => {

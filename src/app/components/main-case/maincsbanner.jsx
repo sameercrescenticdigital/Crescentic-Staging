@@ -70,6 +70,24 @@ const CasestudyBanner = () => {
                 img: "/imgs/case-study/xebec-extend-img.png",
                 link: "/case-studies/xebec-extend",
                 alt:"Xebec Extend"
+              },
+              {
+                title: "ThreadMug",
+                img: "/imgs/case-study/thread_mug_cs_slidder.png",
+                link: "/case-studies/threadmug",
+                alt:"ThreadMug"
+              },
+{
+                title: "Heddels Shop",
+                img: "/imgs/case-study/heddle_cs_thumbnail.png",
+                link: "/case-studies/heddels-shop",
+                alt:"Heddels Shop"
+              },
+              {
+                title: "Olaroma",
+                img: "/imgs/case-study/Olaroma_thumbnail.png",
+                link: "/case-studies/olaroma",
+                alt:"Olaroma"
               }
             ].map((item, idx) => (
               <div key={idx} className="lg:mt-5" data-aos="flip-up">
