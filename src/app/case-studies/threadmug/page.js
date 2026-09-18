@@ -53,7 +53,10 @@ export default function CasestudyPage() {
 
               {/* Paragraph 1 */}
               <p className="mt-2 text-base md:text-lg mb-6" data-aos="fade-up">
-                The existing Shopify experience had several opportunities for improvement across navigation, content hierarchy, product discovery, product presentation, trust-building elements, and the overall purchase journey.
+                The existing Shopify experience had several opportunities for
+                improvement across navigation, content hierarchy, product
+                discovery, product presentation, trust-building elements, and
+                the overall purchase journey.
               </p>
 
               {/* Image 1 */}
@@ -68,7 +71,13 @@ export default function CasestudyPage() {
 
               {/* Paragraph 2 */}
               <p className="text-base md:text-lg mb-6" data-aos="fade-up">
-                Users needed to process too much information before understanding what the brand offered and why they should choose a particular product. Important conversion elements were not always positioned where users naturally expected them, while the mobile experience required a more streamlined approach. The challenge was to improve the experience without making the interface feel overly complicated or visually crowded.
+                Users needed to process too much information before
+                understanding what the brand offered and why they should choose
+                a particular product. Important conversion elements were not
+                always positioned where users naturally expected them, while the
+                mobile experience required a more streamlined approach. The
+                challenge was to improve the experience without making the
+                interface feel overly complicated or visually crowded.
               </p>
 
               {/* Two Column Images */}
@@ -92,22 +101,51 @@ export default function CasestudyPage() {
                   />
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
 
-              {/* Results Heading */}
+        {/* Results Section */}
+        <section className="bg-white py-12">
+          <div className="container mx-auto px-4">
+            <div className="w-full text-black">
               <h2
-                className="pt-12 text-3xl md:text-4xl font-bold mb-6"
+                className="text-3xl md:text-4xl font-bold mb-6"
                 data-aos="fade-up"
               >
                 Results
               </h2>
 
-              {/* Results Paragraph */}
-              <p className="text-base md:text-lg mb-5" data-aos="fade-up">
-                The final redesign transformed the Shopify store into a more structured, user-focused, and conversion-oriented e-commerce experience. The project demonstrates how UX design and CRO can work together — using visual design not only to make a website look better, but to help users understand the brand, discover products, build confidence, and move naturally toward purchase. The redesign provides a stronger foundation for future optimization, A/B testing, content improvements, and ongoing conversion growth.
-              </p>
+              <div
+                className="mt-2 space-y-4 text-base md:text-lg leading-relaxed"
+                data-aos="fade-up"
+              >
+                <p>
+                  The redesign focused on creating a clearer relationship
+                  between content, products, and conversion.
+                </p>
+
+                <p>
+                  Instead of treating the website purely as an online store, the
+                  solution uses the brand&apos;s editorial strengths to help
+                  customers make more confident purchasing decisions.
+                </p>
+
+                <p>
+                  The homepage was restructured to create a stronger first
+                  impression while immediately directing users toward relevant
+                  shopping journeys.
+                </p>
+
+                <p>
+                  Each section has a specific purpose within the customer
+                  journey rather than simply filling the page with content.
+                </p>
+              </div>
             </div>
           </div>
         </section>
+
         <OrangeBar2 counters={customCounters} />
 
         <section
@@ -125,14 +163,33 @@ export default function CasestudyPage() {
               </h2>
 
               {/* Paragraph 1 */}
-              <p className="mt-2 text-base md:text-lg mb-4" data-aos="fade-up">
-                To address the UX and conversion challenges, I redesigned the Shopify experience around a clearer customer journey, stronger visual hierarchy, improved product discovery, and conversion-focused interactions. 
-                The solution was built around one core principle: make it easier for users to understand, trust, and purchase the product. I restructured the homepage to immediately communicate the brand's value proposition and guide users toward key shopping actions.
-              </p>
+              <div
+                className="mt-2 space-y-4 text-base md:text-lg leading-relaxed"
+                data-aos="fade-up"
+              >
+                <p>
+                  To address the UX and conversion challenges, I redesigned the
+                  Shopify experience around a clearer customer journey, stronger
+                  visual hierarchy, improved product discovery, and
+                  conversion-focused interactions.
+                </p>
+
+                <p>
+                  The solution was built around one core principle: make it
+                  easier for users to understand, trust, and purchase the
+                  product.
+                </p>
+
+                <p>
+                  I restructured the homepage to immediately communicate the
+                  brand&apos;s value proposition and guide users toward key
+                  shopping actions.
+                </p>
+              </div>
 
               {/* Img */}
               <div
-                className="relative w-full pb-[56.25%] mb-8"
+                className="relative w-full pb-[56.25%] mt-6 mb-8"
                 data-aos="fade-up"
               >
                 <Image

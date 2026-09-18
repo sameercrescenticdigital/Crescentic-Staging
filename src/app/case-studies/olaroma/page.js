@@ -53,7 +53,12 @@ export default function CasestudyPage() {
 
               {/* Paragraph 1 */}
               <p className="mt-2 text-base md:text-lg mb-6" data-aos="fade-up">
-                The product page contained valuable information, but there was an opportunity to make the overall purchasing journey more focused and conversion-oriented. The challenge was to reorganize the page so these questions could be answered quickly without overwhelming the user.              </p>
+                The product page contained valuable information, but there was
+                an opportunity to make the overall purchasing journey more
+                focused and conversion-oriented. The challenge was to reorganize
+                the page so these questions could be answered quickly without
+                overwhelming the user.{" "}
+              </p>
 
               {/* Image 1 */}
               <Image
@@ -67,7 +72,11 @@ export default function CasestudyPage() {
 
               {/* Paragraph 2 */}
               <p className="text-base md:text-lg mb-6" data-aos="fade-up">
-                The redesign focused on improving the hierarchy of product information, strengthening the purchase experience, reducing friction, and strategically placing trust and supporting content throughout the page.              </p>
+                The redesign focused on improving the hierarchy of product
+                information, strengthening the purchase experience, reducing
+                friction, and strategically placing trust and supporting content
+                throughout the page.{" "}
+              </p>
 
               {/* Two Column Images */}
               <div className="flex flex-col md:flex-row md:items-start gap-8 max-w-7xl mx-auto">
@@ -90,22 +99,52 @@ export default function CasestudyPage() {
                   />
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
 
+        {/* Results Section */}
+        <section className="bg-white py-12">
+          <div className="container mx-auto px-4">
+            <div className="w-full text-black">
               {/* Results Heading */}
               <h2
-                className="pt-12 text-3xl md:text-4xl font-bold mb-6"
+                className="text-3xl md:text-4xl font-bold mb-6"
                 data-aos="fade-up"
               >
                 Results
               </h2>
 
               {/* Results Paragraph */}
-              <p className="text-base md:text-lg mb-5" data-aos="fade-up">
-                The Olaroma product page redesign creates a more focused, informative, trustworthy, and conversion-oriented shopping experience. The new structure helps customers quickly understand the product, explore its benefits, validate their decision through social proof, access important information, and move toward purchase with less friction. The project demonstrates how thoughtful PDP UX + CRO strategy can turn a standard product page into a structured conversion experience.
-              </p>
+              <div
+                className="space-y-4 text-base md:text-lg leading-relaxed"
+                data-aos="fade-up"
+              >
+                <p>
+                  The final redesign transformed the Shopify store into a more
+                  structured, user-focused, and conversion-oriented e-commerce
+                  experience.
+                </p>
+
+                <p>
+                  The project demonstrates how UX design and CRO can work
+                  together — using visual design not only to make a website look
+                  better, but to help users understand
+                  <br className="hidden lg:block" />
+                  the brand, discover products, build confidence, and move
+                  naturally toward purchase.
+                </p>
+
+                <p>
+                  The redesign provides a stronger foundation for future
+                  optimization, A/B testing, content improvements, and ongoing
+                  conversion growth.
+                </p>
+              </div>
             </div>
           </div>
         </section>
+
         <OrangeBar2 counters={customCounters} />
 
         <section
@@ -123,12 +162,31 @@ export default function CasestudyPage() {
               </h2>
 
               {/* Paragraph 1 */}
-              <p className="mt-2 text-base md:text-lg mb-4" data-aos="fade-up">
-                The solution was to redesign the product detail page around the customer's decision-making process. The above-the-fold section was redesigned to communicate the most important product information immediately. he product's core value was brought closer to the top of the page. Instead of requiring users to read lengthy descriptions before understanding the product, key benefits were presented in a concise and scannable format.</p>
+              <div
+                className="mt-2 space-y-4 text-base md:text-lg leading-relaxed"
+                data-aos="fade-up"
+              >
+                <p>
+                  The solution was to redesign the product detail page around
+                  the customer&apos;s decision-making process.
+                </p>
+
+                <p>
+                  The above-the-fold section was redesigned to communicate the
+                  most important product information immediately.
+                </p>
+
+                <p>
+                  The product&apos;s core value was brought closer to the top of
+                  the page. Instead of requiring users to read lengthy
+                  descriptions before understanding the product, key benefits
+                  were presented in a concise and scannable format.
+                </p>
+              </div>
 
               {/* Img */}
               <div
-                className="relative w-full pb-[56.25%] mb-8"
+                className="relative w-full pb-[56.25%] mt-6 mb-8"
                 data-aos="fade-up"
               >
                 <Image

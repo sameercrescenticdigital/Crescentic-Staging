@@ -117,30 +117,53 @@ export default function CasestudyPage() {
                   </div>
                 </div>
               </div>
+            </div>
+          </div>
+        </section>
 
+        {/* Results Section */}
+        <section className="bg-white py-12">
+          <div className="container mx-auto px-4">
+            <div className="w-full text-black">
               {/* Results Heading */}
               <h2
-                className="pt-12 text-3xl md:text-4xl font-bold mb-6"
+                className="text-3xl md:text-4xl font-bold mb-6"
                 data-aos="fade-up"
               >
                 Results
               </h2>
 
               {/* Results Paragraph */}
-              <p className="text-base md:text-lg mb-5" data-aos="fade-up">
-                The redesigned Shop Heddels experience creates a stronger
-                connection between brand storytelling and e-commerce conversion.
-                The new UX makes it easier for users to discover products,
-                understand their value, evaluate options, build trust, and move
-                toward purchase. Rather than sacrificing the editorial character
-                of the brand for conversion, the redesign uses that editorial
-                strength as part of the CRO strategy.The result is a premium,
-                content-rich, conversion-focused e-commerce experience designed
-                to support both brand engagement and commercial performance.
-              </p>
+              <div
+                className="space-y-4 text-base md:text-lg leading-relaxed"
+                data-aos="fade-up"
+              >
+                <p>
+                  The redesigned Shop Heddels experience creates a stronger
+                  connection between brand storytelling and e-commerce
+                  conversion.
+                </p>
+
+                <p>
+                  The new UX makes it easier for users to discover products,
+                  understand their value, evaluate options, build trust, and
+                  move toward purchase.
+                </p>
+
+                <p>
+                  Rather than sacrificing the editorial character of the brand
+                  for conversion, the redesign uses that editorial strength as
+                  part of the CRO strategy. The result is a premium,
+                  <br className="hidden lg:block" />
+                  content-rich, conversion-focused e-commerce experience
+                  designed to support both brand engagement and commercial
+                  performance.
+                </p>
+              </div>
             </div>
           </div>
         </section>
+
         <OrangeBar2 counters={customCounters} />
 
         <section
@@ -157,22 +180,22 @@ export default function CasestudyPage() {
                 Solution
               </h2>
 
-              {/* Paragraph 1 */}
-              <p className="mt-2 text-base md:text-lg mb-4" data-aos="fade-up">
-                The redesign focused on creating a clearer relationship between
-                content, products, and conversion. Instead of treating the
-                website purely as an online store, the solution uses the brand's
-                editorial strengths to help customers make more confident
-                purchasing decisions. The homepage was restructured to create a
-                stronger first impression while immediately directing users
-                toward relevant shopping journeys. Each section has a specific
-                purpose within the customer journey rather than simply filling
-                the page with content.{" "}
-              </p>
+              <div
+                className="mt-2 space-y-6 text-base md:text-lg leading-relaxed"
+                data-aos="fade-up"
+              >
+                <p>
+                  To address the UX and conversion challenges, I redesigned the Shopify experience around a clearer customer journey, stronger visual hierarchy, improved product discovery, and conversion-focused interactions.
+                </p>
+
+                <p>
+                  The solution was built around one core principle: make it easier for users to understand, trust, and purchase the product. I restructured the homepage to immediately communicate the brand's value proposition and guide users toward key shopping actions.
+                </p>
+              </div>
 
               {/* Img */}
               <div
-                className="relative w-full pb-[56.25%] mb-8"
+                className="relative w-full pb-[56.25%] mt-6 mb-8"
                 data-aos="fade-up"
               >
                 <Image
