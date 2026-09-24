@@ -9,7 +9,7 @@ import Image from "next/image";
 const allCaseStudies = [
   {
     title: "Awkard Conversations",
-    img: "/imgs/case-study/Awkard_Main_Hero.png",
+    img: "/imgs/case-study/Awkard_listing.png",
     link: "/case-studies/awkward-conversations",
     date: "2026-09-25",
   },
