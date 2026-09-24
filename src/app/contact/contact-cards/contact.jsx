@@ -84,7 +84,7 @@ const ContactCards = () => {
               <div className="flex flex-wrap">
                 <div className="w-full flex justify-center mb-4">
                   <Image
-                    src="/imgs/contact/contact-icon3.png"
+                    src="/imgs/contact/Mazar-e-Quaid.png"
                     alt="Contact Icon"
                     width={120}
                     height={120}

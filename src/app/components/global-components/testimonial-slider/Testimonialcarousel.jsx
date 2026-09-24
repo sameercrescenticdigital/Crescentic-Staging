@@ -187,7 +187,7 @@ const TestimonialCarousel = ({ bgColor = "bg-white", textColor = "text-black" })
                   <div className="relative">
 
                     <div ref={sliderRef} className="keen-slider h-[220px] md:h-[340px] rounded-lg overflow-hidden mx-auto">
-                      {[5, 6,7,8,9,10,11,12,13,14].map((i) => (
+                      {[5, 6,7,8,9,10,11,12,13,14,15,16,17,18].map((i) => (
                         <div key={i} className="keen-slider__slide h-full flex justify-center items-center">
                           <div className="px-3 pt-2 pb-1 w-full h-full max-h-full">
                             <Image

@@ -8,56 +8,77 @@ import Image from "next/image";
 
 const allCaseStudies = [
   {
-    title: "RF Salon’s",
-    img: "/imgs/case-study/r-f-title.png",
-    link: "/case-studies/rfsalon",
+    title: "Awkard Conversations",
+    img: "/imgs/case-study/Awkard_Main_Hero.png",
+    link: "/case-studies/awkward-conversations",
+    date: "2026-09-25",
   },
   {
     title: "AveneDerm’s",
     img: "/imgs/case-study/cs7-img1.png",
     link: "/case-studies/avenederm",
+    date: "2026-01-01",
+  },
+  {
+    title: "RF Salon’s",
+    img: "/imgs/case-study/r-f-title.png",
+    link: "/case-studies/rfsalon",
+    date: "2026-01-01",
   },
   {
     title: "Healthy Choices",
     img: "/imgs/case-study/cs8-img3.png",
     link: "/case-studies/healthy-choices",
+    date: "2026-01-01",
   },
   {
     title: "Issa Online",
     img: "/imgs/case-study/Issa-Online-img.png",
     link: "/case-studies/issa-online",
+    date: "2026-01-01",
   },
   {
     title: "Tailwind",
     img: "/imgs/case-study/Tailwind-img.png",
     link: "/case-studies/tailwind",
+    date: "2026-01-01",
   },
   {
     title: "Xebec",
     img: "/imgs/case-study/cs11-img4.png",
     link: "/case-studies/xebec",
+    date: "2026-01-01",
   },
   {
     title: "Xebec Extend",
     img: "/imgs/case-study/xebec-extend-img.png",
     link: "/case-studies/xebec-extend",
+    date: "2026-01-01",
   },
   {
     title: "ThreadMug",
     img: "/imgs/case-study/thread_mug_cs_slidder.png",
     link: "/case-studies/threadmug",
+    date: "2026-09-22",
   },
 {
     title: "Heddels Shop",
     img: "/imgs/case-study/heddle_cs_thumbnail.png",
     link: "/case-studies/heddels-shop",
+    date: "2026-09-22",   
   },
   {
     title: "Olaroma",
     img: "/imgs/case-study/Olaroma_thumbnail.png",
     link: "/case-studies/olaroma",
+    date: "2026-09-22",     
   },
 ];
+
+const sortedCaseStudies = [...allCaseStudies].sort(
+  (a, b) => new Date(b.date) - new Date(a.date)
+);
+
 
 const CasestudyBanner = () => {
   const [sliderRef, instanceRef] = useKeenSlider({
@@ -117,7 +138,7 @@ const CasestudyBanner = () => {
 
       <div className="max-w-7xl mx-auto px-4">
         <div ref={sliderRef} className="keen-slider">
-        {allCaseStudies.map((item, i) => (
+        {sortedCaseStudies.map((item, i) => (
           <div key={`${item.link}-${i}`} className="keen-slider__slide px-4">
             <Image
               src={item.img}

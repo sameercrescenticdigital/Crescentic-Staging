@@ -2,11 +2,93 @@
 
 import React from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import Image from "next/image";
 
+const allCaseStudies = [
+  {
+    title: "Awkard Conversations",
+    img: "/imgs/case-study/Awkard_Main_Hero.png",
+    link: "/case-studies/awkward-conversations",
+    alt: "Awkard Conversations",
+    date: "2026-09-25",
+  },
+  {
+    title: "RF Salon’s",
+    img: "/imgs/case-study/r-f-title.png",
+    link: "/case-studies/rfsalon",
+    alt: "RF Salon",
+    date: "2026-01-01",
+  },
+  {
+    title: "AveneDerm’s",
+    img: "/imgs/case-study/cs7-img1.png",
+    link: "/case-studies/avenederm",
+    alt: "AveneDerms",
+    date: "2026-01-01",
+  },
+  {
+    title: "Healthy Choices",
+    img: "/imgs/case-study/cs8-img3.png",
+    link: "/case-studies/healthy-choices",
+    alt: "Healthy Choices",
+    date: "2026-01-01",
+  },
+  {
+    title: "Issa Online",
+    img: "/imgs/case-study/Issa-Online-img.png",
+    link: "/case-studies/issa-online",
+    alt: "Issa Online",
+    date: "2026-01-01",
+  },
+  {
+    title: "Tailwind",
+    img: "/imgs/case-study/Tailwind-img.png",
+    link: "/case-studies/tailwind",
+    alt: "Tailwind",
+    date: "2026-01-01",
+  },
+  {
+    title: "Xebec",
+    img: "/imgs/case-study/cs11-img4.png",
+    link: "/case-studies/xebec",
+    alt: "Xebec",
+    date: "2026-01-01",
+  },
+  {
+    title: "Xebec Extend",
+    img: "/imgs/case-study/xebec-extend-img.png",
+    link: "/case-studies/xebec-extend",
+    alt: "Xebec Extend",
+    date: "2026-01-01",
+  },
+  {
+    title: "ThreadMug",
+    img: "/imgs/case-study/thread_mug_cs_slidder.png",
+    link: "/case-studies/threadmug",
+    alt: "ThreadMug",
+    date: "2026-09-22",
+  },
+  {
+    title: "Heddels Shop",
+    img: "/imgs/case-study/heddle_cs_thumbnail.png",
+    link: "/case-studies/heddels-shop",
+    alt: "Heddels Shop",
+    date: "2026-09-22",
+  },
+  {
+    title: "Olaroma",
+    img: "/imgs/case-study/Olaroma_thumbnail.png",
+    link: "/case-studies/olaroma",
+    alt: "Olaroma",
+    date: "2026-09-22",
+  },
+];
+
+const sortedCaseStudies = [...allCaseStudies].sort(
+  (a, b) => new Date(b.date) - new Date(a.date)
+);
+
 const CasestudyBanner = () => {
-  const pathname = usePathname();
   return (
     <>
       <section
@@ -28,68 +110,7 @@ const CasestudyBanner = () => {
 
           {/* Cards Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {[
-              {
-                title: "RF Salon’s",
-                img: "/imgs/case-study/r-f-title.png",
-                link: "/case-studies/rfsalon",
-                alt:"RF Salon"
-              },
-              {
-                title: "AveneDerm’s",
-                img: "/imgs/case-study/cs7-img1.png",
-                link: "/case-studies/avenederm",
-                alt:"AveneDerms"
-              },
-              {
-                title: "Healthy Choices",
-                img: "/imgs/case-study/cs8-img3.png",
-                link: "/case-studies/healthy-choices",
-                alt:"Healthy Choices"
-              },
-              {
-                title: "Issa Online",
-                img: "/imgs/case-study/Issa-Online-img.png",
-                link: "/case-studies/issa-online",
-                alt:"Issa Online"
-              },
-              {
-                title: "Tailwind",
-                img: "/imgs/case-study/Tailwind-img.png",
-                link: "/case-studies/tailwind",
-                alt:"Tailwind"
-              },
-              {
-                title: "Xebec",
-                img: "/imgs/case-study/cs11-img4.png",
-                link: "/case-studies/xebec",
-                alt:"Xebec"
-              },
-              {
-                title: "Xebec Extend",
-                img: "/imgs/case-study/xebec-extend-img.png",
-                link: "/case-studies/xebec-extend",
-                alt:"Xebec Extend"
-              },
-              {
-                title: "ThreadMug",
-                img: "/imgs/case-study/thread_mug_cs_slidder.png",
-                link: "/case-studies/threadmug",
-                alt:"ThreadMug"
-              },
-{
-                title: "Heddels Shop",
-                img: "/imgs/case-study/heddle_cs_thumbnail.png",
-                link: "/case-studies/heddels-shop",
-                alt:"Heddels Shop"
-              },
-              {
-                title: "Olaroma",
-                img: "/imgs/case-study/Olaroma_thumbnail.png",
-                link: "/case-studies/olaroma",
-                alt:"Olaroma"
-              }
-            ].map((item, idx) => (
+            {sortedCaseStudies.map((item, idx) => (
               <div key={idx} className="lg:mt-5" data-aos="flip-up">
                 <Image
                   width={1000}
