@@ -71,7 +71,7 @@ They were paying a fee on every single order for something that sat right in the
 
               {/* Paragraph 2 */}
               <p className="text-base md:text-lg mb-6" data-aos="fade-up">
-                The UI relied heavily on a modern dark-mode aesthetic using "Glassmorphism"—subtle background blurs, multi-layered gradients, and semi-transparent borders. Replicating these CSS effects in Webflow while ensuring they rendered consistently across all browsers (Chrome, Safari, Firefox) presented a significant technical styling challenge.
+                The main technical challenge was replacing the third-party ShipAid shipping insurance app with a custom Shopify Plus checkout integration. The solution needed to maintain a seamless checkout experience while giving Xebec full control over its shipping protection logic, eliminating per-order insurance fees, and ensuring compatibility with Shopify Plus checkout limitations.
               </p>
 
               {/* Two Column Images */}
