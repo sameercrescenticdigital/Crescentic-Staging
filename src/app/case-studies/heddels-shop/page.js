@@ -8,17 +8,13 @@ import BlogCards from "@/app/components/global-components/recent-blogs/blogcards
 import Contactsec from "@/app/components/global-components/contact-section/contact";
 
 export const metadata = {
-  title: "Heddels Shop Case Study Title",
+  title: "Shopify UX & CRO Case Study | Crescentic Digital",
   description:
-    "Heddels Shop Case Study Description: One or two sentence summary of the Heddels Shop case study for search engines and social sharing.",
+    "Discover how Crescentic Digital redesigned Heddels Shop's Shopify store with better product discovery, premium UX, streamlined checkout, and CRO-focused design.",
   alternates: {
     canonical: "https://www.crescenticdigital.com/case-studies/heddels-shop",
   },
-  keywords: [
-    "Heddels Shop",
-    "Case Study",
-    "E-commerce",
-  ],
+  keywords: ["Heddels Shop", "Case Study", "E-commerce"],
 };
 
 export default function CasestudyPage() {
@@ -26,7 +22,11 @@ export default function CasestudyPage() {
     { label: "Organic Traffic Growth", target: +28, suffix: "%" },
     { label: "Average Conversion Rate", target: 15.2, suffix: "%" },
     { label: "Cart Abandonment Reduced", target: -32, suffix: "%" },
-    { label: "Lift in Multi-Location Lead Distribution", target: 24.4, suffix: "%" },
+    {
+      label: "Lift in Multi-Location Lead Distribution",
+      target: 24.4,
+      suffix: "%",
+    },
   ];
   return (
     <>
@@ -185,11 +185,18 @@ export default function CasestudyPage() {
                 data-aos="fade-up"
               >
                 <p>
-                  To address the UX and conversion challenges, I redesigned the Shopify experience around a clearer customer journey, stronger visual hierarchy, improved product discovery, and conversion-focused interactions.
+                  To address the UX and conversion challenges, I redesigned the
+                  Shopify experience around a clearer customer journey, stronger
+                  visual hierarchy, improved product discovery, and
+                  conversion-focused interactions.
                 </p>
 
                 <p>
-                  The solution was built around one core principle: make it easier for users to understand, trust, and purchase the product. I restructured the homepage to immediately communicate the brand's value proposition and guide users toward key shopping actions.
+                  The solution was built around one core principle: make it
+                  easier for users to understand, trust, and purchase the
+                  product. I restructured the homepage to immediately
+                  communicate the brand's value proposition and guide users
+                  toward key shopping actions.
                 </p>
               </div>
 

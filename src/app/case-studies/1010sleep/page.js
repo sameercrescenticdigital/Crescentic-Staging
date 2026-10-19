@@ -8,9 +8,9 @@ import BlogCards from "@/app/components/global-components/recent-blogs/blogcards
 import Contactsec from "@/app/components/global-components/contact-section/contact";
 
 export const metadata = {
-  title: "1010 Sleep Case Study Title",
+  title: "Shopify CRO & PDP Optimization | Crescentic Digital",
   description:
-    "1010 Sleep Case Study Description: One or two sentence summary of the 1010 Sleep case study for search engines and social sharing.",
+    "Discover how Crescentic Digital optimized 1010 Sleep's Shopify store with better product pages, subscription UX, mobile responsiveness, and conversion-focused design.",
   alternates: {
     canonical: "https://www.crescenticdigital.com/case-studies/1010sleep",
   },
