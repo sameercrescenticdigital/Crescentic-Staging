@@ -6,6 +6,13 @@ import Image from "next/image";
 
 const allCaseStudies = [
   {
+    title: "1010 Sleep",
+    img: "/imgs/case-study/1010Sleep-thumbnail.webp",
+    link: "/case-studies/1010sleep",
+    alt: "1010 Sleep",
+    date: "2026-10-19",
+  },
+  {
     title: "Awkard Conversations",
     img: "/imgs/case-study/Awkard_listing.png",
     link: "/case-studies/awkward-conversations",
@@ -85,7 +92,7 @@ const allCaseStudies = [
 ];
 
 const sortedCaseStudies = [...allCaseStudies].sort(
-  (a, b) => new Date(b.date) - new Date(a.date)
+  (a, b) => new Date(b.date) - new Date(a.date),
 );
 
 const CasestudyBanner = () => {
@@ -117,7 +124,6 @@ const CasestudyBanner = () => {
                   height={1000}
                   src={item.img}
                   alt={item.alt}
-
                   className="w-full h-auto rounded-lg mb-4 object-cover"
                 />
                 <div className="flex items-center justify-between">
