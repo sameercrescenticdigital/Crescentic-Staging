@@ -8,17 +8,13 @@ import BlogCards from "@/app/components/global-components/recent-blogs/blogcards
 import Contactsec from "@/app/components/global-components/contact-section/contact";
 
 export const metadata = {
-  title: "ThreadMug Case Study Title",
+  title: "Shopify CRO Redesign Case Study | Crescentic Digital",
   description:
-    "ThreadMug Case Study Description: One or two sentence summary of the ThreadMug case study for search engines and social sharing.",
+    "Explore how Crescentic Digital redesigned Shopify store with improved UX, product navigation, mobile usability, and conversion-focused design.",
   alternates: {
     canonical: "https://www.crescenticdigital.com/case-studies/threadmug",
   },
-  keywords: [
-    "ThreadMug",
-    "Case Study",
-    "E-commerce",
-  ],
+  keywords: ["ThreadMug", "Case Study", "E-commerce"],
 };
 
 export default function CasestudyPage() {
@@ -26,7 +22,11 @@ export default function CasestudyPage() {
     { label: "Organic Traffic Growth", target: +26, suffix: "%" },
     { label: "Average Conversion Rate", target: 12.2, suffix: "%" },
     { label: "Cart Abandonment Reduced", target: -35, suffix: "%" },
-    { label: "Lift in Multi-Location Lead Distribution", target: 20.4, suffix: "%" },
+    {
+      label: "Lift in Multi-Location Lead Distribution",
+      target: 20.4,
+      suffix: "%",
+    },
   ];
   return (
     <>

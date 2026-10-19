@@ -8,17 +8,13 @@ import BlogCards from "@/app/components/global-components/recent-blogs/blogcards
 import Contactsec from "@/app/components/global-components/contact-section/contact";
 
 export const metadata = {
-  title: "Olaroma Case Study Title",
+  title: "Olaroma Shopify UX & CRO Redesign Case Study | Crescentic Digital",
   description:
-    "Olaroma Case Study Description: One or two sentence summary of the Olaroma case study for search engines and social sharing.",
+    "Explore how Crescentic Digital redesigned Olaroma's Shopify product pages to improve user experience, product storytelling, purchase confidence, and conversions.",
   alternates: {
     canonical: "https://www.crescenticdigital.com/case-studies/olaroma",
   },
-  keywords: [
-    "Olaroma",
-    "Case Study",
-    "E-commerce",
-  ],
+  keywords: ["Olaroma", "Case Study", "E-commerce"],
 };
 
 export default function CasestudyPage() {
@@ -26,7 +22,11 @@ export default function CasestudyPage() {
     { label: "Organic Traffic Growth", target: +27, suffix: "%" },
     { label: "Average Conversion Rate", target: 13.4, suffix: "%" },
     { label: "Cart Abandonment Reduced", target: -30, suffix: "%" },
-    { label: "Lift in Multi-Location Lead Distribution", target: 22.4, suffix: "%" },
+    {
+      label: "Lift in Multi-Location Lead Distribution",
+      target: 22.4,
+      suffix: "%",
+    },
   ];
   return (
     <>

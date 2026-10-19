@@ -7,6 +7,9 @@ const HeroCaseBanner = ({
   title = "Eskills Academy",
   subtitle = "Case Study",
   industry = "Industry: E-Learning / Online Education",
+  platform,
+  Multilingual,
+  projectType,
   description = "Custom Web Development for Eskills Academy to Enhance Online Learning Experience.",
   imageSrc = "/imgs/case-study/case-study.png",
   ctaText = "Contact Us",
@@ -28,6 +31,17 @@ const HeroCaseBanner = ({
             </h6>
             <h1 className="text-5xl font-bold mb-3">{title}</h1>
             <p className="mt-2 text-lg font-semibold">{industry}</p>
+            {platform ? (
+              <p className="mt-2 text-lg font-semibold">{platform}</p>
+            ) : null}
+            {projectType ? (
+              <p className="mt-2 text-lg font-semibold">{projectType}</p>
+            ) : null}
+
+            {Multilingual ? (
+              <p className="mt-2 text-lg font-semibold">{Multilingual}</p>
+            ) : null}
+
             <p className="mt-2 text-lg mb-4">{description}</p>
 
             <Link
