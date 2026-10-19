@@ -10,11 +10,11 @@ import Contactsec from "@/app/components/global-components/contact-section/conta
 export const metadata = {
   title: "1010 Sleep Case Study Title",
   description:
-    "ThreadMug Case Study Description: One or two sentence summary of the ThreadMug case study for search engines and social sharing.",
+    "1010 Sleep Case Study Description: One or two sentence summary of the 1010 Sleep case study for search engines and social sharing.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/case-studies/threadmug",
+    canonical: "https://www.crescenticdigital.com/case-studies/1010sleep",
   },
-  keywords: ["ThreadMug", "Case Study", "E-commerce"],
+  keywords: ["1010 Sleep", "Case Study", "E-commerce"],
 };
 
 export default function CasestudyPage() {
