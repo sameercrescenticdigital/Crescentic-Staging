@@ -141,13 +141,9 @@ export default function CasestudyPage() {
                 <p>
                   The redesigned Shop Heddels experience creates a stronger
                   connection between brand storytelling and e-commerce
-                  conversion.
-                </p>
-
-                <p>
-                  The new UX makes it easier for users to discover products,
-                  understand their value, evaluate options, build trust, and
-                  move toward purchase.
+                  conversion. The new UX makes it easier for users to discover
+                  products, understand their value, evaluate options, build
+                  trust, and move toward purchase.
                 </p>
 
                 <p>
