@@ -237,7 +237,7 @@ export default function CasestudyPage() {
       <Testimonials
         bgColor="bg-black"
         textColor="text-white"
-        imgSrc="/imgs/testimonial/1010sleep-review.webp"
+        imgSrc="/imgs/testimonial/1010sleeptestimonial.webp"
       />
       <BlogCards />
       <Contactsec />
