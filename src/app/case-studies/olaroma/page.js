@@ -121,24 +121,18 @@ export default function CasestudyPage() {
                 data-aos="fade-up"
               >
                 <p>
-                  The final redesign transformed the Shopify store into a more
-                  structured, user-focused, and conversion-oriented e-commerce
+                  The Olaroma product page redesign creates a more focused,
+                  informative, trustworthy, and conversion-oriented shopping
+                  experience. The new structure helps customers quickly
+                  understand the product, explore its benefits, validate their
+                  decision through social proof, access important information,
+                  and move toward purchase with less friction.
+                </p>
+
+                <p>
+                  The project demonstrates how thoughtful PDP UX + CRO strategy
+                  can turn a standard product page into a structured conversion
                   experience.
-                </p>
-
-                <p>
-                  The project demonstrates how UX design and CRO can work
-                  together — using visual design not only to make a website look
-                  better, but to help users understand
-                  <br className="hidden lg:block" />
-                  the brand, discover products, build confidence, and move
-                  naturally toward purchase.
-                </p>
-
-                <p>
-                  The redesign provides a stronger foundation for future
-                  optimization, A/B testing, content improvements, and ongoing
-                  conversion growth.
                 </p>
               </div>
             </div>
@@ -168,19 +162,17 @@ export default function CasestudyPage() {
               >
                 <p>
                   The solution was to redesign the product detail page around
-                  the customer&apos;s decision-making process.
+                  the customer's decision-making process. The above-the-fold
+                  section was redesigned to communicate the most important
+                  product information immediately.
                 </p>
 
-                <p>
-                  The above-the-fold section was redesigned to communicate the
-                  most important product information immediately.
-                </p>
 
                 <p>
-                  The product&apos;s core value was brought closer to the top of
-                  the page. Instead of requiring users to read lengthy
-                  descriptions before understanding the product, key benefits
-                  were presented in a concise and scannable format.
+                  he product's core value was brought closer to the top of the
+                  page. Instead of requiring users to read lengthy descriptions
+                  before understanding the product, key benefits were presented
+                  in a concise and scannable format.
                 </p>
               </div>
 

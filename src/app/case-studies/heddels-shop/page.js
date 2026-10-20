@@ -141,13 +141,9 @@ export default function CasestudyPage() {
                 <p>
                   The redesigned Shop Heddels experience creates a stronger
                   connection between brand storytelling and e-commerce
-                  conversion.
-                </p>
-
-                <p>
-                  The new UX makes it easier for users to discover products,
-                  understand their value, evaluate options, build trust, and
-                  move toward purchase.
+                  conversion. The new UX makes it easier for users to discover
+                  products, understand their value, evaluate options, build
+                  trust, and move toward purchase.
                 </p>
 
                 <p>
@@ -185,18 +181,19 @@ export default function CasestudyPage() {
                 data-aos="fade-up"
               >
                 <p>
-                  To address the UX and conversion challenges, I redesigned the
-                  Shopify experience around a clearer customer journey, stronger
-                  visual hierarchy, improved product discovery, and
-                  conversion-focused interactions.
+                  The redesign focused on creating a clearer relationship
+                  between content, products, and conversion. Instead of treating
+                  the website purely as an online store, the solution uses the
+                  brand's editorial strengths to help customers make more
+                  confident purchasing decisions.
                 </p>
 
                 <p>
-                  The solution was built around one core principle: make it
-                  easier for users to understand, trust, and purchase the
-                  product. I restructured the homepage to immediately
-                  communicate the brand's value proposition and guide users
-                  toward key shopping actions.
+                  The homepage was restructured to create a stronger first
+                  impression while immediately directing users toward relevant
+                  shopping journeys. Each section has a specific purpose within
+                  the customer journey rather than simply filling the page with
+                  content.
                 </p>
               </div>
 
