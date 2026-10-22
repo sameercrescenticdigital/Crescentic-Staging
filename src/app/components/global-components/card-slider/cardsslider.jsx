@@ -5,15 +5,17 @@ import Image from "next/image";
 import { useKeenSlider } from "keen-slider/react";
 import "keen-slider/keen-slider.min.css";
 
-const SixCardSlider = ({ cards = [] }) => {
+const SixCardSlider = ({ cards = [], customStyle }) => {
   const timerRef = useRef(null);
   const [slidesPerGroup, setSlidesPerGroup] = useState(4);
 
   // ✅ Responsive grouping logic
   useEffect(() => {
     const updateGroupCount = () => {
-      if (window.innerWidth < 640) setSlidesPerGroup(1); // mobile
-      else if (window.innerWidth < 1024) setSlidesPerGroup(2); // tablet
+      if (window.innerWidth < 640)
+        setSlidesPerGroup(1); // mobile
+      else if (window.innerWidth < 1024)
+        setSlidesPerGroup(2); // tablet
       else setSlidesPerGroup(4); // desktop
     };
     updateGroupCount();
@@ -52,19 +54,19 @@ const SixCardSlider = ({ cards = [] }) => {
         {grouped.map((group, slideIndex) => (
           <div key={slideIndex} className="keen-slider__slide">
             <div
-              className={`grid gap-6 
+              className={`grid gap-6
                 ${
                   slidesPerGroup === 4
                     ? "grid-cols-2 md:grid-cols-2 md:grid-rows-2"
                     : slidesPerGroup === 2
-                    ? "grid-cols-2"
-                    : "grid-cols-1"
+                      ? "grid-cols-2"
+                      : "grid-cols-1"
                 }`}
             >
               {group.map((card, index) => (
                 <div
                   key={index}
-                  className="bg-white p-6 rounded-md border border-black shadow h-full"
+                  className={`bg-white p-6 rounded-md border border-black shadow h-full ${customStyle}`}
                 >
                   {card.image && (
                     <div className="mb-4">

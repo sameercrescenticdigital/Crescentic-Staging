@@ -11,7 +11,7 @@ const LeftIntroBlock = ({
 }) => {
   return (
     <div className="md:col-span-4">
-      <h2 className="text-5xl font-semibold mb-4">{heading}</h2>
+      <h2 className="text-[30px] lg:text-5xl font-semibold mb-4">{heading}</h2>
       <p className="text-black text-lg">{paragraph}</p>
 
       {imageSrc && (
