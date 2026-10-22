@@ -274,9 +274,7 @@ const Header = () => {
                             </li>
                           ))}
                         </ul>
-                        <h4 className="text-black text-lg mt-3">
-                          Graphic Designing
-                        </h4>
+                        <h4 className="text-black text-lg mt-3">Design</h4>
                         <ul className="list-disc pl-5 marker:text-orange-600">
                           {[
                             {
@@ -294,6 +292,10 @@ const Header = () => {
                             {
                               label: "Custom Ecommerce Design Service",
                               path: "/services/custom-ecommerce-design-service",
+                            },
+                            {
+                              label: "AI Video Production",
+                              path: "/ai-video-production",
                             },
                           ].map(({ label, path }) => (
                             <li key={path} className="custom-animate-link-h">
@@ -464,13 +466,15 @@ const Header = () => {
                         </ul>
                       </div>
                       <div>
-                        <h4 className="text-black text-lg mb-2">Crescentic AI Agents</h4>
+                        <h4 className="text-black text-lg mb-2">
+                          Crescentic AI Agents
+                        </h4>
                         <ul className="list-disc pl-5 marker:text-orange-600">
                           {[
                             {
                               label: "Zoost AI Ecommerce Solutions",
                               path: "/services/zoost-ai",
-                            }
+                            },
                           ].map(({ label, path }) => (
                             <li key={path} className="custom-animate-link-h">
                               <Link
@@ -664,7 +668,7 @@ const Header = () => {
                         className="flex justify-between items-center w-full"
                         onClick={() =>
                           setOpenServiceSub(
-                            openServiceSub === "digital" ? null : "digital"
+                            openServiceSub === "digital" ? null : "digital",
                           )
                         }
                       >
@@ -793,7 +797,7 @@ const Header = () => {
                           </li>
                           <li>
                             <h6 className="mt-3 font-bold border-b border-orange-600 pb-1">
-                              Graphic Designing
+                              Design
                             </h6>
                           </li>
                           <li className="custom-animate-link-h">
@@ -826,6 +830,14 @@ const Header = () => {
                               onClick={() => setIsMenuOpen(false)}
                             >
                               Custom Ecommerce Design Service
+                            </Link>
+                          </li>
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/ai-video-production"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              AI Video Production
                             </Link>
                           </li>
                           <li>
@@ -899,7 +911,7 @@ const Header = () => {
                         className="flex justify-between items-center w-full"
                         onClick={() =>
                           setOpenServiceSub(
-                            openServiceSub === "marketing" ? null : "marketing"
+                            openServiceSub === "marketing" ? null : "marketing",
                           )
                         }
                       >
@@ -965,7 +977,7 @@ const Header = () => {
                         className="flex justify-between items-center w-full"
                         onClick={() =>
                           setOpenServiceSub(
-                            openServiceSub === "design" ? null : "design"
+                            openServiceSub === "design" ? null : "design",
                           )
                         }
                       >
