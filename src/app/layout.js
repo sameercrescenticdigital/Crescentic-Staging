@@ -3,7 +3,7 @@ import Script from "next/script";
 import "./styles/globals.css";
 import LayoutUI from "./LayoutUI";
 
-// Fonts — minimal subsets
+// Fonts minimal subsets
 const outfit = Outfit({
   variable: "--font-outfit",
   subsets: ["latin"],

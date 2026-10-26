@@ -150,7 +150,6 @@ export default function CasestudyPage() {
                   Rather than sacrificing the editorial character of the brand
                   for conversion, the redesign uses that editorial strength as
                   part of the CRO strategy. The result is a premium,
-                  <br className="hidden lg:block" />
                   content-rich, conversion-focused e-commerce experience
                   designed to support both brand engagement and commercial
                   performance.
@@ -211,7 +210,7 @@ export default function CasestudyPage() {
               </div>
               {/* Solution Highlights */}
               <ul
-                className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8 list-disc list-inside"
+                className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8 list-disc list-outside pl-5"
                 data-aos="fade-up"
               >
                 <li className="text-base md:text-lg">

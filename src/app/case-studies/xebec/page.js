@@ -55,8 +55,13 @@ export default function CasestudyPage() {
 
               {/* Paragraph 1 */}
               <p className="mt-2 text-base md:text-lg mb-6" data-aos="fade-up">
-              Xebex was running shipping insurance through a third-party app (ShipAid) on their Shopify Plus store. Functionally, it worked. Strategically, it didn’t.
-They were paying a fee on every single order for something that sat right in the middle of their checkout. On top of that, a core revenue and trust element was controlled by an external app they didn’t own, couldn’t fully customize, and had to rely on for updates and stability.
+                Xebex was running shipping insurance through a third-party app
+                (ShipAid) on their Shopify Plus store. Functionally, it worked.
+                Strategically, it didn’t. They were paying a fee on every single
+                order for something that sat right in the middle of their
+                checkout. On top of that, a core revenue and trust element was
+                controlled by an external app they didn’t own, couldn’t fully
+                customize, and had to rely on for updates and stability.
               </p>
 
               {/* Image 1 */}
@@ -71,7 +76,13 @@ They were paying a fee on every single order for something that sat right in the
 
               {/* Paragraph 2 */}
               <p className="text-base md:text-lg mb-6" data-aos="fade-up">
-                The main technical challenge was replacing the third-party ShipAid shipping insurance app with a custom Shopify Plus checkout integration. The solution needed to maintain a seamless checkout experience while giving Xebec full control over its shipping protection logic, eliminating per-order insurance fees, and ensuring compatibility with Shopify Plus checkout limitations.
+                The main technical challenge was replacing the third-party
+                ShipAid shipping insurance app with a custom Shopify Plus
+                checkout integration. The solution needed to maintain a seamless
+                checkout experience while giving Xebec full control over its
+                shipping protection logic, eliminating per-order insurance fees,
+                and ensuring compatibility with Shopify Plus checkout
+                limitations.
               </p>
 
               {/* Two Column Images */}
@@ -115,24 +126,27 @@ They were paying a fee on every single order for something that sat right in the
 
               {/* Paragraph 1 */}
               <p className="mt-2 text-base md:text-lg mb-4" data-aos="fade-up">
-              As order volume increased, those per-order fees added up fast. The team wanted:
+                As order volume increased, those per-order fees added up fast.
+                The team wanted:
               </p>
-              <ul className="text-black space-y-4 list-disc pl-5 mb-3" data-aos="fade-up">
+              <ul
+                className="text-black space-y-4 list-disc pl-5 mb-3"
+                data-aos="fade-up"
+              >
                 <li className="text-lg">
-    Full ownership of their insurance logic
+                  Full ownership of their insurance logic
                 </li>
                 <li className="text-lg">
-    Zero third-party dependency at checkout
+                  Zero third-party dependency at checkout
                 </li>
                 <li className="text-lg">
-    More flexibility without breaking Shopify Plus constraints
+                  More flexibility without breaking Shopify Plus constraints
                 </li>
-                <li className="text-lg">
-In short, they didn’t want a “plugin workaround” for a critical part of their business.
-                </li>
-
               </ul>
-
+              <p className="text-base md:text-lg mb-4">
+                In short, they didn’t want a “plugin workaround” for a critical
+                part of their business.
+              </p>
 
               {/* Img */}
               <div
@@ -156,35 +170,45 @@ In short, they didn’t want a “plugin workaround” for a critical part of th
 
               {/* Paragraph 3 */}
               <p className="text-base md:text-lg mb-5" data-aos="fade-up">
-               The impact was immediate and measurable:
+                The impact was immediate and measurable:
               </p>
-               <ul className="text-black space-y-4 list-disc pl-5 mb-3" data-aos="fade-up">
+              <ul
+                className="text-black space-y-4 list-disc pl-5 mb-3"
+                data-aos="fade-up"
+              >
                 <li className="text-lg">
-100% elimination of third-party insurance fees on every order
+                  100% elimination of third-party insurance fees on every order
                 </li>
                 <li className="text-lg">
-Checkout insurance became a fully owned, controllable system
+                  Checkout insurance became a fully owned, controllable system
                 </li>
                 <li className="text-lg">
-Fewer edge cases and fewer support tickets related to insurance confusion
+                  Fewer edge cases and fewer support tickets related to
+                  insurance confusion
                 </li>
                 <li className="text-lg">
-Improved trust at checkout due to transparent, predictable pricing
+                  Improved trust at checkout due to transparent, predictable
+                  pricing
                 </li>
                 <li className="text-lg">
-Zero reliance on external app updates for a mission-critical flow
+                  Zero reliance on external app updates for a mission-critical
+                  flow
                 </li>
                 <li className="text-lg">
-Most importantly, Xebex now has a checkout setup that scales with their order volume instead of taxing it.
-</li>
-
+                  Most importantly, Xebex now has a checkout setup that scales
+                  with their order volume instead of taxing it.
+                </li>
               </ul>
             </div>
           </div>
         </section>
       </>
       <OrangeBar2 counters={customCounters} />
-      <Testimonials bgColor="bg-black" textColor="text-white" imgSrc="/imgs/testimonial/xebec-testimonials.png"/>
+      <Testimonials
+        bgColor="bg-black"
+        textColor="text-white"
+        imgSrc="/imgs/testimonial/xebec-testimonials.png"
+      />
       <BlogCards />
       <Contactsec />
     </>

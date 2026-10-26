@@ -10,7 +10,7 @@ const videoSolutions = [
     alt: "AI-generated product commercial with a pink beauty product",
   },
   {
-    title: "All Brand Films",
+    title: "AI Brand Films",
     description: "Cinematic storytelling that expresses your brand identity.",
     image: "/imgs/ai-video-production/all-brand-films.webp",
     alt: "Cinematic brand film featuring a modern architectural space",

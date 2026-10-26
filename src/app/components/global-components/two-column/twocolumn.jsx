@@ -18,7 +18,13 @@ const TwoColumnSection = ({
   return (
     <section
       className="py-16 bg-cover bg-no-repeat bg-center"
-      data-lazy-bg={backgroundImage} // lazy background
+      // data-lazy-bg={backgroundImage} // lazy background
+
+      style={{
+        backgroundImage: `url(${backgroundImage})`,
+        backgroundSize: "cover",
+        backgroundPosition: "top center",
+      }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div
@@ -38,7 +44,10 @@ const TwoColumnSection = ({
 
           {/* Right Column */}
           <div className="lg:col-span-8 w-full" data-aos="fade-up-left">
-            <SixCardSlider cards={cards} customStyle={"!bg-transparent border-white"} />
+            <SixCardSlider
+              cards={cards}
+              customStyle={"!bg-transparent border-white"}
+            />
           </div>
         </div>
       </div>

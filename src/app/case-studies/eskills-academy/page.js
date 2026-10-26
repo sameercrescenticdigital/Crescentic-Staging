@@ -88,7 +88,7 @@ export default function CasestudyPage() {
                   <h3 className="text-2xl font-semibold mb-4">
                     Key Issues to be Monitored:
                   </h3>
-                  <ul className="list-disc list-inside space-y-3 text-base md:text-lg">
+                  <ul className="list-disc list-outside pl-5 space-y-3 text-base md:text-lg">
                     <li>
                       Website functionality at peak traffic times to prevent
                       slow response time or system crashes.

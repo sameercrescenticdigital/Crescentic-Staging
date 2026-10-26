@@ -121,25 +121,23 @@ export default function CasestudyPage() {
                 data-aos="fade-up"
               >
                 <p>
-                  The redesign focused on creating a clearer relationship
-                  between content, products, and conversion.
+                  The final redesign transformed the Shopify store into a more
+                  structured, user-focused, and conversion-oriented e-commerce
+                  experience.
                 </p>
 
                 <p>
-                  Instead of treating the website purely as an online store, the
-                  solution uses the brand&apos;s editorial strengths to help
-                  customers make more confident purchasing decisions.
+                  The project demonstrates how UX design and CRO can work
+                  together using visual design not only to make a website look
+                  better, but to help users understand the brand, discover
+                  products, build confidence, and move naturally toward
+                  purchase.
                 </p>
 
                 <p>
-                  The homepage was restructured to create a stronger first
-                  impression while immediately directing users toward relevant
-                  shopping journeys.
-                </p>
-
-                <p>
-                  Each section has a specific purpose within the customer
-                  journey rather than simply filling the page with content.
+                  The redesign provides a stronger foundation for future
+                  optimization, A/B testing, content improvements, and ongoing
+                  conversion growth.
                 </p>
               </div>
             </div>
@@ -168,7 +166,7 @@ export default function CasestudyPage() {
                 data-aos="fade-up"
               >
                 <p>
-                  To address the UX and conversion challenges, I redesigned the
+                  To address the UX and conversion challenges, I Redesigned the
                   Shopify experience around a clearer customer journey, stronger
                   visual hierarchy, improved product discovery, and
                   conversion-focused interactions.
@@ -181,7 +179,7 @@ export default function CasestudyPage() {
                 </p>
 
                 <p>
-                  I restructured the homepage to immediately communicate the
+                  I Restructured the homepage to immediately communicate the
                   brand&apos;s value proposition and guide users toward key
                   shopping actions.
                 </p>
@@ -201,7 +199,7 @@ export default function CasestudyPage() {
               </div>
               {/* Solution Highlights */}
               <ul
-                className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8 list-disc list-inside"
+                className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8 list-disc list-outside pl-5"
                 data-aos="fade-up"
               >
                 <li className="text-base md:text-lg">
@@ -223,17 +221,19 @@ export default function CasestudyPage() {
                 </li>
                 <li className="text-base md:text-lg">
                   <span className="font-semibold">
-                    Mobile-First Optimization:{" "}
+                    Improved Visual Hierarchy:{" "}
                   </span>
                   I established a stronger visual hierarchy using typography,
                   spacing, imagery, cards, and CTA placement.
                 </li>
+
                 <li className="text-base md:text-lg">
                   <span className="font-semibold">
-                    Simplified Cart Experience:{" "}
+                    Better Category & Collection Pages:{" "}
                   </span>
-                  The cart was redesigned to remove unnecessary distractions and
-                  make the checkout journey more straightforward.
+                  Clear headings, filtering, sorting, product grids, and
+                  supporting category information help users understand what
+                  they are browsing and quickly narrow down their options.
                 </li>
               </ul>
             </div>

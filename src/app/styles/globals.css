@@ -91,7 +91,8 @@ html[dir="rtl"] body {
   border-radius: 100px;
   display: inline-block;
   color: white;
-  background: linear-gradient(black, black) padding-box,
+  background:
+    linear-gradient(black, black) padding-box,
     conic-gradient(
         from var(--angle),
         transparent 0deg,
