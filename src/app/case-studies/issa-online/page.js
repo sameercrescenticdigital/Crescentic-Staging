@@ -77,9 +77,9 @@ export default function CasestudyPage() {
                 The primary challenge was to redesign the platform into a
                 conversion-focused, fully responsive experience without
                 compromising brand credibility, trust, or professionalism. The
-                website needed to serve multiple user segments — aspiring
+                website needed to serve multiple user segments aspiring
                 fitness professionals, returning students, and information
-                seekers — all with different goals and decision-making
+                seekers all with different goals and decision-making
                 behaviors.
               </p>
 
@@ -128,7 +128,10 @@ export default function CasestudyPage() {
                 strong Conversion Rate Optimization (CRO) approach and
                 mobile-first responsiveness.
               </p>
-              <ul className="text-black space-y-4 list-disc pl-5 mb-3" data-aos="fade-up">
+              <ul
+                className="text-black space-y-4 list-disc pl-5 mb-3"
+                data-aos="fade-up"
+              >
                 <li className="text-lg">
                   Creating a clear user flow to guide visitors toward enrollment
                 </li>
@@ -175,7 +178,7 @@ export default function CasestudyPage() {
                 significantly reduced friction in the enrollment funnel.
                 Prospective students benefited from clearer certification
                 pathways, improved trust signals, and a mobile-optimized
-                interface—resulting in an 18% increase in overall conversion
+                interface resulting in an 18% increase in overall conversion
                 rates and a noticeable uplift in completed enrollments.
                 Strategic landing page optimization and A/B-tested CTA
                 placements drove a 22% improvement in click-through rates, while
@@ -187,7 +190,11 @@ export default function CasestudyPage() {
         </section>
       </>
       <OrangeBar2 counters={customCounters} />
-     <Testimonials bgColor="bg-black" textColor="text-white" imgSrc="/imgs/testimonial/issa-online-testimonials.png"/>
+      <Testimonials
+        bgColor="bg-black"
+        textColor="text-white"
+        imgSrc="/imgs/testimonial/issa-online-testimonials.png"
+      />
       <BlogCards />
       <Contactsec />
     </>

@@ -171,7 +171,7 @@ export default function CasestudyPage() {
                 </p>
 
                 <ul
-                  className="grid grid-cols-1  gap-8 mb-8 list-disc list-inside"
+                  className="grid grid-cols-1  gap-8 mb-8 list-disc list-outside pl-5"
                   data-aos="fade-up"
                 >
                   <li>
@@ -197,30 +197,30 @@ export default function CasestudyPage() {
               </div>
               {/* Solution Highlights */}
               <ul
-                className="grid grid-cols-1  gap-8 mb-8 list-disc list-inside"
+                className="grid grid-cols-1  gap-8 mb-8 list-disc list-outside pl-5"
                 data-aos="fade-up"
               >
                 <li className="text-base md:text-lg">
                   <span className="font-semibold">
-                    Product page improvements:
+                    Product page improvements:{" "}
                   </span>
                   Enhanced ingredient and dosage transparency, product benefits,
                   and comparison sections.
                 </li>
                 <li className="text-base md:text-lg">
                   <span className="font-semibold">
-                    Conversion-focused design:
+                    Conversion-focused design:{" "}
                   </span>
                   Improved homepage calls to action and reorganized key sections
                   to guide customers toward purchasing.
                 </li>
                 <li className="text-base md:text-lg">
-                  <span className="font-semibold">Sticky Add to Cart:</span>
+                  <span className="font-semibold">Sticky Add to Cart: </span>
                   Added a persistent purchase action to make buying more
                   convenient while browsing.
                 </li>
                 <li className="text-base md:text-lg">
-                  <span className="font-semibold">Mobile experience:</span>
+                  <span className="font-semibold">Mobile experience: </span>
                   Improved responsiveness, typography, spacing, and overall
                   usability across smaller screens.
                 </li>

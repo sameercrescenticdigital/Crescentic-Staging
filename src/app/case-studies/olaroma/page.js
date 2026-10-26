@@ -169,7 +169,7 @@ export default function CasestudyPage() {
 
 
                 <p>
-                  he product's core value was brought closer to the top of the
+                  He product's core value was brought closer to the top of the
                   page. Instead of requiring users to read lengthy descriptions
                   before understanding the product, key benefits were presented
                   in a concise and scannable format.
@@ -190,7 +190,7 @@ export default function CasestudyPage() {
               </div>
               {/* Solution Highlights */}
               <ul
-                className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8 list-disc list-inside"
+                className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8 list-disc list-outside pl-5"
                 data-aos="fade-up"
               >
                 <li className="text-base md:text-lg">

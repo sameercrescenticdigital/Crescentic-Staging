@@ -198,12 +198,12 @@ export default function CasestudyPage() {
               </div>
               {/* Solution Highlights */}
               <ul
-                className="grid grid-cols-1  gap-8 mb-8 list-disc list-inside"
+                className="grid grid-cols-1  gap-8 mb-8 list-disc list-outside pl-5"
                 data-aos="fade-up"
               >
                 <li className="text-base md:text-lg">
                   <span className="font-semibold">
-                    Custom WordPress Development:
+                    Custom WordPress Development:{" "}
                   </span>
                   We developed a custom suite of Awkward Conversations plugins
                   to extend WordPress beyond its standard functionality and

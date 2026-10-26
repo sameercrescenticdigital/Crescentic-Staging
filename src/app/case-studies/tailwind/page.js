@@ -70,7 +70,7 @@ export default function CasestudyPage() {
 
               {/* Paragraph 2 */}
               <p className="text-base md:text-lg mb-6" data-aos="fade-up">
-                The UI relied heavily on a modern dark-mode aesthetic using "Glassmorphism"—subtle background blurs, multi-layered gradients, and semi-transparent borders. Replicating these CSS effects in Webflow while ensuring they rendered consistently across all browsers (Chrome, Safari, Firefox) presented a significant technical styling challenge.
+                The UI relied heavily on a modern dark-mode aesthetic using "Glassmorphism" subtle background blurs, multi-layered gradients, and semi-transparent borders. Replicating these CSS effects in Webflow while ensuring they rendered consistently across all browsers (Chrome, Safari, Firefox) presented a significant technical styling challenge.
               </p>
 
               {/* Two Column Images */}
