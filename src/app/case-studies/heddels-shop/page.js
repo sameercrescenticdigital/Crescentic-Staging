@@ -253,7 +253,12 @@ export default function CasestudyPage() {
       <Testimonials
         bgColor="bg-black"
         textColor="text-white"
-        imgSrc="/imgs/testimonial/hebbel_testimonial_image.png"
+        name="Heddels Shop"
+        logo="/imgs/NewBrand Logos/heddels logo.webp"
+        review={
+          "Working with Crescentic digital on our Shop Heddels redesign was a great experience. He brought a strong UX and CRO mindset to the project, improving the overall shopping journey while keeping the brand’s editorial character intact. The new design feels cleaner, more intuitive, and much more conversion-focused."
+        }
+        logoAlt={"Heddels Shop Logo"}
       />
       <BlogCards />
       <Contactsec />

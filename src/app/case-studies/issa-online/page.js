@@ -77,10 +77,9 @@ export default function CasestudyPage() {
                 The primary challenge was to redesign the platform into a
                 conversion-focused, fully responsive experience without
                 compromising brand credibility, trust, or professionalism. The
-                website needed to serve multiple user segments aspiring
-                fitness professionals, returning students, and information
-                seekers all with different goals and decision-making
-                behaviors.
+                website needed to serve multiple user segments aspiring fitness
+                professionals, returning students, and information seekers all
+                with different goals and decision-making behaviors.
               </p>
 
               {/* Two Column Images */}
@@ -190,10 +189,16 @@ export default function CasestudyPage() {
         </section>
       </>
       <OrangeBar2 counters={customCounters} />
+
       <Testimonials
         bgColor="bg-black"
         textColor="text-white"
-        imgSrc="/imgs/testimonial/issa-online-testimonials.png"
+        name="ISSA Online"
+        logo="/imgs/NewBrand Logos/issa-short 2.avif"
+        review={
+          "Crescentic Digital delivered an exceptional high-fidelity Shopify redesign with a strong CRO focus. The first draft was ready within 24 hours, and the attention to detail exceeded expectations. Highly recommended!"
+        }
+        logoAlt={"ISSA Online Logo"}
       />
       <BlogCards />
       <Contactsec />

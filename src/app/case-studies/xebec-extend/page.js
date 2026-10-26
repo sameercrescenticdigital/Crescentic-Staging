@@ -212,7 +212,12 @@ export default function CasestudyPage() {
       <Testimonials
         bgColor="bg-black"
         textColor="text-white"
-        imgSrc="/imgs/testimonial/xebec-extend-testimonials.png"
+        name="XEBEC"
+        logo="/imgs/NewBrand Logos/xebex.avif"
+        review={
+          "We had a great experience working with Crescentic Digital. Communication was fast and seamless, and they exceeded our expectations on the project deliverable. Our project involved a Custom Extend API Integration for Shopify Plus Bundles, and their expertise made the process smooth and efficient. We highly recommend them for Shopify Plus development and advanced integrations."
+        }
+        logoAlt={"XEBEC Logo"}
       />
       <BlogCards />
       <Contactsec />

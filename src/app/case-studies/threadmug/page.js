@@ -243,7 +243,12 @@ export default function CasestudyPage() {
       <Testimonials
         bgColor="bg-black"
         textColor="text-white"
-        imgSrc="/imgs/testimonial/thread_mug_testimonial_image.png"
+        name="Thread Mug"
+        logo="/imgs/NewBrand Logos/thread-logo.webp"
+        review={
+          "They did an outstanding job creating a completely new theme for my Shopify storefront. they listened carefully to everything I asked for, incorporated my requirements throughout the site, and remained extremely flexible whenever I requested an adjustment or had a new idea."
+        }
+        logoAlt={"Thread Mug Logo"}
       />
       <BlogCards />
       <Contactsec />
