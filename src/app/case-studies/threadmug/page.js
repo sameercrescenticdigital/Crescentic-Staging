@@ -246,7 +246,7 @@ export default function CasestudyPage() {
         name="Thread Mug"
         logo="/imgs/NewBrand Logos/thread-logo.webp"
         review={
-          "They did an outstanding job creating a completely new theme for my Shopify storefront. they listened carefully to everything I asked for, incorporated my requirements throughout the site, and remained extremely flexible whenever I requested an adjustment or had a new idea."
+          "They did an outstanding job creating a completely new theme for my Shopify storefront. They listened carefully to everything I asked for, incorporated my requirements throughout the site, and remained extremely flexible whenever I requested an adjustment or had a new idea."
         }
         logoAlt={"Thread Mug Logo"}
       />
