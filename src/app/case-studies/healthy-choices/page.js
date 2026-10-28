@@ -189,7 +189,7 @@ export default function CasestudyPage() {
         bgColor="bg-black"
         textColor="text-white"
         name="Healthy Choice"
-        logo="/imgs/NewBrand Logos/healthy choices.webp"
+        logo="/imgs/NewBrand-logos/healthy choices.webp"
         // className={"min-h-[400px]"}
         review={
           "I've worked with Crescentic Digital multiple times now, and every single time the experience has been outstanding. This project was no different. His WordPress/WooCommerce skills are excellent, communication is clear, and he delivers exactly what's needed with great attention to detail."

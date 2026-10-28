@@ -194,7 +194,7 @@ export default function CasestudyPage() {
         bgColor="bg-black"
         textColor="text-white"
         name="ISSA Online"
-        logo="/imgs/NewBrand Logos/issa-short 2.avif"
+        logo="/imgs/NewBrand-logos/issa-short2.avif"
         review={
           "Crescentic Digital delivered an exceptional high-fidelity Shopify redesign with a strong CRO focus. The first draft was ready within 24 hours, and the attention to detail exceeded expectations. Highly recommended!"
         }
