@@ -14,42 +14,40 @@ import CaseStudyBanner from "./components/case-study-sec/casestudy";
 */
 const Slider1 = dynamic(
   () => import("./components/global-components/white-slider/slider1"),
-  { ssr: false, loading: () => <div className="h-12" /> }
+  { ssr: false, loading: () => <div className="h-12" /> },
 );
 const Slider2 = dynamic(
   () => import("./components/global-components/white-slider/slider2"),
-  { ssr: false, loading: () => <div className="h-12" /> }
+  { ssr: false, loading: () => <div className="h-12" /> },
 );
 const SpottedSlider = dynamic(
   () => import("./components/global-components/spotted-slider/spottedslider"),
-  { ssr: false, loading: () => <div className="h-12" /> }
+  { ssr: false, loading: () => <div className="h-12" /> },
 );
 const OrangeBar = dynamic(
   () => import("./components/global-components/counter/Orangebar"),
-  { ssr: false, loading: () => <div className="h-24" /> }
+  { ssr: false, loading: () => <div className="h-24" /> },
 );
 const TestimonialCarousel = dynamic(
   () =>
-    import(
-      "./components/global-components/testimonial-slider/Testimonialcarousel"
-    ),
-  { ssr: false, loading: () => <div className="h-40" /> }
+    import("./components/global-components/testimonial-slider/Testimonialcarousel"),
+  { ssr: false, loading: () => <div className="h-40" /> },
 );
 const BlogCards = dynamic(
   () => import("./components/global-components/recent-blogs/blogcards"),
-  { ssr: false, loading: () => <div className="h-28" /> }
+  { ssr: false, loading: () => <div className="h-28" /> },
 );
 const GalaxySection = dynamic(
   () => import("./components/global-components/galaxy-section/galaxysection"),
-  { ssr: false, loading: () => <div className="h-28" /> }
+  { ssr: false, loading: () => <div className="h-28" /> },
 );
 const Blogslider = dynamic(
   () => import("./components/global-components/blog-slider/blogslider"),
-  { ssr: false, loading: () => <div className="h-28" /> }
+  { ssr: false, loading: () => <div className="h-28" /> },
 );
 const Contactsec = dynamic(
   () => import("@/app/components/global-components/contact-section/contact"),
-  { ssr: false, loading: () => <div className="h-40" /> }
+  { ssr: false, loading: () => <div className="h-40" /> },
 );
 
 export default function Home() {
@@ -81,7 +79,7 @@ export default function Home() {
           }
         });
       },
-      { rootMargin: "400px" } // preload video when user approaches hero
+      { rootMargin: "400px" }, // preload video when user approaches hero
     );
     if (heroRef.current) obs.observe(heroRef.current);
     return () => obs.disconnect();
@@ -157,15 +155,8 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="relative z-20 pt-10 pb-6 text-center">
-        <h2 className="text-3xl md:text-4xl font-bold mb-4">Our Client</h2>
-        <p className="text-lg md:text-xl max-w-2xl mx-auto text-gray-600">
-          Trusted by $10M+ brands with high-performance ecommerce solutions.
-        </p>
-      </section>
-
       <section>
-        <Slider2 />
+        <TestimonialCarousel />
       </section>
 
       <section>
@@ -181,8 +172,15 @@ export default function Home() {
         <Blogslider />
       </section>
 
+      <section className="relative z-20 pt-10 pb-6 text-center">
+        <h2 className="text-3xl md:text-4xl font-bold mb-4">Our Client</h2>
+        <p className="text-lg md:text-xl max-w-2xl mx-auto text-gray-600">
+          Trusted by $10M+ brands with high-performance ecommerce solutions.
+        </p>
+      </section>
+
       <section>
-        <TestimonialCarousel />
+        <Slider2 />
       </section>
 
       <section>

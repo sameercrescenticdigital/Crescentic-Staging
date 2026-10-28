@@ -164,9 +164,9 @@ export default function CasestudyPage() {
                 data-aos="fade-up"
               >
                 <p>
-                  I reviewed the complete customer journey and identified
+                  We reviewed the complete customer journey and identified
                   opportunities to improve usability, product clarity, and
-                  conversion-focused design. I then redesigned key sections and
+                  conversion-focused design. We then redesigned key sections and
                   implemented the improvements directly in Shopify.
                 </p>
 

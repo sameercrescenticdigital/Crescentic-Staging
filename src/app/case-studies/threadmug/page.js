@@ -166,7 +166,7 @@ export default function CasestudyPage() {
                 data-aos="fade-up"
               >
                 <p>
-                  To address the UX and conversion challenges, I Redesigned the
+                  To address the UX and conversion challenges, We Redesigned the
                   Shopify experience around a clearer customer journey, stronger
                   visual hierarchy, improved product discovery, and
                   conversion-focused interactions.
@@ -179,7 +179,7 @@ export default function CasestudyPage() {
                 </p>
 
                 <p>
-                  I Restructured the homepage to immediately communicate the
+                  We Restructured the homepage to immediately communicate the
                   brand&apos;s value proposition and guide users toward key
                   shopping actions.
                 </p>
@@ -223,7 +223,7 @@ export default function CasestudyPage() {
                   <span className="font-semibold">
                     Improved Visual Hierarchy:{" "}
                   </span>
-                  I established a stronger visual hierarchy using typography,
+                  We established a stronger visual hierarchy using typography,
                   spacing, imagery, cards, and CTA placement.
                 </li>
 

@@ -141,7 +141,7 @@ export default function CasestudyPage() {
 
               {/* Paragraph 1 */}
               <p className="mt-2 text-base md:text-lg mb-4" data-aos="fade-up">
-                I delivered a custom API-level integration with Extend, handling
+                We delivered a custom API-level integration with Extend, handling
                 everything end-to-end: Designed a custom modal that opens
                 automatically when qualifying products or bundles are in the
                 cart. Fetched warranty offers dynamically via Extend API for

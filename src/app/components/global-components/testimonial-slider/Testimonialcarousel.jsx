@@ -237,9 +237,9 @@ const TestimonialCarousel = ({
   return (
     <>
       <style jsx>{`
-        .keen-slider__slide {
-          height: 100% !important;
-        }
+        // .keen-slider__slide {
+        //   height: 100% !important;
+        // }
       `}</style>
       <section className={`${bgColor} ${textColor} py-16`}>
         <div className="max-w-7xl mx-auto px-4 md:px-4 pt-10 pb-16 max-md:pb-0">
@@ -249,7 +249,7 @@ const TestimonialCarousel = ({
             className="keen-slider md:h-[480px] rounded-lg overflow-hidden"
           >
             {/* Cart 1 — Pierre Fabre Case Study */}
-            <div className="keen-slider__slide md:h-full p-4">
+            <div className="keen-slider__slide md:h-full p-0 md:p-4">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12 items-start md:h-full min-w-0 md:overflow-y-auto overflow-visible">
                 {/* Left — Company Info */}
                 <div data-aos="fade-right">
@@ -327,8 +327,8 @@ const TestimonialCarousel = ({
                 </div>
 
                 {/* Right — Testimonial Card */}
-                <div data-aos="fade-left">
-                  <div className="border border-gray-200 rounded-2xl p-1.5 md:p-8 shadow-sm">
+                <div className="" data-aos="fade-left">
+                  <div className=" border border-gray-200 rounded-2xl px-2 py-6 md:p-8 shadow-sm">
                     {/* Stars */}
                     <div className="flex justify-center max-md:gap-0.5 max-md:mb-2 gap-1 mb-4">
                       {[...Array(5)].map((_, i) => (
@@ -343,7 +343,7 @@ const TestimonialCarousel = ({
                     </div>
 
                     {/* Quote */}
-                    <p className="text-center text-gray-700 max-md:text-xs text-base leading-relaxed max-md:mb-3 mb-6">
+                    <p className="text-center text-gray-700 max-md:text-sm text-base leading-relaxed max-md:mb-3 mb-6">
                       Thanks to Crescentic Digital&apos;s efforts, the client
                       has grown and maintained a high-converting eight-figure
                       DTC and B2B e-commerce business with no meaningful
@@ -375,7 +375,7 @@ const TestimonialCarousel = ({
             </div>
 
             {/* Cart 2 — Existing Testimonial Content with Nested Slider */}
-            <div className="keen-slider__slide md:h-full p-4">
+            <div className="keen-slider__slide md:h-full p-0 md:p-4">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12 items-start md:h-full min-w-0 md:overflow-y-auto overflow-visible">
                 {/* Left Text */}
                 <div
@@ -419,17 +419,18 @@ const TestimonialCarousel = ({
                   data-aos="fade-left"
                   className="flex flex-col min-w-0 pb-0"
                 >
+                  {/* h-[280px] md:h-[390px] */}
                   <div className="relative">
                     <div
                       ref={sliderRef}
-                      className="keen-slider h-[220px] md:h-[340px] rounded-lg overflow-hidden mx-auto"
+                      className="keen-slider rounded-lg overflow-hidden mx-auto"
                     >
                       {testimonialsData.map((testimonial) => (
                         <div
                           key={testimonial.id}
-                          className="keen-slider__slide h-full flex justify-center items-center"
+                          className="keen-slider__slide h-auto flex justify-center items-stretch"
                         >
-                          <div className="px-3 pt-2 pb-1 w-full h-full max-h-full">
+                          <div className="md:px-3 pt-2 pb-1 w-full h-full max-h-full">
                             {/* <Image
                                 src={`/imgs/testimonial/person-${i}.png`}
                                 alt={`Person ${i}`}

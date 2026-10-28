@@ -13,17 +13,17 @@ const Testimonialcard = ({
   const safeRating = Math.min(5, Math.max(0, Number(rating) || 0));
 
   return (
-    <div className={` w-full max-w-[700px] h-full max-h-full ${className}`}>
-      <div className="flex h-full min-h-[330px] w-full flex-col items-center justify-center rounded-[32px] border border-[#555] bg-white px-5 py-8 text-center">
+    <div className={` w-full max-w-[700px] h-full m ${className}`}>
+      <div className="flex h-full lg:min-h-[360px] w-full flex-col items-center justify-center rounded-[32px] border border-[#555] bg-white px-2 md:px-5 py-4 text-center">
         {/* Client Name */}
-        <h3 className="mb-1 text-2xl font-bold text-[#ff6900]">
+        <h3 className="mb-1 text-[18px] lg:text-2xl font-bold text-[#ff6900]">
           {name || "Dr. Shayna"}
         </h3>
 
         {/* Star Rating */}
         {rating !== null && rating !== false && (
           <div
-            className="mb-2 flex items-center justify-center gap-1 text-[35px] leading-none text-[#ff6900]"
+            className="mb-2 flex items-center justify-center gap-1  md:text-[28px] lg:text-[35px] leading-none text-[#ff6900]"
             aria-label={`${safeRating} out of 5 stars`}
           >
             {Array.from({ length: 5 }, (_, index) => (
@@ -41,7 +41,7 @@ const Testimonialcard = ({
 
         {/* Review */}
         {review && (
-          <p className="mb-5 max-w-[560px] text-[18px] font-semibold leading-[1.35] text-[#444]">
+          <p className="mb-5 max-w-[560px] text-[14px] md:text-[16px] lg:text-[18px] font-semibold leading-[1.35] text-[#444]">
             “{review}”
           </p>
         )}
@@ -51,10 +51,14 @@ const Testimonialcard = ({
           <img
             src={logo}
             alt={logoAlt || name || "Client logo"}
-            className={`mt-0 max-h-[85px] max-w-[140px] object-contain`}
+            className={`mt-0 max-h-[40px] max-w-[80px] lg:max-h-[85px] lg:max-w-[140px] object-contain`}
           />
         )}
-        <h5 className={"text-[#8B8B8B] text-[18px] font-semibold mt-4"}>
+        <h5
+          className={
+            "text-[#8B8B8B] text-[14px] md:text-[18px] font-semibold mt-2 md:mt-4"
+          }
+        >
           {website}
         </h5>
       </div>
