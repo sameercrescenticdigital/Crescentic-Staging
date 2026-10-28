@@ -238,7 +238,7 @@ export default function CasestudyPage() {
         bgColor="bg-black"
         textColor="text-white"
         name="10/10 Sleep"
-        logo="/imgs/NewBrand Logos/1010sleep-logo.webp"
+        logo="/imgs/NewBrand-logos/1010sleep-logo.webp"
         // className={"min-h-[400px]"}
         review={
           "Crescentic digital is very proactive. Speaks and communicates clearly. A great addition to any team."

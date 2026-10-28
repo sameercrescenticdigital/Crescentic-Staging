@@ -6,17 +6,17 @@ import { useKeenSlider } from "keen-slider/react";
 import "keen-slider/keen-slider.min.css";
 
 const sliderImages = [
-  { src: "/imgs/NewBrand%20logos/aio.avif", alt: "Brands" },
-  { src: "/imgs/NewBrand%20logos/avene.avif", alt: "Brands" },
-  { src: "/imgs/NewBrand%20logos/Drshayana.avif", alt: "Brands" },
-  { src: "/imgs/NewBrand%20logos/ducray.avif", alt: "Brands" },
-  { src: "/imgs/NewBrand%20logos/furtherer.avif", alt: "Brands" },
-  { src: "/imgs/NewBrand%20logos/IEP.avif", alt: "Brands" },
-  { src: "/imgs/NewBrand%20logos/xebex.avif", alt: "Brands" },
-  { src: "/imgs/NewBrand%20logos/Rupt.avif", alt: "Brands" },
-  { src: "/imgs/NewBrand%20logos/petwp.avif", alt: "Brands" },
-  { src: "/imgs/NewBrand%20logos/kolarane.avif", alt: "Brands" },
-  { src: "/imgs/NewBrand%20logos/issa-short%202.avif", alt: "Brands" },
+  { src: "/imgs/NewBrand-logos/aio.avif", alt: "Brands" },
+  { src: "/imgs/NewBrand-logos/avene.avif", alt: "Brands" },
+  { src: "/imgs/NewBrand-logos/Drshayana.avif", alt: "Brands" },
+  { src: "/imgs/NewBrand-logos/ducray.avif", alt: "Brands" },
+  { src: "/imgs/NewBrand-logos/furtherer.avif", alt: "Brands" },
+  { src: "/imgs/NewBrand-logos/IEP.avif", alt: "Brands" },
+  { src: "/imgs/NewBrand-logos/xebex.avif", alt: "Brands" },
+  { src: "/imgs/NewBrand-logos/Rupt.avif", alt: "Brands" },
+  { src: "/imgs/NewBrand-logos/petwp.avif", alt: "Brands" },
+  { src: "/imgs/NewBrand-logos/kolarane.avif", alt: "Brands" },
+  { src: "/imgs/NewBrand-logos/issa-short2.avif", alt: "Brands" },
 ];
 
 const Slider = () => {

@@ -233,7 +233,7 @@ export default function CasestudyPage() {
         bgColor="bg-black"
         textColor="text-white"
         name="Olaroma"
-        logo="/imgs/NewBrand Logos/olaroma-logo-2.webp"
+        logo="/imgs/NewBrand-logos/olaroma-logo-2.webp"
         review={
           "Crescentic digital is very proactive. Speaks and communicates clearly. A great addition to any team."
         }

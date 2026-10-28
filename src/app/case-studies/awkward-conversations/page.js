@@ -264,7 +264,7 @@ export default function CasestudyPage() {
         bgColor="bg-black"
         textColor="text-white"
         name="Awkard Conversations"
-        logo="/imgs/NewBrand Logos/awkward-logo.webp"
+        logo="/imgs/NewBrand-logos/awkward-logo.webp"
         review={
           "Crescentic digital is very proactive. Speaks and communicates clearly. A great addition to any team."
         }

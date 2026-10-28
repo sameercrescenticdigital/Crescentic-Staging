@@ -178,7 +178,7 @@ export default function CasestudyPage() {
         bgColor="bg-black"
         textColor="text-white"
         name="Tailwind AI Agency"
-        logo="/imgs/NewBrand Logos/tailwind-logo.webp"
+        logo="/imgs/NewBrand-logos/tailwind-logo.webp"
         review={
           "Crescentic Digital delivered an exceptional high-fidelity Shopify redesign with a strong CRO focus. The first draft was ready within 24 hours, and the attention to detail exceeded expectations. Highly recommended!"
         }

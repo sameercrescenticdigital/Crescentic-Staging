@@ -208,7 +208,7 @@ export default function CasestudyPage() {
         bgColor="bg-black"
         textColor="text-white"
         name="XEBEC"
-        logo="/imgs/NewBrand Logos/xebex.avif"
+        logo="/imgs/NewBrand-logos/xebex.avif"
         review={
           "Crescentic Digital was a joy to work with. From the ease and speed of communication, to his ability to exceed our expectations on the project deliverable, we recommend him for any Shopify dev project (specifically, ours was tied to developing a private app)."
         }

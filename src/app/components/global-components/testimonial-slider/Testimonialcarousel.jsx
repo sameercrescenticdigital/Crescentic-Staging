@@ -34,7 +34,7 @@ const TestimonialCarousel = ({
       rating: 5,
       review:
         "Crescentic Digital services stands out as an expert partner in the digital transformation space.",
-      logo: "/imgs/NewBrand logos/PIERRE_FABRE_LOGOTYPE_RVB_2.svg",
+      logo: "/imgs/NewBrand-logos/PIERRE_FABRE_LOGOTYPE_RVB_2.svg",
       logoAlt: "Pierre Fabre logo",
       website: "www.pierre-fabre.com",
     },
@@ -43,7 +43,7 @@ const TestimonialCarousel = ({
     //   role: "Digital Marketing Manager, AppnWeb Design",
     //   rating: 5,
     //   review: "Their overall performance was excellent.",
-    //   logo: "/imgs/NewBrand logos/appnweb-logo.webp", // No matching file
+    //   logo: "/imgs/NewBrand-logos/appnweb-logo.webp", // No matching file
     //   logoAlt: "AppnWeb Design logo",
     //   website: "www.appnwebdesign.com",
     // },
@@ -53,7 +53,7 @@ const TestimonialCarousel = ({
       rating: 5,
       review:
         "What stood out the most was their deep understanding of both technical development and e-commerce strategy.",
-      logo: "/imgs/NewBrand logos/halo-logo.png", // No matching file
+      logo: "/imgs/NewBrand-logos/halo-logo.png", // No matching file
       logoAlt: "Halo Digital logo",
       website: "www.halodigital.co",
     },
@@ -63,7 +63,7 @@ const TestimonialCarousel = ({
       rating: 5,
       review:
         "Their structured communication throughout the project ensured clarity and efficiency.",
-      logo: "/imgs/NewBrand logos/tarmin-logo.webp", // No matching file
+      logo: "/imgs/NewBrand-logos/tarmin-logo.webp", // No matching file
       logoAlt: "Tarmin, Inc. logo",
       website: "www.tarmin.com",
     },
@@ -73,7 +73,7 @@ const TestimonialCarousel = ({
       rating: 5,
       review:
         "Crescentic Digital was incredible to work with. He understood exactly what I needed, added his own creative touch, and delivered everything ahead of schedule.",
-      logo: "/imgs/NewBrand logos/Aircon.bh.webp", // No matching file
+      logo: "/imgs/NewBrand-logos/Aircon.bh.webp", // No matching file
       logoAlt: "Aircon.bh logo",
     },
     {
@@ -82,7 +82,7 @@ const TestimonialCarousel = ({
       rating: 5,
       review:
         "Crescentic Digital is a fantastic team member and works hard at providing the best quality at a fair price. I look forward to working with Salik more in the future! Thank you for the claims form",
-      logo: "/imgs/NewBrand logos/aio.avif", // Mapped to aio.avif
+      logo: "/imgs/NewBrand-logos/aio.avif", // Mapped to aio.avif
       logoAlt: "All In One Digital logo",
     },
     {
@@ -91,7 +91,7 @@ const TestimonialCarousel = ({
       rating: 5,
       review:
         "Crescentic Digital delivered an exceptional high-fidelity Shopify redesign with a strong CRO focus. The first draft was ready within 24 hours, and the attention to detail exceeded expectations. Highly recommended!",
-      logo: "/imgs/NewBrand logos/issa-short 2.avif", // Mapped to issa-short 2.avif
+      logo: "/imgs/NewBrand-logos/issa-short2.avif", // Mapped to issa-short 2.avif
       logoAlt: "ISSA Online logo",
     },
     {
@@ -100,7 +100,7 @@ const TestimonialCarousel = ({
       rating: 5,
       review:
         "Crescentic Digital has been nothing short of incredible throughout a project that took longer than expected (through no fault of his). Incredibly knowledgeable, patient, and always replied quickly. Very satisfied with his work.",
-      logo: "/imgs/NewBrand logos/Rupt.avif", // Mapped to Rupt.avif
+      logo: "/imgs/NewBrand-logos/Rupt.avif", // Mapped to Rupt.avif
       logoAlt: "RUPT logo",
       website: "www.rupt.com",
     },
@@ -110,7 +110,7 @@ const TestimonialCarousel = ({
       rating: 5,
       review:
         "I really enjoyed working with Crescentic Digital. He was easy to work with, communicated clearly, and delivered quality work.",
-      logo: "/imgs/NewBrand logos/Drshayana.avif", // Mapped to Drshayana.avif
+      logo: "/imgs/NewBrand-logos/Drshayana.avif", // Mapped to Drshayana.avif
       logoAlt: "Dr. Shayna logo",
     },
     {
@@ -119,7 +119,7 @@ const TestimonialCarousel = ({
       rating: 5,
       review:
         "I've worked with Crescentic Digital multiple times now, and every single time the experience has been outstanding. This project was no different. His WordPress/WooCommerce skills are excellent, communication is clear, and he delivers exactly what's needed with great attention to detail.",
-      logo: "/imgs/NewBrand logos/healthy choices.webp", // No matching file
+      logo: "/imgs/NewBrand-logos/healthy choices.webp", // No matching file
       logoAlt: "Healthy Choice logo",
     },
     // {
@@ -128,7 +128,7 @@ const TestimonialCarousel = ({
     //   rating: 5,
     //   review:
     //     "Crescentic Digital quickly identified and resolved our Shopify shipping error at checkout. The fix was smooth, and our store is now running without issues. Great technical expertise and fast turnaround.",
-    //   logo: "/imgs/NewBrand logos/IEP.avif", // Mapped to IEP.avif
+    //   logo: "/imgs/NewBrand-logos/IEP.avif", // Mapped to IEP.avif
     //   logoAlt: "International Event Products logo",
     // },
     {
@@ -137,7 +137,7 @@ const TestimonialCarousel = ({
       rating: 5,
       review:
         "Crescentic Digital was a joy to work with. From the ease and speed of communication, to his ability to exceed our expectations on the project deliverable, we recommend him for any Shopify dev project (specifically, ours was tied to developing a private app).",
-      logo: "/imgs/NewBrand logos/xebex.avif", // Mapped to xebex.avif
+      logo: "/imgs/NewBrand-logos/xebex.avif", // Mapped to xebex.avif
       logoAlt: "XEBEC logo",
     },
     {
@@ -146,7 +146,7 @@ const TestimonialCarousel = ({
       rating: 5,
       review:
         "Crescentic Digital did a great job of accomplishing what we needed to fix issues with a website data migration.",
-      logo: "/imgs/NewBrand logos/petwp.avif", // Mapped to petwp.avif
+      logo: "/imgs/NewBrand-logos/petwp.avif", // Mapped to petwp.avif
       logoAlt: "Pet Wish Pros logo",
     },
     {
@@ -155,7 +155,7 @@ const TestimonialCarousel = ({
       rating: 5,
       review:
         "Crescentic Digital did a great job fixing an issue in Shopify for us. His work was perfect and he didn't stop until we were satisfied!",
-      logo: "/imgs/NewBrand logos/IEP.avif", // Mapped to IEP.avif
+      logo: "/imgs/NewBrand-logos/IEP.avif", // Mapped to IEP.avif
       logoAlt: "International Event Products logo",
     },
     {
@@ -164,7 +164,7 @@ const TestimonialCarousel = ({
       rating: 5,
       review:
         "Great designer and developer. He is more than capable of handling any project. Highly recommended!",
-      logo: "/imgs/NewBrand logos/boost-logo.webp", // No matching file
+      logo: "/imgs/NewBrand-logos/boost-logo.webp", // No matching file
       logoAlt: "Boost One Mobile logo",
       website: "www.boostonemobile.com",
     },
@@ -174,7 +174,7 @@ const TestimonialCarousel = ({
     //   rating: 5,
     //   review:
     //     "We had a great experience working with Crescentic Digital. Communication was fast and seamless, and they exceeded our expectations on the project deliverable. Our project involved a Custom Extend API Integration for Shopify Plus Bundles, and their expertise made the process smooth and efficient. We highly recommend them for Shopify Plus development and advanced integrations.",
-    //   logo: "/imgs/NewBrand logos/xebex.avif", // Mapped to xebex.avif
+    //   logo: "/imgs/NewBrand-logos/xebex.avif", // Mapped to xebex.avif
     //   logoAlt: "XEBEC logo",
     // },
     {
@@ -183,7 +183,7 @@ const TestimonialCarousel = ({
       rating: 5,
       review:
         "They are amazing to work with and is very skilled and talented! Great communication and would work with again.",
-      logo: "/imgs/NewBrand logos/admotive-logo.webp", // No matching file
+      logo: "/imgs/NewBrand-logos/admotive-logo.webp", // No matching file
       logoAlt: "AdMotive logo",
       website: "wwwadmotivedetailing.com",
     },
@@ -193,7 +193,7 @@ const TestimonialCarousel = ({
       rating: 5,
       review:
         "Crescentic Digital has been exceptional. Their team is proactive, professional, and communicates clearly. A great partner to work with!",
-      logo: "/imgs/NewBrand logos/olaroma-logo.webp",
+      logo: "/imgs/NewBrand-logos/olaroma-logo.webp",
       logoAlt: "Olaroma logo",
       website: "www.olaroma.com",
     },
@@ -203,7 +203,7 @@ const TestimonialCarousel = ({
       rating: 5,
       review:
         "Very prompt, follows up, and detailed! Great working together on our website design project.",
-      logo: "/imgs/NewBrand logos/digital-bev-logo.webp",
+      logo: "/imgs/NewBrand-logos/digital-bev-logo.webp",
       logoAlt: "Digital Beverage Group logo",
       website: "",
     },
