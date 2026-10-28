@@ -167,7 +167,6 @@ export default function CasestudyPage() {
                   product information immediately.
                 </p>
 
-
                 <p>
                   He product's core value was brought closer to the top of the
                   page. Instead of requiring users to read lengthy descriptions
@@ -233,7 +232,12 @@ export default function CasestudyPage() {
       <Testimonials
         bgColor="bg-black"
         textColor="text-white"
-        imgSrc="/imgs/testimonial/Olaroma_testimonial_image2.png"
+        name="Olaroma"
+        logo="/imgs/NewBrand Logos/olaroma-logo-2.webp"
+        review={
+          "Crescentic digital is very proactive. Speaks and communicates clearly. A great addition to any team."
+        }
+        logoAlt={"Olaroma Logo"}
       />
       <BlogCards />
       <Contactsec />

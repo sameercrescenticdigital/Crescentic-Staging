@@ -166,7 +166,7 @@ export default function CasestudyPage() {
                 data-aos="fade-up"
               >
                 <p>
-                  To address the UX and conversion challenges, I Redesigned the
+                  To address the UX and conversion challenges, We Redesigned the
                   Shopify experience around a clearer customer journey, stronger
                   visual hierarchy, improved product discovery, and
                   conversion-focused interactions.
@@ -179,7 +179,7 @@ export default function CasestudyPage() {
                 </p>
 
                 <p>
-                  I Restructured the homepage to immediately communicate the
+                  We Restructured the homepage to immediately communicate the
                   brand&apos;s value proposition and guide users toward key
                   shopping actions.
                 </p>
@@ -223,7 +223,7 @@ export default function CasestudyPage() {
                   <span className="font-semibold">
                     Improved Visual Hierarchy:{" "}
                   </span>
-                  I established a stronger visual hierarchy using typography,
+                  We established a stronger visual hierarchy using typography,
                   spacing, imagery, cards, and CTA placement.
                 </li>
 
@@ -243,7 +243,12 @@ export default function CasestudyPage() {
       <Testimonials
         bgColor="bg-black"
         textColor="text-white"
-        imgSrc="/imgs/testimonial/thread_mug_testimonial_image.png"
+        name="Thread Mug"
+        logo="/imgs/NewBrand Logos/thread-logo.webp"
+        review={
+          "They did an outstanding job creating a completely new theme for my Shopify storefront. They listened carefully to everything I asked for, incorporated my requirements throughout the site, and remained extremely flexible whenever I requested an adjustment or had a new idea."
+        }
+        logoAlt={"Thread Mug Logo"}
       />
       <BlogCards />
       <Contactsec />

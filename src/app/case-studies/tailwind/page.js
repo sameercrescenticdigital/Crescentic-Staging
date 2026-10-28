@@ -55,7 +55,12 @@ export default function CasestudyPage() {
 
               {/* Paragraph 1 */}
               <p className="mt-2 text-base md:text-lg mb-6" data-aos="fade-up">
-               The primary hurdle was the transition of intricate, data-heavy visualizations from Figma to a live environment. The original designs featured complex Revenue Growth charts and Transaction Activity feeds that required more than just static images; they needed to feel interactive and alive without sacrificing page performance.
+                The primary hurdle was the transition of intricate, data-heavy
+                visualizations from Figma to a live environment. The original
+                designs featured complex Revenue Growth charts and Transaction
+                Activity feeds that required more than just static images; they
+                needed to feel interactive and alive without sacrificing page
+                performance.
               </p>
 
               {/* Image 1 */}
@@ -70,7 +75,12 @@ export default function CasestudyPage() {
 
               {/* Paragraph 2 */}
               <p className="text-base md:text-lg mb-6" data-aos="fade-up">
-                The UI relied heavily on a modern dark-mode aesthetic using "Glassmorphism" subtle background blurs, multi-layered gradients, and semi-transparent borders. Replicating these CSS effects in Webflow while ensuring they rendered consistently across all browsers (Chrome, Safari, Firefox) presented a significant technical styling challenge.
+                The UI relied heavily on a modern dark-mode aesthetic using
+                "Glassmorphism" subtle background blurs, multi-layered
+                gradients, and semi-transparent borders. Replicating these CSS
+                effects in Webflow while ensuring they rendered consistently
+                across all browsers (Chrome, Safari, Firefox) presented a
+                significant technical styling challenge.
               </p>
 
               {/* Two Column Images */}
@@ -114,9 +124,18 @@ export default function CasestudyPage() {
 
               {/* Paragraph 1 */}
               <p className="mt-2 text-base md:text-lg mb-4" data-aos="fade-up">
-               We quickly moved the project into Figma and delivered a complete visual redesign within two days. This included creating a refined logo in high-quality vector formats, establishing a sophisticated dark green and off-white color palette, and designing custom animations and subtle background elements to strengthen the brand identity. The website was then rebuilt in Webflow and launched within one week. The development focused on a clean, scalable structure and a smooth user experience. We implemented custom scroll animations, integrated a functional calendar embed, and streamlined the “Book a Demo” flow to improve engagement and conversions.
+                We quickly moved the project into Figma and delivered a complete
+                visual redesign within two days. This included creating a
+                refined logo in high-quality vector formats, establishing a
+                sophisticated dark green and off-white color palette, and
+                designing custom animations and subtle background elements to
+                strengthen the brand identity. The website was then rebuilt in
+                Webflow and launched within one week. The development focused on
+                a clean, scalable structure and a smooth user experience. We
+                implemented custom scroll animations, integrated a functional
+                calendar embed, and streamlined the “Book a Demo” flow to
+                improve engagement and conversions.
               </p>
-
 
               {/* Img */}
               <div
@@ -140,14 +159,31 @@ export default function CasestudyPage() {
 
               {/* Paragraph 3 */}
               <p className="text-base md:text-lg mb-5" data-aos="fade-up">
-                The final delivery transformed the website into a professional, human-centric agency experience. The site now features fully responsive mobile design, high-fidelity brand assets, and a simplified two-service structure aligned with the company’s offerings. By removing technical issues and improving the user journey, the website became a high-performance conversion tool. The project concluded with a successful hand-off of the live Webflow site and a very satisfied client.
+                The final delivery transformed the website into a professional,
+                human-centric agency experience. The site now features fully
+                responsive mobile design, high-fidelity brand assets, and a
+                simplified two-service structure aligned with the company’s
+                offerings. By removing technical issues and improving the user
+                journey, the website became a high-performance conversion tool.
+                The project concluded with a successful hand-off of the live
+                Webflow site and a very satisfied client.
               </p>
             </div>
           </div>
         </section>
       </>
       <OrangeBar2 counters={customCounters} />
-     <Testimonials bgColor="bg-black" textColor="text-white" imgSrc="/imgs/testimonial/tailwind-testimonials.png"/>
+
+      <Testimonials
+        bgColor="bg-black"
+        textColor="text-white"
+        name="Tailwind AI Agency"
+        logo="/imgs/NewBrand Logos/tailwind-logo.webp"
+        review={
+          "Crescentic Digital delivered an exceptional high-fidelity Shopify redesign with a strong CRO focus. The first draft was ready within 24 hours, and the attention to detail exceeded expectations. Highly recommended!"
+        }
+        logoAlt={"Tailwind AI Agency Logo"}
+      />
       <BlogCards />
       <Contactsec />
     </>

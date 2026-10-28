@@ -102,7 +102,10 @@ export default function CasestudyPage() {
             </div>
           </div>
         </section>
-        <section className="bg-white py-16"  style={{ backgroundImage: "url('/imgs/3d-bg-3.png')" }}>
+        <section
+          className="bg-white py-16"
+          style={{ backgroundImage: "url('/imgs/3d-bg-3.png')" }}
+        >
           <div className="container mx-auto px-4">
             <div className="text-black text-center">
               {/* Heading */}
@@ -182,7 +185,17 @@ export default function CasestudyPage() {
         </section>
       </>
       <OrangeBar2 counters={customCounters} />
-      <Testimonials bgColor="bg-black" textColor="text-white" imgSrc="/imgs/testimonial/person-10.png" />
+      <Testimonials
+        bgColor="bg-black"
+        textColor="text-white"
+        name="Healthy Choice"
+        logo="/imgs/NewBrand Logos/healthy choices.webp"
+        // className={"min-h-[400px]"}
+        review={
+          "I've worked with Crescentic Digital multiple times now, and every single time the experience has been outstanding. This project was no different. His WordPress/WooCommerce skills are excellent, communication is clear, and he delivers exactly what's needed with great attention to detail."
+        }
+        logoAlt={"Healthy Choice Logo"}
+      />
       <BlogCards />
       <Contactsec />
     </>

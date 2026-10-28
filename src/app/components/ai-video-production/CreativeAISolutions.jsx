@@ -102,7 +102,7 @@ export default function CreativeAISolutions() {
           ))}
         </div>
         <Link
-          href={"/ai-video-production/#contact-section"}
+          href={"/ai-video-production#contact-section"}
           className="inline-block mx-auto mt-8 flex bg-orange-500 border px-9 rounded-full text-white  py-3 shadow w-max hover:bg-white hover:border-orange-500 hover:text-orange-500 transition duration-300 text-[16px] "
         >
           Let's Create

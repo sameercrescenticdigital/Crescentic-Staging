@@ -74,7 +74,10 @@ const Contactsec = () => {
   }, [pathname]); // Re-run when route changes
 
   return (
-    <section className="bg-orange-600 text-white py-20 overflow-hidden">
+    <section
+      id="contact-section"
+      className="bg-orange-600 text-white py-20 overflow-hidden"
+    >
       {/* Calendly Script */}
       <Script
         id="calendly-widget"
@@ -105,7 +108,9 @@ const Contactsec = () => {
                     className="w-full px-4 py-3 rounded-md bg-white text-black placeholder-gray-500 focus-visible:outline-none"
                   />
                   {errors.name && (
-                    <p className="text-sm text-red-300">{errors.name.message}</p>
+                    <p className="text-sm text-red-300">
+                      {errors.name.message}
+                    </p>
                   )}
                 </div>
 
@@ -117,7 +122,9 @@ const Contactsec = () => {
                     className="w-full px-4 py-3 rounded-md bg-white text-black placeholder-gray-500 focus-visible:outline-none"
                   />
                   {errors.email && (
-                    <p className="text-sm text-red-300">{errors.email.message}</p>
+                    <p className="text-sm text-red-300">
+                      {errors.email.message}
+                    </p>
                   )}
                 </div>
               </div>
@@ -131,7 +138,9 @@ const Contactsec = () => {
                     className="w-full px-4 py-3 rounded-md bg-white text-black placeholder-gray-500 focus-visible:outline-none"
                   />
                   {errors.phone && (
-                    <p className="text-sm text-red-300">{errors.phone.message}</p>
+                    <p className="text-sm text-red-300">
+                      {errors.phone.message}
+                    </p>
                   )}
                 </div>
                 <div className="flex flex-col gap-1">
@@ -142,7 +151,9 @@ const Contactsec = () => {
                     className="w-full px-4 py-3 rounded-md bg-white text-black placeholder-gray-500 focus-visible:outline-none"
                   />
                   {errors.subject && (
-                    <p className="text-sm text-red-300">{errors.subject.message}</p>
+                    <p className="text-sm text-red-300">
+                      {errors.subject.message}
+                    </p>
                   )}
                 </div>
               </div>
@@ -155,7 +166,9 @@ const Contactsec = () => {
                   className="w-full px-4 py-3 rounded-md bg-white text-black placeholder-gray-500 focus-visible:outline-none"
                 ></textarea>
                 {errors.message && (
-                  <p className="text-sm text-red-300">{errors.message.message}</p>
+                  <p className="text-sm text-red-300">
+                    {errors.message.message}
+                  </p>
                 )}
               </div>
 

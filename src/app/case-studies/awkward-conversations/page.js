@@ -263,7 +263,12 @@ export default function CasestudyPage() {
       <Testimonials
         bgColor="bg-black"
         textColor="text-white"
-        imgSrc="/imgs/testimonial/awkward-testmonial.webp"
+        name="Awkard Conversations"
+        logo="/imgs/NewBrand Logos/awkward-logo.webp"
+        review={
+          "Crescentic digital is very proactive. Speaks and communicates clearly. A great addition to any team."
+        }
+        logoAlt={"Awkard Conversations Logo"}
       />
       <BlogCards />
       <Contactsec />

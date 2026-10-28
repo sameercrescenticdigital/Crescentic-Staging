@@ -141,7 +141,7 @@ export default function CasestudyPage() {
 
               {/* Paragraph 1 */}
               <p className="mt-2 text-base md:text-lg mb-4" data-aos="fade-up">
-                I delivered a custom API-level integration with Extend, handling
+                We delivered a custom API-level integration with Extend, handling
                 everything end-to-end: Designed a custom modal that opens
                 automatically when qualifying products or bundles are in the
                 cart. Fetched warranty offers dynamically via Extend API for
@@ -212,7 +212,12 @@ export default function CasestudyPage() {
       <Testimonials
         bgColor="bg-black"
         textColor="text-white"
-        imgSrc="/imgs/testimonial/xebec-extend-testimonials.png"
+        name="XEBEC"
+        logo="/imgs/NewBrand Logos/xebex.avif"
+        review={
+          "We had a great experience working with Crescentic Digital. Communication was fast and seamless, and they exceeded our expectations on the project deliverable. Our project involved a Custom Extend API Integration for Shopify Plus Bundles, and their expertise made the process smooth and efficient. We highly recommend them for Shopify Plus development and advanced integrations."
+        }
+        logoAlt={"XEBEC Logo"}
       />
       <BlogCards />
       <Contactsec />

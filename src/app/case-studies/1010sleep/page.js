@@ -164,9 +164,9 @@ export default function CasestudyPage() {
                 data-aos="fade-up"
               >
                 <p>
-                  I reviewed the complete customer journey and identified
+                  We reviewed the complete customer journey and identified
                   opportunities to improve usability, product clarity, and
-                  conversion-focused design. I then redesigned key sections and
+                  conversion-focused design. We then redesigned key sections and
                   implemented the improvements directly in Shopify.
                 </p>
 
@@ -237,7 +237,13 @@ export default function CasestudyPage() {
       <Testimonials
         bgColor="bg-black"
         textColor="text-white"
-        imgSrc="/imgs/testimonial/1010sleeptestimonial.webp"
+        name="10/10 Sleep"
+        logo="/imgs/NewBrand Logos/1010sleep-logo.webp"
+        // className={"min-h-[400px]"}
+        review={
+          "Crescentic digital is very proactive. Speaks and communicates clearly. A great addition to any team."
+        }
+        logoAlt={"1010 Sleep Logo"}
       />
       <BlogCards />
       <Contactsec />
