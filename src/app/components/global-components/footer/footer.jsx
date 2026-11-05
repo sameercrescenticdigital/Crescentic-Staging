@@ -9,14 +9,14 @@ const UpworkIcon = () => (
     <circle cx="16" cy="16" r="14" fill="#14A800" />
     <path d="M22.5 11.5a3.5 3.5 0 0 0-3.5 3.5v1.5h-1V11h-1.5v5.5a2 2 0 0 1-4 0V11H11v5.5a3.5 3.5 0 0 0 7 0v-1.5a2 2 0 0 1 4 0v5H23.5v-5a3.5 3.5 0 0 0-1-2.5Z" />
   </svg>
-)
+);
 
 const ClutchIcon = () => (
   <svg viewBox="0 0 32 32" className="w-8 h-8" fill="white">
     <circle cx="16" cy="16" r="14" fill="#FF5A00" />
     <path d="M20.5 11h-9v10h9v-3.5h-5.5v-3h5.5V11Z" />
   </svg>
-)
+);
 
 const addresses = [
   {
@@ -164,7 +164,11 @@ export default function Footer() {
                   rel="noopener noreferrer"
                   className="hover:bg-orange-600 rounded-full transition"
                 >
-                  {s.icon ? s.icon : <Image width={32} height={32} src={s.img} alt={s.alt} />}
+                  {s.icon ? (
+                    s.icon
+                  ) : (
+                    <Image width={32} height={32} src={s.img} alt={s.alt} />
+                  )}
                 </Link>
               ))}
             </div>
@@ -246,6 +250,12 @@ export default function Footer() {
               className="hover:text-orange-600 transition"
             >
               Terms & Conditions
+            </Link>
+            <Link
+              href="/anti-spam-policy"
+              className="hover:text-orange-600 transition"
+            >
+              Anti Spam Policy
             </Link>
           </div>
           <div className="text-center md:text-right">
