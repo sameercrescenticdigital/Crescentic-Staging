@@ -1,3 +1,4 @@
+
 "use client";
 
 import React, { useRef, useEffect, useState } from "react";
@@ -5,21 +6,30 @@ import Image from "next/image";
 import { useKeenSlider } from "keen-slider/react";
 import "keen-slider/keen-slider.min.css";
 
-const SixCardSlider = ({ cards = [], customStyle }) => {
+const SixCardSlider = ({
+  cards = [],
+  customStyle,
+  iconWidth = 60,
+  iconHeight = 60,
+}) => {
   const timerRef = useRef(null);
   const [slidesPerGroup, setSlidesPerGroup] = useState(4);
 
-  // ✅ Responsive grouping logic
+  // Responsive grouping logic
   useEffect(() => {
     const updateGroupCount = () => {
-      if (window.innerWidth < 640)
-        setSlidesPerGroup(1); // mobile
-      else if (window.innerWidth < 1024)
-        setSlidesPerGroup(2); // tablet
-      else setSlidesPerGroup(4); // desktop
+      if (window.innerWidth < 640) {
+        setSlidesPerGroup(1);
+      } else if (window.innerWidth < 1024) {
+        setSlidesPerGroup(2);
+      } else {
+        setSlidesPerGroup(4);
+      }
     };
+
     updateGroupCount();
     window.addEventListener("resize", updateGroupCount);
+
     return () => window.removeEventListener("resize", updateGroupCount);
   }, []);
 
@@ -28,8 +38,12 @@ const SixCardSlider = ({ cards = [], customStyle }) => {
     slides: { perView: 1, spacing: 24 },
     created(slider) {
       clearInterval(timerRef.current);
+
       timerRef.current = setInterval(() => {
-        if (slider.track.details.rel < slider.track.details.slides.length - 1) {
+        if (
+          slider.track.details.rel <
+          slider.track.details.slides.length - 1
+        ) {
           slider.next();
         } else {
           clearInterval(timerRef.current);
@@ -38,12 +52,14 @@ const SixCardSlider = ({ cards = [], customStyle }) => {
     },
   });
 
+  // Clear interval on unmount
   useEffect(() => {
     return () => clearInterval(timerRef.current);
   }, []);
 
-  // ✅ Group cards dynamically based on screen
+  // Group cards dynamically based on screen
   const grouped = [];
+
   for (let i = 0; i < cards.length; i += slidesPerGroup) {
     grouped.push(cards.slice(i, i + slidesPerGroup));
   }
@@ -54,18 +70,17 @@ const SixCardSlider = ({ cards = [], customStyle }) => {
         {grouped.map((group, slideIndex) => (
           <div key={slideIndex} className="keen-slider__slide">
             <div
-              className={`grid gap-6
-                ${
-                  slidesPerGroup === 4
-                    ? "grid-cols-2 md:grid-cols-2 md:grid-rows-2"
-                    : slidesPerGroup === 2
-                      ? "grid-cols-2"
-                      : "grid-cols-1"
-                }`}
+              className={`grid gap-6 ${
+                slidesPerGroup === 4
+                  ? "grid-cols-2 md:grid-cols-2 md:grid-rows-2"
+                  : slidesPerGroup === 2
+                    ? "grid-cols-2"
+                    : "grid-cols-1"
+              }`}
             >
               {group.map((card, index) => (
                 <div
-                  key={index}
+                  key={card.id || card.title || index}
                   className={`bg-white p-6 rounded-md border border-black shadow h-full ${customStyle}`}
                 >
                   {card.image && (
@@ -73,13 +88,19 @@ const SixCardSlider = ({ cards = [], customStyle }) => {
                       <Image
                         src={card.image}
                         alt={card.title || "Card icon"}
-                        width={60}
-                        height={60}
+                        width={iconWidth}
+                        height={iconHeight}
                       />
                     </div>
                   )}
-                  <h2 className="text-xl font-semibold mb-2">{card.title}</h2>
-                  <p className="text-black text-lg">{card.description}</p>
+
+                  <h2 className="text-xl font-semibold mb-2">
+                    {card.title}
+                  </h2>
+
+                  <p className="text-black text-lg">
+                    {card.description}
+                  </p>
                 </div>
               ))}
             </div>
