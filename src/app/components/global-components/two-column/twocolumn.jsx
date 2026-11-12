@@ -4,6 +4,7 @@ import React from "react";
 import SixCardSlider from "@/app/components/global-components/card-slider/cardsslider";
 import LeftIntroBlock from "../left-intro-block/Leftintroblock";
 
+
 const TwoColumnSection = ({
   heading,
   paragraph,
@@ -12,6 +13,8 @@ const TwoColumnSection = ({
   cards = [],
   backgroundImage = "/imgs/3d-bg.png",
   textColor,
+  iconWidth = 60,
+  iconHeight = 60,
 }) => {
   const isWhite = textColor?.toLowerCase() === "white";
 
@@ -45,9 +48,11 @@ const TwoColumnSection = ({
           {/* Right Column */}
           <div className="lg:col-span-8 w-full" data-aos="fade-up-left">
             <SixCardSlider
-              cards={cards}
-              customStyle={"!bg-transparent border-white"}
-            />
+  cards={cards}
+  customStyle={"!bg-transparent border-white"}
+  iconWidth={iconWidth}
+  iconHeight={iconHeight}
+/>
           </div>
         </div>
       </div>

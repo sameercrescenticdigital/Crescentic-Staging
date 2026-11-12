@@ -32,11 +32,11 @@ const addresses = [
     linesEn: [
       <Link
         target="_black"
-        href="tel:+15127312805"
+        href="tel:+33633913816"
         className="underline"
         key="phone"
       >
-        +15127312805
+        +33633913816
       </Link>,
     ],
   },

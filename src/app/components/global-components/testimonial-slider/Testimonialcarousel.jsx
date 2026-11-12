@@ -427,7 +427,7 @@ const TestimonialCarousel = ({
                     >
                       {testimonialsData.map((testimonial) => (
                         <div
-                          key={testimonial.id}
+                          key={`${testimonial.name}-${testimonial.logo}`}
                           className="keen-slider__slide h-auto flex justify-center items-stretch"
                         >
                           <div className="md:px-3 pt-2 pb-1 w-full h-full max-h-full">

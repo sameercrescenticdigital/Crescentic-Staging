@@ -24,7 +24,7 @@ export default function FloatingButtons() {
     <div className="fixed bottom-4 right-4 flex flex-col items-center space-y-3 z-50">
       {/* Phone Button */}
       <Link
-        href="tel:15127312805"
+        href="tel:+33633913816"
         aria-label="Call Us"
         className="bg-black text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg hover:bg-orange-600 transition"
       >
@@ -33,7 +33,7 @@ export default function FloatingButtons() {
 
       {/* WhatsApp Button */}
       <Link
-        href="https://api.whatsapp.com/send/?phone=15127312805"
+        href="https://api.whatsapp.com/send/?phone=33633913816"
         target="_blank"
         aria-label="WhatsApp"
         className="bg-black text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg hover:bg-green-600 transition"

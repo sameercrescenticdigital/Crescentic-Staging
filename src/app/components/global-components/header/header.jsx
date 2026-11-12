@@ -393,9 +393,13 @@ const Header = () => {
                               label: "(CRO) Conversion Rate Optimization",
                               path: "/services/conversion-rate-optimization",
                             },
-                            {
+{
                               label: "Email Marketing Services",
                               path: "/services/email-marketing-services",
+                            },
+                            {
+                              label: "Answer Engine Optimization",
+                              path: "/services/answer-engine-optimization",
                             },
                           ].map(({ label, path }) => (
                             <li key={path} className="custom-animate-link-h">
@@ -586,7 +590,7 @@ const Header = () => {
             </svg>
           </Link>
           <Link
-            href="tel:+15127312805"
+            href="tel:+33633913816"
             className="w-12 h-12 rounded-full flex items-center text-lg justify-center bg-black text-white hover:bg-orange-500 hover:text-white transition"
           >
             <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
@@ -599,7 +603,7 @@ const Header = () => {
           {/* Call Button */}
           <div className="border-1 border-white">
             <Link
-              href="tel:+15127312805"
+              href="tel:+33633913816"
               className="w-10 h-10 rounded-full flex items-center justify-center bg-black text-white hover:bg-orange-500 transition border-1 border-white"
             >
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
