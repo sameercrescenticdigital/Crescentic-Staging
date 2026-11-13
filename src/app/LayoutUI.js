@@ -2,6 +2,7 @@
 
 import dynamic from "next/dynamic";
 import BackgroundLazyLoader from "./BackgroundLazyLoader";
+import FloatingButtons from "./components/global-components/floating-button/floatingButtons";
 
 const Header = dynamic(
   () => import("./components/global-components/header/header"),
@@ -17,11 +18,6 @@ const AOSInitializer = dynamic(
 );
 const CursorDot = dynamic(
   () => import("./components/global-components/cusror-dot/cusrordot"),
-  { ssr: false }
-);
-const FloatingButtons = dynamic(
-  () =>
-    import("./components/global-components/floating-button/floatingButtons"),
   { ssr: false }
 );
 

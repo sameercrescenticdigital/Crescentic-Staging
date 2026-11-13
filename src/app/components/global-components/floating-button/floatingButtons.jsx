@@ -4,6 +4,7 @@ import { useEffect, useState } from 'react';
 import { Phone, Mail, ArrowUp } from 'lucide-react';
 import { FaWhatsapp } from 'react-icons/fa';
 import Link from 'next/link';
+import ChatWidget from '../chatbot/ChatWidget';
 
 export default function FloatingButtons() {
   const [showScroll, setShowScroll] = useState(false);
@@ -21,7 +22,9 @@ export default function FloatingButtons() {
   };
 
   return (
-    <div className="fixed bottom-4 right-4 flex flex-col items-center space-y-3 z-50">
+    <div className="fixed bottom-4 right-4 z-[60] flex flex-col items-end gap-3">
+      <ChatWidget />
+
       {/* Phone Button */}
       <Link
         href="tel:+33633913816"
