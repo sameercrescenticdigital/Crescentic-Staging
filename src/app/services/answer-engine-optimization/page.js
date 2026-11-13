@@ -54,6 +54,8 @@ export default function AnswerEngineOptimization() {
         imageSrc="/imgs/services/aeo/main-s.png"
         imageAlt="E-commerce Illustration"
         backgroundImage="/imgs/3d-bg.png"
+        iconWidth={108}
+        iconHeight={80}
         cards={[
           {
             image: "/imgs/services/aeo/s1.png",
@@ -80,17 +82,29 @@ export default function AnswerEngineOptimization() {
               "AI search visibility depends partly on how clearly and consistently your business is represented online. We strengthen your brand information, improve relevant business listings, and identify opportunities to build credibility.",
           },
           {
-            image: "/imgs/services/aeo/s3.png",
-            title: "Local & Entity Optimization",
+            image: "/imgs/services/aeo/s1.png",
+            title: "AI-Powered Content Optimization",
             description:
-              "We improve business information, location signals, and entity consistency so search engines and AI platforms can accurately understand and reference your brand.",
+              "AI tools rely on relevant, structured, and authoritative content to generate answers. We optimize your website content to make your brand easier to understand, recognize, and recommend across AI-powered search platforms.",
+          },
+          {
+            image: "/imgs/services/aeo/s2.png",
+            title: "Brand Authority & Trust Building",
+            description:
+              "AI platforms prioritize credible sources when answering user queries. We strengthen your brand’s digital authority through strategic content optimization, relevant mentions, and trust signals that improve your online presence.",
+          },
+          {
+            image: "/imgs/services/aeo/s3.png",
+            title: "Conversational Search Optimization",
+            description:
+              "People use natural questions to find products, services, and expert recommendations. We optimize your content around conversational search queries to help your business become more visible in AI-generated responses.",
           },
           {
             image: "/imgs/services/aeo/s4.png",
-            title: "AEO Performance Tracking",
+            title: "AI Search Performance Tracking",
             description:
-              "We monitor visibility signals, review content opportunities, and refine your answer engine optimization strategy as AI search experiences continue to evolve.",
-          },
+              "Understanding your visibility across AI platforms is essential for long-term growth. We monitor brand mentions, search presence, and AI-generated recommendations to identify opportunities and continuously improve your AEO strategy.",
+          }
         ]}
       />
       <CaseStudyBanner />

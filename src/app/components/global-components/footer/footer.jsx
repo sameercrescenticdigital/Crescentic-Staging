@@ -251,7 +251,7 @@ export default function Footer() {
             >
               Terms & Conditions
             </Link>
-                 <span>|</span>
+            <span>|</span>
             <Link
               href="/anti-spam-policy"
               className="hover:text-orange-600 transition"
