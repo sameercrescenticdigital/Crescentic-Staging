@@ -11,6 +11,8 @@ const SixCardSlider = ({
   customStyle,
   iconWidth = 60,
   iconHeight = 60,
+  autoplay = false,
+  infinite = false,
 }) => {
   const timerRef = useRef(null);
   const [slidesPerGroup, setSlidesPerGroup] = useState(4);
@@ -28,60 +30,80 @@ const SixCardSlider = ({
     };
 
     updateGroupCount();
+
     window.addEventListener("resize", updateGroupCount);
 
-    return () => window.removeEventListener("resize", updateGroupCount);
+    return () => {
+      window.removeEventListener("resize", updateGroupCount);
+    };
   }, []);
 
-  const [sliderRef] = useKeenSlider({
-    loop: false,
-    slides: { perView: 1, spacing: 24 },
-    created(slider) {
-      clearInterval(timerRef.current);
-
-      timerRef.current = setInterval(() => {
-        if (
-          slider.track.details.rel <
-          slider.track.details.slides.length - 1
-        ) {
-          slider.next();
-        } else {
-          clearInterval(timerRef.current);
-        }
-      }, 8000);
-    },
-  });
-
-  // Clear interval on unmount
-  useEffect(() => {
-    return () => clearInterval(timerRef.current);
-  }, []);
-
-  // Group cards dynamically based on screen
+  // Group cards dynamically
   const grouped = [];
 
   for (let i = 0; i < cards.length; i += slidesPerGroup) {
     grouped.push(cards.slice(i, i + slidesPerGroup));
   }
 
+  // Keen Slider
+  const [sliderRef, instanceRef] = useKeenSlider({
+    loop: infinite && grouped.length > 1,
+
+    slides: {
+      perView: 1,
+      spacing: 24,
+    },
+  });
+
+  // Update slider when responsive grouping changes
+  useEffect(() => {
+    instanceRef.current?.update();
+  }, [slidesPerGroup, cards.length]);
+
+  // Autoplay with infinite looping
+  useEffect(() => {
+    clearInterval(timerRef.current);
+
+    if (!autoplay || !instanceRef.current || grouped.length <= 1) {
+      return;
+    }
+
+    timerRef.current = setInterval(() => {
+      instanceRef.current?.next();
+    }, 8000);
+
+    return () => {
+      clearInterval(timerRef.current);
+    };
+  }, [autoplay, infinite, slidesPerGroup, cards.length]);
+
+  // Cleanup
+  useEffect(() => {
+    return () => {
+      clearInterval(timerRef.current);
+    };
+  }, []);
+
   return (
     <div className="relative">
       <div ref={sliderRef} className="keen-slider">
         {grouped.map((group, slideIndex) => (
-          <div key={slideIndex} className="keen-slider__slide">
+          <div
+            key={slideIndex}
+            className="keen-slider__slide"
+          >
             <div
-              className={`grid gap-6 ${
-                slidesPerGroup === 4
+              className={`grid gap-6 ${slidesPerGroup === 4
                   ? "grid-cols-2 md:grid-cols-2 md:grid-rows-2"
                   : slidesPerGroup === 2
                     ? "grid-cols-2"
                     : "grid-cols-1"
-              }`}
+                }`}
             >
               {group.map((card, index) => (
                 <div
                   key={card.id || card.title || index}
-                  className={`bg-white p-6 rounded-md border border-black shadow h-full ${customStyle}`}
+                  className={`bg-white p-6 rounded-md border border-black shadow h-full ${customStyle || ""}`}
                 >
                   {card.image && (
                     <div className="mb-4">

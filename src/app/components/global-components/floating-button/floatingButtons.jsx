@@ -41,7 +41,7 @@ export default function FloatingButtons() {
         aria-label="WhatsApp"
         className="bg-black text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg hover:bg-green-600 transition"
       >
-        <FaWhatsapp size={22}/>
+        <FaWhatsapp size={22} />
       </Link>
 
       {/* Email Button */}

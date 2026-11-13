@@ -465,11 +465,10 @@ const TestimonialCarousel = ({
                   mainInstanceRef.current?.prev();
                 }
               }}
-              className={`w-10 h-10 flex items-center justify-center rounded-full transition ${
-                mainCurrentSlide === 0
+              className={`w-10 h-10 flex items-center justify-center rounded-full transition ${mainCurrentSlide === 0
                   ? "bg-gray-300 text-gray-400 cursor-not-allowed"
                   : "bg-gray-500 text-white hover:bg-orange-500 hover:text-white"
-              }`}
+                }`}
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -492,11 +491,10 @@ const TestimonialCarousel = ({
                   mainInstanceRef.current?.next();
                 }
               }}
-              className={`w-10 h-10 flex items-center justify-center rounded-full transition ${
-                mainCurrentSlide === 1
+              className={`w-10 h-10 flex items-center justify-center rounded-full transition ${mainCurrentSlide === 1
                   ? "bg-gray-300 text-gray-400 cursor-not-allowed"
                   : "bg-gray-500 text-white hover:bg-orange-500 hover:text-white"
-              }`}
+                }`}
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
