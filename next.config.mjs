@@ -1,85 +1,103 @@
-import bundleAnalyzer from '@next/bundle-analyzer'
+import bundleAnalyzer from "@next/bundle-analyzer";
 
 const withBundleAnalyzer = bundleAnalyzer({
-  enabled: process.env.ANALYZE === 'true'
-})
-const isProduction = process.env.NODE_ENV === 'production'
+  enabled: process.env.ANALYZE === "true",
+});
+
+const isProduction = process.env.NODE_ENV === "production";
 
 /** @type {import('next').NextConfig} */
 const nextConfig = withBundleAnalyzer({
-  // Reduce runtime memory usage
-  output: 'standalone',
+  output: "standalone",
 
-  // Disable server-side image optimization to save memory
   images: {
-    unoptimized: true,
-    formats: ['image/avif', 'image/webp']
+    // Serve optimized images in WebP format
+    formats: ["image/webp"],
+
+    // Default image compression quality
+    // Lower values mean smaller files
+    qualities: [60, 70, 75, 80],
+
+    // Cache optimized images
+    minimumCacheTTL: 31536000,
   },
 
-  // Avoid large source maps in production
   productionBrowserSourceMaps: false,
 
-  // Strict mode helps detect issues
   reactStrictMode: true,
 
   experimental: {
-    scrollRestoration: true
+    scrollRestoration: true,
   },
 
   async redirects() {
     return [
       {
-        source: '/:path*',
-        has: [{ type: 'host', value: 'crescenticdigital.com' }],
-        destination: 'https://www.crescenticdigital.com/:path*',
-        permanent: true
-      }
-    ]
+        source: "/:path*",
+        has: [
+          {
+            type: "host",
+            value: "crescenticdigital.com",
+          },
+        ],
+        destination: "https://www.crescenticdigital.com/:path*",
+        permanent: true,
+      },
+    ];
   },
 
   async headers() {
     const productionCacheHeaders = isProduction
       ? [
           {
-            // Cache public images in production only. Next manages _next/static
-            // assets itself; overriding them can break dev/HMR hydration.
-            source: '/:all*(png|jpg|jpeg|gif|svg|webp|avif|ico)',
+            source: "/:all*(png|jpg|jpeg|gif|svg|webp|avif|ico)",
             headers: [
               {
-                key: 'Cache-Control',
-                value: 'public, max-age=31536000, immutable'
+                key: "Cache-Control",
+                value: "public, max-age=31536000, immutable",
               },
               {
-                key: 'Expires',
-                value: new Date(Date.now() + 31536000000).toUTCString()
-              }
-            ]
-          }
+                key: "Expires",
+                value: new Date(Date.now() + 31536000000).toUTCString(),
+              },
+            ],
+          },
         ]
-      : []
+      : [];
 
     return [
       ...productionCacheHeaders,
       {
-        // Apply important security headers globally
-        source: '/(.*)',
+        source: "/(.*)",
         headers: [
           {
-            key: 'Strict-Transport-Security',
-            value: 'max-age=63072000; includeSubDomains; preload'
+            key: "Strict-Transport-Security",
+            value: "max-age=63072000; includeSubDomains; preload",
           },
-          { key: 'X-Frame-Options', value: 'DENY' },
-          { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
           {
-            key: 'Permissions-Policy',
-            value: 'geolocation=(), camera=(), microphone=()'
+            key: "X-Frame-Options",
+            value: "DENY",
           },
-          { key: 'X-Content-Type-Options', value: 'nosniff' },
-          { key: 'X-XSS-Protection', value: '1; mode=block' }
-        ]
-      }
-    ]
-  }
-})
+          {
+            key: "Referrer-Policy",
+            value: "strict-origin-when-cross-origin",
+          },
+          {
+            key: "Permissions-Policy",
+            value: "geolocation=(), camera=(), microphone=()",
+          },
+          {
+            key: "X-Content-Type-Options",
+            value: "nosniff",
+          },
+          {
+            key: "X-XSS-Protection",
+            value: "1; mode=block",
+          },
+        ],
+      },
+    ];
+  },
+});
 
-export default nextConfig
+export default nextConfig;

@@ -17,18 +17,45 @@ const cairo = Cairo({
   display: "swap",
 });
 
+// export const metadata = {
+//   title: "Innovation & Growth with Digital Transformation Consulting",
+//   description:
+//     "Accelerate growth with Crescentic Digital. From design to marketing & AI, our digital transformation solutions build smart strategies that drive real results.",
+//   alternates: {
+//     canonical: "https://www.crescenticdigital.com/",
+//   },
+//   keywords:
+//     "Digital Innovation,Digital Transformation Solutions,Digital Transformation Services,digital growth,digital solutions,digital marketing,Graphic Designing,AI Solutions, Digital Transformation Consulting",
+//   icons: {
+//     icon: "/favicon.ico",
+//   },
+//   verification: {
+//     google: "nze2SEf7LIoC4remgFHznvdEd6L7WI9Jk0kuWjNWL0I",
+//   },
+// };
+
 export const metadata = {
-  title: "Innovation & Growth with Digital Transformation Consulting",
+  metadataBase: new URL("https://www.crescenticdigital.com"),
+
+  title: {
+    default: "Crescentic Digital | Digital Transformation & E-Commerce Agency",
+    template: "%s | Crescentic Digital",
+  },
+
   description:
-    "Accelerate growth with Crescentic Digital. From design to marketing & AI, our digital transformation solutions build smart strategies that drive real results.",
+    "Crescentic Digital builds custom web, mobile, AI, and e-commerce solutions that drive measurable business growth. Schedule a consultation today.",
+
   alternates: {
     canonical: "https://www.crescenticdigital.com/",
   },
-  keywords:
-    "Digital Innovation,Digital Transformation Solutions,Digital Transformation Services,digital growth,digital solutions,digital marketing,Graphic Designing,AI Solutions, Digital Transformation Consulting",
+
+  // keywords:
+  //   "Digital Innovation, Digital Transformation Solutions, Digital Transformation Services, digital growth, digital solutions, digital marketing, Graphic Designing, AI Solutions, Digital Transformation Consulting",
+
   icons: {
     icon: "/favicon.ico",
   },
+
   verification: {
     google: "nze2SEf7LIoC4remgFHznvdEd6L7WI9Jk0kuWjNWL0I",
   },
