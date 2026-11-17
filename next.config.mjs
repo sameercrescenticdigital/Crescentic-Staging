@@ -11,8 +11,8 @@ const nextConfig = withBundleAnalyzer({
   output: "standalone",
 
   images: {
-    // Serve optimized images in WebP format
-    formats: ["image/webp"],
+    // Serve optimized images as AVIF (smallest) with WebP fallback
+    formats: ["image/avif", "image/webp"],
 
     // Default image compression quality
     // Lower values mean smaller files
@@ -50,7 +50,7 @@ const nextConfig = withBundleAnalyzer({
     const productionCacheHeaders = isProduction
       ? [
           {
-            source: "/:all*(png|jpg|jpeg|gif|svg|webp|avif|ico)",
+            source: "/:all*(png|jpg|jpeg|gif|svg|webp|avif|ico|mp4|webm|woff|woff2)",
             headers: [
               {
                 key: "Cache-Control",

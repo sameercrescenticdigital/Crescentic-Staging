@@ -23,7 +23,33 @@ const Contactsec = () => {
   const [status, setStatus] = useState("");
   const [recaptchaValue, setRecaptchaValue] = useState(null);
   const calendlyWidgetRef = useRef(null);
+  const sectionRef = useRef(null);
   const pathname = usePathname();
+
+  // Load the Calendly + reCAPTCHA scripts only when the contact section
+  // comes near the screen (or someone clicks into the form), so they
+  // don't slow down the first load of the page.
+  const [loadThirdParty, setLoadThirdParty] = useState(false);
+
+  useEffect(() => {
+    if (loadThirdParty) return;
+    const el = sectionRef.current;
+    if (!el || !("IntersectionObserver" in window)) {
+      setLoadThirdParty(true);
+      return;
+    }
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setLoadThirdParty(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "800px 0px" },
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [loadThirdParty]);
 
   const onSubmit = async (data) => {
     if (!recaptchaValue) {
@@ -70,21 +96,24 @@ const Contactsec = () => {
   };
 
   useEffect(() => {
-    loadCalendly();
-  }, [pathname]); // Re-run when route changes
+    if (loadThirdParty) loadCalendly();
+  }, [pathname, loadThirdParty]); // Re-run when route changes
 
   return (
     <section
       id="contact-section"
+      ref={sectionRef}
       className="bg-orange-600 text-white py-20 overflow-hidden"
     >
-      {/* Calendly Script */}
-      <Script
-        id="calendly-widget"
-        src="https://assets.calendly.com/assets/external/widget.js"
-        strategy="afterInteractive"
-        onLoad={loadCalendly}
-      />
+      {/* Calendly Script (loaded only once the section is near the screen) */}
+      {loadThirdParty && (
+        <Script
+          id="calendly-widget"
+          src="https://assets.calendly.com/assets/external/widget.js"
+          strategy="afterInteractive"
+          onLoad={loadCalendly}
+        />
+      )}
 
       <div className="max-w-7xl mx-auto px-4">
         <div className="grid md:grid-cols-5 gap-8">
@@ -98,7 +127,11 @@ const Contactsec = () => {
               Thank you for your interest in Crescentic Digital.
             </p>
 
-            <form className="space-y-6" onSubmit={handleSubmit(onSubmit)}>
+            <form
+              className="space-y-6"
+              onSubmit={handleSubmit(onSubmit)}
+              onFocusCapture={() => setLoadThirdParty(true)}
+            >
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="flex flex-col gap-1">
                   <input
@@ -173,7 +206,7 @@ const Contactsec = () => {
               </div>
 
               <div className="mb-3">
-                {process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY && (
+                {loadThirdParty && process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY && (
                   <ReCAPTCHA
                     sitekey={process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY}
                     onChange={setRecaptchaValue}

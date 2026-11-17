@@ -1,140 +1,33 @@
-"use client";
-
-import { useEffect, useState, useRef } from "react";
-import dynamic from "next/dynamic";
-import "./styles/globals.css";
 import Image from "next/image";
 import Link from "next/link";
 import TypewriterEffect from "@/app/components/global-components/typewriter-text/TypewriterText";
 import CaseStudyBanner from "./components/case-study-sec/casestudy";
+import HeroVideo from "./components/home/HeroVideo";
+import Slider1 from "./components/global-components/white-slider/slider1";
+import Slider2 from "./components/global-components/white-slider/slider2";
+import SpottedSlider from "./components/global-components/spotted-slider/spottedslider";
+import OrangeBar from "./components/global-components/counter/Orangebar";
+import TestimonialCarousel from "./components/global-components/testimonial-slider/Testimonialcarousel";
+import BlogCards from "./components/global-components/recent-blogs/blogcards";
+import GalaxySection from "./components/global-components/galaxy-section/galaxysection";
+import Blogslider from "./components/global-components/blog-slider/blogslider";
+import Contactsec from "@/app/components/global-components/contact-section/contact";
 
 /*
-  Dynamic imports — these reduce initial JS/requests by loading heavy components
-  only when the client needs them. Keep the same visual layout and styles.
+  The home page is a Server Component: its static content is rendered as
+  HTML on the server and does not add to the JavaScript visitors download.
+  Interactive parts (hero video, sliders, contact form, etc.) are their own
+  client components and still hydrate in the browser as before.
+  All sections are server-rendered, so there is no layout jump as they load
+  and search engines can read their content.
 */
-const Slider1 = dynamic(
-  () => import("./components/global-components/white-slider/slider1"),
-  { ssr: false, loading: () => <div className="h-12" /> },
-);
-const Slider2 = dynamic(
-  () => import("./components/global-components/white-slider/slider2"),
-  { ssr: false, loading: () => <div className="h-12" /> },
-);
-const SpottedSlider = dynamic(
-  () => import("./components/global-components/spotted-slider/spottedslider"),
-  { ssr: false, loading: () => <div className="h-12" /> },
-);
-const OrangeBar = dynamic(
-  () => import("./components/global-components/counter/Orangebar"),
-  { ssr: false, loading: () => <div className="h-24" /> },
-);
-const TestimonialCarousel = dynamic(
-  () =>
-    import("./components/global-components/testimonial-slider/Testimonialcarousel"),
-  { ssr: false, loading: () => <div className="h-40" /> },
-);
-const BlogCards = dynamic(
-  () => import("./components/global-components/recent-blogs/blogcards"),
-  { ssr: false, loading: () => <div className="h-28" /> },
-);
-const GalaxySection = dynamic(
-  () => import("./components/global-components/galaxy-section/galaxysection"),
-  { ssr: false, loading: () => <div className="h-28" /> },
-);
-const Blogslider = dynamic(
-  () => import("./components/global-components/blog-slider/blogslider"),
-  { ssr: false, loading: () => <div className="h-28" /> },
-);
-const Contactsec = dynamic(
-  () => import("@/app/components/global-components/contact-section/contact"),
-  { ssr: false, loading: () => <div className="h-40" /> },
-);
-
 export default function Home() {
-  const [dir, setDir] = useState("ltr");
-
-  // Hero video loads after the page has fully loaded
-  const heroRef = useRef(null);
-  const [loadVideo, setLoadVideo] = useState(false);
-
-  useEffect(() => {
-    setDir(document.documentElement.dir || "ltr");
-    const observer = new MutationObserver(() => {
-      setDir(document.documentElement.dir || "ltr");
-    });
-    observer.observe(document.documentElement, {
-      attributes: true,
-      attributeFilter: ["dir"],
-    });
-    return () => observer.disconnect();
-  }, []);
-
-  // Start the hero video only AFTER the page has fully loaded
-  // (so the video does not slow down the first view of the page)
-  useEffect(() => {
-    let idleId;
-    let timeoutId;
-
-    const startVideo = () => {
-      if ("requestIdleCallback" in window) {
-        // Wait until the browser is free (max 2 seconds)
-        idleId = window.requestIdleCallback(() => setLoadVideo(true), {
-          timeout: 2000,
-        });
-      } else {
-        // Safari fallback
-        timeoutId = setTimeout(() => setLoadVideo(true), 200);
-      }
-    };
-
-    if (document.readyState === "complete") {
-      startVideo(); // page already loaded
-    } else {
-      window.addEventListener("load", startVideo); // wait for page load
-    }
-
-    return () => {
-      window.removeEventListener("load", startVideo);
-      if (idleId && "cancelIdleCallback" in window) {
-        window.cancelIdleCallback(idleId);
-      }
-      clearTimeout(timeoutId);
-    };
-  }, []);
-
   return (
     <main className="min-h-screen flex flex-col">
       {/* === Hero Section with lazy background video === */}
-      <section
-        ref={heroRef}
-        className="relative w-full h-screen overflow-hidden"
-      >
-        {/*
-          Render a poster first (instant LCP). Only create the <video> element
-          (and download the mp4) after the page load event sets loadVideo=true.
-        */}
-        {!loadVideo ? (
-          <div
-            className="absolute top-0 left-0 w-full h-full object-cover z-0 bg-center bg-cover"
-            style={{ backgroundImage: "url('/imgs/stage-bg.png')" }}
-            aria-hidden
-          />
-        ) : (
-          <video
-            autoPlay
-            muted
-            loop
-            playsInline
-            poster="/imgs/stage-bg.png"
-            className="absolute top-0 left-0 w-full h-full object-cover z-0"
-          >
-            <source
-              src="/videos/compressed/optimized-video.mp4"
-              type="video/mp4"
-            />
-            Your browser does not support the video tag.
-          </video>
-        )}
+      <section className="relative w-full h-screen overflow-hidden">
+        {/* Poster first (instant LCP); the <video> is added after page load */}
+        <HeroVideo />
 
         {/* Overlay */}
         <div className="absolute inset-0 bg-black/50 z-10"></div>

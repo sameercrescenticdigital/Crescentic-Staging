@@ -69,15 +69,14 @@ export default function RootLayout({ children }) {
       className={`${outfit.variable} ${cairo.variable}`}
     >
       <head>
-        {/* Preload hero image */}
-        <link rel="preload" as="image" href="/imgs/stage-bg.png" />
-        {/* Preconnect fonts */}
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin=""
-        />
-        <Script src="https://js.stripe.com/v3/" strategy="lazyOnload" />
+        {/*
+          - Hero image: the home page now preloads an optimized version via
+            next/image (priority). Pages that use stage-bg.png as a CSS
+            background preload it themselves (herobanner / aboutcards).
+          - Fonts: next/font self-hosts them, so no fonts.gstatic.com
+            preconnect is needed.
+          - Stripe: removed; no page on the site uses Stripe.js.
+        */}
 
         {/* IMPORTANT: Inline JSON-LD so crawlers / AIOSEO detect schema immediately */}
         <script
