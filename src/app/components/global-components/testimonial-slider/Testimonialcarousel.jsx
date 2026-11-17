@@ -63,7 +63,7 @@ const TestimonialCarousel = ({
       rating: 5,
       review:
         "Their structured communication throughout the project ensured clarity and efficiency.",
-      logo: "/imgs/NewBrand-logos/tarmin-logo.webp", // No matching file
+      logo: "/imgs/NewBrand-logos/tarmin-logo-sm.webp", // No matching file
       logoAlt: "Tarmin, Inc. logo",
       website: "www.tarmin.com",
     },
@@ -73,7 +73,7 @@ const TestimonialCarousel = ({
       rating: 5,
       review:
         "Crescentic Digital was incredible to work with. He understood exactly what I needed, added his own creative touch, and delivered everything ahead of schedule.",
-      logo: "/imgs/NewBrand-logos/Aircon.bh.webp", // No matching file
+      logo: "/imgs/NewBrand-logos/aircon-bh-sm.webp", // No matching file
       logoAlt: "Aircon.bh logo",
     },
     {
@@ -119,7 +119,7 @@ const TestimonialCarousel = ({
       rating: 5,
       review:
         "I've worked with Crescentic Digital multiple times now, and every single time the experience has been outstanding. This project was no different. His WordPress/WooCommerce skills are excellent, communication is clear, and he delivers exactly what's needed with great attention to detail.",
-      logo: "/imgs/NewBrand-logos/healthy choices.webp", // No matching file
+      logo: "/imgs/NewBrand-logos/healthy-choices-sm.webp", // No matching file
       logoAlt: "Healthy Choice logo",
     },
     // {
@@ -193,7 +193,7 @@ const TestimonialCarousel = ({
       rating: 5,
       review:
         "Crescentic Digital has been exceptional. Their team is proactive, professional, and communicates clearly. A great partner to work with!",
-      logo: "/imgs/NewBrand-logos/olaroma-logo.webp",
+      logo: "/imgs/NewBrand-logos/olaroma-logo-sm.webp",
       logoAlt: "Olaroma logo",
       website: "www.olaroma.com",
     },
@@ -203,7 +203,7 @@ const TestimonialCarousel = ({
       rating: 5,
       review:
         "Very prompt, follows up, and detailed! Great working together on our website design project.",
-      logo: "/imgs/NewBrand-logos/digital-bev-logo.webp",
+      logo: "/imgs/NewBrand-logos/digital-bev-logo-sm.webp",
       logoAlt: "Digital Beverage Group logo",
       website: "",
     },
@@ -460,6 +460,8 @@ const TestimonialCarousel = ({
           {/* Main Slider Arrows */}
           <div className="flex justify-center gap-4 mt-2 md:mt-8">
             <button
+              type="button"
+              aria-label="Previous testimonial"
               onClick={() => {
                 if (mainCurrentSlide > 0) {
                   mainInstanceRef.current?.prev();
@@ -486,6 +488,8 @@ const TestimonialCarousel = ({
               </svg>
             </button>
             <button
+              type="button"
+              aria-label="Next testimonial"
               onClick={() => {
                 if (mainCurrentSlide < 1) {
                   mainInstanceRef.current?.next();

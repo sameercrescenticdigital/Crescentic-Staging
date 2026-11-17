@@ -572,6 +572,7 @@ const Header = () => {
           </div>
           <Link
             href="mailto:sales@crescenticdigital.com"
+            aria-label="Email sales@crescenticdigital.com"
             className="w-12 h-12 rounded-full flex items-center text-lg justify-center bg-black text-white hover:bg-orange-500 hover:text-white transition"
           >
             <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
@@ -580,6 +581,7 @@ const Header = () => {
           </Link>
           <Link
             href="tel:+33633913816"
+            aria-label="Call +33 6 33 91 38 16"
             className="w-12 h-12 rounded-full flex items-center text-lg justify-center bg-black text-white hover:bg-orange-500 hover:text-white transition"
           >
             <svg className="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
@@ -593,6 +595,7 @@ const Header = () => {
           <div className="border-1 border-white">
             <Link
               href="tel:+33633913816"
+            aria-label="Call +33 6 33 91 38 16"
               className="w-10 h-10 rounded-full flex items-center justify-center bg-black text-white hover:bg-orange-500 transition border-1 border-white"
             >
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -604,6 +607,7 @@ const Header = () => {
           <div className="border-1 border-white">
             <Link
               href="mailto:sales@crescenticdigital.com"
+            aria-label="Email sales@crescenticdigital.com"
               className="w-10 h-10 rounded-full flex items-center justify-center bg-black text-white hover:bg-orange-500 transition border-1 border-white"
             >
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">

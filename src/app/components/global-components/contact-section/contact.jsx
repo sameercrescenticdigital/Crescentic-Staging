@@ -2,8 +2,14 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import { useForm } from "react-hook-form";
-import ReCAPTCHA from "react-google-recaptcha";
+import dynamic from "next/dynamic";
 import Script from "next/script";
+
+// reCAPTCHA code is downloaded only when the widget is actually rendered
+// (when the contact section comes near the screen), not with the page.
+const ReCAPTCHA = dynamic(() => import("react-google-recaptcha"), {
+  ssr: false,
+});
 import { usePathname } from "next/navigation";
 import { yupResolver } from "@hookform/resolvers/yup";
 import { validationSchema } from "../../../utils/validation-schema";
