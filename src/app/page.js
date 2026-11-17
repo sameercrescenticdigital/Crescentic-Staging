@@ -53,7 +53,7 @@ const Contactsec = dynamic(
 export default function Home() {
   const [dir, setDir] = useState("ltr");
 
-  // Lazy-load hero video only when hero is near viewport
+  // Hero video loads after the page has fully loaded
   const heroRef = useRef(null);
   const [loadVideo, setLoadVideo] = useState(false);
 
@@ -69,20 +69,37 @@ export default function Home() {
     return () => observer.disconnect();
   }, []);
 
+  // Start the hero video only AFTER the page has fully loaded
+  // (so the video does not slow down the first view of the page)
   useEffect(() => {
-    const obs = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((e) => {
-          if (e.isIntersecting) {
-            setLoadVideo(true);
-            obs.disconnect();
-          }
+    let idleId;
+    let timeoutId;
+
+    const startVideo = () => {
+      if ("requestIdleCallback" in window) {
+        // Wait until the browser is free (max 2 seconds)
+        idleId = window.requestIdleCallback(() => setLoadVideo(true), {
+          timeout: 2000,
         });
-      },
-      { rootMargin: "400px" }, // preload video when user approaches hero
-    );
-    if (heroRef.current) obs.observe(heroRef.current);
-    return () => obs.disconnect();
+      } else {
+        // Safari fallback
+        timeoutId = setTimeout(() => setLoadVideo(true), 200);
+      }
+    };
+
+    if (document.readyState === "complete") {
+      startVideo(); // page already loaded
+    } else {
+      window.addEventListener("load", startVideo); // wait for page load
+    }
+
+    return () => {
+      window.removeEventListener("load", startVideo);
+      if (idleId && "cancelIdleCallback" in window) {
+        window.cancelIdleCallback(idleId);
+      }
+      clearTimeout(timeoutId);
+    };
   }, []);
 
   return (
@@ -94,7 +111,7 @@ export default function Home() {
       >
         {/*
           Render a poster first (instant LCP). Only create the <video> element
-          (and download the mp4) after IntersectionObserver sets loadVideo=true.
+          (and download the mp4) after the page load event sets loadVideo=true.
         */}
         {!loadVideo ? (
           <div
@@ -111,7 +128,10 @@ export default function Home() {
             poster="/imgs/stage-bg.png"
             className="absolute top-0 left-0 w-full h-full object-cover z-0"
           >
-            <source src="/videos/compressed/optimized-video.mp4" type="video/mp4" />
+            <source
+              src="/videos/compressed/optimized-video.mp4"
+              type="video/mp4"
+            />
             Your browser does not support the video tag.
           </video>
         )}
