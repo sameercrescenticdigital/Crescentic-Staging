@@ -10,6 +10,7 @@ const outfit = Outfit({
   weight: ["400", "700"],
   display: "swap",
 });
+
 // Cairo is only used for right-to-left (Arabic) pages, so don't preload it on
 // every page; the browser downloads it only if an RTL page actually needs it.
 const cairo = Cairo({
