@@ -123,9 +123,9 @@ export default function Home() {
             className="col-span-12 md:col-span-6 text-center z-10"
             data-aos="zoom-in"
           >
-            <h4 className="text-2xl font-medium text-gray-500 mb-2 mt-2">
+            <p className="text-2xl font-medium text-gray-500 mb-2 mt-2">
               About Our Company
-            </h4>
+            </p>
             <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold text-gray-900 mb-4">
               Simplify Success Through Digital Innovation
             </h2>

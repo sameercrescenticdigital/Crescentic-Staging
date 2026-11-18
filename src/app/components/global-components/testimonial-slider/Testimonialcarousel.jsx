@@ -390,9 +390,9 @@ const TestimonialCarousel = ({
                       height={10}
                       loading="lazy"
                     />
-                    <h4 className="text-2xl font-semibold">
+                    <h3 className="text-2xl font-semibold">
                       What Our Clients Say
-                    </h4>
+                    </h3>
                   </div>
                   <h2 className="text-2xl sm:text-3xl md:text-5xl font-bold mb-4">
                     Client Success Is Our Greatest Reward

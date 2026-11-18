@@ -44,17 +44,46 @@ const Contactsec = () => {
       setLoadThirdParty(true);
       return;
     }
-    const observer = new IntersectionObserver(
-      (entries) => {
-        if (entries.some((entry) => entry.isIntersecting)) {
-          setLoadThirdParty(true);
-          observer.disconnect();
-        }
-      },
-      { rootMargin: "800px 0px" },
-    );
-    observer.observe(el);
-    return () => observer.disconnect();
+
+    const NEAR = 800; // px before the section reaches the screen
+    let observer;
+
+    // True only when the section is really close to the visible screen.
+    // (Guards against the observer firing early while the page is still
+    // laying out sliders/images, which made Calendly load at page start.)
+    const isNearViewport = () => {
+      const rect = el.getBoundingClientRect();
+      return rect.top < window.innerHeight + NEAR && rect.bottom > -NEAR;
+    };
+
+    const startObserving = () => {
+      if (isNearViewport()) {
+        setLoadThirdParty(true);
+        return;
+      }
+      observer = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((entry) => entry.isIntersecting) && isNearViewport()) {
+            setLoadThirdParty(true);
+            observer.disconnect();
+          }
+        },
+        { rootMargin: `${NEAR}px 0px` },
+      );
+      observer.observe(el);
+    };
+
+    // Wait until the page has fully loaded, so the layout is final.
+    if (document.readyState === "complete") {
+      startObserving();
+    } else {
+      window.addEventListener("load", startObserving, { once: true });
+    }
+
+    return () => {
+      window.removeEventListener("load", startObserving);
+      observer?.disconnect();
+    };
   }, [loadThirdParty]);
 
   const onSubmit = async (data) => {
@@ -125,9 +154,9 @@ const Contactsec = () => {
         <div className="grid md:grid-cols-5 gap-8">
           {/* Left Column */}
           <div className="md:col-span-3" data-aos="fade-right">
-            <h5 className="bg-white text-orange-500 inline-block py-1 px-6 text-lg font-medium mb-4 rounded-r-full">
+            <p className="bg-white text-orange-500 inline-block py-1 px-6 text-lg font-medium mb-4 rounded-r-full">
               Make An Appointment
-            </h5>
+            </p>
             <h2 className="text-4xl font-bold mb-3">Contact Us</h2>
             <p className="text-lg mb-6">
               Thank you for your interest in Crescentic Digital.

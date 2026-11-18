@@ -156,9 +156,9 @@ const CasestudyBanner = () => {
                 className="w-full h-auto rounded-lg mb-4 object-cover"
               />
               <div className="flex items-center justify-between">
-                <h4 className="text-white text-2xl font-semibold">
+                <h3 className="text-white text-2xl font-semibold">
                   {item.title}
-                </h4>
+                </h3>
                 <Link
                   href={item.link}
                   target="_blank"

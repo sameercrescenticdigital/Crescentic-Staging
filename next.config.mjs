@@ -28,6 +28,9 @@ const nextConfig = withBundleAnalyzer({
 
   experimental: {
     scrollRestoration: true,
+    // Put the (small) site CSS directly into the HTML instead of separate
+    // render-blocking .css requests. Looks exactly the same, paints sooner.
+    inlineCss: true,
   },
 
   async redirects() {
