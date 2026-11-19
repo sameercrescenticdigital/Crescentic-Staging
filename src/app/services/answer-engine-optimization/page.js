@@ -54,57 +54,58 @@ export default function AnswerEngineOptimization() {
         imageSrc="/imgs/services/aeo/main-s.png"
         imageAlt="E-commerce Illustration"
         backgroundImage="/imgs/3d-bg.png"
-        iconWidth={108}
+        iconWidth={80}
         iconHeight={80}
         cards={[
           {
-            image: "/imgs/services/aeo/s1.png",
+            image: "/imgs/services/aeo/AISearchVisibilityOptimization.png",
             title: "AI Search Visibility Optimization",
             description:
               "People are asking AI tools which companies to trust, what services to choose, and where to find the right solutions. We optimize your website and digital presence to improve your chances ofappearing in Claude,Chat-GPT,Gemini and more.",
           },
           {
-            image: "/imgs/services/aeo/s2.png",
+            image: "/imgs/services/aeo/Content&AnswerOptimization.png",
             title: "Content & Answer Optimization",
             description:
               "Your website should answer customer questions clearly. We improve existing content, develop useful FAQs, and structure service pages around the information your audience actually needs when researching a business like yours.",
           },
           {
-            image: "/imgs/services/aeo/s3.png",
+            image: "/imgs/services/aeo/TechnicalAEO&StructuredData.png",
             title: "Technical AEO & Structured Data",
             description:
               "A website needs more than good content. We review crawlability, indexing, internal links, page structure, and relevant schema markup to help search engines understand your business and access important information.",
           },
           {
-            image: "/imgs/services/aeo/s4.png",
-            title: " Brand Authority & AI Discoverability",
+            image:
+              "/imgs/services/aeo/BrandAuthority&AIDiscoverability.png",
+            title: "Brand Authority & AI Discoverability",
             description:
               "AI search visibility depends partly on how clearly and consistently your business is represented online. We strengthen your brand information, improve relevant business listings, and identify opportunities to build credibility.",
           },
           {
-            image: "/imgs/services/aeo/s1.png",
+            image: "/imgs/services/aeo/AI-PoweredcontentOptimization.png",
             title: "AI-Powered Content Optimization",
             description:
               "AI tools rely on relevant, structured, and authoritative content to generate answers. We optimize your website content to make your brand easier to understand, recognize, and recommend across AI-powered search platforms.",
           },
           {
-            image: "/imgs/services/aeo/s2.png",
+            image: "/imgs/services/aeo/BrandAuthority&Trustbuilding.png",
             title: "Brand Authority & Trust Building",
             description:
               "AI platforms prioritize credible sources when answering user queries. We strengthen your brand’s digital authority through strategic content optimization, relevant mentions, and trust signals that improve your online presence.",
           },
           {
-            image: "/imgs/services/aeo/s3.png",
+            image: "/imgs/services/aeo/ConversationalSearchOptimization.png",
             title: "Conversational Search Optimization",
             description:
               "People use natural questions to find products, services, and expert recommendations. We optimize your content around conversational search queries to help your business become more visible in AI-generated responses.",
           },
           {
-            image: "/imgs/services/aeo/s4.png",
+            image: "/imgs/services/aeo/AISearchPerformanceTracking.png",
             title: "AI Search Performance Tracking",
             description:
               "Understanding your visibility across AI platforms is essential for long-term growth. We monitor brand mentions, search presence, and AI-generated recommendations to identify opportunities and continuously improve your AEO strategy.",
-          }
+          },
         ]}
       />
       <CaseStudyBanner />
@@ -148,8 +149,7 @@ export default function AnswerEngineOptimization() {
         heading="Frequently Asked Questions About AEO"
         faqs={[
           {
-            question:
-              "What is Answer Engine Optimization (AEO)?",
+            question: "What is Answer Engine Optimization (AEO)?",
             answer:
               "Answer Engine Optimization is the process of improving your website and online presence so AI-powered search tools can more easily discover, understand, and reference information about your business. It focuses on clear content, technical accessibility, and credible information that helps answer relevant customer questions.",
           },
@@ -159,7 +159,8 @@ export default function AnswerEngineOptimization() {
               "Traditional SEO helps improve your visibility in search engine results. AEO builds on those foundations with a focus on how your business information is understood and referenced in AI-generated answers. Both work together, and a strong SEO foundation remains important for AI search visibility.",
           },
           {
-            question: "Can AEO help my business appear in ChatGPT and Google AI results?",
+            question:
+              "Can AEO help my business appear in ChatGPT and Google AI results?",
             answer:
               "AEO can improve your business's readiness for AI-powered discovery by making its content more accessible, relevant, and trustworthy. However, no agency can guarantee that a specific AI platform will mention or recommend your business. Results depend on the question, platform, available sources, and other factors.",
           },
@@ -169,7 +170,8 @@ export default function AnswerEngineOptimization() {
               "AEO can be a useful addition to your existing SEO strategy. Customers now use both traditional search engines and AI tools to research products, compare service providers, and find answers. AEO helps you evaluate how well your existing website serves those newer search experiences.",
           },
           {
-            question: "How long does Answer Engine Optimization take to show results?",
+            question:
+              "How long does Answer Engine Optimization take to show results?",
             answer:
               "There is no fixed timeline. Some improvements, such as clearer website content and technical fixes, can be implemented relatively quickly. Changes in AI search visibility can take longer and vary by platform, competition, and the quality of information available about your business.",
           },

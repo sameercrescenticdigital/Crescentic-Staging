@@ -13,7 +13,7 @@ export default function FloatingButtons() {
     const handleScroll = () => {
       setShowScroll(window.scrollY > 200);
     };
-    window.addEventListener('scroll', handleScroll);
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 

@@ -98,11 +98,10 @@ export default function GalaxySection({
       <div className="relative">
         <div className="absolute inset-x-0 h-auto flex justify-center md:-top-40 lg:-top-60 z-0 animate-spin">
           <Image
-            src="/imgs/sun-orb.png"
+            src="/imgs/sun-orb-optimized.webp"
             alt="Orbiting Orb"
             width={1000}
             height={1000}
-            unoptimized
             loading="lazy"
           />
         </div>

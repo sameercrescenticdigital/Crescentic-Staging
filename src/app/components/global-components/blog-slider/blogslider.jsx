@@ -100,6 +100,7 @@ export default function BlogSlider() {
                   src={card.img}
                   alt={card.title}
                   loading="lazy"
+                  sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
                   className="object-cover object-center h-full w-full"
                 />
               </div>
@@ -110,6 +111,7 @@ export default function BlogSlider() {
                 </h2>
                 <Link
                   href={card.link}
+                  aria-label={`Learn more about ${card.title}`}
                   className="w-8 h-8 flex items-center justify-center rounded-full bg-white border border-black text-black hover:bg-orange-600 hover:border-white hover:text-white transition"
                 >
                   <svg

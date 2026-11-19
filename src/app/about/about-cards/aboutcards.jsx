@@ -1,7 +1,11 @@
 "use client";
 import Image from "next/image";
+import { preload } from "react-dom";
 
 const AboutCards = () => {
+  // Preload the section background (moved here from the root layout)
+  preload("/imgs/stage-bg.png", { as: "image" });
+
   return (
     <section
       className="body-font bg-white bg-no-repeat bg-cover bg-center"
