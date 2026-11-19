@@ -3,11 +3,24 @@
 import { useEffect, useRef, useState } from 'react'
 import { MessageCircle, X, Send } from 'lucide-react'
 
+const AUDIT_PROMPT = 'Can I get a free website audit?'
+
 const STARTERS = [
   'What services do you offer?',
   'Can you build an ecommerce store?',
   'How do I start a project?',
+  AUDIT_PROMPT,
 ]
+
+const CONCERNS = ['Slow speed', 'Low sales', 'Customers abandoning checkout']
+
+const AUDIT_QUESTIONS = {
+  url: 'Sure! Please share your website URL so our team can review it.',
+  concern:
+    'What’s your biggest concern: slow speed, low sales, or customers abandoning checkout?',
+  contact:
+    'What’s your name and email address? Our team will send you the findings and recommended next steps.',
+}
 
 function MessageBody({ text }) {
   const parts = text.split(/(https?:\/\/[^\s]+)/g)
@@ -26,12 +39,29 @@ function MessageBody({ text }) {
   })
 }
 
+function websiteUrl(value) {
+  const trimmed = value.trim()
+  if (!trimmed) return null
+  const withProtocol = /^https?:\/\//i.test(trimmed) ? trimmed : `https://${trimmed}`
+  try {
+    const url = new URL(withProtocol)
+    if (!url.hostname.includes('.')) return null
+    return url.href
+  } catch {
+    return null
+  }
+}
+
 export default function ChatWidget() {
   const [open, setOpen] = useState(false)
   const [input, setInput] = useState('')
+  const [name, setName] = useState('')
+  const [email, setEmail] = useState('')
   const [messages, setMessages] = useState([])
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
+  const [auditStep, setAuditStep] = useState(null)
+  const [audit, setAudit] = useState({ url: '', concern: '' })
   const listRef = useRef(null)
   const inputRef = useRef(null)
 
@@ -47,11 +77,123 @@ export default function ChatWidget() {
 
   useEffect(() => {
     if (listRef.current) listRef.current.scrollTop = listRef.current.scrollHeight
-  }, [messages, loading, open])
+  }, [messages, loading, open, auditStep])
+
+  function startAudit() {
+    setMessages([
+      { role: 'user', content: AUDIT_PROMPT },
+      { role: 'assistant', content: AUDIT_QUESTIONS.url },
+    ])
+    setAudit({ url: '', concern: '' })
+    setAuditStep('url')
+    setName('')
+    setEmail('')
+    setInput('')
+    setError('')
+  }
+
+  function answerUrl(text) {
+    const typed = (text ?? input).trim()
+    const url = websiteUrl(typed)
+    if (!url) {
+      setError('Please enter a valid website URL.')
+      return
+    }
+    setAudit((current) => ({ ...current, url }))
+    setMessages((current) => [
+      ...current,
+      { role: 'user', content: typed },
+      { role: 'assistant', content: AUDIT_QUESTIONS.concern },
+    ])
+    setAuditStep('concern')
+    setInput('')
+    setError('')
+  }
+
+  function answerConcern(text) {
+    const typed = (text ?? input).trim().toLowerCase()
+    const concern = CONCERNS.find((item) => item.toLowerCase() === typed)
+    if (!concern) {
+      setError('Please choose slow speed, low sales, or customers abandoning checkout.')
+      return
+    }
+    setAudit((current) => ({ ...current, concern }))
+    setMessages((current) => [
+      ...current,
+      { role: 'user', content: concern },
+      { role: 'assistant', content: AUDIT_QUESTIONS.contact },
+    ])
+    setAuditStep('contact')
+    setInput('')
+    setError('')
+  }
+
+  async function answerContact(event) {
+    event.preventDefault()
+    const person = name.trim()
+    const address = email.trim()
+    if (person.length < 2) {
+      setError('Please enter your name.')
+      return
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(address)) {
+      setError('Please enter a valid email address.')
+      return
+    }
+
+    setLoading(true)
+    setError('')
+    try {
+      const response = await fetch('/api/audit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          url: audit.url,
+          concern: audit.concern,
+          name: person,
+          email: address,
+        }),
+      })
+      const data = await response.json().catch(() => ({}))
+      if (!response.ok) {
+        throw new Error(data.message || 'We could not send your request. Please try again.')
+      }
+      setMessages((current) => [
+        ...current,
+        { role: 'user', content: `${person}, ${address}` },
+        {
+          role: 'assistant',
+          content:
+            'Thanks. Our team will review your website and email you the findings and recommended next steps.',
+        },
+      ])
+      setAuditStep(null)
+      setName('')
+      setEmail('')
+    } catch (err) {
+      setError(err.message || 'We could not send your request. Please try again.')
+    } finally {
+      setLoading(false)
+    }
+  }
 
   async function send(text) {
+    if (auditStep === 'url') {
+      answerUrl(text)
+      return
+    }
+    if (auditStep === 'concern') {
+      answerConcern(text)
+      return
+    }
+
     const content = (text ?? input).trim()
-    if (!content || loading) return
+    if (!content || loading || auditStep) return
+
+    if (content.toLowerCase() === AUDIT_PROMPT.toLowerCase()) {
+      startAudit()
+      return
+    }
 
     const next = [...messages, { role: 'user', content }]
     setMessages(next)
@@ -111,7 +253,7 @@ export default function ChatWidget() {
                     <button
                       key={prompt}
                       type="button"
-                      onClick={() => send(prompt)}
+                      onClick={() => (prompt === AUDIT_PROMPT ? startAudit() : send(prompt))}
                       className="rounded-full border border-neutral-200 bg-white px-3 py-2 text-left text-sm hover:border-orange-500 hover:text-orange-600"
                     >
                       {prompt}
@@ -134,35 +276,85 @@ export default function ChatWidget() {
               </div>
             ))}
 
-            {loading && <p className="text-sm text-neutral-500">Typing…</p>}
+            {auditStep === 'concern' && (
+              <div className="flex flex-col gap-2">
+                {CONCERNS.map((concern) => (
+                  <button
+                    key={concern}
+                    type="button"
+                    onClick={() => answerConcern(concern)}
+                    className="rounded-full border border-neutral-200 bg-white px-3 py-2 text-left text-sm hover:border-orange-500 hover:text-orange-600"
+                  >
+                    {concern}
+                  </button>
+                ))}
+              </div>
+            )}
+
+            {loading && (
+              <p className="text-sm text-neutral-500">{auditStep === 'contact' ? 'Sending…' : 'Typing…'}</p>
+            )}
             {error && <p className="text-sm text-red-600">{error}</p>}
           </div>
 
-          <form
-            className="flex items-center gap-2 border-t border-neutral-200 bg-white p-3"
-            onSubmit={(event) => {
-              event.preventDefault()
-              send()
-            }}
-          >
-            <input
-              ref={inputRef}
-              value={input}
-              onChange={(event) => setInput(event.target.value)}
-              placeholder="Type a message"
-              maxLength={1500}
-              aria-label="Message"
-              className="h-11 flex-1 rounded-full border border-neutral-200 px-4 text-sm outline-none focus:border-orange-500"
-            />
-            <button
-              type="submit"
-              disabled={loading || !input.trim()}
-              aria-label="Send message"
-              className="flex h-11 w-11 items-center justify-center rounded-full bg-black text-white transition hover:bg-orange-600 disabled:cursor-not-allowed disabled:bg-neutral-300"
+          {auditStep === 'contact' ? (
+            <form className="space-y-2 border-t border-neutral-200 bg-white p-3" onSubmit={answerContact}>
+              <input
+                ref={inputRef}
+                value={name}
+                onChange={(event) => setName(event.target.value)}
+                placeholder="Your name"
+                maxLength={120}
+                aria-label="Your name"
+                className="h-11 w-full rounded-full border border-neutral-200 px-4 text-sm outline-none focus:border-orange-500"
+              />
+              <div className="flex items-center gap-2">
+                <input
+                  value={email}
+                  onChange={(event) => setEmail(event.target.value)}
+                  placeholder="Email address"
+                  type="email"
+                  maxLength={200}
+                  aria-label="Email address"
+                  className="h-11 flex-1 rounded-full border border-neutral-200 px-4 text-sm outline-none focus:border-orange-500"
+                />
+                <button
+                  type="submit"
+                  disabled={loading || !name.trim() || !email.trim()}
+                  aria-label="Send audit request"
+                  className="flex h-11 w-11 items-center justify-center rounded-full bg-black text-white transition hover:bg-orange-600 disabled:cursor-not-allowed disabled:bg-neutral-300"
+                >
+                  <Send size={18} />
+                </button>
+              </div>
+            </form>
+          ) : (
+            <form
+              className="flex items-center gap-2 border-t border-neutral-200 bg-white p-3"
+              onSubmit={(event) => {
+                event.preventDefault()
+                send()
+              }}
             >
-              <Send size={18} />
-            </button>
-          </form>
+              <input
+                ref={inputRef}
+                value={input}
+                onChange={(event) => setInput(event.target.value)}
+                placeholder={auditStep === 'url' ? 'Your website URL' : 'Type a message'}
+                maxLength={1500}
+                aria-label={auditStep === 'url' ? 'Website URL' : 'Message'}
+                className="h-11 flex-1 rounded-full border border-neutral-200 px-4 text-sm outline-none focus:border-orange-500"
+              />
+              <button
+                type="submit"
+                disabled={loading || !input.trim()}
+                aria-label="Send message"
+                className="flex h-11 w-11 items-center justify-center rounded-full bg-black text-white transition hover:bg-orange-600 disabled:cursor-not-allowed disabled:bg-neutral-300"
+              >
+                <Send size={18} />
+              </button>
+            </form>
+          )}
         </section>
       )}
 
