@@ -220,12 +220,12 @@ export default function ChatWidget() {
   }
 
   return (
-    <div className="flex flex-col items-end">
+    <div className="relative flex flex-col items-end">
       {open && (
         <section
           role="dialog"
           aria-label="Chat with Crescentic Digital"
-          className="mb-3 flex h-[min(70vh,560px)] w-[min(100vw-2rem,380px)] flex-col overflow-hidden rounded-2xl bg-white text-black shadow-2xl"
+          className="absolute bottom-full right-0 mb-3 flex h-[min(70vh,560px)] w-[min(100vw-2rem,380px)] flex-col overflow-hidden rounded-2xl bg-white text-black shadow-2xl"
         >
           <header className="flex items-center justify-between bg-black px-4 py-3 text-white">
             <div>
