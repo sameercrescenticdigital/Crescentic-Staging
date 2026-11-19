@@ -7,21 +7,21 @@ const servicesData = [
     image: "/imgs/blog-cards/blog-img1.png",
     description:
       "If you run a growing business or manage a digital team, you’ve probably faced this dilemma",
-    slug: "/the-role-of-staff-augmentation-in-driving-growth",
+    slug: "the-role-of-staff-augmentation-in-driving-growth",
   },
   {
     title: "Staying Ahead: Magento eCommerce Trends to Watch in 2024",
     image: "/imgs/blog-cards/blog-img2.png",
     description:
       "In the world of online shopping, staying ahead of the curve can make or break a business.",
-    slug: "/magento-ecommerce-trends-to-watch-in-2024",
+    slug: "magento-ecommerce-trends-to-watch-in-2024",
   },
   {
     title: "Why Monthly Website Maintenance with Crescentic is Essential",
     image: "/imgs/blog-cards/blog-img3.png",
     description:
       "Imagine you’re running a beautiful shop in the heart of a busy city. ",
-    slug: "/why-monthly-website-maintenance-with-crescentic-is-essential",
+    slug: "why-monthly-website-maintenance-with-crescentic-is-essential",
   },
 ];
 

@@ -11,8 +11,8 @@ const nextConfig = withBundleAnalyzer({
   output: "standalone",
 
   images: {
-    // Serve optimized images in WebP format
-    formats: ["image/webp"],
+    // Serve optimized images as AVIF (smallest) with WebP fallback
+    formats: ["image/avif", "image/webp"],
 
     // Default image compression quality
     // Lower values mean smaller files
@@ -28,6 +28,9 @@ const nextConfig = withBundleAnalyzer({
 
   experimental: {
     scrollRestoration: true,
+    // Put the (small) site CSS directly into the HTML instead of separate
+    // render-blocking .css requests. Looks exactly the same, paints sooner.
+    inlineCss: true,
   },
 
   async redirects() {
@@ -50,7 +53,7 @@ const nextConfig = withBundleAnalyzer({
     const productionCacheHeaders = isProduction
       ? [
           {
-            source: "/:all*(png|jpg|jpeg|gif|svg|webp|avif|ico)",
+            source: "/:all*(png|jpg|jpeg|gif|svg|webp|avif|ico|mp4|webm|woff|woff2)",
             headers: [
               {
                 key: "Cache-Control",

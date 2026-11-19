@@ -8,14 +8,14 @@ import BlogCards from "@/app/components/global-components/recent-blogs/blogcards
 import Contactsec from "@/app/components/global-components/contact-section/contact";
 
 export const metadata = {
-  title: "Awkard Conversations Case Study | Crescentic Digital",
+  title: "Awkward Conversations Case Study | Crescentic Digital",
   description:
-    "How Crescentic Digital redesigned the Awkard Conversations Shopify experience to improve UX, product discovery, and conversions. Explore the challenge, solution, and measurable results.",
+    "How Crescentic Digital redesigned the Awkward Conversations Shopify experience to improve UX, product discovery, and conversions. Explore the challenge, solution, and measurable results.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/case-studies/awkward-conversations",
   },
-  keywords: ["Awkard Conversations", "Case Study", "E-commerce"],
+  keywords: ["Awkward Conversations", "Case Study", "E-commerce"],
 };
 
 export default function CasestudyPage() {
@@ -28,7 +28,7 @@ export default function CasestudyPage() {
   return (
     <>
       <HeroCaseBanner
-        title="Awkard Conversations"
+        title="Awkward Conversations"
         subtitle="Case Study"
         industry="Industry: Education & Professional Development"
         platform="Platform: WordPress"
@@ -64,7 +64,7 @@ export default function CasestudyPage() {
                 src="/imgs/case-study/Awkard_Challenge.png"
                 width={1300}
                 height={900}
-                alt="Awkard Conversations challenge overview"
+                alt="Awkward Conversations challenge overview"
                 data-aos="fade-up"
                 className="object-cover w-full rounded-xl mb-6"
               />
@@ -93,7 +93,7 @@ export default function CasestudyPage() {
                     src="/imgs/case-study/Awkard_Challenge_1.png"
                     width={640}
                     height={490}
-                    alt="Awkard Conversations challenge detail one"
+                    alt="Awkward Conversations challenge detail one"
                     className="object-cover rounded-2xl"
                   />
                 </div>
@@ -102,7 +102,7 @@ export default function CasestudyPage() {
                     src="/imgs/case-study/Awkard_Challenge_2.png"
                     width={640}
                     height={490}
-                    alt="Awkard Conversations challenge detail two"
+                    alt="Awkward Conversations challenge detail two"
                     className="object-cover rounded-2xl"
                   />
                 </div>
@@ -191,7 +191,7 @@ export default function CasestudyPage() {
               >
                 <Image
                   src="/imgs/case-study/Awkard_Solution.png"
-                  alt="Awkard Conversations solution"
+                  alt="Awkward Conversations solution"
                   fill
                   className="absolute top-0 left-0 w-full h-full rounded-2xl object-cover"
                 />
@@ -263,12 +263,12 @@ export default function CasestudyPage() {
       <Testimonials
         bgColor="bg-black"
         textColor="text-white"
-        name="Awkard Conversations"
+        name="Awkward Conversations"
         logo="/imgs/NewBrand-logos/awkward-logo.webp"
         review={
           "Crescentic digital is very proactive. Speaks and communicates clearly. A great addition to any team."
         }
-        logoAlt={"Awkard Conversations Logo"}
+        logoAlt={"Awkward Conversations Logo"}
       />
       <BlogCards />
       <Contactsec />

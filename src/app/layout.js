@@ -10,11 +10,15 @@ const outfit = Outfit({
   weight: ["400", "700"],
   display: "swap",
 });
+
+// Cairo is only used for right-to-left (Arabic) pages, so don't preload it on
+// every page; the browser downloads it only if an RTL page actually needs it.
 const cairo = Cairo({
   variable: "--font-cairo",
   subsets: ["arabic", "latin"],
   weight: ["400", "700"],
   display: "swap",
+  preload: false,
 });
 
 // export const metadata = {
@@ -69,15 +73,14 @@ export default function RootLayout({ children }) {
       className={`${outfit.variable} ${cairo.variable}`}
     >
       <head>
-        {/* Preload hero image */}
-        <link rel="preload" as="image" href="/imgs/stage-bg.png" />
-        {/* Preconnect fonts */}
-        <link
-          rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossOrigin=""
-        />
-        <Script src="https://js.stripe.com/v3/" strategy="lazyOnload" />
+        {/*
+          - Hero image: the home page now preloads an optimized version via
+            next/image (priority). Pages that use stage-bg.png as a CSS
+            background preload it themselves (herobanner / aboutcards).
+          - Fonts: next/font self-hosts them, so no fonts.gstatic.com
+            preconnect is needed.
+          - Stripe: removed; no page on the site uses Stripe.js.
+        */}
 
         {/* IMPORTANT: Inline JSON-LD so crawlers / AIOSEO detect schema immediately */}
         <script
@@ -200,17 +203,7 @@ export default function RootLayout({ children }) {
           })(window,document,'script','dataLayer','GTM-WJW97GNV');`}
         </Script>
 
-        {/* Google Analytics */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-CMVSEDC2Z8"
-          strategy="lazyOnload"
-        />
-        <Script id="gtag-init" strategy="lazyOnload">
-          {`window.dataLayer=window.dataLayer||[];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-CMVSEDC2Z8');`}
-        </Script>
+
         {/* Layout UI (all client components) */}
         <LayoutUI>{children}</LayoutUI>
       </body>

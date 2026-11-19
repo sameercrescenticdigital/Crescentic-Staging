@@ -14,10 +14,21 @@ const CursorDot = () => {
       mouseY = 0;
     let dotX = 0,
       dotY = 0;
+    // The animation loop only runs while the dot is catching up to the
+    // mouse. It pauses once the dot reaches the mouse and restarts on the
+    // next mousemove, so idle pages and touch devices do no work.
+    let rafId = null;
 
     const follow = () => {
       dotX += (mouseX - dotX) * 0.15;
       dotY += (mouseY - dotY) * 0.15;
+
+      const settled =
+        Math.abs(mouseX - dotX) < 0.1 && Math.abs(mouseY - dotY) < 0.1;
+      if (settled) {
+        dotX = mouseX;
+        dotY = mouseY;
+      }
 
       if (dot && ring) {
         dot.style.left = `${dotX}px`;
@@ -26,12 +37,17 @@ const CursorDot = () => {
         ring.style.top = `${dotY}px`;
       }
 
-      requestAnimationFrame(follow);
+      rafId = settled ? null : requestAnimationFrame(follow);
+    };
+
+    const startFollow = () => {
+      if (rafId === null) rafId = requestAnimationFrame(follow);
     };
 
     const move = (e) => {
       mouseX = e.clientX;
       mouseY = e.clientY;
+      startFollow();
 
       const target = e.target;
       const isOrangeSection =
@@ -71,7 +87,7 @@ const CursorDot = () => {
       }, 500);
     };
 
-    window.addEventListener("mousemove", move);
+    window.addEventListener("mousemove", move, { passive: true });
     window.addEventListener("click", handleClick);
 
     document
@@ -84,6 +100,7 @@ const CursorDot = () => {
     follow();
 
     return () => {
+      if (rafId !== null) cancelAnimationFrame(rafId);
       window.removeEventListener("mousemove", move);
       window.removeEventListener("click", handleClick);
       document

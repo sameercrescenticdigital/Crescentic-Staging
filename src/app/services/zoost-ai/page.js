@@ -1,6 +1,5 @@
 export const metadata = {
-  title:
-    "Stop Losing, Start Converting with Zoost Assistant Services",
+  title: "Stop Losing, Start Converting with Zoost Assistant Services",
   description:
     "Boost conversions with Zoost AI services. Automate support, recover carts, and provide personalized product recommendations for a seamless shopping experience.",
   alternates: {
@@ -15,7 +14,7 @@ export const metadata = {
     "checkout optimization",
     "automate support",
     "cart recovery",
-    "sales assistant"
+    "sales assistant",
   ],
 };
 
@@ -87,7 +86,19 @@ export default function ZoostAI() {
             title: "24/7 Sales Assistant",
             description:
               "Imagine having a sales assistant available around the clock. A 24/7 assistant services can engage with visitors, recommend products, and assist through every step, ensuring customers never leave without making a purchase.",
-          }
+          },
+          {
+            image: "/imgs/services/zoost/Smart Upselling & Cross-Selling.png",
+            title: "Smart Upselling & Cross-Selling",
+            description:
+              "Want to increase your sales effortlessly? AI-powered upselling and cross-selling suggest relevant products, upgrades, and bundles based on customer preferences, helping shoppers discover more value while boosting your average order value and revenue.",
+          },
+          {
+            image: "/imgs/services/zoost/AI-Powered Shopping Guidance.png",
+            title: "AI-Powered Shopping Guidance",
+            description:
+              "Confused shoppers often leave without buying! AI-powered shopping guidance helps customers compare products, explore features, and find the perfect match instantly, making purchasing decisions easier while improving satisfaction and driving more conversions.",
+          },
         ]}
       />
       <ZoostBar />
@@ -100,8 +111,7 @@ export default function ZoostAI() {
         color="bg-[#3C90DB]"
         faqs={[
           {
-            question:
-              "What is Zoost AI and how can it help my business?",
+            question: "What is Zoost AI and how can it help my business?",
             answer:
               "Zoost AI is an intelligent assistant that boosts conversions, handles queries, recommends products, recovers abandoned carts, and optimizes checkout with assistant services.",
           },
@@ -111,8 +121,7 @@ export default function ZoostAI() {
               "Zoost AI benefits ecommerce, retail, and service industries, enhancing customer engagement, boosting sales, reducing abandonment, and streamlining support across all sectors.",
           },
           {
-            question:
-              "Is Zoost AI easy to integrate with my existing systems?",
+            question: "Is Zoost AI easy to integrate with my existing systems?",
             answer:
               "Yes, Zoost AI integrates seamlessly with platforms like Shopify, WooCommerce, BigCommerce, and Adobe Commerce, providing effortless compatibility with existing systems.",
           },
@@ -122,7 +131,8 @@ export default function ZoostAI() {
               "Zoost AI provides detailed analytics, tracking customer interactions, sales, and behavior, helping you optimize strategies and drive better results through data insights.",
           },
           {
-            question: "Is there support available if I face issues with Zoost AI?",
+            question:
+              "Is there support available if I face issues with Zoost AI?",
             answer:
               "Yes, Zoost AI offers 24/7 customer support to resolve issues, ensuring smooth operation and helping you maximize your business’s performance with expert assistance services.",
           },

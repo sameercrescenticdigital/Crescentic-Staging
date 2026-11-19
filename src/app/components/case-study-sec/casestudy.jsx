@@ -15,7 +15,7 @@ const allCaseStudies = [
     date: "2026-10-19",
   },
   {
-    title: "Awkard Conversations",
+    title: "Awkward Conversations",
     img: "/imgs/case-study/Awkard_listing.png",
     link: "/case-studies/awkward-conversations",
     date: "2026-09-25",
@@ -152,12 +152,13 @@ const CasestudyBanner = () => {
                 width={500}
                 height={300}
                 loading="lazy"
+                sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 33vw"
                 className="w-full h-auto rounded-lg mb-4 object-cover"
               />
               <div className="flex items-center justify-between">
-                <h4 className="text-white text-2xl font-semibold">
+                <h3 className="text-white text-2xl font-semibold">
                   {item.title}
-                </h4>
+                </h3>
                 <Link
                   href={item.link}
                   target="_blank"

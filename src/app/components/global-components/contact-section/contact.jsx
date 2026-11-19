@@ -2,8 +2,14 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import { useForm } from "react-hook-form";
-import ReCAPTCHA from "react-google-recaptcha";
+import dynamic from "next/dynamic";
 import Script from "next/script";
+
+// reCAPTCHA code is downloaded only when the widget is actually rendered
+// (when the contact section comes near the screen), not with the page.
+const ReCAPTCHA = dynamic(() => import("react-google-recaptcha"), {
+  ssr: false,
+});
 import { usePathname } from "next/navigation";
 import { yupResolver } from "@hookform/resolvers/yup";
 import { validationSchema } from "../../../utils/validation-schema";
@@ -23,7 +29,62 @@ const Contactsec = () => {
   const [status, setStatus] = useState("");
   const [recaptchaValue, setRecaptchaValue] = useState(null);
   const calendlyWidgetRef = useRef(null);
+  const sectionRef = useRef(null);
   const pathname = usePathname();
+
+  // Load the Calendly + reCAPTCHA scripts only when the contact section
+  // comes near the screen (or someone clicks into the form), so they
+  // don't slow down the first load of the page.
+  const [loadThirdParty, setLoadThirdParty] = useState(false);
+
+  useEffect(() => {
+    if (loadThirdParty) return;
+    const el = sectionRef.current;
+    if (!el || !("IntersectionObserver" in window)) {
+      setLoadThirdParty(true);
+      return;
+    }
+
+    const NEAR = 800; // px before the section reaches the screen
+    let observer;
+
+    // True only when the section is really close to the visible screen.
+    // (Guards against the observer firing early while the page is still
+    // laying out sliders/images, which made Calendly load at page start.)
+    const isNearViewport = () => {
+      const rect = el.getBoundingClientRect();
+      return rect.top < window.innerHeight + NEAR && rect.bottom > -NEAR;
+    };
+
+    const startObserving = () => {
+      if (isNearViewport()) {
+        setLoadThirdParty(true);
+        return;
+      }
+      observer = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((entry) => entry.isIntersecting) && isNearViewport()) {
+            setLoadThirdParty(true);
+            observer.disconnect();
+          }
+        },
+        { rootMargin: `${NEAR}px 0px` },
+      );
+      observer.observe(el);
+    };
+
+    // Wait until the page has fully loaded, so the layout is final.
+    if (document.readyState === "complete") {
+      startObserving();
+    } else {
+      window.addEventListener("load", startObserving, { once: true });
+    }
+
+    return () => {
+      window.removeEventListener("load", startObserving);
+      observer?.disconnect();
+    };
+  }, [loadThirdParty]);
 
   const onSubmit = async (data) => {
     if (!recaptchaValue) {
@@ -70,35 +131,42 @@ const Contactsec = () => {
   };
 
   useEffect(() => {
-    loadCalendly();
-  }, [pathname]); // Re-run when route changes
+    if (loadThirdParty) loadCalendly();
+  }, [pathname, loadThirdParty]); // Re-run when route changes
 
   return (
     <section
       id="contact-section"
+      ref={sectionRef}
       className="bg-orange-600 text-white py-20 overflow-hidden"
     >
-      {/* Calendly Script */}
-      <Script
-        id="calendly-widget"
-        src="https://assets.calendly.com/assets/external/widget.js"
-        strategy="afterInteractive"
-        onLoad={loadCalendly}
-      />
+      {/* Calendly Script (loaded only once the section is near the screen) */}
+      {loadThirdParty && (
+        <Script
+          id="calendly-widget"
+          src="https://assets.calendly.com/assets/external/widget.js"
+          strategy="afterInteractive"
+          onLoad={loadCalendly}
+        />
+      )}
 
       <div className="max-w-7xl mx-auto px-4">
         <div className="grid md:grid-cols-5 gap-8">
           {/* Left Column */}
           <div className="md:col-span-3" data-aos="fade-right">
-            <h5 className="bg-white text-orange-500 inline-block py-1 px-6 text-lg font-medium mb-4 rounded-r-full">
+            <p className="bg-white text-orange-500 inline-block py-1 px-6 text-lg font-medium mb-4 rounded-r-full">
               Make An Appointment
-            </h5>
+            </p>
             <h2 className="text-4xl font-bold mb-3">Contact Us</h2>
             <p className="text-lg mb-6">
               Thank you for your interest in Crescentic Digital.
             </p>
 
-            <form className="space-y-6" onSubmit={handleSubmit(onSubmit)}>
+            <form
+              className="space-y-6"
+              onSubmit={handleSubmit(onSubmit)}
+              onFocusCapture={() => setLoadThirdParty(true)}
+            >
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div className="flex flex-col gap-1">
                   <input
@@ -173,7 +241,7 @@ const Contactsec = () => {
               </div>
 
               <div className="mb-3">
-                {process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY && (
+                {loadThirdParty && process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY && (
                   <ReCAPTCHA
                     sitekey={process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY}
                     onChange={setRecaptchaValue}

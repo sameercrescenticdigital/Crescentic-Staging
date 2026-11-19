@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { preload } from "react-dom";
 
 const HeroCaseBanner = ({
   title = "Eskills Academy",
@@ -15,6 +16,9 @@ const HeroCaseBanner = ({
   ctaText = "Contact Us",
   ctaLink = "/contact#contact-section",
 }) => {
+  // Preload the banner background (moved here from the root layout)
+  preload("/imgs/stage-bg.png", { as: "image" });
+
   return (
     <section
       className="bg-gray-900 text-white py-24"

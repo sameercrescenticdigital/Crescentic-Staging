@@ -51,16 +51,21 @@ const Testimonialcard = ({
           <img
             src={logo}
             alt={logoAlt || name || "Client logo"}
+            // Low priority: stops React from adding a <link rel="preload">
+            // for every logo in the page <head> (which competed with the
+            // hero image), while the logos still load normally.
+            fetchPriority="low"
+            decoding="async"
             className={`mt-0 max-h-[40px] max-w-[80px] lg:max-h-[85px] lg:max-w-[140px] object-contain`}
           />
         )}
-        <h5
+        <p
           className={
             "text-[#8B8B8B] text-[14px] md:text-[18px] font-semibold mt-2 md:mt-4"
           }
         >
           {website}
-        </h5>
+        </p>
       </div>
     </div>
   );
