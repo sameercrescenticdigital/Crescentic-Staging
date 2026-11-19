@@ -36,7 +36,7 @@ export default function ZoostFeature() {
             Why merchants choose{" "}
             <span className="align-middle">
               <Image
-                src="/imgs/services/zoost/zoost-logo.png"
+                src="/imgs/services/zoost/zoost-dark.svg"
                 alt="Zoost AI Logo"
                 width={110}
                 height={38}

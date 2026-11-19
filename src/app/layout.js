@@ -203,17 +203,7 @@ export default function RootLayout({ children }) {
           })(window,document,'script','dataLayer','GTM-WJW97GNV');`}
         </Script>
 
-        {/* Google Analytics */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-CMVSEDC2Z8"
-          strategy="lazyOnload"
-        />
-        <Script id="gtag-init" strategy="lazyOnload">
-          {`window.dataLayer=window.dataLayer||[];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-CMVSEDC2Z8');`}
-        </Script>
+
         {/* Layout UI (all client components) */}
         <LayoutUI>{children}</LayoutUI>
       </body>

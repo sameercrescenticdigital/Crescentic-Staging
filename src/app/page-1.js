@@ -274,11 +274,10 @@ export default function Home() {
       </section>
 
       {/* === Explore More / Resources Section === */}
-      <section
+      {/* <section
         className="relative w-0 h-0 bg-black bg-gradient-to-br from-black via-gray-900 to-black text-white overflow-hidden"
         data-aos="fade-up"
       >
-        {/* Decorative background overlay */}
         <div className="absolute inset-0 bg-[url('/imgs/curve-bg.png')] bg-cover bg-center opacity-10"></div>
 
         <div className="relative max-w-7xl mx-auto px-6 text-center">
@@ -291,7 +290,6 @@ export default function Home() {
           </p>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {/* === Card 1 === */}
             <div
               className="group bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/10 hover:border-orange-500 transition-all hover:-translate-y-1"
               data-aos="zoom-in"
@@ -334,7 +332,6 @@ export default function Home() {
               </div>
             </div>
 
-            {/* === Card 2 === */}
             <div
               className="group bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/10 hover:border-orange-500 transition-all hover:-translate-y-1"
               data-aos="zoom-in"
@@ -381,7 +378,6 @@ export default function Home() {
               </div>
             </div>
 
-            {/* === Card 3 === */}
             <div
               className="group bg-white/10 backdrop-blur-lg rounded-2xl p-8 border border-white/10 hover:border-orange-500 transition-all hover:-translate-y-1"
               data-aos="zoom-in"
@@ -429,7 +425,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

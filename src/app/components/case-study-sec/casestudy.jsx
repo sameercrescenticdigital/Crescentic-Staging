@@ -15,7 +15,7 @@ const allCaseStudies = [
     date: "2026-10-19",
   },
   {
-    title: "Awkard Conversations",
+    title: "Awkward Conversations",
     img: "/imgs/case-study/Awkard_listing.png",
     link: "/case-studies/awkward-conversations",
     date: "2026-09-25",

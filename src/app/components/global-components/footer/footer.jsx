@@ -21,7 +21,7 @@ const ClutchIcon = () => (
 const addresses = [
   {
     icon: <MapPin size={20} className="text-primary mt-1" />,
-    linesEn: ["160 Robinson Road #14-04", "Singapore (068914)78754"],
+    linesEn: ["160 Robinson Road #14-04", "Singapore (068914)"],
   },
   {
     icon: <MapPin size={20} className="text-primary mt-1" />,

@@ -2,44 +2,64 @@
 import React, { useEffect, useRef, useState } from "react";
 
 const Counter = ({ target, duration = 2000, suffix = "" }) => {
-  const [count, setCount] = useState(0);
-  const [hasAnimated, setHasAnimated] = useState(false);
-  const ref = useRef();
+  // Start at the real value so the server-rendered HTML (what Googlebot
+  // indexes) contains the actual stats, not 0.
+  const [count, setCount] = useState(target);
+  const ref = useRef(null);
 
   useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+
+    const reduceMotion =
+      typeof window !== "undefined" &&
+      window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+    if (reduceMotion || typeof IntersectionObserver === "undefined") return;
+
+    let frameId;
+    let armed = false; // true once we've reset to 0 while off-screen
+    let firstCallback = true;
+
+    const animate = () => {
+      const startTime = performance.now();
+      const tick = (now) => {
+        const progress = Math.min((now - startTime) / duration, 1);
+        setCount(Math.ceil(progress * target));
+        if (progress < 1) frameId = requestAnimationFrame(tick);
+      };
+      frameId = requestAnimationFrame(tick);
+    };
+
     const observer = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting && !hasAnimated) {
-          animateCount();
-          setHasAnimated(true);
+        if (firstCallback) {
+          firstCallback = false;
+          // Already visible on load: keep the real number, no flash to 0.
+          if (entry.isIntersecting) {
+            observer.disconnect();
+            return;
+          }
+          // Off-screen: hide the number until the user scrolls to it.
+          setCount(0);
+          armed = true;
+          return;
+        }
+
+        if (armed && entry.isIntersecting) {
+          observer.disconnect();
+          animate();
         }
       },
       { threshold: 0.5 }
     );
 
-    if (ref.current) observer.observe(ref.current);
+    observer.observe(el);
 
     return () => {
-      if (ref.current) observer.unobserve(ref.current);
+      observer.disconnect();
+      if (frameId) cancelAnimationFrame(frameId);
     };
-  }, []);
-
-  const animateCount = () => {
-    let start = 0;
-    const increment = target / (duration / 16);
-
-    const update = () => {
-      start += increment;
-      if (start < target) {
-        setCount(Math.ceil(start));
-        requestAnimationFrame(update);
-      } else {
-        setCount(target);
-      }
-    };
-
-    update();
-  };
+  }, [target, duration]);
 
   return (
     <h2
