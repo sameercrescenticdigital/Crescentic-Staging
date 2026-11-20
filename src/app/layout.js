@@ -43,7 +43,6 @@ export const metadata = {
 
   title: {
     default: "Crescentic Digital | Digital Transformation & E-Commerce Agency",
-    template: "%s | Crescentic Digital",
   },
 
   description:
@@ -62,6 +61,21 @@ export const metadata = {
 
   verification: {
     google: "nze2SEf7LIoC4remgFHznvdEd6L7WI9Jk0kuWjNWL0I",
+  },
+
+  // Link previews (Slack, WhatsApp, LinkedIn, X, Facebook).
+  // No title/description here on purpose: Next.js fills og:title,
+  // og:description, twitter:title and twitter:description from each
+  // page's own `metadata.title` / `metadata.description`, so every page
+  // gets its own preview text instead of the home page's.
+  openGraph: {
+    type: "website",
+    siteName: "Crescentic Digital",
+    images: ["/imgs/crescentic-logo.png"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: ["/imgs/crescentic-logo.png"],
   },
 };
 
@@ -129,7 +143,7 @@ export default function RootLayout({ children }) {
                 url:
                   metadata.alternates?.canonical ||
                   "https://www.crescenticdigital.com/",
-                name: metadata.title,
+                name: metadata.title.default,
                 description: metadata.description,
                 publisher: {
                   "@type": "Organization",
@@ -158,29 +172,6 @@ export default function RootLayout({ children }) {
           }}
         />
 
-        {/* Open Graph / Twitter - defaults for site (override per page via page metadata) */}
-        <meta property="og:title" content={metadata.title} />
-        <meta property="og:type" content="website" />
-        <meta property="og:description" content={metadata.description} />
-        <meta
-          property="og:url"
-          content={
-            metadata.alternates?.canonical ||
-            "https://www.crescenticdigital.com/"
-          }
-        />
-        <meta
-          property="og:image"
-          content="https://www.crescenticdigital.com/imgs/crescentic-logo.png"
-        />
-        <meta property="og:site_name" content="Crescentic Digital" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content={metadata.title} />
-        <meta name="twitter:description" content={metadata.description} />
-        <meta
-          name="twitter:image"
-          content="https://www.crescenticdigital.com/imgs/crescentic-logo.png"
-        />
       </head>
       <body>
         {/* GTM noscript fallback */}

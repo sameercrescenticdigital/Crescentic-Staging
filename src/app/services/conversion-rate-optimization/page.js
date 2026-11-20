@@ -3,7 +3,8 @@ export const metadata = {
   description:
     "Turn clicks into customers with our CRO services. From A/B testing to landing page and mobile optimization, we help you grow sales without increasing ad spend.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/services/conversion-rate-optimization",
+    canonical:
+      "https://www.crescenticdigital.com/services/conversion-rate-optimization",
   },
   keywords: [
     "conversion rate optimization",
@@ -21,32 +22,40 @@ export const metadata = {
 };
 
 import React from "react";
-import ServicesBanner from "@/app/components/global-components/services-banner/servicesbanner";
-import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
-import InlineBoxes from "@/app/components/global-components/inline-boxes/inlineboxes";
-import Slider from "@/app/components/global-components/white-slider/slider1";
 import FaqSection from "@/app/components/global-components/Q-A/faq";
-import OrangeBar from "@/app/components/global-components/counter/Orangebar";
-import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
-import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
-import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
-import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
+import AiBanner from "@/app/components/ai-video-production/AiBanner";
+import CRO_Stats from "@/app/components/CRO_Components/CRO_Stats";
+import CRO_Reviews from "@/app/components/CRO_Components/CRO_Reviews";
 
 export default function ConversionRateOptimization() {
   return (
     <>
-      <ServicesBanner
+      {/* <ServicesBanner
         bgImage="/imgs/services/services-main.avif"
-        heading="Drive Sales with Conversion Rate Optimization Services"
+        heading="More sales from the traffic you already have."
         paragraph="Our conversion rate optimization services boost conversions, increase engagement, and turn your existing traffic into consistent, high-value sales."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
         imageSrc="/imgs/services/title-14-1.png"
         imageAlt="Custom Contact"
         reverse={true}
+      /> */}
+
+      <AiBanner
+        title="More sales from the traffic you already have."
+        description="You've invested in bringing shoppers to your store. We help more of them become customers through research, better buying experiences and careful testing."
+        ctaText2="Book a Free CRO Strategy Session"
+        ctaText1=""
+        imageSrc="/imgs/services/cro_banner.webp"
+        industry=""
+        imgWidth="600"
+        imgHeight="600"
+        subtitle="CONVERSION RATE OPTIMIZATION"
       />
-      <TwoColumnSection
+      <CRO_Stats caseStudyLink="/case-studies" />
+      <CRO_Reviews />
+      {/* <TwoColumnSection
         heading="Our CRO Services"
         paragraph="From landing pages to mobile responsiveness, our CRO services offer targeted solutions that enhance user experience, fix drop-off points and improve overall site performance."
         imageSrc="/imgs/services/img-14-1.png"
@@ -102,11 +111,11 @@ export default function ConversionRateOptimization() {
               "Mobile users expect instant results. Our CRO mobile optimization boosts load speed, simplifies navigation, and delivers thumb-friendly designs that keep visitors engaged instead of bouncing away.",
           },
         ]}
-      />
-      <CaseStudyBanner />
-      <TestimonialCarousel />
-      <Slider />
-      <InlineBoxes
+      /> */}
+      {/* <CaseStudyBanner />
+      <TestimonialCarousel /> */}
+      {/* <Slider /> */}
+      {/* <InlineBoxes
         heading="Why Choose Crescentic Digital for Conversion Rate Optimization?"
         paragraph="Crescentic Digital delivers powerful, data-driven Conversion Rate Optimization strategies that turn traffic into sales without raising your ad spend, helping you unlock your website’s full conversion potential."
         boxes={[
@@ -137,11 +146,14 @@ export default function ConversionRateOptimization() {
             reverse: true,
           },
         ]}
-      />
-      <GalaxySection />
-      <OrangeBar />
+      /> */}
+      {/* <GalaxySection />
+      <OrangeBar /> */}
+      <Contactsec />
+
       <FaqSection
-        heading="FAQS"
+        heading="What People Ask Frequently"
+        icon="plus"
         faqs={[
           {
             question: "How can CRO improve my website’s performance?",
@@ -170,8 +182,7 @@ export default function ConversionRateOptimization() {
           },
         ]}
       />
-      <BlogCards />
-      <Contactsec />
+      {/* <BlogCards /> */}
     </>
   );
 }
