@@ -43,7 +43,6 @@ export const metadata = {
 
   title: {
     default: "Crescentic Digital | Digital Transformation & E-Commerce Agency",
-    template: "%s | Crescentic Digital",
   },
 
   description:
