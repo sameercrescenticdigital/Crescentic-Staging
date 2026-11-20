@@ -16,6 +16,8 @@ const AiBanner = ({
   ctaLink1 = "/contact#contact-section",
   ctaText2 = "Contact Us",
   ctaLink2 = "/contact#contact-section",
+  imgWidth = 90,
+  imgHeight = 90,
 }) => {
   return (
     <section
@@ -47,18 +49,23 @@ const AiBanner = ({
             <p className="mt-2 text-lg mb-4">{description}</p>
 
             <div className="flex flex-col sm:flex-row gap-4">
-              <Link
-                href={ctaLink1}
-                className="inline-block bg-white border px-9 rounded-[4px] text-black  py-3 shadow w-max hover:bg-orange-500 hover:border-orange-500 hover:text-white transition duration-300 text-[16px] "
-              >
-                {ctaText1}
-              </Link>
-              <Link
-                href={ctaLink2}
-                className="inline-block bg-transparent border px-9 rounded-[4px] text-white  py-3 shadow w-max hover:bg-orange-500 hover:border-orange-500 hover:text-white transition duration-300 text-[16px] "
-              >
-                {ctaText2}
-              </Link>
+              {ctaText1 && (
+                <Link
+                  href={ctaLink1}
+                  className="inline-block bg-white border px-9 rounded-[4px] text-black  py-3 shadow w-max hover:bg-orange-500 hover:border-orange-500 hover:text-white transition duration-300 text-[16px] "
+                >
+                  {ctaText1}
+                </Link>
+              )}
+
+              {ctaText2 && (
+                <Link
+                  href={ctaLink2}
+                  className="inline-block bg-transparent border px-9 rounded-[4px] text-white  py-3 shadow w-max hover:bg-orange-500 hover:border-orange-500 hover:text-white transition duration-300 text-[16px] "
+                >
+                  {ctaText2}
+                </Link>
+              )}
             </div>
           </div>
 
@@ -69,8 +76,8 @@ const AiBanner = ({
           >
             <Image
               src={imageSrc}
-              width={90}
-              height={90}
+              width={imgWidth}
+              height={imgHeight}
               className="rounded object-cover inline-block"
               alt={`${title} Hero Image`}
             />

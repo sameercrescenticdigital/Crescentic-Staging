@@ -1,11 +1,13 @@
 "use client";
 
+import Image from "next/image";
 import React, { useState } from "react";
 
 const FaqSection = ({
   heading = "Frequently Asked Questions",
   faqs = [],
   color = "bg-orange-600",
+  icon,
 }) => {
   const [activeIndex, setActiveIndex] = useState(null);
 
@@ -41,9 +43,7 @@ const FaqSection = ({
   return (
     <section className="bg-white text-black px-6 lg:px-8 xl:px-16 py-20">
       <div className="max-w-7xl mx-auto">
-        <h2 className="text-center text-5xl mb-10 font-bold">
-          {heading}
-        </h2>
+        <h2 className="text-center text-[36px] md:text-5xl mb-10 font-bold">{heading}</h2>
 
         <div className="space-y-2">
           {items.map((faq, index) => (
@@ -55,20 +55,31 @@ const FaqSection = ({
                 <span className="text-base md:text-2xl w-[85%] md:w-[90%] lg:w-[95%] font-medium text-black">
                   {faq.question}
                 </span>
-                <span className={`w-10 h-10 flex items-center justify-center ${color} rounded transition-transform duration-300`}>
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    fill="currentColor"
-                    viewBox="0 0 20 20"
-                    className={`w-5 h-5 text-white transform transition-transform duration-300 ${activeIndex === index ? "rotate-180" : ""
-                      }`}
-                  >
-                    <path
-                      fillRule="evenodd"
-                      clipRule="evenodd"
-                      d="M10 2a.75.75 0 01.75.75v12.59l1.95-2.1a.75.75 0 111.1 1.02l-3.25 3.5a.75.75 0 01-1.1 0l-3.25-3.5a.75.75 0 111.1-1.02l1.95 2.1V2.75A.75.75 0 0110 2z"
+                <span
+                  className={`w-10 h-10 flex items-center justify-center ${color} rounded transition-transform duration-300`}
+                >
+                  {icon === "plus" ? (
+                    <Image
+                      src="/imgs/services/plus-icon.svg"
+                      width={18}
+                      height={18}
                     />
-                  </svg>
+                  ) : (
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      fill="currentColor"
+                      viewBox="0 0 20 20"
+                      className={`w-5 h-5 text-white transform transition-transform duration-300 ${
+                        activeIndex === index ? "rotate-180" : ""
+                      }`}
+                    >
+                      <path
+                        fillRule="evenodd"
+                        clipRule="evenodd"
+                        d="M10 2a.75.75 0 01.75.75v12.59l1.95-2.1a.75.75 0 111.1 1.02l-3.25 3.5a.75.75 0 01-1.1 0l-3.25-3.5a.75.75 0 111.1-1.02l1.95 2.1V2.75A.75.75 0 0110 2z"
+                      />
+                    </svg>
+                  )}
                 </span>
               </button>
               {activeIndex === index && (
