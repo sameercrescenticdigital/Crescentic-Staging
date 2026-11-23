@@ -10,13 +10,13 @@ import VideoThumbnail from "@/app/components/case-study-sec/video-section";
 import Blogsection from "@/app/components/case-study-sec/blog-section";
 
 export const metadata = {
-  title: "Shopify CRO & PDP Optimization | Crescentic Digital",
+  title: "Infinity Computers Shopify Case Study | Crescentic Digital",
   description:
-    "Discover how Crescentic Digital optimized 1010 Sleep's Shopify store with better product pages, subscription UX, mobile responsiveness, and conversion-focused design.",
+    "Discover how Crescentic Digital built a custom Shopify storefront for Infinity Computers with pixel-perfect design, Shopify 2.0 architecture, dynamic content, and responsive UX.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/case-studies/1010sleep",
+    canonical: "https://www.crescenticdigital.com/case-studies/infinity-computers",
   },
-  keywords: ["1010 Sleep", "Case Study", "E-commerce"],
+  keywords: ["Infinity Computers", "Case Study", "E-commerce"],
 };
 
 export default function CasestudyPage() {
@@ -297,7 +297,7 @@ export default function CasestudyPage() {
           </div>
         </section>
 
-        <OrangeBar2 counters={customCounters} />
+        <OrangeBar2 counters={customCounters} heading="" />
       </>
       <Testimonials
         bgColor="bg-black"
@@ -306,7 +306,7 @@ export default function CasestudyPage() {
         logo="/imgs/case-study/infinity-logo.webp"
         // className={"min-h-[400px]"}
         review={
-          "Working with Crescentic Digital on our Shopify website was a great experience. They brought our vision to life with excellent attention to detail, a clean design, and a fully customized, easy-to-manage store. Professional, responsive, and highly skilled. Highly recommended!"
+          " Working with Crescentic Digital on our Shopify website was a great experience. They brought our vision to life with excellent attention to detail, a clean design, and a fully customized, easy-to-manage store. Professional, responsive, and highly skilled. Highly recommended! "
         }
         logoAlt={"Infinity Computers Logo"}
       />
