@@ -11,7 +11,7 @@ export const metadata = {
     "Discover how AI for Businesses drives growth, improves decisions, and unlocks new opportunities with real-world use cases and future insights.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/ai-for-businesses-importance-benefits-use-cases-&-its-future",
+      "https://www.crescenticdigital.com/blog/ai-for-businesses-importance-benefits-use-cases-and-its-future",
   },
   keywords:
     "AI for Businesses  ,AI in Business,Modern Businesses,Benefits of AI  ,Use Cases of AI ,Future of AI",

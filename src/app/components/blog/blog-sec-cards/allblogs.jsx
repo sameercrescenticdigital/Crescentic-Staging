@@ -70,7 +70,7 @@ const BlogGridSection = () => {
     {
       title: "How to Change Font on Squarespace & Add Custom Font?",
       img: "/imgs/blog/card-img12.png",
-      link: "/blog/how-to-change-font-on-squarespace-&-add-custom-font",
+      link: "/blog/how-to-change-font-on-squarespace-and-add-custom-font",
     },
     {
       title: "Sustainable and Eco-Friendly UI UX Design Practices",
@@ -90,7 +90,7 @@ const BlogGridSection = () => {
     {
       title: "The What, Why, & How of SEO vs SEM for Your Brand",
       img: "/imgs/blog/card-img16.png",
-      link: "/blog/the-what-why-&-how-of-seo-vs-sem-for-your-brand",
+      link: "/blog/the-what-why-and-how-of-seo-vs-sem-for-your-brand",
     },
     {
       title: "How to Run a Social Media Campaign for Maximum Results",
@@ -100,12 +100,12 @@ const BlogGridSection = () => {
     {
       title: "Meet Gemini AI! Discover What’s New & Better Than Before",
       img: "/imgs/blog/card-img18.png",
-      link: "/blog/meet-gemini-ai-discover-whats-new-&-better-than-before",
+      link: "/blog/meet-gemini-ai-discover-whats-new-and-better-than-before",
     },
     {
       title: "Best Platforms & Approaches to Boost B2B Lead Generation",
       img: "/imgs/blog/card-img19.png",
-      link: "/blog/best-platforms-&-approaches-to-boost-b2b-lead-generation",
+      link: "/blog/best-platforms-and-approaches-to-boost-b2b-lead-generation",
     },
     {
       title: "How to Build a Strong eCommerce Platform for Business Growth",
@@ -554,7 +554,7 @@ const BlogGridSection = () => {
       title:
         "Website Speed Optimization Techniques: Build Fast, High-Performance Sites",
       img: "/imgs/blog/card-110.png",
-      link: "/blog/website-speed-optimization-techniques-building-fast-&-high-performance-websites",
+      link: "/blog/website-speed-optimization-techniques-building-fast-and-high-performance-websites",
     },
     {
       title:
@@ -588,7 +588,7 @@ const BlogGridSection = () => {
     {
       title: " AI for Businesses: What It Is and Why It Matters Today",
       img: "/imgs/blog/card-116.png",
-      link: "/blog/ai-for-businesses-importance-benefits-use-cases-&-its-future",
+      link: "/blog/ai-for-businesses-importance-benefits-use-cases-and-its-future",
     },
     {
       title:

@@ -9,7 +9,7 @@ export const metadata = {
     "Unlock proven website speed optimization techniques: lazy loading, minify CSS/JS, boost mobile speed & pass Core Web Vitals. Boost UX, SEO, conversions now!",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/website-speed-optimization-techniques-building-fast-&-high-performance-websites",
+      "https://www.crescenticdigital.com/blog/website-speed-optimization-techniques-building-fast-and-high-performance-websites",
   },
   keywords:
     "Website speed optimization techniques, lazy loading images, Reduce page load time, Minify CSS and JavaScript, Improve mobile page speed , How to pass Core Web Vitals",

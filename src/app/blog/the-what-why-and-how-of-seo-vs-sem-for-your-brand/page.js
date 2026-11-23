@@ -9,7 +9,7 @@ export const metadata = {
     "Explore the differences between SEO and SEM to boost your brand visibility. Learn about SEO consulting services and smart digital strategies for online growth.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/the-what-why-&-how-of-seo-vs-sem-for-your-brand",
+      "https://www.crescenticdigital.com/blog/the-what-why-and-how-of-seo-vs-sem-for-your-brand",
   },
   keywords:
     "what is seo, types of seo , what is sem,seo consulting services,technical seo,seo and sem,Seo vs SEM",

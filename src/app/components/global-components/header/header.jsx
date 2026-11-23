@@ -335,11 +335,11 @@ const Header = () => {
                             },
                             {
                               label: "Maintenance & Support",
-                              path: "/services/maintenance-&-support",
+                              path: "/services/maintenance-and-support",
                             },
                             {
                               label: "AI & ML Solutions",
-                              path: "/services/ai-&-ml-solutions",
+                              path: "/services/ai-and-ml-solutions",
                             },
                           ].map(({ label, path }) => (
                             <li key={path} className="custom-animate-link-h">
@@ -884,7 +884,7 @@ const Header = () => {
                           </li>
                           <li className="custom-animate-link-h">
                             <Link
-                              href="/services/maintenance-&-support"
+                              href="/services/maintenance-and-support"
                               onClick={() => setIsMenuOpen(false)}
                             >
                               Maintenance & Support
@@ -892,7 +892,7 @@ const Header = () => {
                           </li>
                           <li className="custom-animate-link-h">
                             <Link
-                              href="/services/ai-&-ml-solutions"
+                              href="/services/ai-and-ml-solutions"
                               onClick={() => setIsMenuOpen(false)}
                             >
                               AI & ML Solutions
