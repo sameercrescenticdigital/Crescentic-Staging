@@ -88,21 +88,23 @@ const Header = () => {
   return (
     <header className="w-full fixed top-0 z-50">
       <nav
-        className={`transition-all duration-700 ease-in-out ${scrolled
+        className={`transition-all duration-700 ease-in-out ${
+          scrolled
             ? "bg-black/60 backdrop-blur-[20px] px-4 py-4 mt-2 max-w-6xl"
             : "bg-transparent px-6 py-4 mt-2 max-w-full"
-          } mx-auto rounded-[100px] flex items-center justify-between`}
+        } mx-auto rounded-[100px] flex items-center justify-between`}
       >
         {/* Logo */}
         <div className="flex-1">
           <Link href="/" className="shrink-0">
-            <Image
+            <img
               width={240}
               height={60}
               src="/imgs/crescentic-logo.png"
               alt="Crescentic Digital"
-              className={`transition-all duration-700 ${scrolled ? "w-32" : "w-44"
-                } h-auto`}
+              className={`transition-all duration-700 ${
+                scrolled ? "w-32" : "w-44"
+              } h-auto`}
               style={{ height: "auto" }}
             />
           </Link>
@@ -155,10 +157,11 @@ const Header = () => {
                       key={item.id}
                       onMouseEnter={() => setHoveredBox(item.id)}
                       className={`block px-4 py-3 font-semibold rounded-md transition shadow-lg mb-3 text-center
-              ${hoveredBox === item.id
-                          ? "text-white bg-gradient-to-r from-[#d65f00] to-[#fe7201]"
-                          : "text-gray-700 hover:text-white hover:bg-gradient-to-r hover:from-[#d65f00] hover:to-[#fe7201]"
-                        }`}
+              ${
+                hoveredBox === item.id
+                  ? "text-white bg-gradient-to-r from-[#d65f00] to-[#fe7201]"
+                  : "text-gray-700 hover:text-white hover:bg-gradient-to-r hover:from-[#d65f00] hover:to-[#fe7201]"
+              }`}
                     >
                       {item.label}
                     </button>
@@ -167,8 +170,9 @@ const Header = () => {
 
                 {/* Service Content */}
                 <div
-                  className={`${shouldShowImage(hoveredBox) ? "w-1/2" : "w-3/4"
-                    } pl-6 space-y-4`}
+                  className={`${
+                    shouldShowImage(hoveredBox) ? "w-1/2" : "w-3/4"
+                  } pl-6 space-y-4`}
                 >
                   {/* Digital Solutions */}
                   {hoveredBox === "digital-solutions" && (
@@ -220,10 +224,11 @@ const Header = () => {
                               <Link
                                 key={path}
                                 href={path}
-                                className={`block py-1 text-md  ${pathname === path
+                                className={`block py-1 text-md  ${
+                                  pathname === path
                                     ? "text-orange-600 font-semibold"
                                     : "text-gray-900 hover:text-orange-600"
-                                  }`}
+                                }`}
                               >
                                 {label}
                               </Link>
@@ -258,10 +263,11 @@ const Header = () => {
                               <Link
                                 key={path}
                                 href={path}
-                                className={`block py-1 text-md ${pathname === path
+                                className={`block py-1 text-md ${
+                                  pathname === path
                                     ? "text-orange-600 font-semibold"
                                     : "text-gray-900 hover:text-orange-600"
-                                  }`}
+                                }`}
                               >
                                 {label}
                               </Link>
@@ -296,10 +302,11 @@ const Header = () => {
                               <Link
                                 key={path}
                                 href={path}
-                                className={`block py-1 text-md ${pathname === path
+                                className={`block py-1 text-md ${
+                                  pathname === path
                                     ? "text-orange-600 font-semibold"
                                     : "text-gray-900 hover:text-orange-600"
-                                  }`}
+                                }`}
                               >
                                 {label}
                               </Link>
@@ -346,10 +353,11 @@ const Header = () => {
                               <Link
                                 key={path}
                                 href={path}
-                                className={`block py-1 text-md  ${pathname === path
+                                className={`block py-1 text-md  ${
+                                  pathname === path
                                     ? "text-orange-600 font-semibold"
                                     : "text-gray-900 hover:text-orange-600"
-                                  }`}
+                                }`}
                               >
                                 {label}
                               </Link>
@@ -398,10 +406,11 @@ const Header = () => {
                               <Link
                                 key={path}
                                 href={path}
-                                className={`block py-1 text-md ${pathname === path
+                                className={`block py-1 text-md ${
+                                  pathname === path
                                     ? "text-orange-600 font-semibold"
                                     : "text-gray-900 hover:text-orange-600"
-                                  }`}
+                                }`}
                               >
                                 {label}
                               </Link>
@@ -448,10 +457,11 @@ const Header = () => {
                               <Link
                                 key={path}
                                 href={path}
-                                className={`block py-1 text-md ${pathname === path
+                                className={`block py-1 text-md ${
+                                  pathname === path
                                     ? "text-orange-600 font-semibold"
                                     : "text-gray-900 hover:text-orange-600"
-                                  }`}
+                                }`}
                               >
                                 {label}
                               </Link>
@@ -474,10 +484,11 @@ const Header = () => {
                               <Link
                                 key={path}
                                 href={path}
-                                className={`block py-1 text-md ${pathname === path
+                                className={`block py-1 text-md ${
+                                  pathname === path
                                     ? "text-orange-600 font-semibold"
                                     : "text-gray-900 hover:text-orange-600"
-                                  }`}
+                                }`}
                               >
                                 {label}
                               </Link>
@@ -595,7 +606,7 @@ const Header = () => {
           <div className="border-1 border-white">
             <Link
               href="tel:+33633913816"
-            aria-label="Call +33 6 33 91 38 16"
+              aria-label="Call +33 6 33 91 38 16"
               className="w-10 h-10 rounded-full flex items-center justify-center bg-black text-white hover:bg-orange-500 transition border-1 border-white"
             >
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -607,7 +618,7 @@ const Header = () => {
           <div className="border-1 border-white">
             <Link
               href="mailto:sales@crescenticdigital.com"
-            aria-label="Email sales@crescenticdigital.com"
+              aria-label="Email sales@crescenticdigital.com"
               className="w-10 h-10 rounded-full flex items-center justify-center bg-black text-white hover:bg-orange-500 transition border-1 border-white"
             >
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
