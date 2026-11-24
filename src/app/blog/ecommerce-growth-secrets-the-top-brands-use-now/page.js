@@ -100,7 +100,7 @@ export default function BlogInner() {
                   </li>
 
                   <li className="text-lg">
-                    Partner with relevant influencers to reach a much wider and
+                    Partner with relevant <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/why-animation-captivates-audiences-in-influencer-campaigns">influencers</a> to reach a much wider and
                     engaged audience.
                   </li>
 

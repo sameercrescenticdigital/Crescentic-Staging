@@ -63,7 +63,7 @@ export default function BlogInner() {
 
                 </p>
                 <p className="text-[19px] text-black mb-5">
-                Then there’s the intelligence layer driven by Decision Engines and machine learning models. This is where criteria get applied, whether this lead is a qualified one, whether that transaction looks risky or what should happen next.
+                Then there’s the intelligence layer driven by Decision Engines and <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/machine-learning-development-service">machine learning models</a>. This is where criteria get applied, whether this lead is a qualified one, whether that transaction looks risky or what should happen next.
 
 
                 </p>
@@ -335,7 +335,7 @@ A follow-up campaign is triggered
 
                 </ul>
                 <p className="text-[19px] text-black mb-5">
-              Data pipelines run in the background and ensure information flows seamlessly between computer systems. Then comes Model Deployment where AI models go live and start making decisions in the workflow.
+              Data pipelines run in the background and ensure information flows seamlessly between computer systems. Then comes Model Deployment where <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/how-ai-models-work-from-data-to-decision-making">AI models</a> go live and start making decisions in the workflow.
 
                 </p>
                 <p className="text-[19px] text-black mb-5">

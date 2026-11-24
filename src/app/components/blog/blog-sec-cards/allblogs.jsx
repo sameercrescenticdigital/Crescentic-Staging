@@ -17,9 +17,9 @@ const BlogGridSection = () => {
       link: "/blog/the-role-of-staff-augmentation-in-driving-growth",
     },
     {
-      title: "Staying Ahead: Magento eCommerce Trends to Watch in 2024",
+      title: "Staying Ahead: Magento eCommerce Trends to Watch in 2026",
       img: "/imgs/blog/card-img2.png",
-      link: "/blog/magento-ecommerce-trends-to-watch-in-2024",
+      link: "/blog/magento-ecommerce-trends-to-watch",
     },
     {
       title: "Why Monthly Website Maintenance with Crescentic is Essential",
@@ -225,7 +225,7 @@ const BlogGridSection = () => {
     {
       title: "Why Brands Are Adopting Modern B2B eCommerce Solutions",
       img: "/imgs/blog/card-img43.png",
-      link: "/blog/why-brands-choose-modern-b2b-ecommerce-solutions-in-2025",
+      link: "/blog/why-brands-choose-modern-b2b-ecommerce-solutions",
     },
     {
       title: "Top Reasons to Choose a Hybrid B2B & B2C eCommerce Platform",
@@ -240,7 +240,7 @@ const BlogGridSection = () => {
     {
       title: "Top 5 UI Design Tools Every Designer Must Explore To Succeed",
       img: "/imgs/blog/card-img46.png",
-      link: "/blog/top-5-ui-design-tools-every-designer-should-try-in-2025",
+      link: "/blog/top-5-ui-design-tools-every-designer-should-try",
     },
 
     {

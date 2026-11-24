@@ -30,7 +30,7 @@ export default function BlogInner() {
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
                 <p className="text-[19px] text-black mb-5">
-                  Businesses worldwide are realizing that AI in supply chain
+                  Businesses worldwide are realizing that <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/how-ai-in-supply-chain-powers-your-black-friday-campaign">AI in supply chain</a>{" "}
                   management is changing how operations are handled. Instead of
                   depending only on manual tracking or outdated methods,
                   companies are using smarter systems to predict demand,

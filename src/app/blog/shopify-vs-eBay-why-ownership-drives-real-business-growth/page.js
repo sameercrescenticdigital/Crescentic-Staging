@@ -180,7 +180,7 @@ export default function BlogInner() {
                   changes, hidden fees, or sudden policy updates. These factors
                   can impact your visibility and sales. Below is the table
                   comparing how it differs between selling on eBay and owning a
-                  Shopify store.
+                  {" "}<a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/accelerating-digital-growth-through-shopify-development">Shopify store</a>.
                 </p>
                 <Image
                   src="/imgs/blogs/blog88-3.png"

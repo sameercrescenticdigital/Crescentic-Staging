@@ -43,7 +43,7 @@ export default function BlogInner() {
                 </p>
                 <p className="text-[19px] text-black mb-5">
                   Isn't it time to trade risky gut feelings for concrete
-                  evidence? Machine learning empowers your organization to move
+                  evidence? <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/why-machine-learning-development-is-essential-for-businesses">Machine learning</a> empowers your organization to move
                   from hopeful guesswork to incredibly precise, efficient
                   planning. By setting up the right system, even the most
                   complex information becomes simple to interpret, leading to

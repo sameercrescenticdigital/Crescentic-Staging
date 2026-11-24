@@ -118,7 +118,7 @@ export default function BlogInner() {
                   Maintaining your web security is more important than ever,
                   especially when it comes to protecting sensitive customer
                   information. Regular updates, patches, and vulnerability
-                  checks are essential to prevent cyberattacks. By staying on
+                  checks are essential to prevent <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/secure-ecommerce-sites-against-modern-online-data-threats">cyberattacks</a>. By staying on
                   top of these updates, you ensure your website remains a safe
                   and trustworthy place for your users to visit.
                 </p>

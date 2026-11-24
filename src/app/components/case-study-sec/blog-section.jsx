@@ -4,9 +4,9 @@ import Link from "next/link";
 
 const blogs = [
   {
-    title: "Google Ads Cost in 2025: What You Really Pay & Why",
+    title: "Google Ads Cost in 2026: What You Really Pay & Why",
     excerpt:
-      "Google Ads is still the best option for companies of all sizes in 2025. This is because it provides users with what they are looking for.",
+      "Google Ads is still the best option for companies of all sizes in 2026. This is because it provides users with what they are looking for.",
     img: "/imgs/blogs/google-ads-blog.webp",
     link: "/blog/search-engine-marketing-a-complete-guide-for-businesses",
   },
@@ -18,9 +18,9 @@ const blogs = [
     link: "/blog/conversion-rate-optimization-cro-data-driven-strategies-for-higher-conversions",
   },
   {
-    title: "Shopify Development Cost in 2025: How Much Should You Budget?",
+    title: "Shopify Development Cost in 2026: How Much Should You Budget?",
     excerpt:
-      "Do you plan to grow and develop your Shopify E-commerce platform in 2025? Understanding the corresponding expenses is important.",
+      "Do you plan to grow and develop your Shopify E-commerce platform in 2026? Understanding the corresponding expenses is important.",
     img: "/imgs/blogs/shopify-dev-blog.webp",
     link: "/blog/5-secrets-to-successful-shopify-development-that-unlock-your-e-commerce-potential",
   },

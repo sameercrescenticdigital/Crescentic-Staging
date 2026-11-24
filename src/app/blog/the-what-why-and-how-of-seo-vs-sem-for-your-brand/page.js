@@ -394,8 +394,8 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mb-4">
                   The digital world is constantly changing with new algorithms,
                   ads, and user habits. SEO vs SEM strategies will keep
-                  evolving, so staying updated is key. As AI and machine
-                  learning improve search engines like Google, adapting to these
+                  evolving, so staying updated is key. As <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/ai-and-ml-solutions">AI and machine
+                  learning</a> improve search engines like Google, adapting to these
                   changes is crucial for keeping your online presence strong and
                   visible.
                 </p>

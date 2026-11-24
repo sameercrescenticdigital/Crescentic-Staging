@@ -28,7 +28,7 @@ export default function BlogInnerRightSide() {
                     </div>
                   </Link>
                   <Link
-                    href="/blog/magento-ecommerce-trends-to-watch-in-2024"
+                    href="/blog/magento-ecommerce-trends-to-watch"
                     className="text-decoration-none"
                   >
                     <div className="flex items-center gap-4">
@@ -41,7 +41,7 @@ export default function BlogInnerRightSide() {
                       />
                       <h5 className="text-black text-lg">
                         Staying Ahead: Magento eCommerce Trends to Watch in
-                        2024... Social...
+                        2026... Social...
                       </h5>
                     </div>
                   </Link>

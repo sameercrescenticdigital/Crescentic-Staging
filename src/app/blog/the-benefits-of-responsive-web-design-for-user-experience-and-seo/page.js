@@ -395,7 +395,7 @@ Image optimization for screen sizes
                   <li className="text-lg">
 Check Core Web Vitals frequently
                   </li>
-                  <li className="text-lg">Prioritize mobile-first design
+                  <li className="text-lg">Prioritize <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/mobile-ui-ux-design-service">mobile-first design</a>{" "}
 </li>
                   <li className="text-lg">
 Testing on multiple browsers and devices

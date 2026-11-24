@@ -423,8 +423,8 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3">
                   With the right theme like Divi, a few well-chosen tools, and a
                   little creativity, you can build a stunning site in days, not
-                  weeks. Whether you’re starting a blog, opening an online
-                  store, or simply creating an online presence for your brand,
+                  weeks. Whether you’re starting a blog, opening an <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/is-an-eCommerce-website-necessary-for-selling-your-products">online
+                  store</a>, or simply creating an online presence for your brand,
                   WordPress has your back.
                 </p>
                 <p className="text-[19px] text-black mt-3">

@@ -10,11 +10,11 @@ const servicesData = [
     slug: "the-role-of-staff-augmentation-in-driving-growth",
   },
   {
-    title: "Staying Ahead: Magento eCommerce Trends to Watch in 2024",
+    title: "Staying Ahead: Magento eCommerce Trends to Watch in 2026",
     image: "/imgs/blog-cards/blog-img2.png",
     description:
       "In the world of online shopping, staying ahead of the curve can make or break a business.",
-    slug: "magento-ecommerce-trends-to-watch-in-2024",
+    slug: "magento-ecommerce-trends-to-watch",
   },
   {
     title: "Why Monthly Website Maintenance with Crescentic is Essential",

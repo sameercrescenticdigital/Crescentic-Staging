@@ -46,7 +46,7 @@ export default function BlogInner() {
                   customers instead of reading scripted lines, which feels far
                   more authentic. Their honest style encourages people to
                   listen, trust, and buy, giving brands stronger results than
-                  traditional influencer promotions ever could.
+                  traditional <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/why-animation-captivates-audiences-in-influencer-campaigns">influencer promotions</a> ever could.
                 </p>
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
                   How Micro-Influencers Drive Conversions Through Powerful

@@ -68,7 +68,7 @@ export default function BlogInner() {
                   through your store easily, just like using their favorite app.
                   Use Shopify Analytics to track your progress and aim for a
                   3-5% improvement with each change. These updates not only
-                  increase your numbers but also help build loyal customers.
+                  increase your numbers but also help build <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/how-online-businesses-create-loyal-customers-without-discounts">loyal customers</a>.
                 </p>
                 <Image
                   src="/imgs/blogs/blog113-2.png"
@@ -91,7 +91,7 @@ export default function BlogInner() {
                   At its core: Tiered subscriptions (Basic to Plus), transaction
                   fees only if skipping Shopify Payments, plus a thriving app
                   and theme ecosystem. Shopify handles inventory, payments, and
-                  shipping for dropshipping, subscriptions, or B2B.
+                  shipping for dropshipping, subscriptions, or <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/b2b-ecommerce-development">B2B</a>.
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-4">
                   Real story: A hobbyist started with Basic at $29/month, using
@@ -180,7 +180,7 @@ export default function BlogInner() {
                   Shopify AI Chatbot
                 </h2>
                 <p className="text-[19px] text-black mt-3 mb-2">
-                  Old chatbots felt robotic, but Shopify AI chatbot integrations
+                  Old <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/chatbots-vs-conversational-ai-finding-the-best-for-growth">chatbots</a> felt robotic, but Shopify AI chatbot integrations
                   now converse like pros, driving sales via clever Shopify
                   development.
                 </p>

@@ -34,8 +34,8 @@ export default function BlogInner() {
                   Picture waking up to a world where a smart mirror analyzes
                   your face for mood and brews your coffee perfectly. Or imagine
                   invisible algorithms helping doctors spot diseases years
-                  early. This isn't sci-fi; it's the reality AI and machine
-                  learning are crafting today. These aren't buzzwords-they're
+                  early. This isn't sci-fi; it's the reality <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/ai-and-ml-solutions">AI and machine
+                  learning</a> are crafting today. These aren't buzzwords-they're
                   reshaping healthcare, finance, entertainment, and more. If
                   you've wondered how AI and machine learning might transform
                   your job or life, stick around. We'll unpack the magic, why
@@ -154,7 +154,7 @@ export default function BlogInner() {
                   seamlessly.
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-4">
-                  Big shift: Autonomous AI agents. No hand-holding-Grok 4.1 or
+                  Big shift: Autonomous <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/ai-agent-development-service">AI agents</a>. No hand-holding-Grok 4.1 or
                   GPT evolutions plan trips, negotiate, debug code.
                   Entertainment? Sora-like generators craft hyper-real trailers,
                   slashing costs 70%.

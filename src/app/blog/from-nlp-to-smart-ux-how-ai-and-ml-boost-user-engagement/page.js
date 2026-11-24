@@ -32,7 +32,7 @@ export default function BlogInner() {
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
                 <p className="text-[19px] text-black mb-5">
-                  AI and ML are changing how businesses connect with their
+                  {" "}<a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/ai-and-ml-solutions">AI and ML</a> are changing how businesses connect with their
                   customers by making websites and apps more engaging and easy
                   to use. These technologies help brands understand what users
                   want, so they can create smarter and more personalized

@@ -133,7 +133,7 @@ export default function BlogInner() {
                   alt="Hero Image"
                 />
                 <p className="text-[19px] text-black mb-5 mt-3">
-                  Machine learning models guide decision-making effectively,
+                  {" "}<a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/why-machine-learning-development-is-essential-for-businesses">Machine learning</a> models guide decision-making effectively,
                   helping businesses implement intelligent solutions that scale
                   with evolving data needs. AI engineer
                 </p>
@@ -150,7 +150,7 @@ export default function BlogInner() {
                   reliability.
                 </p>
                 <p className="text-[19px] text-black mb-5 mt-4">
-                  Want to ensure your AI models run smoothly? Teams use
+                  Want to ensure your <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/how-ai-models-work-from-data-to-decision-making">AI models</a> run smoothly? Teams use
                   structured data management strategies to store data securely,
                   set up workflows, and monitor quality. This organized approach
                   allows engineers to confidently deploy models while

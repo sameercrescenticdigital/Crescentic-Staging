@@ -184,7 +184,7 @@ export default function BlogInner() {
                 </p>
                 <p className="text-[19px] text-black mb-5">
                   Let’s look at how these assistants compare to traditional
-                  chatbots:
+                  {" "}<a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/chatbots-vs-conversational-ai-finding-the-best-for-growth">chatbots</a>:
                 </p>
                 <Image
                   src="/imgs/blogs/blog75-3.png"

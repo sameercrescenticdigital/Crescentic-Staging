@@ -117,8 +117,8 @@ export default function BlogInner() {
                 </p>
                 <p className="text-[19px] text-black mb-5">
                   As businesses embrace chatbot automation, the technology
-                  continues to change. With advancements like natural language
-                  processing (NLP) and machine learning, chatbots gain the
+                  continues to change. With advancements like <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/natural-language-processing-service">natural language
+                  processing</a> (NLP) and machine learning, chatbots gain the
                   ability to understand context and user intent better, offering
                   even more sophisticated and personalized interactions over
                   time.
@@ -127,8 +127,8 @@ export default function BlogInner() {
                   Boosting Customer Engagement with AI-Driven Chatbots
                 </h2>
                 <p className="text-[19px] text-black mb-5">
-                  Customer engagement is the heart of any successful business
-                  strategy. AI-driven chatbots bring this to life by offering
+                  Customer engagement is the heart of any successful <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/from-data-to-decisions-machine-learning-for-business-strategy">business
+                  strategy</a>. AI-driven chatbots bring this to life by offering
                   conversations that feel more personal. These bots analyze
                   customer preferences, helping businesses deliver more relevant
                   responses, which increases the chances of building stronger,

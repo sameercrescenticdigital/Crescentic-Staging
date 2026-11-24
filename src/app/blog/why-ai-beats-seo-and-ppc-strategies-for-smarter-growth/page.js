@@ -104,7 +104,7 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3 mb-2">
                   Unlike older methods, Ranked AI brings consistency that most
                   businesses struggle to maintain. Instead of micromanaging SEO
-                  and PPC campaigns, companies receive steady results backed by
+                  and <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/search-engine-marketing">PPC campaigns</a>, companies receive steady results backed by
                   smart technology. This approach allows growth to happen
                   naturally while freeing teams from repetitive tasks that waste
                   time and slow progress.

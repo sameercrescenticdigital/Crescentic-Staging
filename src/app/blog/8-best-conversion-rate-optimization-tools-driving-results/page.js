@@ -32,7 +32,7 @@ export default function BlogInner() {
               <div className="w-full lg:w-2/3 px-4">
                 <p className="text-[19px] text-black mb-5">
                   Improving your website’s results often comes down to choosing
-                  the right conversion rate optimization tools instead of
+                  the right <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/boost-conversions-with-cro-and-digital-marketing-strategies">conversion rate optimization</a> tools instead of
                   spending heavily on ads. These tools allow businesses to test,
                   analyze, and refine visitor behavior. By doing so, you can
                   turn ordinary traffic into qualified leads and consistent

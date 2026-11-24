@@ -164,7 +164,7 @@ export default function BlogInner() {
                   impacts conversions. When a site runs smoothly, people explore
                   more and stay longer. Search engines notice this behavior,
                   rewarding brands with better rankings, credibility, and
-                  authority that last well into 2025 and beyond.
+                  authority that last well into 2026 and beyond.
                 </p>
                 <p className="text-[19px] text-black mb-5">
                   The real magic happens when website performance blends with

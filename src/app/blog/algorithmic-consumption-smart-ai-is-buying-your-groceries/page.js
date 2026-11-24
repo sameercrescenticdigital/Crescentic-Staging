@@ -91,7 +91,7 @@ Smart ai is all about the convenience that was only dreamed about in science fic
                   <li className="text-lg">
 
                     <p className="text-[19px] text-base mt-1">
-                     Secure payment gateways protect your financial information during every automated checkout process.
+                     Secure <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/boosting-conversion-with-magento-payment-gateway-integration">payment gateways</a> protect your financial information during every automated <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/conversion-copywriting-fixing-checkout-microcopy-to-boost-sales">checkout process</a>.
 
                     </p>
                   </li>

@@ -38,7 +38,7 @@ export default function BlogInner() {
                   can increase conversions, sales, and streamline operations.
                 </p>
                 <p className="text-[19px] text-black mb-5">
-                  A payment gateway also helps Shopify store owners manage
+                  A payment gateway also helps <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/accelerating-digital-growth-through-shopify-development">Shopify store</a> owners manage
                   multiple payment methods, automate processes, and keep track
                   of transaction history. With a proper setup, you can improve
                   the checkout experience, reduce cart abandonment, and create a

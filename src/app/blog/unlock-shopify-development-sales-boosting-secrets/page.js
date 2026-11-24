@@ -102,7 +102,7 @@ export default function BlogInner() {
                   website tell the tale.
                 </p>
                 <p className="text-[19px] text-black mb-5">
-                  Tools make it easy: Drag-and-drop builders like Wix or
+                  Tools make it easy: Drag-and-drop builders like <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/wix-development">Wix</a> or
                   Squarespace cost pennies, yet look pro. Add chat for instant
                   help, blogs for SEO juice. One coffee roaster I heard about
                   outranked Starbucks locally with a site featuring farm stories
@@ -143,8 +143,8 @@ export default function BlogInner() {
                   more buys from orange CTAs alone.
                 </p>
                 <p className="text-[19px] text-black mb-5">
-                  It's ongoing-like garden weeding. In 2026, voice and visual
-                  search demand snappy, smart sites. Website Optimization turns
+                  It's ongoing-like garden weeding. In 2026, voice and <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/how-visual-search-is-transforming-the-future-of-online-shopping">visual
+                  search</a> demand snappy, smart sites. Website Optimization turns
                   traffic into treasure, growing your business steady and sure.
                 </p>
                 <Image

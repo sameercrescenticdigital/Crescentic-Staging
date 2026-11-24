@@ -32,7 +32,7 @@ export default function BlogInner() {
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
                 <p className="text-[19px] text-black mb-5">
-                  Brands today are using AI in email marketing to talk to people
+                  Brands today are using AI in <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/unlock-hidden-profit-3-step-post-purchase-email-audit-strategy">email marketing</a> to talk to people
                   in a more personal and meaningful way. It studies how
                   customers behave, what they like, and what they buy to create
                   messages that feel made just for them. This kind of

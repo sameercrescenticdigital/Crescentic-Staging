@@ -96,7 +96,7 @@ export default function BlogInner() {
                   Building an Effective Online Store
                 </h2>
                 <p className="text-[19px] text-black mb-5">
-                  Creating an online store that drives sales and builds customer
+                  Creating an <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/is-an-eCommerce-website-necessary-for-selling-your-products">online store</a> that drives sales and builds customer
                   loyalty requires the perfect balance of design, functionality,
                   and user experience. A well-organized store attracts more
                   visitors, simplifies navigation, speeds up page loading, and
@@ -172,7 +172,7 @@ export default function BlogInner() {
                 </p>
                 <ul className="text-black list-disc list-inside mb-5">
                   <li className="text-lg mb-3">
-                    Streamline the checkout process by reducing the number of
+                    Streamline the <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/conversion-copywriting-fixing-checkout-microcopy-to-boost-sales">checkout process</a> by reducing the number of
                     steps required to complete a purchase and make it more
                     intuitive.
                   </li>
@@ -246,7 +246,7 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3 mb-4">
                   Analyzing campaign performance provides metrics on sales
                   trends, customer engagement, and product popularity. These
-                  insights enable data-driven decisions to refine promotional
+                  insights enable <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/from-data-to-decisions-machine-learning-for-business-strategy">data-driven decisions</a> to refine promotional
                   strategies and maximize the ROI of holiday campaigns.
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-4">

@@ -54,8 +54,8 @@ export default function BlogInner() {
                   AI in business is no longer a concept for the future; it has
                   become a key influencer of how businesses operate, compete and
                   grow in contemporary society. In a nutshell, it means the
-                  utilization of technologies such as Machine Learning, Natural
-                  Language Processing, and Predictive Analytics to replicate
+                  utilization of technologies such as Machine Learning, <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/natural-language-processing-service">Natural
+                  Language Processing</a>, and Predictive Analytics to replicate
                   human thought processes and enhance decision making.
                 </p>
                 <p className="text-[19px] text-black mb-5">
@@ -308,7 +308,7 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3 mb-2">
                   We’re heading toward systems that don’t merely help but take
                   action. AI will take over (more and more) decision making,
-                  from supply chain optimization to marketing decisions. This is
+                  from <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/how-ai-in-supply-chain-powers-your-black-friday-campaign">supply chain</a> optimization to marketing decisions. This is
                   where Generative AI and autonomous systems will make a
                   significant impact.
                 </p>
@@ -374,7 +374,7 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3 mb-2">
                   A mud map is not going to help you deliver real results with
                   artificial intelligence. You need a properly thought-through
-                  AI strategy, one that works for your purpose(s),
+                  {" "}<a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/ai-consulting-and-assessment-service">AI strategy</a>, one that works for your purpose(s),
                   operationalizes your approach and scales as you grow.
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-2">

@@ -31,7 +31,7 @@ export default function BlogInner() {
               <div className="w-full lg:w-2/3 px-4">
                 <p className="text-[19px] text-black mb-5">
                   Generating leads is a big deal, especially if you’re in the
-                  B2B world. You don’t just want a lot of leads. You want the
+                  {" "}<a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/b2b-ecommerce-development">B2B</a> world. You don’t just want a lot of leads. You want the
                   right ones. That’s where B2B Lead Generation comes in.
                 </p>
                 <p className="text-[19px] text-black mb-5">
@@ -125,7 +125,7 @@ export default function BlogInner() {
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-5">
                   It’s the process of getting other businesses interested in
-                  your product or service. Unlike B2C, where you’re targeting
+                  your product or service. Unlike <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/b2c-development">B2C</a>, where you’re targeting
                   individual customers, here you’re reaching out to
                   decision-makers, business owners, or department heads.
                 </p>

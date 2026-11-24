@@ -9,7 +9,7 @@ export const metadata = {
     "Unlock the power of modern B2B eCommerce to boost user experience and build customer loyalty, turning every interaction into lasting business success.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/why-brands-choose-modern-b2b-ecommerce-solutions-in-2025",
+      "https://www.crescenticdigital.com/blog/why-brands-choose-modern-b2b-ecommerce-solutions",
   },
   keywords:
     "b2b ecommerce solutions,user experience,seamless integration ,advanced analytics,customer loyalty,mobile optimized,b2b automation ",

@@ -149,7 +149,7 @@ export default function BlogInner() {
                   Machine Learning and Automation: Powering Smarter Interfaces
                 </h2>
                 <p className="text-[19px] text-black mt-3 mb-2">
-                  Machine learning and automation are transforming how
+                  {" "}<a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/why-machine-learning-development-is-essential-for-businesses">Machine learning</a> and automation are transforming how
                   interfaces interact with users. Instead of staying the same,
                   interfaces now learn from how people use them and adjust
                   accordingly. This creates a smoother, more personal experience

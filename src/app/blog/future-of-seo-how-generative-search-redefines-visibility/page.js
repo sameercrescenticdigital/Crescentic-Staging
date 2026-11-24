@@ -41,8 +41,8 @@ export default function BlogInner() {
                 </p>
                 <p className="text-[19px] text-black mb-5">
                   Marketers and creators are now rethinking SEO strategies with
-                  the power of generative search. It combines natural language
-                  processing, contextual understanding, and machine learning to
+                  the power of generative search. It combines <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/natural-language-processing-service">natural language
+                  processing</a>, contextual understanding, and machine learning to
                   deliver personalized, meaningful results. This smart approach
                   helps brands connect with the right audience, boost
                   visibility, and stay competitive in an ever-evolving search
