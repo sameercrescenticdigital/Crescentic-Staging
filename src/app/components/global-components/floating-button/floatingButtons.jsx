@@ -23,8 +23,6 @@ export default function FloatingButtons() {
 
   return (
     <div className="fixed bottom-4 right-4 z-[60] flex flex-col items-end gap-3">
-      <ChatWidget />
-
       {/* Phone Button */}
       <Link
         href="tel:+33633913816"
@@ -63,6 +61,8 @@ export default function FloatingButtons() {
           <ArrowUp size={20} />
         </button>
       )}
+
+      <ChatWidget />
     </div>
   );
 }
