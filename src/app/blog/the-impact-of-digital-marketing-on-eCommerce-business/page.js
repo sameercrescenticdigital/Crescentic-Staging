@@ -90,7 +90,7 @@ export default function BlogInner() {
                       Final Thoughts: Digital Marketing Services are the Growth
                       Engine:
                       <p className="text-[19px] text-black font-normal">
-                        In 2025 digital marketing fuels growth, it is essential
+                        In 2026 digital marketing fuels growth, it is essential
                         for long-term success.
                       </p>
                     </li>
@@ -209,7 +209,7 @@ export default function BlogInner() {
                 />
                 <p className="text-[19px] text-black mt-3 mb-2">
                   Let’s say you run a skincare brand. Creating skincare routine
-                  videos (content marketing), running Google Ads (SEM) and
+                  videos (content marketing), running <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/search-engine-marketing">Google Ads</a> (SEM) and
                   sending discount emails to new customers (email marketing) are
                   practical, cost-effective ways to grow. Want to go further?
                   Use tools like{" "}
@@ -231,7 +231,7 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3 mb-2">
                   Every eCommerce business serves a different audience. That’s
                   why understanding the distinction between B2B digital
-                  marketing and B2C is crucial.
+                  marketing and <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/b2c-development">B2C</a> is crucial.
                 </p>
                 <h3 className="font-bold text-lg mb-2 mt-3 text-black">
                   B2B Digital Marketing

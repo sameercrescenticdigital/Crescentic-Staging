@@ -45,8 +45,8 @@ export default function BlogInner() {
                   in this case.
                 </p>
                 <p className="text-[19px] text-black mb-5">
-                  Online stores tend to focus on backlinks and product
-                  descriptions while ignoring the technical foundations. Even
+                  Online stores tend to focus on backlinks and <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/product-page-seo-boost-rankings-with-ai-copy-optimization">product
+                  descriptions</a> while ignoring the technical foundations. Even
                   the most engaging content will not rank well if the search
                   engine is unable to index or crawl the website effectively.
                 </p>

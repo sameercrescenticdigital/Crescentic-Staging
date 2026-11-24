@@ -14,7 +14,7 @@ const Counter = ({ target, duration = 2000, suffix = "" }) => {
           setHasAnimated(true);
         }
       },
-      { threshold: 0.5 }
+      { threshold: 0.5 },
     );
 
     if (ref.current) observer.observe(ref.current);
@@ -49,7 +49,7 @@ const Counter = ({ target, duration = 2000, suffix = "" }) => {
   );
 };
 
-export default function OrangeBar2({ counters }) {
+export default function OrangeBar2({ counters, heading = "Results" }) {
   const defaultCounters = [
     { label: "App Store Rating", target: 4.7, suffix: "+" },
     { label: "Certifications", target: 65, suffix: "%" },
@@ -64,9 +64,13 @@ export default function OrangeBar2({ counters }) {
     <section className="bg-orange-500 py-16">
       <div className="container mx-auto px-4">
         {/* Title */}
-        <div className="w-full mb-10">
-          <h2 className="text-3xl font-thin text-center text-white">Result</h2>
-        </div>
+        {heading && (
+          <div className="w-full mb-10">
+            <h2 className="text-3xl font-thin text-center text-white">
+              {heading}
+            </h2>
+          </div>
+        )}
 
         {/* Flex Row for Counters */}
         <div className="flex flex-col sm:flex-row flex-nowrap sm:overflow-x-auto lg:overflow-visible gap-6 justify-center">

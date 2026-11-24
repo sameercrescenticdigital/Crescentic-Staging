@@ -55,7 +55,7 @@ export default function BlogInner() {
 
                 </p>
                    <p className="text-[19px] text-black mb-5">
-               On-device AI is becoming second nature on consumer electronics and industrial devices. Engineers are optimizing AI models to run on smaller and more efficient chips without sacrificing battery It is a major milestone in the evolution of modern computing.
+               On-device AI is becoming second nature on consumer electronics and industrial devices. Engineers are optimizing <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/how-ai-models-work-from-data-to-decision-making">AI models</a> to run on smaller and more efficient chips without sacrificing battery It is a major milestone in the evolution of modern computing.
 
 
                 </p>

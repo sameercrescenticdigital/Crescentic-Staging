@@ -6,6 +6,28 @@ const withBundleAnalyzer = bundleAnalyzer({
 
 const isProduction = process.env.NODE_ENV === "production";
 
+// Pages whose URLs used "&" were renamed to use "and". These permanent (301)
+// redirects send the old addresses (and their Google history) to the new ones.
+const renamedAmpersandPages = [
+  ["/blog/ai-for-businesses-importance-benefits-use-cases-&-its-future", "/blog/ai-for-businesses-importance-benefits-use-cases-and-its-future"],
+  ["/blog/best-platforms-&-approaches-to-boost-b2b-lead-generation", "/blog/best-platforms-and-approaches-to-boost-b2b-lead-generation"],
+  ["/blog/how-to-change-font-on-squarespace-&-add-custom-font", "/blog/how-to-change-font-on-squarespace-and-add-custom-font"],
+  ["/blog/meet-gemini-ai-discover-whats-new-&-better-than-before", "/blog/meet-gemini-ai-discover-whats-new-and-better-than-before"],
+  ["/blog/the-what-why-&-how-of-seo-vs-sem-for-your-brand", "/blog/the-what-why-and-how-of-seo-vs-sem-for-your-brand"],
+  ["/blog/website-speed-optimization-techniques-building-fast-&-high-performance-websites", "/blog/website-speed-optimization-techniques-building-fast-and-high-performance-websites"],
+  ["/services/ai-&-ml-solutions", "/services/ai-and-ml-solutions"],
+  ["/services/maintenance-&-support", "/services/maintenance-and-support"],
+];
+
+// Match both the plain "&" and the percent-encoded "%26" form of each old URL.
+const ampersandRedirects = renamedAmpersandPages.flatMap(([oldPath, newPath]) =>
+  [oldPath, oldPath.replaceAll("&", "%26")].map((source) => ({
+    source,
+    destination: newPath,
+    permanent: true,
+  }))
+);
+
 /** @type {import('next').NextConfig} */
 const nextConfig = withBundleAnalyzer({
   output: "standalone",
@@ -35,6 +57,60 @@ const nextConfig = withBundleAnalyzer({
 
   async redirects() {
     return [
+      ...ampersandRedirects,
+      // Case studies taken off the site (files kept in public/removed-pages)
+      ...["eskills-academy", "oliono", "pitstop-arabia", "personafyed", "salam-takaful"].map((slug) => ({
+        source: `/case-studies/${slug}`,
+        destination: "/case-studies",
+        permanent: true,
+      })),
+      // Blog slugs that had an old year in them, now year-free
+      {
+        source: "/blog/top-5-ui-design-tools-every-designer-should-try-in-2025",
+        destination: "/blog/top-5-ui-design-tools-every-designer-should-try",
+        permanent: true,
+      },
+      {
+        source: "/blog/why-brands-choose-modern-b2b-ecommerce-solutions-in-2025",
+        destination: "/blog/why-brands-choose-modern-b2b-ecommerce-solutions",
+        permanent: true,
+      },
+      {
+        source: "/blog/magento-ecommerce-trends-to-watch-in-2024",
+        destination: "/blog/magento-ecommerce-trends-to-watch",
+        permanent: true,
+      },
+      // Old service URLs from the previous site
+      {
+        source: "/wordpress-web-development",
+        destination: "/services/wordpress-development",
+        permanent: true,
+      },
+      {
+        source: "/magento-development",
+        destination: "/services/magento-development",
+        permanent: true,
+      },
+      {
+        source: "/shopify-theme-development",
+        destination: "/services/shopify-development",
+        permanent: true,
+      },
+      {
+        source: "/search-engine-optimization",
+        destination: "/services/search-engine-optimization",
+        permanent: true,
+      },
+      {
+        source: "/custom-web-portal",
+        destination: "/services/web-portal-development",
+        permanent: true,
+      },
+      {
+        source: "/ui-ux-designing",
+        destination: "/services/ui-ux-design",
+        permanent: true,
+      },
       {
         source: "/:path*",
         has: [

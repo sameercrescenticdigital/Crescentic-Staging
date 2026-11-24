@@ -96,7 +96,7 @@ export default function BlogInner() {
                     href="https://www.interaction-design.org/literature/topics/ui-design"
                   >
                     {" "}
-                    UI UX Design Trends 2025
+                    UI UX Design Trends 2026
                   </a>{" "}
                   are shaping modern creative tools and user-centered workflows.
                 </p>

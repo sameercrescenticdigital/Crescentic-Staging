@@ -210,7 +210,7 @@ export default function BlogInner() {
                   .
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-2">
-                  When it comes to cyber threats, responding quickly and
+                  When it comes to <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/secure-ecommerce-sites-against-modern-online-data-threats">cyber threats</a>, responding quickly and
                   accurately can make all the difference. Aardvark, powered by
                   OpenAI, continuously monitors your systems and learns from new
                   data, ensuring it’s always one step ahead. Unlike traditional

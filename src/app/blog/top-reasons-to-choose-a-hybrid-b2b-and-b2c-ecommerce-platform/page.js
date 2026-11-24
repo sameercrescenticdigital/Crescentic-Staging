@@ -32,7 +32,7 @@ export default function BlogInner() {
               <div className="w-full lg:w-2/3 px-4">
                 <p className="text-[19px] text-black mb-5">
                   Running a business today means serving more than one type of
-                  customer, and that’s where a hybrid B2B and B2C eCommerce
+                  customer, and that’s where a hybrid <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/why-brands-choose-modern-b2b-ecommerce-solutions">B2B</a> and <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/b2c-development">B2C eCommerce</a>{" "}
                   platform comes in. It lets you manage both wholesale and
                   retail customers from one system, streamline operations,
                   simplify management, and create smoother experiences that

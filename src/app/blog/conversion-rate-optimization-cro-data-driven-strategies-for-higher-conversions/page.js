@@ -131,7 +131,7 @@ export default function BlogInner() {
                   For example, a company running an ecommerce store may find,
                   using data, that users find shipping costs frustrating and
                   leave the store before checkout is complete. If the ecommerce
-                  store cannot see shipping in the checkout process, they may
+                  store cannot see shipping in the <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/conversion-copywriting-fixing-checkout-microcopy-to-boost-sales">checkout process</a>, they may
                   leave. The store may use data to fix this problem by offering
                   shipping options early in the shopping process, and in
                   multiple ways. Options and costs may be included in an early
@@ -628,8 +628,8 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mb-5">
                   From all of the different forms of analysis of user behavior
                   to all the different ways that CRO metrics can be used or
-                  altered, every single action taken in conversion rate
-                  optimization can greatly impact and improve the performance of
+                  altered, every single action taken in <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/boost-conversions-with-cro-and-digital-marketing-strategies">conversion rate
+                  optimization</a> can greatly impact and improve the performance of
                   the business in a positive way.
                 </p>
                 <p className="text-[19px] text-black mb-5">

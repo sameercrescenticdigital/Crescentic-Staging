@@ -162,7 +162,7 @@ export default function BlogInner() {
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-2">
                   A strong focus on mobile app security helps prevent expensive
-                  data breaches and downtime. Developers should include security
+                  {" "}<a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/secure-ecommerce-sites-against-modern-online-data-threats">data breaches</a> and downtime. Developers should include security
                   checks throughout the entire development process, not just at
                   the end. Thinking about security early on makes it easier to
                   scale your app safely as more users join, especially in AI App

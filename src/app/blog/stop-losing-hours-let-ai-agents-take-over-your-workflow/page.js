@@ -32,7 +32,7 @@ export default function BlogInner() {
               <div className="w-full lg:w-2/3 px-4">
                 <p className="text-[19px] text-black mb-5">
                   In today’s fast-paced world, time feels shorter than ever.
-                  That’s why many professionals are turning to AI agents and
+                  That’s why many professionals are turning to <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/ai-agent-development-service">AI agents</a> and
                   other smart tools to ease workloads, cut repetitive tasks, and
                   reclaim focus. However, integrating these tools into your
                   workflow can significantly reduce this burden and free up

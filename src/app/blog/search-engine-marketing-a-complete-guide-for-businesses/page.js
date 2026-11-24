@@ -163,7 +163,7 @@ export default function BlogInner() {
                 </h2>
 
                 <p className="text-[19px] text-black mt-3 mb-2">
-                  PPC campaigns deliver instant visibility by placing ads at the
+                  {" "}<a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/why-ai-beats-seo-and-ppc-strategies-for-smarter-growth">PPC</a> campaigns deliver instant visibility by placing ads at the
                   very top of search results. Businesses bid on the keywords
                   their audience is searching for, ensuring they appear when
                   customers are most ready to act. This approach makes it one of

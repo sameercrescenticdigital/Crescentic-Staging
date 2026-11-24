@@ -48,7 +48,7 @@ export default function BlogInner() {
                         What Is UI UX Design and Why It Matters:
                       </span>
                       <p className="text-[19px] text-base mt-1">
-                        UI UX design creates easy, useful, and enjoyable
+                        UI <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/optimizing-industry-specific-user-experience-design-with-ai">UX design</a> creates easy, useful, and enjoyable
                         experiences that build user trust.
                       </p>
                     </li>

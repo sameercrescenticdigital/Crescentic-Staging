@@ -216,7 +216,7 @@ export default function BlogInner() {
 
                   <li className="text-lg">
                     <p className="text-[19px] text-base mt-1">
-                      Pay-per-click (PPC) ads targeting buyer intent
+                      Pay-per-click (<a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/why-ai-beats-seo-and-ppc-strategies-for-smarter-growth">PPC</a>) ads targeting buyer intent
                     </p>
                   </li>
 

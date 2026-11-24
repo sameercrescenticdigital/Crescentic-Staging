@@ -267,7 +267,7 @@ export default function BlogInner() {
                   Customer reviews, thorough FAQs, shipping rules, and return
                   policies are all things you can offer to help clear up
                   confusion and increase conversions. A digital agency can also
-                  ensure you have SSL certificates, secure payment gateways, and
+                  ensure you have SSL certificates, secure <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/boosting-conversion-with-magento-payment-gateway-integration">payment gateways</a>, and
                   trust badges. These small details go a long way in making
                   people feel safe.
                 </p>

@@ -31,7 +31,7 @@ export default function BlogInner() {
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
                 <p className="text-[19px] text-black mb-5">
-                  Marketing today moves fast, and AI marketing tools are helping
+                  Marketing today moves fast, and <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/pomelli-by-google-labs-powerful-ai-marketing-tool-from-google">AI marketing tools</a> are helping
                   teams stay ahead without burning out. Imagine knowing what
                   your customers want before they even ask and planning
                   campaigns that hit the mark every time. At Crescentic Digital,

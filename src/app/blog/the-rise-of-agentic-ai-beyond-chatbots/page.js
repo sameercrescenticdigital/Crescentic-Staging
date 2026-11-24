@@ -56,7 +56,7 @@ export default function BlogInner() {
                   Why AI Agents Are Replacing Simple Chatbots
                 </h2>
                 <p className="text-[19px] text-black mb-5">
-                  Chatbots give you a basic answer, but AI agents do the work
+                  Chatbots give you a basic answer, but <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/ai-agent-development-service">AI agents</a> do the work
                   for you. Traditional bots are shackled by their coding and
                   tend to fail when fresh conversational territory emerges.
                   Developers are increasingly enabling agents to use a variety

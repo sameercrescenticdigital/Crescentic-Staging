@@ -115,7 +115,7 @@ export default function BlogInner() {
                   Finding profitable keywords is key to boosting your search
                   rankings. With RankIQ, this process becomes effortless. The
                   tool provides a list of relevant keywords with high ranking
-                  potential, helping you make data-driven decisions. This allows
+                  potential, helping you make <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/from-data-to-decisions-machine-learning-for-business-strategy">data-driven decisions</a>. This allows
                   you to focus on terms that will truly move the needle for your
                   SEO.
                 </p>

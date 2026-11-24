@@ -35,7 +35,7 @@ export default function BlogInner() {
                   Customers expect local businesses to be visible, accurate, and
                   easy to find online. A strong digital presence ensures your
                   brand appears at the right time, turning searches into
-                  meaningful visits and loyal customers.
+                  meaningful visits and <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/how-online-businesses-create-loyal-customers-without-discounts">loyal customers</a>.
                 </p>
                 <p className="text-[19px] text-black mb-5">
                   Local SEO mistakes, however, remain common across industries.

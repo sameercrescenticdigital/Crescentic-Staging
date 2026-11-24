@@ -77,7 +77,7 @@ export default function BlogInner() {
                   Optimizing Your Online Store for Increased Conversion Rates
                 </h2>
                 <p className="text-[19px] text-black mb-5">
-                  Optimizing your online store for higher conversion rates is
+                  Optimizing your <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/is-an-eCommerce-website-necessary-for-selling-your-products">online store</a> for higher conversion rates is
                   the real secret to success. Shopify offers an array of
                   powerful tools to transform your store into a conversion
                   machine. With its customizable themes and user-friendly
@@ -117,7 +117,7 @@ export default function BlogInner() {
                   personalized product recommendations, tailoring the shopping
                   journey helps create a seamless and memorable experience. This
                   personalized touch not only boosts sales but also drives
-                  customer loyalty and keeps them coming back for more!
+                  {" "}<a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/how-online-businesses-create-loyal-customers-without-discounts">customer loyalty</a> and keeps them coming back for more!
                 </p>
                 <Image
                   src="/imgs/blogs/blog70-2.png"
@@ -212,7 +212,7 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mb-5">
                   Want to take your mobile shopping experience to the next
                   level? Adding mobile-specific features like push notifications
-                  and SMS marketing can boost engagement. By reaching out
+                  and <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/sms-marketing-plan-turn-buyers-into-loyal-customers-in-90-days">SMS marketing</a> can boost engagement. By reaching out
                   directly on their smartphones, you keep your store front and
                   center, encouraging repeat purchases and building long-term
                   customer loyalty. Want to learn more about global e-commerce

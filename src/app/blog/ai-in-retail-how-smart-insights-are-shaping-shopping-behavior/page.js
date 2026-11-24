@@ -188,7 +188,7 @@ export default function BlogInner() {
                 </p>
                 <p className="text-[19px] text-black mb-5">
                   Knowing stock levels and shipment status is now possible with
-                  supply chain efficiency tools. According to{" "}
+                  {" "}<a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/how-ai-in-supply-chain-powers-your-black-friday-campaign">supply chain</a> efficiency tools. According to{" "}
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     target="_blank"

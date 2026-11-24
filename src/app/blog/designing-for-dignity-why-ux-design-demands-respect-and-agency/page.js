@@ -32,7 +32,7 @@ export default function BlogInner() {
             <div className="flex flex-wrap -mx-4">
               <div className="w-full lg:w-2/3 px-4">
                 <p className="text-[19px] text-black mb-5">
-                  UX design plays a vital role in creating websites and apps
+                  {" "}<a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/optimizing-industry-specific-user-experience-design-with-ai">UX design</a> plays a vital role in creating websites and apps
                   that feel intuitive and enjoyable. At Crescentic Digital, we
                   focus on designing experiences that respect users, giving them
                   control and clarity. This approach builds trust, keeps users

@@ -34,7 +34,7 @@ export default function BlogInner() {
               <div className="w-full lg:w-2/3 px-4">
                 <p className="text-[19px] text-black mb-5">
                   The holiday season is packed with competition, and using the
-                  right email marketing tips can make your campaign stand out.
+                  right <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/unlock-hidden-profit-3-step-post-purchase-email-audit-strategy">email marketing</a> tips can make your campaign stand out.
                   Instead of sending random promotions, plan your emails to
                   attract attention and guide readers toward buying. A
                   thoughtful approach helps you connect with customers, build

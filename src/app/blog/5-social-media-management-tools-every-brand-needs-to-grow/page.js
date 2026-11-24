@@ -374,7 +374,7 @@ export default function BlogInner() {
                   Final Thoughts
                 </h2>
                 <p className="text-[19px] text-black mt-3 mb-2">
-                  Social media in 2025 is competitive, but the right social
+                  Social media in 2026 is competitive, but the right social
                   media management tools make it manageable. From software to
                   paid ads, these tools are not just nice-to-have. They are
                   must-haves for growth.

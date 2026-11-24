@@ -103,7 +103,7 @@ export default function BlogInner() {
                   Due to AWS cloud computing, developers now have access to
                   flexible, scalable resources that can handle the massive
                   demands of AI applications. Whether it's processing large data
-                  sets or running machine learning models, AWS provides the
+                  sets or running <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/machine-learning-development-service">machine learning models</a>, AWS provides the
                   computing power needed. This means developers can focus on
                   what matters most: building innovative, AI-driven solutions
                   without the infrastructure headache. Check out our{" "}

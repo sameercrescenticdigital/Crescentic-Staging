@@ -62,7 +62,7 @@ export default function BlogInner() {
                   users.
                 </p>
                 <p className="text-[19px] text-black mb-5">
-                  Effective graphic design also enhances customer experience.
+                  Effective <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/3-proven-graphic-designing-hacks-for-black-friday-campaigns">graphic design</a> also enhances customer experience.
                   Clear layouts and eye-catching visuals reduce confusion,
                   making it easier for shoppers to understand deals quickly and
                   act on them. In a fast paced shopping season like Black

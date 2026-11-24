@@ -42,15 +42,15 @@ export default function BlogInner() {
                 </p>
                 <p className="text-[19px] text-black mb-5">
                   Shopify store performance depends on a strong marketing plan
-                  during the holiday season. Incorporating clear product
-                  descriptions, engaging visuals, and optimized product pages
+                  during the holiday season. Incorporating clear <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/product-page-seo-boost-rankings-with-ai-copy-optimization">product
+                  descriptions</a>, engaging visuals, and optimized product pages
                   helps attract and retain customers. Pairing these efforts with
                   well-planned promotions ensures your store stands out in the
                   competitive holiday market.
                 </p>
                 <p className="text-[19px] text-black mb-5">
                   Shopify store campaigns thrive on consistency across multiple
-                  channels. Leveraging email marketing and social media
+                  channels. Leveraging <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/unlock-hidden-profit-3-step-post-purchase-email-audit-strategy">email marketing</a> and social media
                   promotions builds anticipation and drives repeat traffic.
                   Aligning discounts, visuals, and messaging across platforms
                   strengthens brand recognition and delivers a cohesive customer
@@ -253,7 +253,7 @@ export default function BlogInner() {
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-4">
                   Strong website performance also builds trust with customers.
-                  Features like secure payment gateways, mobile friendly
+                  Features like secure <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/boosting-conversion-with-magento-payment-gateway-integration">payment gateways</a>, mobile friendly
                   layouts, and scalable hosting support high traffic without
                   interruptions. Investing in performance upgrades not only
                   prevents lost revenue but also strengthens customer loyalty,

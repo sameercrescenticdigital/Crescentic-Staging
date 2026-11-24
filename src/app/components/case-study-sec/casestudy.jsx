@@ -8,6 +8,13 @@ import Image from "next/image";
 
 const allCaseStudies = [
   {
+    title: "Infinity Computers",
+    img: "/imgs/case-study/infinity-thumbnail.webp",
+    link: "/case-studies/infinity-computers",
+    alt: "Infinity Computers",
+    date: "2026-11-23",
+  },
+  {
     title: "1010 Sleep",
     img: "/imgs/case-study/1010Sleep-thumbnail.webp",
     link: "/case-studies/1010sleep",

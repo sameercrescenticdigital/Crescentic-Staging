@@ -54,7 +54,7 @@ export default function BlogInner() {
                   The next big step in emotional intelligence is helping
                   technology understand people better. Imagine systems that
                   sense your tone or mood and respond with empathy. From
-                  chatbots that calm frustrated users to apps that read
+                  {" "}<a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/chatbots-vs-conversational-ai-finding-the-best-for-growth">chatbots</a> that calm frustrated users to apps that read
                   emotional cues, this shift makes tech interactions feel more
                   human and genuine, not just automated or mechanical.
                 </p>
@@ -79,8 +79,8 @@ export default function BlogInner() {
                   How Machine Learning Models Interpret Human Emotions
                 </h2>
                 <p className="text-[19px] text-black mb-5">
-                  Understanding human emotions is tricky, but machine learning
-                  models are getting surprisingly good at it. These systems can
+                  Understanding human emotions is tricky, but <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/machine-learning-development-service">machine learning
+                  models</a> are getting surprisingly good at it. These systems can
                   read facial expressions, voice tones, and even the words we
                   use to figure out how we feel. It’s like giving technology
                   emotional awareness, helping it respond in ways that feel more
@@ -196,7 +196,7 @@ export default function BlogInner() {
                 </p>
                 <p className="text-[19px] text-black mb-5">
                   At Crescentic Digital, we combine generative AI with
-                  thoughtful strategy and user experience design. Our goal is to
+                  thoughtful strategy and <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/optimizing-industry-specific-user-experience-design-with-ai">user experience design</a>. Our goal is to
                   create digital experiences that don’t just look good but also
                   feel good. When technology and creativity work together,
                   businesses can build stronger emotional connections with their

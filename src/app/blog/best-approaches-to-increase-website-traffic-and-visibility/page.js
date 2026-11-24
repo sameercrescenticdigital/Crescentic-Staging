@@ -125,7 +125,7 @@ export default function BlogInner() {
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-2">
                   Including the right keywords naturally in your blog posts,
-                  product pages, and other content increases your chances of
+                  {" "}<a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/product-page-seo-boost-rankings-with-ai-copy-optimization">product pages</a>, and other content increases your chances of
                   appearing in relevant search results. This directly boosts
                   your website traffic and helps you reach the audience you
                   want. Explore{" "}
@@ -169,7 +169,7 @@ export default function BlogInner() {
 
                   <li className="text-lg">
                     <p className="text-[19px] text-base mt-1">
-                      Partnering with influencers or businesses in your niche.
+                      Partnering with <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/why-animation-captivates-audiences-in-influencer-campaigns">influencers</a> or businesses in your niche.
                     </p>
                   </li>
                 </ul>
