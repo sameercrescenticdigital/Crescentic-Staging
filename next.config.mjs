@@ -33,8 +33,8 @@ const nextConfig = withBundleAnalyzer({
   output: "standalone",
 
   images: {
-    // Serve optimized images as AVIF (smallest) with WebP fallback
-    formats: ["image/avif", "image/webp"],
+    // Serve optimized images as WebP only (no AVIF)
+    formats: ["image/webp"],
 
     // Default image compression quality
     // Lower values mean smaller files

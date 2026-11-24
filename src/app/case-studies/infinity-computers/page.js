@@ -14,7 +14,8 @@ export const metadata = {
   description:
     "Discover how Crescentic Digital built a custom Shopify storefront for Infinity Computers with pixel-perfect design, Shopify 2.0 architecture, dynamic content, and responsive UX.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/case-studies/infinity-computers",
+    canonical:
+      "https://www.crescenticdigital.com/case-studies/infinity-computers",
   },
   keywords: ["Infinity Computers", "Case Study", "E-commerce"],
 };
@@ -172,7 +173,10 @@ export default function CasestudyPage() {
               </div>
 
               {/* Img */}
-              <div className="mt-2 space-y-4 flex gap-5" data-aos="fade-up">
+              <div
+                className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-5"
+                data-aos="fade-up"
+              >
                 <Image
                   src="/imgs/case-study/infinity-solution-1.webp"
                   alt="case study"
