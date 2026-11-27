@@ -804,7 +804,6 @@ const BlogGridSection = () => {
             >
               <div
                 className="rounded-lg overflow-hidden shadow-md"
-                data-aos="flip-up"
               >
                 <Image
                   src={item.img}
