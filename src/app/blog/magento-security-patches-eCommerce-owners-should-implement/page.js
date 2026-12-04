@@ -283,7 +283,7 @@ export default function BlogInner() {
                   waiting for problems to appear first. Explore our{" "}
                   <a
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/magento-development"
                   >
@@ -382,7 +382,7 @@ export default function BlogInner() {
                   And if you need help right now, get in touch with{" "}
                   <a
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/contact#contact-section"
                   >

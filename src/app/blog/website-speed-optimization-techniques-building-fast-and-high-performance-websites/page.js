@@ -130,7 +130,7 @@ export default function BlogInner() {
 
                 </ul>
                  <p className="text-[19px] text-black mb-4">
-                 Implementation is simple: WordPress users activate via Jetpack or Smush. For custom sites, add loading="lazy" to &lt;img&gt; tags-native in modern browsers. A photography site saw 40% faster loads, lifting conversions 15%. Pair with WebP formats for extra punch. Lazy loading images is a low-effort powerhouse in website speed optimization techniques.
+                 Implementation is simple: <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/wordpress-development">WordPress</a> users activate via Jetpack or Smush. For custom sites, add loading="lazy" to &lt;img&gt; tags-native in modern browsers. A photography site saw 40% faster loads, lifting conversions 15%. Pair with WebP formats for extra punch. Lazy loading images is a low-effort powerhouse in website speed optimization techniques.
 
                 </p>
 
@@ -152,7 +152,7 @@ export default function BlogInner() {
 
                 </p>
                 <p className="text-[19px] text-black mb-4">
-                Pro example: E-commerce sites minify CSS and JavaScript, then concatenated files-page speed jumped 2s, cart adds rose 12%. Avoid common pitfalls like over-minifying (breaks code) by testing post-process. Clean code smooths interactions, making sites feel premium. Essential for any website speed optimization techniques arsenal.
+                Pro example: <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/ecommerce-web-development">E-commerce sites</a> minify CSS and JavaScript, then concatenated files-page speed jumped 2s, cart adds rose 12%. Avoid common pitfalls like over-minifying (breaks code) by testing post-process. Clean code smooths interactions, making sites feel premium. Essential for any website speed optimization techniques arsenal.
 
 
                 </p>
@@ -165,14 +165,14 @@ export default function BlogInner() {
                   alt="Hero Image"
                 />
                 <h2 className="text-[34px] mt-5 text-black font-bold mb-3">
-                Topics for LinkedIn - Crescentic Digital - Google Sheets
+                Improve Mobile Page Speed
                 </h2>
                 <p className="text-[19px] text-black mb-4">
                  Mobile rules-over 55% of traffic is thumbs-first. Fail to improve mobile page speed, and you alienate half your audience on patchy networks.
 
                 </p>
                 <p className="text-[19px] text-black mb-4">
-                Focus on responsive design: Fluid grids, touch-friendly buttons. Compress mobile images to under 100KB, ditch heavy animations for CSS transitions.
+                Focus on <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/the-benefits-of-responsive-web-design-for-user-experience-and-seo">responsive design</a>: Fluid grids, touch-friendly buttons. Compress mobile images to under 100KB, ditch heavy animations for CSS transitions.
 
                 </p>
                 <p className="text-[19px] text-black mb-4">
@@ -210,7 +210,7 @@ export default function BlogInner() {
                  How to Pass Core Web Vitals
                 </h2>
                 <p className="text-[19px] text-black mt-3 mb-5">
-                Google's Core Web Vitals are real-user benchmarks for rankings. Learn how to pass Core Web Vitals to align with SEO gold standards: Largest Contentful Paint (LCP &lt; 2.5s), First Input Delay (FID &lt; 100ms), Cumulative Layout Shift (CLS &lt; 0.1).
+                Google's <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/web-performance-engineering-beyond-core-web-vitals-optimization">Core Web Vitals</a> are real-user benchmarks for rankings. Learn how to pass Core Web Vitals to align with SEO gold standards: Largest Contentful Paint (LCP &lt; 2.5s), First Input Delay (FID &lt; 100ms), Cumulative Layout Shift (CLS &lt; 0.1).
 
                 </p>
                 <p className="text-[19px] text-black mt-3 mb-4">

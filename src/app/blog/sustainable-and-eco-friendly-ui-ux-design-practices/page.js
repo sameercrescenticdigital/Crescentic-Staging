@@ -284,7 +284,7 @@ export default function BlogInner() {
                   performance and planet in mind. Explore our{" "}
                   <a
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/ui-ux-design"
                   >
@@ -318,7 +318,7 @@ export default function BlogInner() {
                   help going greener?{" "}
                   <a
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com"
                   >

@@ -100,7 +100,7 @@ export default function BlogInner() {
                 </h2>
 
                 <p className="text-[19px] text-black mb-5">
-                  Natural language processing is reducing the gap between humans
+                  <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/natural-language-processing">Natural language processing</a> is reducing the gap between humans
                   and machines. It is enabling a world where digital systems and
                   technology can be accessed by anyone with the simple device of
                   their voice. This technology makes systems and technology
@@ -109,8 +109,8 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mb-5">
                   In natural language processing environments, the focus is on
                   creating a smooth and helpful dialogue. These systems learn
-                  from every interaction, becoming better at recognizing
-                  different accents, slang, and cultural nuances to provide much
+                  from every interaction, becoming better at <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/speech-recognition">recognizing
+                  different accents</a>, slang, and cultural nuances to provide much
                   more accurate and helpful responses.
                 </p>
                 <p className="text-[19px] text-black mb-5">
@@ -249,7 +249,7 @@ export default function BlogInner() {
                   {" "}
                   <a
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/contact#contact-section"
                   >

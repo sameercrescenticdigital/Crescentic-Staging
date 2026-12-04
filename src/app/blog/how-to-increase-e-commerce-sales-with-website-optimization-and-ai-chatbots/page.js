@@ -52,7 +52,7 @@ export default function BlogInner() {
                  For real, a friend improved her accessory store by using GTmetrix audits to minify CSS and JS files. Sales went up 35% in a month, and load times dropped from 8 seconds to 2 seconds. Pro moves? Allow images below the fold to load lazily and switch to HTTP/2. Use Google's PageSpeed Insights to test your site and aim for scores of 90 or higher-it's a game-changer for speed optimization.
                 </p>
                  <p className="text-[19px] text-black mb-5">
-               Make it more human: Fast sites make you feel welcome, like a shopkeeper eager to show you around. Slow ones? Annoying gatekeepers. Put speed optimization first, and you'll see impatient customers stick around to buy, helping you boost e-commerce sales effortlessly.
+               Make it more human: Fast sites make you feel welcome, like a shopkeeper eager to show you around. Slow ones? Annoying gatekeepers. Put <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/website-speed-optimization-techniques-building-fast-and-high-performance-websites">speed optimization</a> first, and you'll see impatient customers stick around to buy, helping you boost e-commerce sales effortlessly.
 
                 </p>
                 <Image
@@ -153,7 +153,7 @@ export default function BlogInner() {
 
                 </h2>
                 <p className="text-[19px] text-black mb-5">
-                 Technical SEO is the engine that makes Google love your site, powering every top-ranked store. It's not glamorous, but mastering technical SEO brings visibility and organic traffic to increase e-commerce sales without ad spend.
+                 Technical SEO is the engine that makes Google love your site, powering every top-ranked store. It's not glamorous, but mastering <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/search-engine-optimization">technical SEO</a> brings visibility and organic traffic to increase e-commerce sales without ad spend.
 
                 </p>
                 <p className="text-[19px] text-black mb-5">
@@ -185,7 +185,7 @@ export default function BlogInner() {
                  AI Chatbots
                 </h2>
                 <p className="text-[19px] text-black mb-5">
-                Are you sick of inbox overload from customer questions? AI chatbots are instant helpers that converse, suggest, and close deals while you sleep. They personalize at scale, recovering carts to increase e-commerce sales around the clock.
+                Are you sick of inbox overload from customer questions? <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/ai-agent-development-service">AI chatbots</a> are instant helpers that converse, suggest, and close deals while you sleep. They personalize at scale, recovering carts to increase e-commerce sales around the clock.
 
                 </p>
                 <p className="text-[19px] text-black mb-5 mt-4">
@@ -198,7 +198,7 @@ export default function BlogInner() {
 
                 </p>
                 <p className="text-[19px] text-black mb-5 mt-4">
-                A merchant I know used ZOOST; AI chatbots handled 70% of service, freeing her team for a 22% sales jump via proactive recs. Start simple: Map FAQs to Shopify or WooCommerce.
+                A merchant I know used <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/zoost-ai">ZOOST</a>; AI chatbots handled 70% of service, freeing her team for a 22% sales jump via proactive recs. Start simple: Map FAQs to Shopify or WooCommerce.
 
 
                 </p>

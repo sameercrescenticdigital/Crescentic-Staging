@@ -464,7 +464,7 @@ export default function BlogInner() {
                   professional support, Crescentic Digital offers expert{" "}
                   <a
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/shopify-development"
                   >
@@ -477,7 +477,7 @@ export default function BlogInner() {
                   For more insights and to get started with your campaign, visit
                   <a
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com"
                   >

@@ -209,7 +209,7 @@ Conclusion                </h2>
                 {" "}
                   <a
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/contact#contact-section"
                   >

@@ -175,7 +175,7 @@ export default function BlogInner() {
                   Explore{" "}
                   <a
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/"
                   >
@@ -329,7 +329,7 @@ export default function BlogInner() {
                   Crescentic Digital offers{" "}
                   <a
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/social-media-management"
                   >

@@ -159,7 +159,7 @@ export default function BlogInner() {
                   Need help defining your brand’s digital presence? Explore our
                   <a
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/ecommerce-web-development"
                   >
@@ -219,7 +219,7 @@ export default function BlogInner() {
                   At Crescentic Digital, we work with businesses to create
                   <a
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services"
                   >

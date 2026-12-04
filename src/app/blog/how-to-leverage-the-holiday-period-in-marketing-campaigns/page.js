@@ -109,7 +109,7 @@ export default function BlogInner() {
                 </h2>
                 <p className="text-[19px] text-black mb-5">
                   The smartest way to grab attention is through well-planned
-                  holiday promotions that make shoppers feel excited. Deals like
+                  <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/holiday-season-campaign-tips-to-prepare-your-shopify-store">holiday promotions</a> that make shoppers feel excited. Deals like
                   “buy one, gift one” or bundled discounts can drive urgency
                   while keeping your brand memorable. The trick is to offer
                   value without hurting profit, balancing generosity and
@@ -134,7 +134,7 @@ export default function BlogInner() {
                   Leveraging Social Media to Maximize Campaign Reach
                 </h2>
                 <p className="text-[19px] text-black mb-5">
-                  This season is the perfect time to use social media for
+                  This season is the perfect time to use <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/social-media-management">social media</a> for
                   boosting your brand’s reach. Platforms like Instagram,
                   Facebook, and TikTok let businesses share holiday deals,
                   festive videos, and creative contests. A well-planned campaign
@@ -161,7 +161,7 @@ export default function BlogInner() {
                   Email Marketing Strategies That Work During the Holidays
                 </h2>
                 <p className="text-[19px] text-black mb-5">
-                  During the holidays, brands can use email marketing strategies
+                  During the holidays, brands can use <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/email-marketing-services">email marketing strategies</a>
                   to grab attention with festive subject lines, gift ideas, and
                   exclusive deals. Sending campaigns earlier helps your emails
                   stand out before inboxes get too full. Personal touches make

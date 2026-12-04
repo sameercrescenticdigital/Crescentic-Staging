@@ -268,7 +268,7 @@ export default function BlogInner() {
                   At Crescentic Digital, we understand the power of leveraging
                   <a
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/"
                   >
@@ -283,7 +283,7 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mt-3 mb-2">
                   <a
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/contact#contact-section"
                   >

@@ -206,7 +206,7 @@ export default function BlogInner() {
                   like{" "}
                   <a
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/shopify-development"
                   >
@@ -231,7 +231,7 @@ export default function BlogInner() {
                   Hiring our{" "}
                   <a
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/shopify-development"
                   >
@@ -424,7 +424,7 @@ export default function BlogInner() {
                   traffic now and in the future. For more expert insights, visit
                   <a
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com"
                   >

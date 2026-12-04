@@ -188,7 +188,7 @@ Their fine-tuned frameworks allow you the power and flexibility needed to create
                 <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     href="https://www.crescenticdigital.com/contact#contact-section"
                   >
                     {" "}

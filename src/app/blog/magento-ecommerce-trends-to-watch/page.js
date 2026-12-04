@@ -266,7 +266,7 @@ export default function BlogInner() {
                   consumers.
                 </p>
                 <p className="text-[19px] text-black mt-3">
-                  Magento eCommerce stores can integrate with voice assistants
+                  Magento eCommerce stores can integrate with <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/speech-recognition">voice assistants</a>
                   using APIs or third-party extensions. That way, you can offer
                   customers the ability to search for products, track orders, or
                   even complete purchases using just their voice.
@@ -304,7 +304,7 @@ export default function BlogInner() {
                   tailored{" "}
                   <a
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/magento-development"
                   >
@@ -352,7 +352,7 @@ export default function BlogInner() {
                   Let{" "}
                   <a
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/contact#contact-section"
                   >

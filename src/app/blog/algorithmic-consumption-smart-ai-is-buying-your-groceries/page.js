@@ -251,7 +251,7 @@ Clear transparency reports explain exactly how your information is being used da
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     href="https://www.crescenticdigital.com/contact#contact-section"
                   >
 

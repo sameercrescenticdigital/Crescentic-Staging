@@ -35,7 +35,7 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mb-5">
                   Does your online shop ever feel like it’s barely holding
                   together during busy seasons or when customers get demanding?
-                  Many owners feel the same way until they find Magento. This
+                  Many owners feel the same way until they find <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/magento-development">Magento</a>. This
                   platform takes away the stress and helps your business grow
                   smoothly. Why choose it for your e-commerce store? Magento is
                   made for real-world challenges, offering endless ways to
@@ -57,7 +57,7 @@ export default function BlogInner() {
                   orders doubled every year, and basic platforms couldn’t keep
                   up, often crashing during big sales. With Magento, the system
                   easily handled the growth by adding servers as needed. The
-                  cloud versions automatically scale, so even on Black Friday,
+                  cloud versions automatically scale, so even on <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/black-friday-campaign-success-with-magento-custom-development">Black Friday</a>,
                   your store keeps running smoothly.
                 </p>
                 <p className="text-[19px] text-black mb-5">
@@ -107,7 +107,7 @@ export default function BlogInner() {
                 <p className="text-[19px] text-black mb-5">
                   Worries about hacking can keep store owners up at night
                   because one security breach can destroy customer trust.
-                  Magento offers strong security and compliance, protecting your
+                  Magento offers <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/blog/magento-security-patches-eCommerce-owners-should-implement">strong security and compliance</a>, protecting your
                   e-commerce store very effectively.
                 </p>
                 <p className="text-[19px] text-black mb-5">

@@ -268,7 +268,7 @@ export default function BlogInner() {
                   One of our service pages covers more on this. Explore our
                   <a
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com/services/generative-ai"
                   >
@@ -414,7 +414,7 @@ export default function BlogInner() {
                   out to us at{" "}
                   <a
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     href="https://www.crescenticdigital.com"
                   >

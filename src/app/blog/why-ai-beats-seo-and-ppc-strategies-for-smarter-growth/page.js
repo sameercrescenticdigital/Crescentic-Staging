@@ -48,7 +48,7 @@ export default function BlogInner() {
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     href="https://www.crescenticdigital.com/services/search-engine-optimization"
                   >
                     {" "}
@@ -246,7 +246,7 @@ export default function BlogInner() {
                   <a
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     target="_blank"
-                    rel="nofollow noopener noreferrer"
+                    rel="noopener noreferrer"
                     href="https://www.crescenticdigital.com/contact#contact-section"
                   >
                     {" "}

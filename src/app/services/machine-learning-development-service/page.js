@@ -39,7 +39,7 @@ export default function BigCommerceDevelopment() {
       <ServicesBanner
         bgImage="/imgs/services/services-main.avif"
         heading="Future-Ready Machine Learning Development Services for Business Growth"
-        paragraph="Transform language into powerful results with our Natural Language Processing Services. Uncover insights, automate workflows and create smarter user experiences effortlessly."
+        paragraph="Unlock innovation with expert machine learning development and predictive analytics solutions that drive growth, automation and actionable insights for your business."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
         headingClass="typewriter-effect"
