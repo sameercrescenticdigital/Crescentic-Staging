@@ -9,7 +9,7 @@ export const metadata = {
     "Want to boost efficiency and cut costs? Learn how vendor selection and tech innovation through outsourcing of IT can drive growth and transform your business",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/src/app/blog/key-stats-on-it-outsourcing-and-how-to-hire-expert-partners",
+      "https://www.crescenticdigital.com/blog/key-stats-on-it-outsourcing-and-how-to-hire-expert-partners",
   },
   keywords:
     "it outsourcing, it partnerships, it experts, vendor selection, nearshore solutions, tech innovation, vendor relationships",

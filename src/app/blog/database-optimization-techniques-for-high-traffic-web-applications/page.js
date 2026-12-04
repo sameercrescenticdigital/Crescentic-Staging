@@ -12,7 +12,7 @@ export const metadata = {
     " Learn Database Optimization techniques for scalable web apps using caching, query tuning, sharding, and monitoring strategies for better speed.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/building-end-to-end-intelligent-workflows-with-ai-automation-systems",
+      "https://www.crescenticdigital.com/blog/database-optimization-techniques-for-high-traffic-web-applications",
   },
   keywords:
     "Database Optimization ,Query Optimization,Data Storage,Horizontal Scaling,Distributed Databases ,Database Performance",

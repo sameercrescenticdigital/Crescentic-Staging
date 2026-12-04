@@ -9,7 +9,7 @@ export const metadata = {
     "   Unlock brand loyalty with VIP tiers and customer insights. Enhance satisfaction, build lasting relationships, and elevate your brand to new heights today!",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/src/app/blog/level-up-your-loyalty-program-vip-tiers-beyond-discounts",
+      "https://www.crescenticdigital.com/blog/level-up-your-loyalty-program-vip-tiers-beyond-discounts",
   },
   keywords:
     "loyalty program, customer loyalty strategies, customer satisfaction, gamification in marketing, brand loyalty, customer insights, tracking roi",

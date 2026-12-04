@@ -9,7 +9,7 @@ export const metadata = {
     " Unlock the power of task management and team communication tools for 2026. Transform your projects with these tools for enhanced collaboration and success.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/src/app/blog/top-project-management-apps-and-tools-teams-will-love-in-2026",
+      "https://www.crescenticdigital.com/blog/top-project-management-apps-and-tools-teams-will-love-in-2026",
   },
   keywords:
     "project management apps, team communication, task management , ai and automation, cloud based collaboration tools ,track progress, secure collaboration tools",

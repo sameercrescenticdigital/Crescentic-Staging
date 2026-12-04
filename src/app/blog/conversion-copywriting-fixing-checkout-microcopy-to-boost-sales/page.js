@@ -9,7 +9,7 @@ export const metadata = {
     " Stop last-second drop-offs with Crescentic Digital using trust signals and clear call to action buttons that build confidence and help shoppers finish checkout.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/src/app/blog/conversion-copywriting-fixing-checkout-microcopy-to-boost-sales",
+      "https://www.crescenticdigital.com/blog/conversion-copywriting-fixing-checkout-microcopy-to-boost-sales",
   },
   keywords:
     "conversion copywriting, customer trust, checkout abandonment, trust signals, call to action buttons, behavioral psychology, a/b testing ",

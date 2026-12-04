@@ -9,7 +9,7 @@ export const metadata = {
     "   Boost results with AI keyword research and user engagement as it helps you create clear, effective product pages that attract shoppers and increase conversions.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/src/app/blog/product-page-seo-boost-rankings-with-ai-copy-optimization",
+      "https://www.crescenticdigital.com/blog/product-page-seo-boost-rankings-with-ai-copy-optimization",
   },
   keywords:
     "product page SEO, ai keyword research, product copy, predictive search, user engagement, organic ranking, a/b testing",

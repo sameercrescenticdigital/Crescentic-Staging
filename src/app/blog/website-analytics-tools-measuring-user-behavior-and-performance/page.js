@@ -12,7 +12,7 @@ export const metadata = {
     "Learn how website analytics tools reveal user behavior, improve conversion funnels, identify friction points, and support smarter optimization.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/project-management-software-choosing-the-right-tool-for-agile-development",
+      "https://www.crescenticdigital.com/blog/website-analytics-tools-measuring-user-behavior-and-performance",
   },
   keywords:
     "website analytics tools ,google analytics 4,what are heatmaps,user experience ,conversion funnels,website optimization",

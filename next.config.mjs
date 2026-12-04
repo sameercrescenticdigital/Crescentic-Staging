@@ -107,8 +107,45 @@ const nextConfig = withBundleAnalyzer({
         permanent: true,
       },
       {
+        source: "/services/natural-language-processing-service",
+        destination: "/services/natural-language-processing",
+        permanent: true,
+      },
+      {
+        source: "/ai-video-production",
+        destination: "/services/ai-video-production",
+        permanent: true,
+      },
+      {
         source: "/ui-ux-designing",
         destination: "/services/ui-ux-design",
+        permanent: true,
+      },
+      // Old URLs with no page on the new site (404 in Search Console),
+      // sent to the closest relevant page
+      {
+        source: "/blog/tag/best-ecommerce-platform-for-beginners/feed",
+        destination: "/blog",
+        permanent: true,
+      },
+      {
+        source: "/blog/best-ecommerce-platform",
+        destination: "/blog/top-reasons-to-choose-a-hybrid-b2b-and-b2c-ecommerce-platform",
+        permanent: true,
+      },
+      {
+        source: "/best-ecommerce-homepages",
+        destination: "/services/custom-ecommerce-design-service",
+        permanent: true,
+      },
+      {
+        source: "/strategy-consulting",
+        destination: "/services/ai-consulting-and-assessment-service",
+        permanent: true,
+      },
+      {
+        source: "/blog/beginners-guide-build-shopify-store",
+        destination: "/services/shopify-development",
         permanent: true,
       },
       {

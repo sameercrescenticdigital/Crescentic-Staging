@@ -11,7 +11,7 @@ export const metadata = {
     "Boost revenue by using ai personalization and social commerce strategies that top global brands implement to dominate the digital market.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/src/app/blog/6-best-ai-seo-tools-for-tracking-search-ranking-gains-in-2026",
+      "https://www.crescenticdigital.com/blog/ecommerce-growth-secrets-the-top-brands-use-now",
   },
   keywords:
     "Ecommerce growth, ai personalization, social commerce, mobile shopping, customer analytics, checkout optimization ",

@@ -11,7 +11,7 @@ export const metadata = {
     "Unlock stronger inboxing by improving domain reputation and refining campaign strategy to increase engagement, visibility, and support long term ecommerce growth.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/src/app/blog/email-deliverability-secrets-to-boost-ecommerce-inboxing",
+      "https://www.crescenticdigital.com/blog/email-deliverability-secrets-to-boost-ecommerce-inboxing",
   },
   keywords:
     "email deliverability, ecommerce conversion rate, domain reputation, spam filters, authentication protocols, campaign strategy,Inbox Placement ",

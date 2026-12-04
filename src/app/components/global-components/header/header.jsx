@@ -138,9 +138,11 @@ const Header = () => {
             </Link>
 
             {/* Invisible buffer to prevent flicker */}
-            {showMegaMenu && (
+            {/* Always in the HTML (so search engines can follow the service
+                links); shown/hidden with CSS exactly as before. */}
+            {(
               <div
-                className={`absolute md:pt-4 pt-0 left-24 -translate-x-1/2 top-[35px] lg:w-[1300px] bg-white shadow-xl z-50 flex p-4 rounded-3xl transition-all duration-300 opacity-0 invisible group-hover:visible group-hover:opacity-100`}
+                className={`absolute md:pt-4 pt-0 left-24 -translate-x-1/2 top-[35px] lg:w-[1300px] bg-white shadow-xl z-50 ${showMegaMenu ? "flex" : "hidden"} p-4 rounded-3xl transition-all duration-300 opacity-0 invisible group-hover:visible group-hover:opacity-100`}
                 onMouseEnter={() => setShowMegaMenu(true)}
                 onMouseLeave={() => setShowMegaMenu(false)}
                 ref={megaMenuRef}
@@ -175,8 +177,11 @@ const Header = () => {
                   } pl-6 space-y-4`}
                 >
                   {/* Digital Solutions */}
-                  {hoveredBox === "digital-solutions" && (
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                  {(
+                    <div
+                      hidden={hoveredBox !== "digital-solutions"}
+                      className={`${hoveredBox === "digital-solutions" ? "grid" : "hidden"} grid-cols-1 md:grid-cols-3 gap-4`}
+                    >
                       <div>
                         <h4 className="text-black text-lg mb-2">
                           Website Development
@@ -295,7 +300,7 @@ const Header = () => {
                             },
                             {
                               label: "AI Video Production",
-                              path: "/ai-video-production",
+                              path: "/services/ai-video-production",
                             },
                           ].map(({ label, path }) => (
                             <li key={path} className="custom-animate-link-h">
@@ -369,8 +374,11 @@ const Header = () => {
                   )}
 
                   {/* Digital Marketing */}
-                  {hoveredBox === "digital-marketing" && (
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  {(
+                    <div
+                      hidden={hoveredBox !== "digital-marketing"}
+                      className={`${hoveredBox === "digital-marketing" ? "grid" : "hidden"} grid-cols-1 md:grid-cols-2 gap-4`}
+                    >
                       <div>
                         <h4 className="text-black text-lg mb-2">
                           Digital Marketing
@@ -422,8 +430,11 @@ const Header = () => {
                   )}
 
                   {/* AI Solution */}
-                  {hoveredBox === "AI Solution" && (
-                    <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                  {(
+                    <div
+                      hidden={hoveredBox !== "AI Solution"}
+                      className={`${hoveredBox === "AI Solution" ? "grid" : "hidden"} grid-cols-1 md:grid-cols-2 gap-4`}
+                    >
                       <div>
                         <h4 className="text-black text-lg mb-2">AI Solution</h4>
                         <ul className="list-disc pl-5 marker:text-orange-600">
@@ -842,7 +853,7 @@ const Header = () => {
                           </li>
                           <li className="custom-animate-link-h">
                             <Link
-                              href="/ai-video-production"
+                              href="/services/ai-video-production"
                               onClick={() => setIsMenuOpen(false)}
                             >
                               AI Video Production

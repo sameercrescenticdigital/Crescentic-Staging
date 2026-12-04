@@ -7,7 +7,7 @@ export const metadata = {
   title: "  Handle Web Development Projects Facing High Traffic Loads",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/src/app/blog/handle-web-development-projects-facing-high-traffic-loads",
+      "https://www.crescenticdigital.com/blog/handle-web-development-projects-facing-high-traffic-loads",
   },
   description:
     " Monitor live traffic to prevent sudden crashes and audit backend logic to improve site performance for every modern digital platform.",

@@ -1,14 +1,23 @@
 import React from "react";
-import BlogCards from "../components/global-components/recent-blogs/blogcards";
-import Contactsec from "../components/global-components/contact-section/contact";
-import GalaxySection from "../components/global-components/galaxy-section/galaxysection";
-import OrangeBar from "../components/global-components/counter/Orangebar";
-import TestimonialCarousel from "../components/global-components/testimonial-slider/Testimonialcarousel";
-import ClientSuccessStory from "../components/ai-video-production/ClientSuccessStory";
-import CreativeAISolutions from "../components/ai-video-production/CreativeAISolutions";
-import CreativeConcepts from "../components/ai-video-production/CreativeConcepts";
-import AiBanner from "../components/ai-video-production/AiBanner";
-import TwoColumnSection from "../components/global-components/two-column/twocolumn";
+import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
+import Contactsec from "@/app/components/global-components/contact-section/contact";
+import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
+import OrangeBar from "@/app/components/global-components/counter/Orangebar";
+import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
+import ClientSuccessStory from "@/app/components/ai-video-production/ClientSuccessStory";
+import CreativeAISolutions from "@/app/components/ai-video-production/CreativeAISolutions";
+import CreativeConcepts from "@/app/components/ai-video-production/CreativeConcepts";
+import AiBanner from "@/app/components/ai-video-production/AiBanner";
+import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
+
+export const metadata = {
+  title: "AI Video Production Services That Bring Your Brand to Life",
+  description:
+    "Create cinematic brand films, product commercials, and engaging social videos with AI-powered production tailored to your brand and marketing goals.",
+  alternates: {
+    canonical: "https://www.crescenticdigital.com/services/ai-video-production",
+  },
+};
 
 const page = () => {
   return (

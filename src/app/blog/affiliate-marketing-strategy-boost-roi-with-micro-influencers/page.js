@@ -9,7 +9,7 @@ export const metadata = {
     "Discover how micro-influencers spark real impact by activating niche communities and using roi measurement to help brands grow with Crescentic Digital’s guidance.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/src/app/blog/affiliate-marketing-strategy-boost-roi-with-micro-influencers",
+      "https://www.crescenticdigital.com/blog/affiliate-marketing-strategy-boost-roi-with-micro-influencers",
   },
   keywords:
     "affiliate marketing strategy, authentic brand storytelling, niche communities, campaign performance, content optimization, roi measurement",

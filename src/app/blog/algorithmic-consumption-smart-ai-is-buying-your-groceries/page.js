@@ -8,7 +8,7 @@ export const metadata = {
   description:
     "Master grocery shopping and data privacy with our guide on how automation is redefining every modern household's daily kitchen routine.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/blog/ai-in-supply-chain-management-the-key-to-business-efficiency",
+    canonical: "https://www.crescenticdigital.com/blog/algorithmic-consumption-smart-ai-is-buying-your-groceries",
   },
   keywords:
     "Smart AI,Digital Fulfillment ,Grocery Shopping,Recommendation Engines ,Data Privacy ,Inventory Tracking ",

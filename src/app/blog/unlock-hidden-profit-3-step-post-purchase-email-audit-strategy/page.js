@@ -9,7 +9,7 @@ export const metadata = {
     " Ready to increase your sales? Use this email marketing strategy to boost conversions. Discover how optimizing your list, timing, and content can drive results.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/src/app/blog/unlock-hidden-profit-3-step-post-purchase-email-audit-strategy",
+      "https://www.crescenticdigital.com/blog/unlock-hidden-profit-3-step-post-purchase-email-audit-strategy",
   },
   keywords:
     "post purchase email, email marketing strategy​ , email list, boost conversions, email content ,personalized email campaigns, email analytics ",

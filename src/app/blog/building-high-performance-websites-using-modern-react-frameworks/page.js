@@ -9,7 +9,7 @@ export const metadata = {
   description:
     "Learn how code splitting and better state management help you build faster websites that provide a seamless user experience.",
       alternates: {
-    canonical: "https://www.crescenticdigital.com/blog/boosting-conversion-with-magento-payment-gateway-integration",
+    canonical: "https://www.crescenticdigital.com/blog/building-high-performance-websites-using-modern-react-frameworks",
   },
   keywords:
     "react frameworks, code splitting,Global Performance,user interfaces,state management,web page",

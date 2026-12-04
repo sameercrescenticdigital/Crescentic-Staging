@@ -9,7 +9,7 @@ export const metadata = {
     "Explore how AI and machine learning  transforms healthcare, marketing, and more. Why it's essential-unlock the future with practical tips and real examples.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/secure-ecommerce-sites-against-modern-online-data-threats",
+      "https://www.crescenticdigital.com/blog/unlocking-the-future-how-ai-and-machine-learning-are-revolutionizing-industries-beyond-imagination",
   },
   keywords:
     "AI and machine learning, Why ai is important, How to learn AI, AI for beginners,latest generative ai trends 2026, AI marketing automation",

@@ -8,7 +8,7 @@ export const metadata = {
   description:
     "Unlock the future of marketing with Pomelli! Improve your marketing strategies with advanced features that enhance ROI and drive results. Learn more today.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/blog/src/app/blog/pomelli-by-google-labs-powerful-ai-marketing-tool-from-google",
+    canonical: "https://www.crescenticdigital.com/blog/pomelli-by-google-labs-powerful-ai-marketing-tool-from-google",
   },
   keywords:
     "Google Labs,ai in marketing, advertising campaigns, data driven insights, marketing strategies, marketing roi, future of marketing   ",

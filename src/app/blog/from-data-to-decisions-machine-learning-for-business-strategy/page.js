@@ -7,12 +7,12 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
-  title: " Chatbots vs Conversational AI: Finding the Best for Growth",
+  title: "From Data to Decisions: Machine Learning for Business Strategy",
   description:
-    " Learn how AI and chatbots can help drive growth. Explore their features, automation, customer engagement, and efficiency with insights from Crescentic Digital.",
+    "Learn how machine learning turns your business data into actionable insights and predictive analytics for smarter, data-driven decisions and better efficiency.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/chatbots-vs-conversational-ai-finding-the-best-for-growth",
+      "https://www.crescenticdigital.com/blog/from-data-to-decisions-machine-learning-for-business-strategy",
   },
   keywords:
     "Machine Learning ,actionable insights,data driven culture,predictive analytics,customer experience,operational efficiency,data driven decision making",

@@ -9,7 +9,7 @@ export const metadata = {
     "  Want to boost customer loyalty? Discover how SMS campaigns can turn first-time buyers into loyal customers in just 90 days with proven, actionable strategies.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/src/app/blog/sms-marketing-plan-turn-buyers-into-loyal-customers-in-90-days",
+      "https://www.crescenticdigital.com/blog/sms-marketing-plan-turn-buyers-into-loyal-customers-in-90-days",
   },
   keywords:
     "sms marketing plan, customer retention strategies, sms messages, sms campaigns, sms delivery, customer loyalty, campaign performance",

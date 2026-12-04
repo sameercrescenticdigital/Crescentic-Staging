@@ -9,7 +9,7 @@ export const metadata = {
     "Want to stay ahead of cyber threats? Discover how Aardvark is transforming cybersecurity research and providing security solutions for a safer digital future.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/src/app/blog/aardvark-openai-agent-built-to-advance-security-research",
+      "https://www.crescenticdigital.com/blog/aardvark-openai-agent-built-to-advance-security-research",
   },
   keywords:
     "openai agent, cybersecurity research, cybersecurity challenges, smarter security, cyber threats, ethical design, future of ai in cyber security    ",

@@ -9,7 +9,7 @@ export const metadata = {
     " Turn customer returns into growth by cutting the cost of returns, building trust, and creating smoother refund experiences that keep shoppers coming back now!",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/src/app/blog/high-impact-ecommerce-return-policy-turning-returns-to-sales!",
+      "https://www.crescenticdigital.com/blog/high-impact-ecommerce-return-policy-turning-returns-to-sales!",
   },
   keywords:
     "ecommerce return policy, customer returns, customer trust, easy returns, customer retention, cost of returns, performance metrics ",

@@ -9,7 +9,7 @@ export const metadata = {
     " Boost your digital campaigns with animation! See how animated visuals elevate your marketing message, cut through the noise, and keep your audience engaged.",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/src/app/blog/why-animation-captivates-audiences-in-influencer-campaigns",
+      "https://www.crescenticdigital.com/blog/why-animation-captivates-audiences-in-influencer-campaigns",
   },
   keywords:
     "influencer campaigns, digital campaigns, brand storytelling, social media marketing, marketing message ,viral marketing strategies, gen z marketing",

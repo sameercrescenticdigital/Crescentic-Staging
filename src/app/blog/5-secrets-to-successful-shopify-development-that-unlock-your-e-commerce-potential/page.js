@@ -9,7 +9,7 @@ export const metadata = {
     "Unlock e-commerce potential with Shopify development secrets: fix cart abandonment, leverage AI chatbots, and scale your business model for higher sales",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/5-local-seo-mistakes-that-are-hurting-your-business-growth",
+      "https://www.crescenticdigital.com/blog/5-secrets-to-successful-shopify-development-that-unlock-your-e-commerce-potential",
   },
   keywords:
     "shopify development ,how to increase shopify conversion rate, shopify business model  ,shopify theme development,shopify cart abandonment,shopify ai chatbot",

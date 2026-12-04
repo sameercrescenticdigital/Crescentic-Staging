@@ -11,7 +11,7 @@ export const metadata = {
     "Ready to boost your Google rankings? Discover the 10 best tools for real time rank tracking, SERP visibility, and keyword tracking in 2026. Rank higher today!",
   alternates: {
     canonical:
-      "https://www.crescenticdigital.com/blog/src/app/blog/6-best-ai-seo-tools-for-tracking-search-ranking-gains-in-2026",
+      "https://www.crescenticdigital.com/blog/6-best-ai-seo-tools-for-tracking-search-ranking-gains-in-2026",
   },
   keywords:
     "ai seo tools, real time rank tracking, serp visibility, profitable keywords, topical authority,keyword position tracker, SERP Features, google search ranking     ",

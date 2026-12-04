@@ -12,7 +12,7 @@ export const metadata = {
   description:
     "Explore our Xebec Extend project featuring custom API integrations for Shopify Plus bundles and enhanced shipping protection for retail brands.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/case-studies/xebec",
+    canonical: "https://www.crescenticdigital.com/case-studies/xebec-extend",
   },
   keywords: [
     "Shopify API Integration",
