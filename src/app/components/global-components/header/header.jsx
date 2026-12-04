@@ -445,7 +445,7 @@ const Header = () => {
                             },
                             {
                               label: "Natural Language Processing",
-                              path: "/services/natural-language-processing-service",
+                              path: "/services/natural-language-processing",
                             },
                             {
                               label: "Generative AI",
@@ -1022,7 +1022,7 @@ const Header = () => {
                           </li>
                           <li>
                             <Link
-                              href="/services/natural-language-processing-service"
+                              href="/services/natural-language-processing"
                               onClick={() => setIsMenuOpen(false)}
                             >
                               Natural Language Processing

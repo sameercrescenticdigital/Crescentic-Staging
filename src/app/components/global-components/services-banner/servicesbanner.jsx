@@ -45,7 +45,9 @@ const ServicesBanner = ({
 
         {imageSrc && (
           <div className="w-full md:w-1/2 flex justify-center md:justify-end" data-aos="zoom-in-left">
-            <Image src={imageSrc} alt={imageAlt} width={400} height={400} />
+            {/* Hero image at the top of the page (the largest thing on a
+                phone screen): load it right away instead of lazily. */}
+            <Image src={imageSrc} alt={imageAlt} width={400} height={400} priority />
           </div>
         )}
       </div>

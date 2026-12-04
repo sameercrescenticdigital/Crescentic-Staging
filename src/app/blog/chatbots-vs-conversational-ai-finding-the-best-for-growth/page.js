@@ -117,7 +117,7 @@ export default function BlogInner() {
                 </p>
                 <p className="text-[19px] text-black mb-5">
                   As businesses embrace chatbot automation, the technology
-                  continues to change. With advancements like <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/natural-language-processing-service">natural language
+                  continues to change. With advancements like <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/natural-language-processing">natural language
                   processing</a> (NLP) and machine learning, chatbots gain the
                   ability to understand context and user intent better, offering
                   even more sophisticated and personalized interactions over

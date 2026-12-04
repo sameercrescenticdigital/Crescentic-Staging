@@ -54,7 +54,7 @@ export default function BlogInner() {
                   AI in business is no longer a concept for the future; it has
                   become a key influencer of how businesses operate, compete and
                   grow in contemporary society. In a nutshell, it means the
-                  utilization of technologies such as Machine Learning, <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/natural-language-processing-service">Natural
+                  utilization of technologies such as Machine Learning, <a style={{ color: "#ff7200", fontWeight: "bold" }} target="_blank" rel="noopener noreferrer" href="https://www.crescenticdigital.com/services/natural-language-processing">Natural
                   Language Processing</a>, and Predictive Analytics to replicate
                   human thought processes and enhance decision making.
                 </p>
