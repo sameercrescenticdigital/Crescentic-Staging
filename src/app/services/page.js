@@ -15,18 +15,23 @@ export const metadata = {
 }
 
 import React from 'react'
+import { preload } from 'react-dom'
 import ServicesSection2 from '../components/global-components/service-section2/servicesection2'
 import ServicesSection3 from '../components/global-components/service-section3/servicesection3'
 import ServiceSection4 from '../components/global-components/service-section4/servicesection4'
 import BarSection from '../components/global-components/bar-section/barsection'
 
 const ServicesPage = () => {
+  // Start downloading the hero background right away (it is the largest
+  // thing on screen), instead of waiting for the browser to find it in CSS.
+  preload('/imgs/services/main-bg.webp', { as: 'image', fetchPriority: 'high' })
+
   return (
     <>
       <section
         className='relative w-full overflow-hidden py-44  bg-center bg-cover bg-no-repeat'
         style={{
-          backgroundImage: "url('/imgs/services/main-bg.png')"
+          backgroundImage: "url('/imgs/services/main-bg.webp')"
         }}
       >
         <div className='absolute inset-0 bg-black/80 z-10'></div>

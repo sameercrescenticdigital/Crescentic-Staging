@@ -80,6 +80,9 @@ const AiBanner = ({
               height={imgHeight}
               className="rounded object-cover inline-block"
               alt={`${title} Hero Image`}
+              // Hero image at the top of the page: load it right away
+              // instead of lazily (it is usually the largest thing on screen).
+              priority
             />
           </div>
         </div>

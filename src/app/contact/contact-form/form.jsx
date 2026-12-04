@@ -47,7 +47,7 @@ const Form = () => {
   return (
     <section
       className="body-font bg-white bg-no-repeat bg-cover bg-center relative mb-16 "
-      style={{ backgroundImage: "url('/imgs/contact/bg-img.png')" }}
+      style={{ backgroundImage: "url('/imgs/contact/bg-img.webp')" }}
     >
       <div
         className="container mx-auto max-w-5xl rounded"

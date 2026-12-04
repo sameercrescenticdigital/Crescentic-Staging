@@ -32,7 +32,7 @@ export default function ZoostAI() {
   return (
     <>
       <ServicesBanner
-        bgImage="/imgs/services/zoost/banner.png"
+        bgImage="/imgs/services/zoost/banner.webp"
         heading="Stop Losing, Start Converting with Zoost Assistant Services"
         paragraph="Zoost AI offers assistant services that tackle every unanswered question, confusing product page, and abandoned cart, ensuring no sales are lost. It answers, recommends, and drives customers to checkout, all without extra staff."
         buttonText="Book a Live Demo"

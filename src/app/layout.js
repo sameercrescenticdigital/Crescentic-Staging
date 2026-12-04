@@ -2,6 +2,7 @@ import { Outfit, Cairo } from "next/font/google";
 import Script from "next/script";
 import "./styles/globals.css";
 import LayoutUI from "./LayoutUI";
+import Footer from "./components/global-components/footer/footer";
 
 // Fonts minimal subsets
 const outfit = Outfit({
@@ -196,7 +197,7 @@ export default function RootLayout({ children }) {
 
 
         {/* Layout UI (all client components) */}
-        <LayoutUI>{children}</LayoutUI>
+        <LayoutUI footer={<Footer />}>{children}</LayoutUI>
       </body>
     </html>
   );

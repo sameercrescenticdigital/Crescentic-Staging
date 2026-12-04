@@ -17,16 +17,21 @@ export const metadata = {
   ],
 };
 import React from "react";
+import { preload } from "react-dom";
 import ContactCards from "./contact-cards/contact";
 import Form from "./contact-form/form";
 
 export default function About() {
+  // Start downloading the hero background right away (it is the largest
+  // thing on screen), instead of waiting for the browser to find it in CSS.
+  preload("/imgs/contact/contact-bg.webp", { as: "image", fetchPriority: "high" });
+
   return (
     <>
       <section
         className="relative w-full overflow-hidden py-44 bg-center bg-cover bg-no-repeat"
         style={{
-          backgroundImage: "url('/imgs/contact/contact-bg.png')",
+          backgroundImage: "url('/imgs/contact/contact-bg.webp')",
         }}
       >
         {/* Overlay */}

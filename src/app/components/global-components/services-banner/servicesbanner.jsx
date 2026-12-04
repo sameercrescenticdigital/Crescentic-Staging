@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 const ServicesBanner = ({
-  bgImage = "/imgs/contact/contact-bg.png",
+  bgImage = "/imgs/contact/contact-bg.webp",
   heading = "Let’s get in touch and make things happen.",
   paragraph = `Ready to connect? ...`,
   buttonText = "Let’s Get Started",
