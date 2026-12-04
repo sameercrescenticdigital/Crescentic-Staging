@@ -1,4 +1,7 @@
 "use client";
+import { useRef } from "react";
+import { useRouter } from "next/navigation";
+import { trackLead } from "@/app/utils/analytics";
 import React, { useState } from "react";
 import { useForm } from "react-hook-form";
 import ReCAPTCHA from "react-google-recaptcha";
@@ -14,10 +17,13 @@ const Form = () => {
 
   const [status, setStatus] = React.useState("");
   const [recaptchaValue, setRecaptchaValue] = React.useState(null);
+  const router = useRouter();
+  const submittingRef = useRef(false);
 
   const onSubmit = async (data) => {
-
-    console.log("Form data:", data);
+    // Ignore extra clicks while a submission is already being sent, so one
+    // submission can only ever create one lead.
+    if (submittingRef.current) return;
 
     if (!recaptchaValue) {
       setStatus("Please verify that you are not a robot.");
@@ -25,22 +31,29 @@ const Form = () => {
     }
 
     data.recaptcha = recaptchaValue;
+    submittingRef.current = true;
 
-    const res = await fetch("/api/contact", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(data),
-    });
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
+      });
+      const result = await res.json().catch(() => ({}));
 
-    const result = await res.json();
-    if (result.success) {
-      console.log("Form submission successful:", result);
-      setStatus("We will get back to you within 24 hours.!");
-      reset();
-      setRecaptchaValue(null);
-    } else {
+      if (res.ok && result.success) {
+        // Count the lead only after the server confirmed the email was sent.
+        trackLead("contact_page_form");
+        reset();
+        setRecaptchaValue(null);
+        router.push("/success");
+        return;
+      }
+      setStatus("Failed to send.");
+    } catch {
       setStatus("Failed to send.");
     }
+    submittingRef.current = false;
   };
 
 

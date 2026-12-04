@@ -6,6 +6,7 @@ import FloatingButtons from "./components/global-components/floating-button/floa
 import Header from "./components/global-components/header/header";
 import CursorDot from "./components/global-components/cusror-dot/cusrordot";
 import AOSInitializer from "./components/global-components/AOSInitializer";
+import LeadClickTracker from "./components/global-components/LeadClickTracker";
 
 // const Header = dynamic(
 //   () => import("./components/global-components/header/header"),
@@ -33,6 +34,7 @@ export default function LayoutUI({ children, footer }) {
       <main className="main-wrapper">
         <BackgroundLazyLoader />
         <AOSInitializer />
+        <LeadClickTracker />
         <CursorDot />
         <FloatingButtons />
         {children}

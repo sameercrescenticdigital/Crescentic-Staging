@@ -69,7 +69,7 @@ module.exports = {
   sitemapSize: 5000, // split if huge site
   changefreq: 'weekly', // bots ko signal for update frequency
   priority: 0.8, // default page priority
-  exclude: ['/secret-page'], // sensitive pages ko exclude
+  exclude: ['/secret-page', '/success'], // sensitive pages ko exclude
   robotsTxtOptions: {
     policies: [
       {

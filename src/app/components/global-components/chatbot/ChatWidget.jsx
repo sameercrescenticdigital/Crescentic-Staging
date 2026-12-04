@@ -1,4 +1,5 @@
 'use client'
+import { trackLead } from '@/app/utils/analytics'
 
 import { useEffect, useRef, useState } from 'react'
 import { MessageCircle, X, Send } from 'lucide-react'
@@ -158,6 +159,8 @@ export default function ChatWidget() {
       if (!response.ok) {
         throw new Error(data.message || 'We could not send your request. Please try again.')
       }
+      // Count the lead only after the server confirmed the request was sent.
+      trackLead('chat_audit_request')
       setMessages((current) => [
         ...current,
         { role: 'user', content: `${person}, ${address}` },
