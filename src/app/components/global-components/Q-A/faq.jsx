@@ -61,6 +61,7 @@ const FaqSection = ({
                   {icon === "plus" ? (
                     <Image
                       src="/imgs/services/plus-icon.svg"
+                      alt="Expand answer"
                       width={18}
                       height={18}
                     />

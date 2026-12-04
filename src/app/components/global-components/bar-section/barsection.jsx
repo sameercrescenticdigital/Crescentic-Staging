@@ -28,7 +28,7 @@ const BarSection = () => {
           {/* Right Column */}
           <div className="lg:col-span-2">
             <div className="flex justify-center" data-aos="fade-up">
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 {[
                   {
                     title: "Generative AI",
@@ -39,6 +39,11 @@ const BarSection = () => {
                     title: "Natural Language Processing",
                     slug: "natural-language-processing",
                     image: "/imgs/services/bar-2.png",
+                  },
+                  {
+                    title: "Speech Recognition",
+                    slug: "speech-recognition",
+                    image: "/imgs/services/bar-3.png",
                   },
                 ].map((item, idx) => (
                   <Link

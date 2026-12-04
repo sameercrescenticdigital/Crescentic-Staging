@@ -106,6 +106,23 @@ const nextConfig = withBundleAnalyzer({
         destination: "/services/web-portal-development",
         permanent: true,
       },
+      // Broken blog URLs Google found with an extra "/blog/src/app" in them
+      {
+        source: "/blog/src/app/blog/:slug",
+        destination: "/blog/:slug",
+        permanent: true,
+      },
+      // Cut-off blog URLs (404 in Search Console)
+      {
+        source: "/blog/ai-engineers-",
+        destination: "/blog/ai-engineers-strategies-for-deploying-scalable-ai-systems",
+        permanent: true,
+      },
+      {
+        source: "/blog/next-gen-ui-",
+        destination: "/blog/next-gen-ui-ux-tools-transforming-creative-design-workflows",
+        permanent: true,
+      },
       {
         source: "/services/natural-language-processing-service",
         destination: "/services/natural-language-processing",

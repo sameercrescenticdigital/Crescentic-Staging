@@ -37,9 +37,9 @@ const ServicesPage = () => {
           data-aos='fade-up'
         >
           <h5 className='text-1xl md:text-4xl mb-6'>Services</h5>
-          <h2 className='text-4xl md:text-6xl font-bold mb-4'>
+          <h1 className='text-4xl md:text-6xl font-bold mb-4'>
             Helping Brands to Grow with Digital Products and Solutions
-          </h2>
+          </h1>
         </div>
       </section>
       <ServicesSection2 />

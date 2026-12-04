@@ -16,9 +16,9 @@ const BlogBanner = () => {
           className="relative z-20 flex flex-col justify-center text-center items-center text-white max-w-7xl mx-auto px-4"
           data-aos="fade-up"
         >
-          <h2 className="text-4xl md:text-6xl font-bold mb-4">
+          <h1 className="text-4xl md:text-6xl font-bold mb-4">
             Our Blogs
-          </h2>
+          </h1>
         </div>
       </section>
     </>
