@@ -98,6 +98,8 @@ export default function RootLayout({ children }) {
         */}
 
         {/* IMPORTANT: Inline JSON-LD so crawlers / AIOSEO detect schema immediately */}
+
+        
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -172,6 +174,13 @@ export default function RootLayout({ children }) {
             ]),
           }}
         />
+
+        {/* Ahrefs Web Analytics (async: does not block page rendering) */}
+        <script
+          src="https://analytics.ahrefs.com/analytics.js"
+          data-key="lidAkaQBnhPasKs9HCsixQ"
+          async
+        ></script>
 
       </head>
       <body>
