@@ -166,6 +166,17 @@ const nextConfig = withBundleAnalyzer({
         permanent: true,
       },
       {
+        source: "/shopify-development",
+        destination: "/services/shopify-development",
+        permanent: true,
+      },
+      {
+        // Old post that no longer exists: send to the closest Magento post
+        source: "/blog/magento-vs-wordpress-the-ultimate-comparison",
+        destination: "/blog/why-choose-magento-for-your-e-commerce-store",
+        permanent: true,
+      },
+      {
         source: "/:path*",
         has: [
           {
