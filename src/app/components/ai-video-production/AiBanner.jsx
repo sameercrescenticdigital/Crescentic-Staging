@@ -18,19 +18,71 @@ const AiBanner = ({
   ctaLink2 = "/contact#contact-section",
   imgWidth = 90,
   imgHeight = 90,
+  subtitleStyle,
+  btn1Style,
+  btn2Style,
+  // Button looks. Leave empty to keep the default buttons.
+  //   btn1Variant="orange"    -> solid orange button
+  //   btn2Variant="underline" -> plain white text link with an underline
+  btn1Variant = "default",
+  btn2Variant = "default",
+  backgroundImage = "/imgs/ai-video-production/ai-banner.webp",
+  // Optional background fit (leave empty to keep the old behaviour):
+  //   bgCover    -> desktop: the picture fills the whole banner;
+  //                 tablet/mobile: the picture is shown as a normal image
+  //                 next to the text, so the text stays easy to read
+  //   bgPosition -> which part of the picture stays in view on desktop,
+  //                 e.g. "right center"
+  //   bgOverlay  -> desktop: dark shade on the left, behind the text
+  bgCover = false,
+  bgPosition,
+  bgOverlay = false,
 }) => {
+  const btn1Classes =
+    btn1Variant === "orange"
+      ? "inline-block bg-[#ff7200] border border-[#ff7200] px-9 rounded-[4px] text-white py-3 shadow w-max hover:bg-white hover:border-white hover:text-black transition duration-300 text-[16px]"
+      : "inline-block bg-white border px-9 rounded-[4px] text-black  py-3 shadow w-max hover:bg-orange-500 hover:border-orange-500 hover:text-white transition duration-300 text-[16px]";
+
+  const btn2Classes =
+    btn2Variant === "underline"
+      ? "inline-block self-start sm:self-center text-white underline underline-offset-4 decoration-1 py-3 sm:px-4 w-max hover:text-orange-500 transition duration-300 text-[16px]"
+      : "inline-block bg-transparent border px-9 rounded-[4px] text-white  py-3 shadow w-max hover:bg-orange-500 hover:border-orange-500 hover:text-white transition duration-300 text-[16px]";
+
   return (
     <section
-      className="bg-gray-900 text-white py-24"
-      style={{
-        backgroundImage: "url('/imgs/ai-video-production/ai-banner.webp')",
-      }}
+      className={`bg-gray-900 text-white py-24 ${bgCover ? "relative overflow-hidden" : ""}`}
+      style={
+        bgCover
+          ? undefined
+          : {
+              backgroundImage: `url('${backgroundImage}')`,
+              ...(bgPosition ? { backgroundPosition: bgPosition } : {}),
+            }
+      }
     >
-      <div className="max-w-[1280px] pt-20 mx-auto px-4">
+      {bgCover && (
+        // Desktop only: the picture fills the banner
+        <div
+          className="absolute inset-0 hidden lg:block bg-no-repeat bg-cover"
+          style={{
+            backgroundImage: `url('${backgroundImage}')`,
+            backgroundPosition: bgPosition || "center",
+          }}
+          aria-hidden="true"
+        ></div>
+      )}
+      {bgCover && bgOverlay && (
+        // Desktop only: dark on the left (behind the text), clear on the right
+        <div
+          className="absolute inset-0 hidden lg:block bg-gradient-to-r from-black/80 via-black/40 to-transparent"
+          aria-hidden="true"
+        ></div>
+      )}
+      <div className={`max-w-[1280px] pt-20 mx-auto px-4 ${bgCover ? "relative z-10" : ""}`}>
         <div className="flex flex-col-reverse sm:flex-col lg:flex-row items-center justify-between gap-8">
           {/* Left Text Section */}
           <div className="lg:w-2/4 w-full" data-aos="fade-right">
-            <h6 className="uppercase text-white tracking-wide mb-2 text-lg">
+            <h6 className={`uppercase text-white tracking-wide mb-2  md:text-lg ${subtitleStyle}`}>
               {subtitle}
             </h6>
             <h1 className="text-4xl lg:text-5xl font-bold mb-3">{title}</h1>
@@ -46,13 +98,18 @@ const AiBanner = ({
               <p className="mt-2 text-lg font-semibold">{Multilingual}</p>
             ) : null}
 
-            <p className="mt-2 text-lg mb-4">{description}</p>
+            {/* description can be plain text, or text with links, e.g.
+                description={<>Read our <Link href="/case-studies">case studies</Link> to learn more.</>}
+                Links inside it are shown in orange with an underline. */}
+            <p className="mt-2 text-lg mb-4 [&_a]:text-[#ff7200] [&_a]:underline [&_a]:underline-offset-4 [&_a:hover]:text-white [&_a]:transition">
+              {description}
+            </p>
 
             <div className="flex flex-col sm:flex-row gap-4">
               {ctaText1 && (
                 <Link
                   href={ctaLink1}
-                  className="inline-block bg-white border px-9 rounded-[4px] text-black  py-3 shadow w-max hover:bg-orange-500 hover:border-orange-500 hover:text-white transition duration-300 text-[16px] "
+                  className={`${btn1Classes} ${btn1Style || ""}`}
                 >
                   {ctaText1}
                 </Link>
@@ -61,7 +118,7 @@ const AiBanner = ({
               {ctaText2 && (
                 <Link
                   href={ctaLink2}
-                  className="inline-block bg-transparent border px-9 rounded-[4px] text-white  py-3 shadow w-max hover:bg-orange-500 hover:border-orange-500 hover:text-white transition duration-300 text-[16px] "
+                  className={`${btn2Classes} ${btn2Style || ""}`}
                 >
                   {ctaText2}
                 </Link>
@@ -69,11 +126,28 @@ const AiBanner = ({
             </div>
           </div>
 
-          {/* Right Image Section */}
+          {/* Tablet/mobile only: the banner picture as a normal image */}
+          {bgCover && (
+            <div className="lg:hidden w-full" data-aos="fade-up">
+              <Image
+                src={backgroundImage}
+                width={2400}
+                height={1024}
+                sizes="100vw"
+                className="w-full h-auto rounded-xl"
+                alt={`${title} Hero Image`}
+                priority
+              />
+            </div>
+          )}
+
+          {/* Right Image Section (skipped when no imageSrc is given) */}
+          {imageSrc && (
           <div
             className="lg:w-2/4 w-full text-center lg:text-center"
             data-aos="fade-left"
           >
+            
             <Image
               src={imageSrc}
               width={imgWidth}
@@ -85,6 +159,7 @@ const AiBanner = ({
               priority
             />
           </div>
+          )}
         </div>
       </div>
     </section>

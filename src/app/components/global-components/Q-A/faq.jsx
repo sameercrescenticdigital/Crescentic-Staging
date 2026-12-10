@@ -43,7 +43,7 @@ const FaqSection = ({
   return (
     <section className="bg-white text-black px-6 lg:px-8 xl:px-16 py-20">
       <div className="max-w-7xl mx-auto">
-        <h2 className="text-center text-[36px] md:text-5xl mb-10 font-bold">{heading}</h2>
+        <h2 className="text-center text-[36px] md:text-[40px] mb-10 font-bold">{heading}</h2>
 
         <div className="space-y-2">
           {items.map((faq, index) => (
