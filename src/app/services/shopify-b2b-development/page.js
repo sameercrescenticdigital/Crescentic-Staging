@@ -129,7 +129,7 @@ export default function ShopifyDevelopmentB2B() {
                         answer: (
                             <>
                                 Yes. First, we will check your theme, apps, and checkout to see how trade buyers can order next to retail shoppers. In addition, if you also need a full site redesign, check out our{" "}
-                                <Link href="/services/shopify-development" className="text-orange-600 underline">
+                                <Link href="/services/shopify-development-services" className="text-orange-600 underline">
                                     Shopify development services
                                 </Link>
                                 .

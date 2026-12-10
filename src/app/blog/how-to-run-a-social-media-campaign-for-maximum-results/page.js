@@ -466,7 +466,7 @@ export default function BlogInner() {
                     target="_blank"
                     rel="noopener noreferrer"
                     style={{ color: "#ff7200", fontWeight: "bold" }}
-                    href="https://www.crescenticdigital.com/services/shopify-development"
+                    href="https://www.crescenticdigital.com/services/shopify-development-services"
                   >
                     {" "}
                     social media management services

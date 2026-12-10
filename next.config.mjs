@@ -93,7 +93,7 @@ const nextConfig = withBundleAnalyzer({
       },
       {
         source: "/shopify-theme-development",
-        destination: "/services/shopify-development",
+        destination: "/services/shopify-development-services",
         permanent: true,
       },
       {
@@ -162,12 +162,17 @@ const nextConfig = withBundleAnalyzer({
       },
       {
         source: "/blog/beginners-guide-build-shopify-store",
-        destination: "/services/shopify-development",
+        destination: "/services/shopify-development-services",
+        permanent: true,
+      },
+      {
+        source: "/services/shopify-development",
+        destination: "/services/shopify-development-services",
         permanent: true,
       },
       {
         source: "/shopify-development",
-        destination: "/services/shopify-development",
+        destination: "/services/shopify-development-services",
         permanent: true,
       },
       {

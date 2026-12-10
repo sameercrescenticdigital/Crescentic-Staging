@@ -96,7 +96,7 @@ const webLinks = [
     label: "Custom Web Development",
   },
   { href: "/services/ui-ux-design", label: "UI/UX Design Services" },
-  { href: "/services/shopify-development", label: "Shopify Development" },
+  { href: "/services/shopify-development-services", label: "Shopify Development" },
   { href: "/services/magento-development", label: "Magento Development" },
   { href: "/services/wordpress-development", label: "Wordpress Development" },
   { href: "/services/web-portal-development", label: "Custom Portal" },

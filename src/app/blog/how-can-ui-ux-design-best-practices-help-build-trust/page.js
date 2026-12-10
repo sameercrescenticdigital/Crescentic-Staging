@@ -131,7 +131,7 @@ export default function BlogInner() {
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     target="_blank"
                     rel="noopener noreferrer"
-                    href="https://www.crescenticdigital.com/services/shopify-development"
+                    href="https://www.crescenticdigital.com/services/shopify-development-services"
                   >
                     {" "}
                     Nielsen Norman Group
@@ -248,7 +248,7 @@ export default function BlogInner() {
                     style={{ color: "#ff7200", fontWeight: "bold" }}
                     target="_blank"
                     rel="noopener noreferrer"
-                    href="https://www.crescenticdigital.com/services/shopify-development"
+                    href="https://www.crescenticdigital.com/services/shopify-development-services"
                   >
                     {" "}
                     Think with Google

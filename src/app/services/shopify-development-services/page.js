@@ -3,7 +3,7 @@ export const metadata = {
   description:
     "Need custom Shopify development services? Crescentic builds Shopify themes, apps, integrations, and workflows around your business. Tell us what your store needs.",
   alternates: {
-    canonical: "https://www.crescenticdigital.com/services/shopify-development",
+    canonical: "https://www.crescenticdigital.com/services/shopify-development-services",
   },
   keywords: [
     "Shopify Development Services",
@@ -230,37 +230,57 @@ export default function ShopifyDevelopment() {
           {
             question: "When does a Shopify store need custom development?",
             answer:
-              "Custom work helps when a key task is hard to run with your current theme or apps. Similarly, it makes sense when your store needs features built around your exact products or buyers.",
+              "Custom development can help when your current theme or apps make an important task difficult. It also makes sense when you need features tailored to your products, buyers, or workflows.",
           },
           {
             question: "Can you build a custom Shopify app for my store?",
             answer:
-              "Yes, because Crescentic builds custom Shopify apps for store-specific needs. First, we check your workflow, data rules, and Shopify’s limits to pick the best build path.",
+              "Yes. Crescentic builds custom Shopify apps for store-specific needs. We review your workflow, data rules, and Shopify’s capabilities before recommending a build path.",
           },
           {
             question: "Can you improve my existing Shopify theme?",
             answer:
-              "Yes. Specifically, we work inside your current theme to add features, clean up its layout, or fix storefront bugs. First, we review the theme to understand your exact goals.",
+              "Yes. We can work within your current theme to add features, improve layouts, or fix storefront bugs. We start by reviewing the theme and your goals.",
           },
           {
             question: "Can you integrate Shopify with our other systems?",
             answer:
-              "Yes, we can assess links between Shopify and the tools your business relies on. However, the scope depends on the tools involved, the data that must sync, and how each system handles that data.",
+              "Yes. We can assess how to connect Shopify with the tools your business relies on. The scope depends on the systems involved, the data that needs to sync, and how each system handles it.",
+          },
+          {
+            question: "How do we choose the right Shopify agency or developer?",
+            answer:
+              "Look for relevant experience with projects like yours, whether you need a theme update, a custom app, or a Shopify Plus build. Ask for examples of their work, how they scope and price projects, and what support they provide after launch.",
+          },
+          {
+            question: "How much do Shopify development services cost?",
+            answer:
+              "Costs depend on the scope and technical complexity of your project. A theme update or speed fix will generally require less work than a custom app, complex integration, or full store build. We define the scope and timeline before development begins.",
+          },
+          {
+            question: "How do you help improve Shopify SEO and conversion rates?",
+            answer:
+              "We can review your store’s structure, URLs, redirects, and storefront performance as part of a development project. We also build and improve theme layouts around your products and buyers, making the store easier to navigate and manage.",
+          },
+          {
+            question: "Can you integrate AI tools into our Shopify store?",
+            answer:
+              "We can assess whether an AI tool fits your store and workflow needs. The scope depends on the tool, the data it uses, and how it connects with Shopify.",
           },
           {
             question: "What Shopify checkout customizations require Shopify Plus?",
             answer:
-              "It depends on what you want to change. For example, Shopify supports some checkout and account add-ons on standard plans. On the other hand, deep changes to checkout info, shipping, and payment steps require Shopify Plus. Therefore, we check your goals against your plan before we propose a fix.",
+              "It depends on what you want to change. Shopify supports some checkout and account add-ons on standard plans, while deeper changes to checkout information, shipping, and payment steps require Shopify Plus. We check your goals against your plan before proposing a solution.",
           },
           {
             question: "Can you migrate our store to Shopify?",
             answer:
-              "Yes. In fact, a migration plan can cover products, buyers, orders, pages, and URL redirects based on your current platform. Furthermore, Shopify’s own guides recommend mapping how each data type moves and working with a Shopify Partner to run the transfer safely.",
+              "Yes. Depending on your current platform, a migration plan can cover products, customers, orders, pages, and URL redirects. We also plan launch checks to help manage the transition.",
           },
           {
             question: "Do you provide Shopify maintenance and support?",
             answer:
-              "Yes. Specifically, support covers bug fixes, updates, and new features after launch. In addition, we can shape the support hours around your store’s exact needs.",
+              "Yes. We provide help with bug fixes, updates, and new features after launch. Support can be shaped around your store’s needs.",
           },
         ]}
       />

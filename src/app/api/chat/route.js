@@ -16,7 +16,7 @@ Main pages:
 - React: https://www.crescenticdigital.com/services/react-web-development
 - WordPress: https://www.crescenticdigital.com/services/wordpress-development
 - Ecommerce: https://www.crescenticdigital.com/services/ecommerce-web-development
-- Shopify: https://www.crescenticdigital.com/services/shopify-development
+- Shopify: https://www.crescenticdigital.com/services/shopify-development-services
 - Magento: https://www.crescenticdigital.com/services/magento-development
 - WooCommerce: https://www.crescenticdigital.com/services/woocommerce-development
 - B2B ecommerce: https://www.crescenticdigital.com/services/b2b-ecommerce-development

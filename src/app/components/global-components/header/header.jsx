@@ -190,7 +190,7 @@ const Header = () => {
                           {[
                             {
                               label: "Shopify Development",
-                              path: "/services/shopify-development",
+                              path: "/services/shopify-development-services",
                             },
                             {
                               label: "Magento Development",
@@ -705,7 +705,7 @@ const Header = () => {
                           </li>
                           <li className="custom-animate-link-h">
                             <Link
-                              href="/services/shopify-development"
+                              href="/services/shopify-development-services"
                               onClick={() => setIsMenuOpen(false)}
                             >
                               Shopify Development
