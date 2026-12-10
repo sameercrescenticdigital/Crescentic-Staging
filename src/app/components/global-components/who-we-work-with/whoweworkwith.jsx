@@ -37,10 +37,9 @@ const WhoWeWorkWith = ({
             >
               <Image
                 src="/imgs/icons/check-orange.svg"
-                alt=""
+                alt="Orange check mark"
                 width={20}
                 height={20}
-                aria-hidden="true"
                 className="shrink-0 mt-1"
               />
               <p className="text-lg leading-snug text-black">{item}</p>

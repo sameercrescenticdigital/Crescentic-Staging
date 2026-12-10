@@ -52,10 +52,9 @@ const WhatWeBuild = ({
                 <div className="flex items-center justify-center w-14 h-14 rounded-lg bg-[#fde3cf] mb-4">
                   <Image
                     src={item.icon}
-                    alt=""
+                    alt={`${item.title} icon`}
                     width={36}
                     height={36}
-                    aria-hidden="true"
                   />
                 </div>
                 <h3 className="text-xl font-semibold text-black mb-2">

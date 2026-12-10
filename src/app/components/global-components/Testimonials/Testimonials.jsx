@@ -21,7 +21,7 @@ const Testimonials = ({
         <div className="flex items-center justify-center gap-2 mb-3">
           <Image
             src="/imgs/testimonial/dot-bullet.png"
-            alt="icon"
+            alt="Orange dot bullet"
             width={8}
             height={8}
           />

@@ -94,21 +94,21 @@ export default function ShopifyDevelopmentB2B() {
                         image: "/imgs/case-study/cs11-img4.png",
                         title: "Xebec · Shopify Plus checkout",
                         text: "We built a custom shipping cover app for Xebec’s Shopify Plus store and tuned its warranty steps. As a result, the team gained more control over how they sell add-ons at checkout.",
-                        buttonText: "Read the Xebec Case Study",
+                        buttonText: "Read the Xebec case study",
                         link: "/case-studies/xebec",
                     },
                     {
                         image: "/imgs/case-study/Olaroma_thumbnail.png",
                         title: "Olaroma · Shopify product page redesign",
                         text: "We redesigned Olaroma’s Shopify product pages to improve product storytelling and purchase confidence. As a result, shoppers find key details faster and buy with more trust.",
-                        buttonText: "Read the Olaroma Case Study",
+                        buttonText: "Read the Olaroma case study",
                         link: "/case-studies/olaroma",
                     },
                     {
                         image: "/imgs/case-study/infinity-thumbnail.webp",
                         title: "Infinity Computers · Custom storefront",
                         text: "We built a custom Shopify theme with clean fields for product specs and page text. Therefore, the Infinity Computers team can update details in Shopify without touching theme code.",
-                        buttonText: "Read Infinity Computers Case Study",
+                        buttonText: "See the Infinity Computers storefront",
                         link: "/case-studies/infinity-computers",
                     },
                 ]}
@@ -121,7 +121,7 @@ export default function ShopifyDevelopmentB2B() {
                 buttonLink="/contact#contact-section"
             />
             <FaqSection
-                heading="What People Ask Frequently"
+                heading="Shopify B2B questions"
                 icon="plus"
                 faqs={[
                     {

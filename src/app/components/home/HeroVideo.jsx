@@ -50,8 +50,7 @@ export default function HeroVideo() {
           while the video starts. */}
       <Image
         src="/imgs/stage-bg.png"
-        alt=""
-        aria-hidden
+        alt="Crescentic Digital hero background"
         fill
         priority
         sizes="100vw"

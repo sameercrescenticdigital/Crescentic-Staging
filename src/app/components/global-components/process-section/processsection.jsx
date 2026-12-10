@@ -66,10 +66,9 @@ const ProcessSection = ({
                     <Image
                       className="rotate-90 lg:rotate-0"
                       src="/imgs/icons/process-arrow.svg"
-                      alt=""
+                      alt="Arrow pointing to the next step"
                       width={18}
                       height={15}
-                      aria-hidden="true"
                     />
                   </div>
                 )}

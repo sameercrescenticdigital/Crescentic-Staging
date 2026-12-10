@@ -72,10 +72,9 @@ const ServicesGrid = ({
               <div className="shrink-0 flex items-center justify-center w-14 h-14 rounded-lg bg-[#FFF9F5]">
                 <Image
                   src={service.icon}
-                  alt=""
+                  alt={`${service.title} icon`}
                   width={36}
                   height={36}
-                  aria-hidden="true"
                 />
               </div>
               <div>

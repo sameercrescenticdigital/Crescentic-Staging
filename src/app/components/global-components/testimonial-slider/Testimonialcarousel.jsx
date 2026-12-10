@@ -385,7 +385,7 @@ const TestimonialCarousel = ({
                   <div className="flex items-center gap-2 mb-3">
                     <Image
                       src="/imgs/testimonial/dot-bullet.png"
-                      alt="Icon"
+                      alt="Orange dot bullet"
                       width={10}
                       height={10}
                       loading="lazy"

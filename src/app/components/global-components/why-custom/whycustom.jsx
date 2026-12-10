@@ -55,10 +55,9 @@ const WhyCustom = ({
             >
               <Image
                 src={badge.icon}
-                alt=""
+                alt={`${badge.label} icon`}
                 width={30}
                 height={30}
-                aria-hidden="true"
                 className="w-[22px] h-[22px] object-contain"
               />
               <span>{badge.label}</span>
@@ -86,10 +85,9 @@ const WhyCustom = ({
                 <div className="flex items-center justify-center w-12 h-12 rounded-lg bg-[#fdeee2] mb-4">
                   <Image
                     src={card.icon}
-                    alt=""
+                    alt={`${card.title} icon`}
                     width={30}
                     height={30}
-                    aria-hidden="true"
                   />
                 </div>
                 <h3 className="text-lg font-semibold text-black mb-2 leading-snug">

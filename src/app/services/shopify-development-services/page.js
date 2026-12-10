@@ -77,7 +77,10 @@ export default function ShopifyDevelopment() {
       <WhyCustom
         paragraph={
           <>
-            Shopify is powerful out of the box, but growing businesses often run into limitations that hold them back.
+            Shopify gives you a strong base. However, your business may need more than a theme and a few apps can offer. For example, a key workflow may take too much manual work, your tools may not sync data well, or a store feature may not fit how your buyers shop.
+            <br />
+            <br />
+            Therefore, Crescentic helps you spot what needs to change and build a fix that fits your daily work.
           </>
         }
         cards={[
@@ -100,7 +103,7 @@ export default function ShopifyDevelopment() {
       />
       <ServicesGrid
         heading="Shopify Development Services"
-        paragraph="From a focused improvement to a larger build, we develop Shopify solutions around your requirements, existing systems, and plans for the store."
+        paragraph="From a small fix to a full build, our Shopify development services fit your goals, current tools, and growth plans."
         services={[
           {
             icon: "/imgs/services/shopify-icons/custom-themes.webp",
@@ -153,28 +156,28 @@ export default function ShopifyDevelopment() {
         ]}
       />
       <FeaturedCaseStudies
-        heading="Featured Shopify Case Studies"
-        paragraph="Real examples of custom Shopify development solving business challenges and driving results"
+        heading="Shopify Projects Built Around Real Store Needs"
+        paragraph=""
         studies={[
           {
             image: "/imgs/case-study/cs11-img4.png",
             title: "Xebec: Shopify Plus checkout insurance",
             text: "We replaced a third-party shipping cover app with a custom Shopify Plus checkout tool. Consequently, Xebec gained full control over its shipping protection flow and cut out per-order fees.",
-            buttonText: "Read the Xebec Case Study",
+            buttonText: "View the Xebec case study",
             link: "/case-studies/xebec",
           },
           {
             image: "/imgs/case-study/Olaroma_thumbnail.png",
             title: "Olaroma: Shopify UX & CRO redesign",
             text: "We redesigned Olaroma’s Shopify product pages to improve product storytelling and purchase confidence. As a result, shoppers find key details faster and buy with more trust.",
-            buttonText: "Read the Olaroma Case Study",
+            buttonText: "View the Olaroma case study",
             link: "/case-studies/olaroma",
           },
           {
             image: "/imgs/case-study/infinity-thumbnail.webp",
             title: "Infinity Computers: Custom Shopify 2.0 theme",
             text: "We built the Shopify storefront from the ground up using flexible sections, metafields, and metaobjects. As a result, the team can update dynamic content right inside Shopify Admin.",
-            buttonText: "Read Infinity Computers Case Study",
+            buttonText: "View the Infinity Computers case study",
             link: "/case-studies/infinity-computers",
           },
         ]}
@@ -219,7 +222,7 @@ export default function ShopifyDevelopment() {
         buttonLink="/contact#contact-section"
       />
       <FaqSection
-        heading="What People Ask Frequently"
+        heading="Shopify Development Services FAQs"
         icon="plus"
         faqs={[
           {
