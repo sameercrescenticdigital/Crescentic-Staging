@@ -107,40 +107,48 @@ export default function ShopifyDevelopment() {
             title: "Custom Shopify themes",
             text: "First, we build a new Shopify theme or upgrade your current one. In addition, we shape layouts, sections, and content blocks around your products and brand.",
           },
+
+
           {
-            icon: "/imgs/services/shopify-icons/custom-apps.webp",
-            title: "Custom Shopify apps",
-            text: "Next, we build store-specific apps and tools for workflows that off-the-shelf apps cannot handle. For instance, this includes stock rules, buyer portals, and other daily tasks.",
+            icon: "/imgs/services/shopify-icons/speed-optimization.webp",
+            title: "Shopify speed optimization",
+            text: "In addition, we find what slows your storefront down and fix it. As a result, your theme code, images, and scripts load much faster.",
           },
+
           {
             icon: "/imgs/services/shopify-icons/integrations.webp",
             title: "Shopify integrations",
             text: "Also, we link Shopify with the tools and systems your team relies on. First, we check your data and workflow needs before we map out the right sync setup.",
           },
+
+          {
+            icon: "/imgs/services/shopify-icons/support.webp",
+            title: "Ongoing Shopify support",
+            text: "Finally, you get help with bug fixes, new features, and platform updates after launch.",
+          },
+
+
+          {
+            icon: "/imgs/services/shopify-icons/migration.webp",
+            title: "Shopify migration",
+            text: "Meanwhile, we help you move to Shopify from another platform with a clear plan. Specifically, we cover store data, URLs, redirects, and launch checks.",
+          },
+
+          {
+            icon: "/imgs/services/shopify-icons/headless.webp",
+            title: "Headless Shopify development",
+            text: "Similarly, we build a custom storefront on Shopify’s commerce engine when your project needs a different front-end setup.",
+          },
+
           {
             icon: "/imgs/services/shopify-icons/shopify-plus.webp",
             title: "Shopify Plus development",
             text: "Furthermore, we extend Shopify Plus stores with custom tools and workflows. At the same time, we make sure everything fits platform and checkout rules.",
           },
           {
-            icon: "/imgs/services/shopify-icons/migration.webp",
-            title: "Shopify migration",
-            text: "Meanwhile, we help you move to Shopify from another platform with a clear plan. Specifically, we cover store data, URLs, redirects, and launch checks.",
-          },
-          {
-            icon: "/imgs/services/shopify-icons/speed-optimization.webp",
-            title: "Shopify speed optimization",
-            text: "In addition, we find what slows your storefront down and fix it. As a result, your theme code, images, and scripts load much faster.",
-          },
-          {
-            icon: "/imgs/services/shopify-icons/headless.webp",
-            title: "Headless Shopify development",
-            text: "Similarly, we build a custom storefront on Shopify’s commerce engine when your project needs a different front-end setup.",
-          },
-          {
-            icon: "/imgs/services/shopify-icons/support.webp",
-            title: "Ongoing Shopify support",
-            text: "Finally, you get help with bug fixes, new features, and platform updates after launch.",
+            icon: "/imgs/services/shopify-icons/custom-apps.webp",
+            title: "Custom Shopify apps",
+            text: "Next, we build store-specific apps and tools for workflows that off-the-shelf apps cannot handle. For instance, this includes stock rules, buyer portals, and other daily tasks.",
           },
         ]}
       />

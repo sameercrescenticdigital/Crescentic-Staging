@@ -56,8 +56,8 @@ const WhyCustom = ({
               <Image
                 src={badge.icon}
                 alt=""
-                width={22}
-                height={22}
+                width={30}
+                height={30}
                 aria-hidden="true"
                 className="w-[22px] h-[22px] object-contain"
               />
