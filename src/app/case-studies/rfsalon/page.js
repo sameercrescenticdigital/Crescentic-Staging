@@ -69,7 +69,7 @@ export default function CasestudyPage() {
                 src="/imgs/case-study/cs6-img1.png"
                 width={1300}
                 height={900}
-                alt="Hero Image"
+                alt="RF Salon Magento store homepage on a laptop showing a post-color hair treatment banner"
                 data-aos="fade-up"
                 className="object-cover rounded-xl mb-6"
               />
@@ -99,7 +99,7 @@ export default function CasestudyPage() {
                     src="/imgs/case-study/cs6-img2.png"
                     width={640}
                     height={490}
-                    alt="Hero Image"
+                    alt="RF Salon B2B store with stylist favorite products shown on a laptop"
                     className="object-cover rounded-2xl"
                   />
                 </div>
@@ -108,7 +108,7 @@ export default function CasestudyPage() {
                     src="/imgs/case-study/cs6-img3.png"
                     width={640}
                     height={490}
-                    alt="Hero Image"
+                    alt="RF Salon bulk Order Products page displayed on a tablet"
                     className="object-cover rounded-2xl"
                   />
                 </div>
@@ -116,7 +116,7 @@ export default function CasestudyPage() {
             </div>
           </div>
         </section>
-        <section className="bg-white py-16"  style={{ backgroundImage: "url('/imgs/3d-bg-3.png')" }}>
+        <section className="bg-white py-16" style={{ backgroundImage: "url('/imgs/3d-bg-3.png')" }}>
           <div className="container mx-auto px-4">
             <div className="w-full text-center text-black">
               {/* Heading */}
@@ -154,11 +154,32 @@ export default function CasestudyPage() {
               >
                 <video
                   controls
+                  preload="metadata"
+                  poster="/imgs/case-study/rf-video-thumb.webp"
+                  width={1280}
+                  height={720}
+                  title="RF Salon Magento B2B case study video"
+                  aria-label="RF Salon Magento B2B case study video"
                   className="absolute top-0 left-0 w-full h-full rounded-2xl object-cover"
                 >
                   <source src="/videos/R-F-Salons.mp4" type="video/mp4" />
                   Your browser does not support the video tag.
                 </video>
+                <script
+                  type="application/ld+json"
+                  dangerouslySetInnerHTML={{
+                    __html: JSON.stringify({
+                      "@context": "https://schema.org",
+                      "@type": "VideoObject",
+                      name: "RF Salon Magento B2B Case Study",
+                      description: "How Crescentic Digital built a custom Magento B2B store for RF Salon with buyer pricing, bulk orders and fast reorders.",
+                      thumbnailUrl: "https://www.crescenticdigital.com/imgs/case-study/rf-video-thumb.webp",
+                      uploadDate: "2025-07-18",
+                      contentUrl: "https://www.crescenticdigital.com/videos/R-F-Salons.mp4",
+                      duration: "PT29S",
+                    }),
+                  }}
+                />
               </div>
 
               {/* Paragraph 3 */}

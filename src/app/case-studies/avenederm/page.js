@@ -69,7 +69,7 @@ export default function CasestudyPage() {
                 src="/imgs/case-study/cs7-img1.png"
                 width={1300}
                 height={900}
-                alt="Hero Image"
+                alt="AveneDerm Magento B2B store homepage on a laptop showing a sensitive skin sun protection banner"
                 data-aos="fade-up"
                 className="object-cover w-full rounded-xl mb-6"
               />
@@ -99,7 +99,7 @@ export default function CasestudyPage() {
                     src="/imgs/case-study/cs7-img2.png"
                     width={640}
                     height={490}
-                    alt="Hero Image"
+                    alt="AveneDerm B2B Order Products page on a laptop"
                     className="object-cover rounded-2xl"
                   />
                 </div>
@@ -108,7 +108,7 @@ export default function CasestudyPage() {
                     src="/imgs/case-study/cs7-img3.png"
                     width={640}
                     height={490}
-                    alt="Hero Image"
+                    alt="AveneDerm Our Purpose and Values page on a laptop"
                     className="object-cover rounded-2xl"
                   />
                 </div>
@@ -155,11 +155,32 @@ export default function CasestudyPage() {
               >
                 <video
                   controls
+                  preload="metadata"
+                  poster="/imgs/case-study/avene-video-thumb.webp"
+                  width={1280}
+                  height={720}
+                  title="AveneDerm Magento B2B case study video"
+                  aria-label="AveneDerm Magento B2B case study video"
                   className="absolute top-0 left-0 w-full h-full rounded-2xl object-cover"
                 >
                   <source src="/videos/Avene-derms.mp4" type="video/mp4" />
                   Your browser does not support the video tag.
                 </video>
+                <script
+                  type="application/ld+json"
+                  dangerouslySetInnerHTML={{
+                    __html: JSON.stringify({
+                      "@context": "https://schema.org",
+                      "@type": "VideoObject",
+                      name: "AveneDerm Magento B2B Case Study",
+                      description: "How Crescentic Digital built a custom Magento B2B store for AveneDerm with professional pricing, verified accounts, real-time stock and bulk ordering for clinics and pharmacies.",
+                      thumbnailUrl: "https://www.crescenticdigital.com/imgs/case-study/avene-video-thumb.webp",
+                      uploadDate: "2025-07-18",
+                      contentUrl: "https://www.crescenticdigital.com/videos/Avene-derms.mp4",
+                      duration: "PT33S",
+                    }),
+                  }}
+                />
               </div>
 
               {/* Paragraph 3 */}

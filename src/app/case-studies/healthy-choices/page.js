@@ -7,8 +7,9 @@ import Contactsec from "@/app/components/global-components/contact-section/conta
 import Image from "next/image";
 
 export const metadata = {
-  title: " Healthy Choices Case-Study",
-  description: "Discover how healthy choices has been created with",
+  title: "Healthy Choices Meal Delivery App & Bilingual Website Case Study",
+  description:
+    "See how Crescentic Digital built a bilingual English-Arabic website and mobile app for Healthy Choices, with meal plans, delivery scheduling and order tracking.",
   alternates: {
     canonical: "https://www.crescenticdigital.com/case-studies/healthy-choices",
   },
@@ -68,7 +69,7 @@ export default function CasestudyPage() {
                 width={1300}
                 height={700}
                 className="object-cover w-full rounded-2xl my-6"
-                alt="Hero Image"
+                alt="Healthy Choices meal delivery website and mobile app shown on a laptop and phone"
                 data-aos="zoom-in"
               />
 
@@ -89,14 +90,14 @@ export default function CasestudyPage() {
                   width={640}
                   height={490}
                   className="object-cover w-full rounded-2xl"
-                  alt="Hero Image"
+                  alt="Healthy Choices branded meal bowl with beef noodles"
                 />
                 <Image
                   src="/imgs/case-study/cs8-img3.png"
                   width={640}
                   height={490}
                   className="object-cover w-full rounded-2xl"
-                  alt="Hero Image"
+                  alt="Healthy Choices website homepage on a laptop surrounded by fresh vegetables"
                 />
               </div>
             </div>
@@ -140,11 +141,32 @@ export default function CasestudyPage() {
               >
                 <video
                   controls
+                  preload="metadata"
+                  poster="/imgs/case-study/healthy-choices-video-thumb.webp"
+                  width={1280}
+                  height={720}
+                  title="Healthy Choices meal delivery app case study video"
+                  aria-label="Healthy Choices meal delivery app case study video"
                   className="absolute top-0 left-0 w-full h-[90%] rounded-2xl object-cover"
                 >
                   <source src="/videos/Healthy-choices.mp4" type="video/mp4" />
                   Your browser does not support the video tag.
                 </video>
+                <script
+                  type="application/ld+json"
+                  dangerouslySetInnerHTML={{
+                    __html: JSON.stringify({
+                      "@context": "https://schema.org",
+                      "@type": "VideoObject",
+                      name: "Healthy Choices Meal Delivery App Case Study",
+                      description: "A walkthrough of the Healthy Choices mobile app built by Crescentic Digital, covering sign-up, meal goals, allergies, delivery days and time slots, and subscription management.",
+                      thumbnailUrl: "https://www.crescenticdigital.com/imgs/case-study/healthy-choices-video-thumb.webp",
+                      uploadDate: "2025-07-18",
+                      contentUrl: "https://www.crescenticdigital.com/videos/Healthy-choices.mp4",
+                      duration: "PT58S",
+                    }),
+                  }}
+                />
               </div>
 
               {/* List Heading */}
