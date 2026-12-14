@@ -1,7 +1,7 @@
 export const metadata = {
-  title: "Shopify Development Services | Custom Apps, Themes & Workflows – Crescentic",
+  title: "Shopify Development Services | Apps & Themes – Crescentic",
   description:
-    "Need custom Shopify development services? Crescentic builds Shopify themes, apps, integrations, and workflows around your business. Tell us what your store needs.",
+    "Need custom Shopify development services? Crescentic builds themes, apps, integrations, and workflows around your business. Tell us what your store needs.",
   alternates: {
     canonical: "https://www.crescenticdigital.com/services/shopify-development-services",
   },

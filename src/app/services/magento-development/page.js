@@ -1,11 +1,12 @@
 export const metadata = {
-  title: "Scalable Magento Development Services That Boost Growth",
+  title: "Magento Development Services for Enterprise | Crescentic",
   description:
-    "Boost your store with expert Magento Services. As a certified Magento agency, we improve speed, UX, and sales with custom solutions that grow your business.",
+    "Magento development services for enterprise commerce. Build custom B2B workflows, integrations, upgrades, and features for complex stores.",
   alternates: {
     canonical: "https://www.crescenticdigital.com/services/magento-development",
   },
   keywords: [
+    "Magento development services",
     "Magento Services",
     "magento website development",
     "magento custom development",
@@ -31,152 +32,207 @@ import TestimonialCarousel from "@/app/components/global-components/testimonial-
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
 import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
+import AiBanner from "@/app/components/ai-video-production/AiBanner";
+import SplitText from "@/app/components/global-components/split-text/splittext";
+import WhatWeBuild from "@/app/components/global-components/what-we-build/whatwebuild";
+import FeaturedCaseStudies from "@/app/components/global-components/featured-case-studies/featuredcasestudies";
+import StepsTimeline from "@/app/components/global-components/steps-timeline/stepstimeline";
+import CtaGradient from "@/app/components/global-components/cta-gradient/ctagradient";
+import Link from "next/link";
+import WhyCustom from "@/app/components/global-components/why-custom/whycustom";
+import ServicesGrid from "@/app/components/global-components/services-grid/servicesgrid";
+import SplitCaseStudies from "@/app/components/global-components/split-case-studies/splitcasestudies";
+import CtaGradientVertical from "@/app/components/global-components/cta-gradient-vertical/ctagradientvertical";
 
 export default function MagentoDevelopment() {
   return (
     <>
-      <ServicesBanner
+      {/* <ServicesBanner
         bgImage="/imgs/services/services-main.avif"
-        heading="Scalable Magento Development Services That Boost Growth"
-        paragraph="Maximize your online success with Magento development services built to enhance speed, scalability and user experience."
+        heading=" Grow Your Brand With Shopify Development Services"
+        paragraph="Our Shopify Development Services are built to transform your online store into a high-converting digital shopping experience."
         buttonText="Request a Custom Quote"
         buttonLink="/contact#contact-section"
-        imageSrc="/imgs/services/title-4-1.png"
+        imageSrc="/imgs/services/title-1-1.png"
         imageAlt="Custom Contact"
         reverse={true}
-      />
-      <TwoColumnSection
-        heading="Our Magento Services"
-        paragraph="Running an online store isn’t easy. Our tailored Magento services boost sales, improve website speed and simplify the user experience for smoother operations and better results."
-        imageSrc="/imgs/services/img-4-1.png"
-        imageAlt="E-commerce Illustration"
-        backgroundImage="/imgs/3d-bg.png"
-        cards={[
-          {
-            image: "/imgs/services/magento/icon-1-1.png",
-            title: "Magento Custom Development",
-            description:
-              "A smooth shopping experience is key to conversions. Our Magento custom development services are designed to build secure, responsive and scalable online stores tailored to grow with your business.",
-          },
-          {
-            image: "/imgs/services/magento/icon-1-2.png",
-            title: "Magento Theme Design",
-            description:
-              "Your storefront sets the tone. With expert Magento theme design, we craft visually striking, fully customized themes that capture your brand’s essence and keep users engaged across every device.",
-          },
-          {
-            image: "/imgs/services/magento/icon-1-3.png",
-            title: "Magento Upgrade",
-            description:
-              "Outdated stores lose trust and traffic. Our Magento upgrade solutions enhance speed, security, and performance by migrating your store to the latest version with zero disruptions and maximum future-readiness.",
-          },
-          {
-            image: "/imgs/services/magento/icon-1-1.png",
-            title: "Magento Extension Development",
-            description:
-              "Don’t settle for generic tools. Through our Magento Extension Development services, we create custom features that fit your operations perfectly, seamlessly integrated to boost functionality and store performance.",
-          },
-          {
-            image: "/imgs/services/magento/icon-1-5.png",
-            title: "Magento Security",
-            description:
-              "Cyber threats can cripple your business. Our Magento security services provide real-time threat monitoring, SSL setup and firewalls to keep your store safe, stable, and trusted by your customers.",
-          },
-          {
-            image: "/imgs/services/magento/icon-1-4.png",
-            title: " Magento Maintenance",
-            description:
-              "Bugs, downtime and outdated features hurt sales. Our proactive Magento maintenance ensures your store runs smoothly with regular updates, technical support, and quick fixes tailored to your store’s needs.",
-          },
-          {
-            image: "/imgs/services/magento/icon-1-3.png",
-            title: "Magento Speed Optimization",
-            description:
-              "Every second your store delays, customers drop off. Our Magento speed optimization team improves load times, compresses assets, and enhances code performance to reduce bounce rates and increase conversions.",
-          },
-          {
-            image: "/imgs/services/magento/icon-1-5.png",
-            title: "Magento Integration Services",
-            description:
-              "Disconnected tools slow operations. Our Magento integration solutions connect your store with ERPs, CRMs, and other systems, streamlining automation, syncing data and empowering seamless business growth.",
-          },
-        ]}
-      />
-      <CaseStudyBanner />
-      <TestimonialCarousel />
-      <Slider />
-      <InlineBoxes
-        heading=" Why Choose Crescentic Digital for Magento Website Development?"
-        paragraph="
-Increase revenue with our custom Magento website development designed to enhance functionality, speed and user experience.
+      /> */}
+      <AiBanner
+        title="Magento Development Services for Enterprise Commerce"
+        description={<>
+          When your store has complex catalogs, business buyers, or tools that need to share data, standard features may not fit the way you work. Crescentic provides <strong>Magento development services</strong> for teams that need custom features, B2B workflows, system links, and ongoing updates to Magento or Adobe Commerce.
+          <br />
+          <br />
+          First, bring us a real store challenge. Next, we will review your workflow and learn what your team needs. Then, we will suggest a clear next step.
+        </>}
+        ctaText1="Book a Magento consultation"
+        ctaLink1="/contact#contact-section"
+        ctaText2="View our Magento case studies"
+        ctaLink2="/case-studies"
+        imageSrc=""
+        industry=""
+        imgWidth={1060}
+        imgHeight={792}
+        subtitle="Magento Development Services"
+        subtitleStyle="bg-orange-500 text-white px-4 py-1 inline-block mb-4 rounded-full"
+        btn1Variant="orange"
+        btn2Variant="underline"
+        backgroundImage="/imgs/services/magento/magento-banner.webp"
+        bgCover
+        bgPosition="right center"
+        bgOverlay
 
-"
-        boxes={[
+      />
+      <WhyCustom
+        trustText={""}
+        heading=""
+        paragraph={""}
+        cards={[
+        ]}
+        badges={[
+          { icon: "/imgs/services/magento/badge-magento.webp", label: "Magento and Adobe Commerce" },
+          { icon: "/imgs/services/magento/badge-magento-customer.webp", label: "B2B commerce experience" },
+          { icon: "/imgs/services/magento/badge-magento-code.webp", label: "Custom development" },
+          { icon: "/imgs/services/magento/badge-magento-long.webp", label: "Long-Term partnership" },
+        ]}
+
+      />
+      <SplitText
+        heading="Make complex commerce workflows easier to manage"
+        paragraphs={[
+          "A B2B buyer may need account approval, custom pricing, and a fast way to place a large order. In addition, your team may need stock, products, and orders to stay in sync across Magento and your other tools.",
+          "Therefore, we build around those exact needs. First, we map out how your process works today. After that, we show which Magento features, custom tools, or system links can make it run better.",
+        ]}
+        backgroundColor="bg-[#fff]"
+      />
+      <ServicesGrid
+        heading="Magento and Adobe Commerce development services"
+        paragraph=""
+        services={[
           {
-            image: "/imgs/circle/circle-icon-13.png",
-            title: "Certified Magento Developers",
-            description:
-              "Our certified experts deliver top-tier Magento Development Services built for scalability, performance and flexibility. From planning to launch, we ensure your store meets modern standards and exceeds your business expectations.",
+            icon: "/imgs/services/magento/svc-custom-development.webp",
+            title: "Custom Magento development",
+            text: "First, we build custom features for tasks your current store cannot handle. For example, this can include buyer accounts, catalog rules, checkout steps, admin tools, and other store-specific features.",
           },
           {
-            image: "/imgs/circle/circle-icon-14.png",
-            title: "U.S.-Based & Offshore Support",
-            description:
-              "Need 24/7 support without compromising quality? Our Magento custom development team combines offshore efficiency with U.S.-based communication to deliver flexible, cost-effective service that never sacrifices performance or reliability.",
-            reverse: true,
+            icon: "/imgs/services/magento/svc-b2b-ecommerce.webp",
+            title: "Magento B2B ecommerce development",
+            text: (
+              <>
+                Next, we build B2B buying flows around buyer groups, custom pricing, catalogs, account approval, and bulk orders. In addition, you can see our{" "}
+                <Link href="/services/b2b-ecommerce-development" className="underline underline-offset-2 hover:text-orange-600">
+                  B2B ecommerce development services
+                </Link>{" "}
+                to learn more about the workflows we support.
+              </>
+            ),
           },
           {
-            image: "/imgs/circle/circle-icon-15.png",
-            title: "24/7 Dedicated Project Manager",
-            description:
-              "Every project includes a dedicated manager who monitors timelines, resolves issues and keeps communication seamless. It’s how we deliver smooth, professional Magento upgrade experiences without missed milestones or surprises.",
+            icon: "/imgs/services/magento/svc-erp-integrations.webp",
+            title: "ERP and system integrations",
+            text: "Also, we link Magento with the tools you use to track products, buyers, stock, and orders. Before any code is written, we map out your data and workflows so the sync fits your daily work.",
           },
           {
-            image: "/imgs/circle/circle-icon-16.png",
-            title: "100% Custom Development",
-            description:
-              "We never use templates. As experts in Magento theme design, we craft custom-built storefronts that reflect your brand and elevate user experience while aligning perfectly with your goals and audience.",
-            reverse: true,
+            icon: "/imgs/services/magento/svc-upgrades-extensions.webp",
+            title: "Magento upgrades and extensions",
+            text: "Meanwhile, we check your current Magento version, custom code, and add-ons before planning an upgrade or new feature. As a result, you will know the scope, risks, and testing needs before work starts.",
+          },
+          {
+            icon: "/imgs/services/magento/svc-performance-support.webp",
+            title: "Performance, maintenance, and support",
+            text: "Finally, we find what slows your site down, fix bugs, and plan new updates. Then, we rank the work based on its root cause and what your store needs most.",
           },
         ]}
       />
-      <GalaxySection />
-      <OrangeBar />
+      <SplitCaseStudies
+        heading="Magento B2B work: AveneDerm and RF Salon"
+        studies={[
+          {
+            image: "/imgs/case-study/avenederm-magento-card.webp",
+            imageAlt: "AveneDerm Magento B2B store homepage on a laptop",
+            title: "AveneDerm · Magento B2B platform",
+            text: "AveneDerm needed a store for skin doctors, pharmacies, and clinics. As a result, Crescentic built a custom Magento B2B site with buyer group pricing, account approval, stock updates, and bulk ordering.",
+            buttonText: "See How We Built It",
+            link: "/case-studies/avenederm",
+          },
+          {
+            image: "/imgs/case-study/rfsalon-magento-card.webp",
+            imageAlt: "RF Salon Magento B2B store homepage on a laptop",
+            title: "RF Salon · Magento B2B ordering",
+            text: "Similarly, RF Salon needed a better way for salon pros and trade buyers to order in bulk. Because its store now has custom B2B flows, it supports buyer-specific pricing, business account approval, bulk orders, and fast reorders.",
+            buttonText: "Read the RF Salon case study",
+            link: "/case-studies/rfsalon",
+          },
+        ]}
+      />
+
+
+
+      <StepsTimeline
+        heading="A clear path from requirements to release"
+        steps={[
+          {
+            title: "",
+            text: "First, walk through a real workflow so we see how a buyer places an order or how your team runs a store task today.",
+          },
+          {
+            title: "",
+            text: "Next, agree on the scope so we can spot what Magento can do out of the box and where custom work is needed.",
+          },
+          {
+            title: "",
+            text: "Then, build and test to the agreed plan across the storefront, admin, and system workflows.",
+          },
+          {
+            title: "",
+            text: "Finally, plan the release with your team and map out any follow-up updates.",
+          },
+        ]}
+      />
+      <CtaGradientVertical
+        heading="Is Magento development services right for your team?"
+        paragraphs={[
+          <>We partner with established retailers, enterprise teams, and B2B brands that need <strong>Magento development services</strong> for complex catalogs, custom pricing, buyer workflows, system links, or ongoing site updates.
+          </>,
+          <>Although a custom build takes planning, you can also review our{" "}
+            <Link href="/services/b2b-ecommerce-development">B2B ecommerce development service</Link>{" "}
+            if you are weighing a larger B2B build.</>,
+        ]}
+        buttonText="Book a Magento consultation"
+        buttonLink="/contact#contact-section"
+      />
       <FaqSection
-        heading="FAQS"
+        heading="Magento development services questions"
+        icon="plus"
         faqs={[
           {
-            question:
-              "What Sets Crescentic Digital Apart in Magento Website Development?",
+            question: "Can you extend our existing Magento store?",
             answer:
-              "With eight years of proven expertise, our Magento Development Services deliver tailored, scalable solutions built from scratch by Certified Magento Developers to match your goals, boost growth, and ensure lasting success.",
+              "Yes, because we review your current setup first. Consequently, that review helps us spot where custom features, system links, or code updates can help your team work faster.",
           },
           {
-            question:
-              "How Will You Boost My Magento Store’s Speed and Performance?",
+            question: "Can Magento support B2B ordering?",
             answer:
-              "We use advanced Magento speed optimization techniques like caching, lazy loading, and CDN integration to enhance performance, reduce load times, improve UX, and help your store convert faster across all devices.",
+              "Yes, because Magento stores can be set up and extended for business accounts, custom pricing, and bulk orders. However, the best setup depends on your buyer rules and current site.",
           },
           {
-            question:
-              "Can Crescentic Digital Design a Theme That Fits My Brand Perfectly?",
+            question: "Can you connect Magento with our ERP?",
             answer:
-              "Yes. Our Magento theme design service delivers stunning, responsive storefronts that reflect your brand, improve usability, and create a visually cohesive shopping experience that performs seamlessly on desktops, tablets, and mobiles.",
+              "Yes. First, we check the systems and data involved. Then, we map out a clean sync plan for your products, stock, buyers, and orders.",
           },
           {
-            question:
-              "Can You Handle Third-Party Magento Integration for My Store?",
+            question: "How much does a Magento development project cost?",
             answer:
-              "Absolutely. Our Magento Development Services offer seamless integration solutions that connect your store with CRMs, ERPs, payment gateways, and analytics tools to automate operations, sync data, and streamline your entire customer journey.",
-          },
-          {
-            question: " How Do You Keep My Magento Website Safe from Threats?",
-            answer:
-              "We apply robust Magento security practices including encryption, firewalls, PCI compliance, and two-factor authentication to defend against threats, safeguard customer data, and maintain your store’s credibility, performance, and business continuity.",
+              "The cost depends on your scope, current store setup, system links, and testing needs. For example, a store with complex ERP sync needs more testing than a single feature build. Moreover, you can share a project brief or one real workflow, and our Magento development services team will show you what goes into an estimate.",
           },
         ]}
       />
-      <BlogCards />
+      <CtaGradient
+        heading="Book a Magento consultation"
+        paragraph="Tell us what your team wants to improve, such as a B2B order flow, a system link, a site upgrade, or a technical issue. Consequently, our Magento development services team will review the details and recommend a practical next step."
+        buttonText="Book your Magento consultation"
+        buttonLink="/contact#contact-section"
+      />
       <Contactsec />
     </>
   );
