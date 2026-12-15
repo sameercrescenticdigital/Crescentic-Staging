@@ -206,6 +206,15 @@ const nextConfig = withBundleAnalyzer({
         ["/services/figma-prototyping-services", "/services/figma-prototyping-service"],
         ["/services/machine-learning-development-services", "/services/machine-learning-development-service"],
         ["/services/mobile-ui-ux-design-services", "/services/mobile-ui-ux-design-service"],
+        // Removed posts with no matching page: send to the home page
+        ["/blog/tag/best-ecommerce-platform-for-clothing-sites", "/"],
+        ["/blog/best-ecommerce-platforms-for-small-businesses", "/"],
+        ["/blog/wix-vs-wordpress-key-differences-every-business-should-know", "/"],
+        ["/blog/transform-online-presence-ecommerce-web-design-agency", "/"],
+        ["/blog/6-financial-moves-to-reach-a-new-standard-for-ecommerce-platform", "/"],
+        ["/blog/best-time-to-start-ecommerce-business", "/"],
+        ["/blog/b2b-vs-b2c-marketing", "/"],
+        ["/blog/magento-2-4-features-and-benefits-explained", "/"],
       ].map(([source, destination]) => ({ source, destination, permanent: true })),
       {
         source: "/:path*",
