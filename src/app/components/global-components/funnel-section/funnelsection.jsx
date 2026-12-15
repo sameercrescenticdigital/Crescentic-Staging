@@ -30,7 +30,7 @@ const FunnelSection = ({
   const widthAt = (i) => 100 - (50 * i) / count;
 
   return (
-    <section className="bg-white py-12 md:py-16">
+    <section className="bg-white py-8 md:py-10">
       <div className="max-w-7xl mx-auto px-4 flex flex-col lg:flex-row lg:items-center gap-10 lg:gap-16">
         {/* Text */}
         <div className="w-full lg:w-[60%]" data-aos="fade-right">

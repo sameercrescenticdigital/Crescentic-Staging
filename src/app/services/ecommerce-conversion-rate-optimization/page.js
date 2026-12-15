@@ -51,7 +51,7 @@ export default function EcommerceCRO() {
                 industry=""
                 imgWidth={1060}
                 imgHeight={792}
-                subtitle="Magento Development Services"
+                subtitle=""
                 subtitleStyle="bg-orange-500 text-white px-4 py-1 inline-block mb-4 rounded-full"
                 btn1Variant="orange"
                 btn2Variant="underline"
@@ -68,10 +68,10 @@ export default function EcommerceCRO() {
                 cards={[
                 ]}
                 badges={[
-                    { icon: "/imgs/services/ecommerce-cro/badge-cro-product-page.webp", label: "Magento and Adobe Commerce" },
-                    { icon: "/imgs/services/ecommerce-cro/badge-cro-ux.webp", label: "B2B commerce experience" },
-                    { icon: "/imgs/services/ecommerce-cro/badge-cro-testing.webp", label: "Custom development" },
-                    { icon: "/imgs/services/ecommerce-cro/badge-cro-reviews-data.webp", label: "Long-Term partnership" },
+                    { icon: "/imgs/services/ecommerce-cro/badge-cro-reviews-data.webp", label: "Data-led store reviews" },
+                    { icon: "/imgs/services/ecommerce-cro/badge-cro-product-page.webp", label: "Product page improvements" },
+                    { icon: "/imgs/services/ecommerce-cro/badge-cro-ux.webp", label: "Checkout and mobile UX" },
+                    { icon: "/imgs/services/ecommerce-cro/badge-cro-testing.webp", label: "Testing when data support its" },
                 ]}
 
             />

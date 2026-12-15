@@ -79,7 +79,7 @@ export default function EcommerceIntegration() {
                 paragraph=""
                 services={[
                     {
-                        icon: "/imgs/services/shopify-icons/custom-apps.webp",
+                        icon: "/imgs/services/ecommerce-integration/svc-custom-apps.webp",
                         title: "Custom ecommerce apps and workflow tools",
                         paragraphs: [
                             "However, some business needs are too specific for an existing app. For example, your team may need a custom inventory tool or order workflow.",
@@ -87,7 +87,7 @@ export default function EcommerceIntegration() {
                         ],
                     },
                     {
-                        icon: "/imgs/services/shopify-icons/b2b-erp-sync.webp",
+                        icon: "/imgs/services/ecommerce-integration/svc-erp-crm.webp",
                         title: "Ecommerce ERP and CRM integration",
                         paragraphs: [
                             "We connect ecommerce stores with ERP and CRM systems. We can also link tools that manage products, customers, orders, and other daily tasks.",
@@ -95,7 +95,7 @@ export default function EcommerceIntegration() {
                         ],
                     },
                     {
-                        icon: "/imgs/services/shopify-icons/integrations.webp",
+                        icon: "/imgs/services/ecommerce-integration/svc-api.webp",
                         title: "Ecommerce API integration",
                         paragraphs: [
                             "A ready made connector may not cover every need. In that case, we can use APIs, webhooks, or custom middleware to connect your store with another system.",
@@ -103,7 +103,7 @@ export default function EcommerceIntegration() {
                         ],
                     },
                     {
-                        icon: "/imgs/services/shopify-icons/manual-work.webp",
+                        icon: "/imgs/services/ecommerce-integration/svc-workflow-automation.webp",
                         title: "Ecommerce workflow automation",
                         paragraphs: [
                             "Does your team repeat the same steps to route orders or update stock? We can review those tasks and see if they can be automated.",
@@ -111,14 +111,14 @@ export default function EcommerceIntegration() {
                         ],
                     },
                     {
-                        icon: "/imgs/services/shopify-icons/support.webp",
+                        icon: "/imgs/services/ecommerce-integration/svc-improve-existing.webp",
                         title: "Improve an existing app or integration",
                         paragraphs: [
                             "In some cases, your app may need a new feature, a fix, or an update to match your workflow. First, our team reviews the current setup. After that, we identify the issue and suggest the next step.",
                         ],
                     },
                     {
-                        icon: "/imgs/services/shopify-icons/b2b-and-retail.webp",
+                        icon: "/imgs/services/ecommerce-integration/svc-platforms.webp",
                         title: "Ecommerce platforms we work with",
                         paragraphs: [
                             <>We build apps and integrations for{" "}
@@ -188,7 +188,7 @@ export default function EcommerceIntegration() {
             <WhoWeWorkWith
                 dark
                 fullWidth
-                heading="Who needs ecommerce integration services?"
+                heading="Who Needs Ecommerce Integration Services?"
                 paragraph="This service can help ecommerce teams that need to connect systems or improve a store task."
                 listIntro="For example, it may be a fit when:"
                 items={[
@@ -201,7 +201,7 @@ export default function EcommerceIntegration() {
             />
 
             <FaqSection
-                heading="Ecommerce integration services questions"
+                heading="Ecommerce Integration Services Questions"
                 icon="plus"
                 faqs={[
                     {
@@ -240,9 +240,9 @@ export default function EcommerceIntegration() {
             />
             <CtaGradient
                 centered
-                heading="Tell us what your ecommerce store needs to do"
+                heading="Tell Us What Your Ecommerce Store Needs To Do"
                 paragraph="Tell us which task you want to improve, which systems are involved, and where your team loses time. After that, we’ll review the details and suggest a practical next step."
-                buttonText="Discuss your ecommerce project"
+                buttonText="Discuss Your Ecommerce Project"
                 buttonLink="/contact#contact-section"
                 gradient="linear-gradient(42.15deg, #FF7200 -25.58%, #000000 34.89%, #FF7200 152.76%, #000000 348.92%)"
             />

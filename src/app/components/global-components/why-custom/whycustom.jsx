@@ -64,9 +64,9 @@ const WhyCustom = ({
               <Image
                 src={badge.icon}
                 alt={`${badge.label} icon`}
-                width={30}
-                height={30}
-                className="w-[30px] h-[30px] object-contain"
+                width={34}
+                height={34}
+                className="w-[30px] h-[34px] object-contain"
               />
               <span>{badge.label}</span>
             </div>

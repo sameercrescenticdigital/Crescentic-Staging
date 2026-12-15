@@ -74,18 +74,18 @@ const ServicesGrid = ({
               return (
                 <div
                   key={service.title}
-                  className="bg-[#fff6ef] border border-[#e6cfbc] rounded-lg p-5 md:p-6 hover:border-orange-600 hover:shadow-md transition duration-300"
+                  className=" border border-[#e6cfbc] rounded-lg p-5 md:p-6 hover:border-orange-600 hover:shadow-md transition duration-300"
                   data-aos="fade-up"
                   data-aos-delay={(idx % 2) * 100}
                 >
                   {service.icon && (
-                    <div className="flex items-center justify-center w-12 h-12 rounded-lg bg-[#fdeee2] mb-4">
+                    <div className="flex items-center justify-center w-12 h-12 rounded-lg bg-[#FFF9F5] mb-4">
                       <Image
                         src={service.icon}
                         alt={`${service.title} icon`}
-                        width={32}
-                        height={32}
-                        className="w-8 h-8 object-contain"
+                        width={38}
+                        height={38}
+                        className="w-9 h-9 object-contain"
                       />
                     </div>
                   )}
@@ -110,7 +110,7 @@ const ServicesGrid = ({
     <section className="bg-[#fdeee2] py-16">
       <div className="max-w-[1320px] mx-auto px-4">
         <div className="text-center mb-10" data-aos="fade-up">
-          <h2 className="text-3xl md:text-[40px] font-bold text-black mb-4">
+          <h2 className="text-3xl md:text-[40px] font-bold text-black mb-4 max-w-[1000px] mx-auto md:leading-[2.7rem]">
             {heading}
           </h2>
           <p className="text-lg text-black max-w-3xl mx-auto">{paragraph}</p>
