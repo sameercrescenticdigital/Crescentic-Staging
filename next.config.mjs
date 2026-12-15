@@ -181,6 +181,32 @@ const nextConfig = withBundleAnalyzer({
         destination: "/blog/why-choose-magento-for-your-e-commerce-store",
         permanent: true,
       },
+      // Old URLs still reported as 404 in Ahrefs (Dec 2026): send each to
+      // the live page that replaced it.
+      {
+        // Posts used to live under /blogs/; they are now under /blog/
+        source: "/blogs/:slug",
+        destination: "/blog/:slug",
+        permanent: true,
+      },
+      ...[
+        ["/about-us", "/about"],
+        ["/contact-us", "/contact"],
+        ["/portfolio", "/case-studies"],
+        ["/wordpress-development", "/services/wordpress-development"],
+        ["/shopware-development", "/services/shopware-development"],
+        ["/magento-services", "/services/magento-development"],
+        ["/mobile-app-development", "/services/android-app-development"],
+        ["/app-development", "/services/android-app-development"],
+        ["/services/ai-agent-development", "/services/ai-agent-development-service"],
+        ["/services/ai-consulting-and-assessment", "/services/ai-consulting-and-assessment-service"],
+        ["/services/custom-web-design", "/services/custom-web-design-service"],
+        ["/services/b2c-ecommerce-development", "/services/b2c-development"],
+        ["/services/custom-ecommerce-design-services", "/services/custom-ecommerce-design-service"],
+        ["/services/figma-prototyping-services", "/services/figma-prototyping-service"],
+        ["/services/machine-learning-development-services", "/services/machine-learning-development-service"],
+        ["/services/mobile-ui-ux-design-services", "/services/mobile-ui-ux-design-service"],
+      ].map(([source, destination]) => ({ source, destination, permanent: true })),
       {
         source: "/:path*",
         has: [
