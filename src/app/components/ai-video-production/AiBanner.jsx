@@ -55,9 +55,9 @@ const AiBanner = ({
         bgCover
           ? undefined
           : {
-              backgroundImage: `url('${backgroundImage}')`,
-              ...(bgPosition ? { backgroundPosition: bgPosition } : {}),
-            }
+            backgroundImage: `url('${backgroundImage}')`,
+            ...(bgPosition ? { backgroundPosition: bgPosition } : {}),
+          }
       }
     >
       {bgCover && (
@@ -82,9 +82,15 @@ const AiBanner = ({
         <div className="flex flex-col-reverse sm:flex-col lg:flex-row items-center justify-between gap-8">
           {/* Left Text Section */}
           <div className="lg:w-2/4 w-full" data-aos="fade-right">
-            <h6 className={`uppercase text-white tracking-wide mb-2  md:text-lg ${subtitleStyle}`}>
-              {subtitle}
-            </h6>
+            {
+              subtitle && (
+                <h6 className={`uppercase text-white tracking-wide mb-2  md:text-lg ${subtitleStyle}`}>
+                  {subtitle}
+                </h6>
+
+              )
+            }
+
             <h1 className="text-4xl lg:text-5xl font-bold mb-3">{title}</h1>
             <p className="mt-2 text-lg font-semibold">{industry}</p>
             {platform ? (
@@ -143,22 +149,22 @@ const AiBanner = ({
 
           {/* Right Image Section (skipped when no imageSrc is given) */}
           {imageSrc && (
-          <div
-            className="lg:w-2/4 w-full text-center lg:text-center"
-            data-aos="fade-left"
-          >
-            
-            <Image
-              src={imageSrc}
-              width={imgWidth}
-              height={imgHeight}
-              className="rounded object-cover inline-block"
-              alt={`${title} Hero Image`}
-              // Hero image at the top of the page: load it right away
-              // instead of lazily (it is usually the largest thing on screen).
-              priority
-            />
-          </div>
+            <div
+              className="lg:w-2/4 w-full text-center lg:text-center"
+              data-aos="fade-left"
+            >
+
+              <Image
+                src={imageSrc}
+                width={imgWidth}
+                height={imgHeight}
+                className="rounded object-cover inline-block"
+                alt={`${title} Hero Image`}
+                // Hero image at the top of the page: load it right away
+                // instead of lazily (it is usually the largest thing on screen).
+                priority
+              />
+            </div>
           )}
         </div>
       </div>

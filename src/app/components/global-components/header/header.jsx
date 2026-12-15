@@ -89,8 +89,8 @@ const Header = () => {
     <header className="w-full fixed top-0 z-50">
       <nav
         className={`transition-all duration-700 ease-in-out ${scrolled
-            ? "bg-black/60 backdrop-blur-[20px] px-4 py-4 mt-2 max-w-6xl"
-            : "bg-transparent px-6 py-4 mt-2 max-w-full"
+          ? "bg-black/60 backdrop-blur-[20px] px-4 py-4 mt-2 max-w-6xl"
+          : "bg-transparent px-6 py-4 mt-2 max-w-full"
           } mx-auto rounded-[100px] flex items-center justify-between`}
       >
         {/* Logo */}
@@ -226,8 +226,8 @@ const Header = () => {
                                 key={path}
                                 href={path}
                                 className={`block py-1 text-md  ${pathname === path
-                                    ? "text-orange-600 font-semibold"
-                                    : "text-gray-900 hover:text-orange-600"
+                                  ? "text-orange-600 font-semibold"
+                                  : "text-gray-900 hover:text-orange-600"
                                   }`}
                               >
                                 {label}
@@ -264,8 +264,8 @@ const Header = () => {
                                 key={path}
                                 href={path}
                                 className={`block py-1 text-md ${pathname === path
-                                    ? "text-orange-600 font-semibold"
-                                    : "text-gray-900 hover:text-orange-600"
+                                  ? "text-orange-600 font-semibold"
+                                  : "text-gray-900 hover:text-orange-600"
                                   }`}
                               >
                                 {label}
@@ -302,8 +302,8 @@ const Header = () => {
                                 key={path}
                                 href={path}
                                 className={`block py-1 text-md ${pathname === path
-                                    ? "text-orange-600 font-semibold"
-                                    : "text-gray-900 hover:text-orange-600"
+                                  ? "text-orange-600 font-semibold"
+                                  : "text-gray-900 hover:text-orange-600"
                                   }`}
                               >
                                 {label}
@@ -346,9 +346,17 @@ const Header = () => {
                               label: "AI & ML Solutions",
                               path: "/services/ai-and-ml-solutions",
                             },
-                               {
+                            {
                               label: "Shopify B2B Development",
                               path: "/services/shopify-b2b-development",
+                            },
+                            {
+                              label: "Ecommerce Conversion Optimization",
+                              path: "/services/ecommerce-conversion-rate-optimization",
+                            },
+                            {
+                              label: "Ecommerce Integration Services",
+                              path: "/services/ecommerce-integration-services",
                             },
                           ].map(({ label, path }) => (
                             <li key={path} className="custom-animate-link-h">
@@ -356,8 +364,8 @@ const Header = () => {
                                 key={path}
                                 href={path}
                                 className={`block py-1 text-md  ${pathname === path
-                                    ? "text-orange-600 font-semibold"
-                                    : "text-gray-900 hover:text-orange-600"
+                                  ? "text-orange-600 font-semibold"
+                                  : "text-gray-900 hover:text-orange-600"
                                   }`}
                               >
                                 {label}
@@ -411,8 +419,8 @@ const Header = () => {
                                 key={path}
                                 href={path}
                                 className={`block py-1 text-md ${pathname === path
-                                    ? "text-orange-600 font-semibold"
-                                    : "text-gray-900 hover:text-orange-600"
+                                  ? "text-orange-600 font-semibold"
+                                  : "text-gray-900 hover:text-orange-600"
                                   }`}
                               >
                                 {label}
@@ -464,8 +472,8 @@ const Header = () => {
                                 key={path}
                                 href={path}
                                 className={`block py-1 text-md ${pathname === path
-                                    ? "text-orange-600 font-semibold"
-                                    : "text-gray-900 hover:text-orange-600"
+                                  ? "text-orange-600 font-semibold"
+                                  : "text-gray-900 hover:text-orange-600"
                                   }`}
                               >
                                 {label}
@@ -490,8 +498,8 @@ const Header = () => {
                                 key={path}
                                 href={path}
                                 className={`block py-1 text-md ${pathname === path
-                                    ? "text-orange-600 font-semibold"
-                                    : "text-gray-900 hover:text-orange-600"
+                                  ? "text-orange-600 font-semibold"
+                                  : "text-gray-900 hover:text-orange-600"
                                   }`}
                               >
                                 {label}
@@ -920,6 +928,24 @@ const Header = () => {
                               onClick={() => setIsMenuOpen(false)}
                             >
                               Shopify B2B Development
+                            </Link>
+                          </li>
+
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/services/ecommerce-conversion-rate-optimization"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              Ecommerce Conversion Optimization
+                            </Link>
+                          </li>
+
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/services/ecommerce-integration-services"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              Ecommerce Integration Services
                             </Link>
                           </li>
                         </ul>

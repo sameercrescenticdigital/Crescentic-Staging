@@ -21,21 +21,10 @@ export const metadata = {
 };
 
 import React from "react";
-import ServicesBanner from "@/app/components/global-components/services-banner/servicesbanner";
-import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
-import InlineBoxes from "@/app/components/global-components/inline-boxes/inlineboxes";
-import Slider from "@/app/components/global-components/white-slider/slider1";
 import FaqSection from "@/app/components/global-components/Q-A/faq";
-import OrangeBar from "@/app/components/global-components/counter/Orangebar";
-import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
-import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
-import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
-import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 import AiBanner from "@/app/components/ai-video-production/AiBanner";
 import SplitText from "@/app/components/global-components/split-text/splittext";
-import WhatWeBuild from "@/app/components/global-components/what-we-build/whatwebuild";
-import FeaturedCaseStudies from "@/app/components/global-components/featured-case-studies/featuredcasestudies";
 import StepsTimeline from "@/app/components/global-components/steps-timeline/stepstimeline";
 import CtaGradient from "@/app/components/global-components/cta-gradient/ctagradient";
 import Link from "next/link";

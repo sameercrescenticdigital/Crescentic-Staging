@@ -71,7 +71,7 @@ const allCaseStudies = [
   },
   {
     title: "ThreadMug",
-    img: "/imgs/case-study/thread_mug_cs_slidder.png",
+    img: "/imgs/case-study/thread_mug_cs_slidder.webp",
     link: "/case-studies/threadmug",
     date: "2026-09-22",
   },

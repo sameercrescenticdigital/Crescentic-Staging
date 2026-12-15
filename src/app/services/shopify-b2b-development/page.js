@@ -15,22 +15,9 @@ export const metadata = {
 };
 
 import React from "react";
-import ServicesBanner from "@/app/components/global-components/services-banner/servicesbanner";
-import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
-import InlineBoxes from "@/app/components/global-components/inline-boxes/inlineboxes";
-import Slider from "@/app/components/global-components/white-slider/slider1";
 import FaqSection from "@/app/components/global-components/Q-A/faq";
-import OrangeBar from "@/app/components/global-components/counter/Orangebar";
-import CaseStudyBanner from "@/app/components/case-study-sec/casestudy";
-import TestimonialCarousel from "@/app/components/global-components/testimonial-slider/Testimonialcarousel";
-import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
-import GalaxySection from "@/app/components/global-components/galaxy-section/galaxysection";
 import AiBanner from "@/app/components/ai-video-production/AiBanner";
-import WhyCustom from "@/app/components/global-components/why-custom/whycustom";
-import ServicesGrid from "@/app/components/global-components/services-grid/servicesgrid";
-import ProcessSection from "@/app/components/global-components/process-section/processsection";
-import WhoWeWorkWith from "@/app/components/global-components/who-we-work-with/whoweworkwith";
 import CtaGradient from "@/app/components/global-components/cta-gradient/ctagradient";
 import WhatWeBuild from "@/app/components/global-components/what-we-build/whatwebuild";
 import SplitText from "@/app/components/global-components/split-text/splittext";
@@ -41,16 +28,7 @@ import Link from "next/link";
 export default function ShopifyDevelopmentB2B() {
     return (
         <>
-            {/* <ServicesBanner
-        bgImage="/imgs/services/services-main.avif"
-        heading=" Grow Your Brand With Shopify Development Services"
-        paragraph="Our Shopify Development Services are built to transform your online store into a high-converting digital shopping experience."
-        buttonText="Request a Custom Quote"
-        buttonLink="/contact#contact-section"
-        imageSrc="/imgs/services/title-1-1.png"
-        imageAlt="Custom Contact"
-        reverse={true}
-      /> */}
+   
             <AiBanner
                 title="Shopify B2B & Wholesale Development"
                 description={"When a buyer needs 12 more cases, can they order on their own? Crescentic Digital builds Shopify B2B stores so buyers can log in, see their own prices, buy by the case, and reorder fast."}

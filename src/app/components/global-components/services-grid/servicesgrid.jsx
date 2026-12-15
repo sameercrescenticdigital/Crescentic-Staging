@@ -50,7 +50,62 @@ const ServicesGrid = ({
   heading = "Shopify Development Services",
   paragraph = "From a focused improvement to a larger build, we develop Shopify solutions around your requirements, existing systems, and plans for the store.",
   services = defaultServices,
+  // Optional. "stacked" = 2 columns, icon on top of each card, and a card
+  // can have several paragraphs via `paragraphs: [...]` (text or JSX).
+  // Left out, the grid looks exactly as before.
+  variant = "",
 }) => {
+  if (variant === "stacked") {
+    return (
+      <section className="bg-[#fdeee2] py-16">
+        <div className="max-w-[1100px] mx-auto px-4">
+          <div className="text-center mb-10" data-aos="fade-up">
+            <h2 className="text-3xl md:text-[40px] font-bold text-black max-w-3xl mx-auto leading-tight">
+              {heading}
+            </h2>
+            {paragraph && (
+              <p className="text-lg text-black max-w-3xl mx-auto mt-4">{paragraph}</p>
+            )}
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {services.map((service, idx) => {
+              const paras = service.paragraphs || (service.text ? [service.text] : []);
+              return (
+                <div
+                  key={service.title}
+                  className="bg-[#fff6ef] border border-[#e6cfbc] rounded-lg p-5 md:p-6 hover:border-orange-600 hover:shadow-md transition duration-300"
+                  data-aos="fade-up"
+                  data-aos-delay={(idx % 2) * 100}
+                >
+                  {service.icon && (
+                    <div className="flex items-center justify-center w-12 h-12 rounded-lg bg-[#fdeee2] mb-4">
+                      <Image
+                        src={service.icon}
+                        alt={`${service.title} icon`}
+                        width={32}
+                        height={32}
+                        className="w-8 h-8 object-contain"
+                      />
+                    </div>
+                  )}
+                  <h3 className="text-lg md:text-xl font-semibold text-black mb-2 leading-snug">
+                    {service.title}
+                  </h3>
+                  <div className="space-y-3 text-base leading-snug text-black [&_a]:underline [&_a]:underline-offset-2 [&_a:hover]:text-orange-600">
+                    {paras.map((para, pIdx) => (
+                      <p key={pIdx}>{para}</p>
+                    ))}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+    );
+  }
+
   return (
     <section className="bg-[#fdeee2] py-16">
       <div className="max-w-[1320px] mx-auto px-4">
