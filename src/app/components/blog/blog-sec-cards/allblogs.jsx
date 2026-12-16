@@ -7,6 +7,12 @@ import Link from "next/link";
 const BlogGridSection = () => {
   const blogs = [
     {
+      title:
+        "Building High Performance Websites Using Modern React Frameworks",
+      img: "/imgs/blogs/react-sites-blog.webp",
+      link: "/blog/building-high-performance-websites-using-modern-react-frameworks",
+    },
+    {
       title: "Will AI Replace SEO Content Writers in the Future?",
       img: "/imgs/blog/card-img0.png",
       link: "/blog/will-ai-replace-seo-content-writers-in-the-future",
@@ -714,7 +720,7 @@ const BlogGridSection = () => {
       img: "/imgs/blog/card-140.png",
       link: "/blog/database-optimization-techniques-for-high-traffic-web-applications",
     },
-     {
+    {
       title: "Design Systems in Modern UI/UX: Building Scalable Visual Consistency",
       img: "/imgs/blog/card-141.png",
       link: "/blog/design-systems-in-modern-uiux-building-scalable-visual-consistency",
@@ -780,16 +786,11 @@ const BlogGridSection = () => {
       link: "/blog/build-scalable-applications-using-cloud-based-software",
     },
     {
-      title:"What Are Low Code and No Code Platforms and How It Accelerates Digital Transformation",
+      title: "What Are Low Code and No Code Platforms and How It Accelerates Digital Transformation",
       img: "/imgs/blog/card-154.png",
       link: "/blog/what-are-low-code-and-no-code-platforms-and-how-it-accelerates-digital-transformation",
     },
-    //  {
-    //   title:
-    //     "Building High Performance Websites Using Modern React Frameworks",
-    //   img: "/imgs/blog/card-126.png",
-    //   link: "/blog/building-high-performance-websites-using-modern-react-frameworks",
-    // },
+
   ];
 
   return (
