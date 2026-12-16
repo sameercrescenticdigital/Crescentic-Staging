@@ -1,4 +1,6 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/android-app-development" },
   title: " Effective Android App Development Services for Growth",
   description:
     " Partner with our certified Android App Development Agency. We deliver secure, scalable apps with ongoing support to boost your business growth and success.",

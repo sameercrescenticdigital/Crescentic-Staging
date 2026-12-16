@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,6 +7,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/designing-for-dignity-why-ux-design-demands-respect-and-agency" },
   title: " Designing for Dignity: Why UX Design Demands Respect & Agency",
   description:
     "Explore how ethical and inclusive design by an agency creates digital experiences that respect users, build trust, and boost satisfaction and engagement.",

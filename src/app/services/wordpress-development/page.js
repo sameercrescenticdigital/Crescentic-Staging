@@ -1,4 +1,6 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/wordpress-development" },
   title: "Transform Your Website with WordPress Development Services",
   description:
     "Work with a certified WordPress agency you can trust. Our expert WordPress Services cover development, design, security, smooth migration and ongoing support.",

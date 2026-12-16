@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/aardvark-openai-agent-built-to-advance-security-research" },
   title: "Aardvark: OpenAI Agent Built to Advance Security Research",
   description:
     "Want to stay ahead of cyber threats? Discover how Aardvark is transforming cybersecurity research and providing security solutions for a safer digital future.",

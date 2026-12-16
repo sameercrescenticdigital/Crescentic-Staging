@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/adaptive-wordpress-design-building-for-every-screen-and-mind" },
   title: "Adaptive WordPress Design: Building for Every Screen And Mind",
   description:
     "Enhance digital experiences with adaptive web design and website performance, creating fast, accessible, and seamless interfaces for every user and device.",

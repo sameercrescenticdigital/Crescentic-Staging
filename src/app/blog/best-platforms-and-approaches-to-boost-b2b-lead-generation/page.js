@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/best-platforms-and-approaches-to-boost-b2b-lead-generation" },
   title: "Best Platforms & Approaches to Boost B2B Lead Generation",
   description:
     "Want more leads for your business? Discover top B2B Lead Generation platforms and custom marketing tips to reach the right audience and boost your results.",

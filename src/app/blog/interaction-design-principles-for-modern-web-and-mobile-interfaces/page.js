@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
@@ -7,6 +8,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/interaction-design-principles-for-modern-web-and-mobile-interfaces" },
   title: "Interaction Design Principles for Better User Experiences",
   description:
     "Apply Interaction Design Principles to create intuitive web and mobile interfaces with better usability, engagement, and accessibility.",

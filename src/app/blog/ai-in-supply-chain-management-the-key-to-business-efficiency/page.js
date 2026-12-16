@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/ai-in-supply-chain-management-the-key-to-business-efficiency" },
   title: "AI in Supply Chain Management: The Key to Business Efficiency",
   description:
     "Explore how ai in supply chain improves efficiency, streamlines inventory management and helps businesses grow with Crescentic Digital’s smart solutions.",

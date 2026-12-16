@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/how-generative-ai-is-optimizing-web-and-app-development" },
   title: "How Generative AI Is Optimizing Web and App Development",
   description:
     "Unlock the power of generative ai automation and code generation to revolutionize web and app development, accelerating workflows and improving efficiency.",

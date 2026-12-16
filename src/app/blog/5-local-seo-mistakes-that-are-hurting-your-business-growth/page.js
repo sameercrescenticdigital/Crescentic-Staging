@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/5-local-seo-mistakes-that-are-hurting-your-business-growth" },
   title: "5 Local SEO Mistakes That Are Hurting Your Business Growth",
   description:
     "Discover five common local SEO mistakes blocking growth. Optimize your Google Business Profile and mobile experience to attract more local customers.",

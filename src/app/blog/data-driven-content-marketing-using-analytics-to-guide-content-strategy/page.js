@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
@@ -7,6 +8,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/data-driven-content-marketing-using-analytics-to-guide-content-strategy" },
   title: "Data Driven Content Marketing Strategies for Growth",
   description:
     "Learn how Data driven content marketing uses analytics, search intent, keyword clustering, and ROI insights to improve content performance.",

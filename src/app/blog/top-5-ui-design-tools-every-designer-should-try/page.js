@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/top-5-ui-design-tools-every-designer-should-try" },
   title: "Top 5 UI Design Tools Every Designer Must Explore To Succeed",
   description:
     "Unlock creativity with Figma updates and Canva design. Discover simple yet powerful ways to design faster, collaborate better, and impress every client.",

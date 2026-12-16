@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/programmatic-campaign-tips-to-win-big-this-holiday-season" },
   title: "  Programmatic Campaign Tips to Win Big This Holiday Season",
   description:
     " Win big this festive season with Crescentic Digital’s holiday campaign expertise. Discover how tailored programmatic ad solutions boost sales and maximize ROI.",

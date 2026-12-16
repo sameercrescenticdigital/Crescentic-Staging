@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/meet-gemini-ai-discover-whats-new-and-better-than-before" },
   title: "Meet Gemini AI! Discover What’s New & Better Than Before",
   description:
     "Get to know Gemini and how it compares with Google Bard and Chat GPT 4. Learn what makes it better, easier to use, and perfect for your daily digital tasks.",

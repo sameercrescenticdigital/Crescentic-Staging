@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/the-role-of-ai-video-analysis-in-enhancing-marketing-strategies" },
   title: "The Role of AI Video Analysis in Enhancing Marketing Strategies",
   description:
     "Discover how AI is transforming video marketing trends, unlocking insights, driving personalized campaigns, and using smart analytics for future-ready brands.",

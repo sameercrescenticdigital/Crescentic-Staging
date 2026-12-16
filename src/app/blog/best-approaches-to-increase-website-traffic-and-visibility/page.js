@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/best-approaches-to-increase-website-traffic-and-visibility" },
   title: "Best Approaches to Increase Website Traffic and Visibility",
   description:
     "Explore effective ways to boost your online visibility using strategies like on page SEO techniques and link building to attract visitors and grow your brand.",

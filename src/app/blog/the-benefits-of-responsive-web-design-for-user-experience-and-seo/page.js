@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/the-benefits-of-responsive-web-design-for-user-experience-and-seo" },
   title: "Responsive Web Design for Better User Experience & SEO",
   description:
     "Learn how Responsive Web Design improves User Experience, boosts SEO, enhances Core Web Vitals, and delivers consistent performance across all devices.",

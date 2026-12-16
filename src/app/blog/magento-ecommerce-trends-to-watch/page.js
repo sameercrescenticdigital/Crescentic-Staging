@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import Image from "next/image";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/magento-ecommerce-trends-to-watch" },
   title: "Staying Ahead: Magento eCommerce Trends to Watch in 2026",
   description:
     "Explore 2026’s top Magento eCommerce trends like PWAs, headless commerce, and voice shopping. Learn how to future-proof your store with expert insights.",

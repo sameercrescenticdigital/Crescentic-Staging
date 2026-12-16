@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import Image from "next/image";
 import React from "react";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/magento-security-patches-eCommerce-owners-should-implement" },
   title: "Magento Security Patches eCommerce Owners Should Implement",
   description:
     "Protect your Adobe Magento store with key patches. Learn expert tips, real examples, and how a Magento developer keeps your site secure and running smoothly.",

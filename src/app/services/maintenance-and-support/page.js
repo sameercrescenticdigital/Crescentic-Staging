@@ -1,4 +1,6 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/maintenance-and-support" },
   title:
     "Maintenance and Support for Seamless Operations | Crescentic Digital",
   description:

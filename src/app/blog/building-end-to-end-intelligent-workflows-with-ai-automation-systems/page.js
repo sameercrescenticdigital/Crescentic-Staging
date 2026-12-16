@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
@@ -7,6 +8,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/building-end-to-end-intelligent-workflows-with-ai-automation-systems" },
   title: " AI Automation: Build Smarter End-to-End Workflows.",
   description:
     "  Learn how AI automation transforms workflows, boosts efficiency, and integrates with business systems for smarter, scalable, and self-running processes.",

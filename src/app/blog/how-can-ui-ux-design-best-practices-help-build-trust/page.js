@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,6 +7,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/how-can-ui-ux-design-best-practices-help-build-trust" },
   title: "How UI/UX Design Best Practices Build Trust with Your Audience",
   description:
     "Learn how ux/ui design boosts trust, engagement, and loyalty. Discover expert tips, insights, and examples from skilled ui ux designers for small businesses.",

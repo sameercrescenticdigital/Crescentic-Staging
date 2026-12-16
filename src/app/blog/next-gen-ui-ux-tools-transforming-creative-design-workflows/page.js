@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/next-gen-ui-ux-tools-transforming-creative-design-workflows" },
   title: "Next-Gen UI UX Tools Transforming Creative Design Workflows",
   description:
     "Discover how AI Design Tools and Prototyping Tools are transforming creativity, streamlining workflows, and redefining innovation in modern design projects.",

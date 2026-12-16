@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
@@ -5,6 +6,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/how-smart-automation-saves-hours-of-manual-work" },
   title: " How Smart Automation Saves Hours Of Manual Work",
   description:
     "Use workflow automation and email sequences to eliminate repetitive manual tasks while significantly increasing your business productivity and efficiency.",

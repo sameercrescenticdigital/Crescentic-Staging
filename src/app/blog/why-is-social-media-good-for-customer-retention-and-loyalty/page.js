@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import Image from "next/image";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/why-is-social-media-good-for-customer-retention-and-loyalty" },
   title: "Why Is Social Media Good for Customer Retention and Loyalty?",
   description:
     "Discover how social media boosts brand visibility, builds customer relationships and drives ongoing retention through engagement, loyalty programs, and UGC.",

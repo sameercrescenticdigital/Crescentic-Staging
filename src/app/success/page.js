@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Link from "next/link";
 import { CheckCircle2, Mail, Phone } from "lucide-react";
 
@@ -5,6 +6,7 @@ import { CheckCircle2, Mail, Phone } from "lucide-react";
 // Kept out of Google (noindex) and out of the sitemap: it is not a page
 // people should land on from search.
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/success" },
   title: "Thank You | Crescentic Digital",
   description:
     "Thank you for contacting Crescentic Digital. Our team will get back to you within 24 hours.",

@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/high-impact-ecommerce-return-policy-turning-returns-to-sales!" },
   title: "High-Impact Ecommerce Return Policy Turning Returns to Sales!",
   description:
     " Turn customer returns into growth by cutting the cost of returns, building trust, and creating smoother refund experiences that keep shoppers coming back now!",

@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/react-native-development-key-mistakes-every-dev-must-avoid" },
   title: "React Native Development: Key Mistakes Every Dev Must Avoid",
   description:
     " Avoid common mistakes like poor react state management and weak performance optimization. Learn smart fixes to build faster, smoother apps users truly enjoy. ",

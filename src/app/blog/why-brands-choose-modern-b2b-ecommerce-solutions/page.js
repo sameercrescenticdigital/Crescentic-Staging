@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/why-brands-choose-modern-b2b-ecommerce-solutions" },
   title: "Why Brands Are Adopting Modern B2B eCommerce Solutions ",
   description:
     "Unlock the power of modern B2B eCommerce to boost user experience and build customer loyalty, turning every interaction into lasting business success.",

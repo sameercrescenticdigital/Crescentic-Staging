@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/why-businesses-should-use-custom-web-development-instead-of-website-templates" },
   title: "Why Custom Development Beats Website Templates Today",
   description:
     " Discover why Website Templates limit growth and how custom web development improves scalability, security, performance, and integrations.",

@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
@@ -7,6 +8,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/design-systems-in-modern-uiux-building-scalable-visual-consistency" },
   title: "Scalable ui/ux Design Systems for Modern Products",
   description:
     " Build scalable ui/ux systems with design tokens, typography, reusable components, and consistent workflows for modern digital products.",

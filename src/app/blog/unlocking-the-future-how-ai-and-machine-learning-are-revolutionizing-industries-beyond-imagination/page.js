@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/unlocking-the-future-how-ai-and-machine-learning-are-revolutionizing-industries-beyond-imagination" },
   title: "How AI and Machine Learning Revolutionize Industries in 2026",
   description:
     "Explore how AI and machine learning  transforms healthcare, marketing, and more. Why it's essential-unlock the future with practical tips and real examples.",

@@ -1,4 +1,6 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/natural-language-processing" },
   title: " Analyze and Act with Natural Language Processing Services",
   description:
     "Transform your operations with natural language processing. Automate content, analyze emotions and create smarter experiences that drive growth and loyalty.",

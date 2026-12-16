@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/the-rise-of-multimodal-ai-seeing-and-hearing" },
   title: "The Rise Of Multimodal AI: Seeing And Hearing",
   description:
     "Explore how computer vision and data analytics are merging to create smarter systems that can finally see and hear us.",

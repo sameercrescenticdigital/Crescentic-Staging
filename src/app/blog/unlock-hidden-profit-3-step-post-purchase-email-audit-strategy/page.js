@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/unlock-hidden-profit-3-step-post-purchase-email-audit-strategy" },
   title: "Unlock Hidden Profit: 3-Step Post Purchase Email Audit Strategy",
   description:
     " Ready to increase your sales? Use this email marketing strategy to boost conversions. Discover how optimizing your list, timing, and content can drive results.",

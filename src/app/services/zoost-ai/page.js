@@ -1,4 +1,6 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/zoost-ai" },
   title: "Stop Losing, Start Converting with Zoost Assistant Services",
   description:
     "Boost conversions with Zoost AI services. Automate support, recover carts, and provide personalized product recommendations for a seamless shopping experience.",

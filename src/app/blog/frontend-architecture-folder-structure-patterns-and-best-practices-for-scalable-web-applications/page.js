@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/frontend-architecture-folder-structure-patterns-and-best-practices-for-scalable-web-applications" },
   title: "Web Applications: Scalable Frontend Architecture",
   description:
     " Learn how to build scalable Web Applications with modern frontend architecture, modular patterns, state management, and performance optimization.",

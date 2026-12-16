@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/top-reasons-to-choose-a-hybrid-b2b-and-b2c-ecommerce-platform" },
   title: "  Top Reasons to Choose a Hybrid B2B & B2C eCommerce Platform",
   description:
     " Explore how hybrid platforms transform B2C eCommerce platforms by improving customer experiences and enabling centralized management for sustainable growth.",

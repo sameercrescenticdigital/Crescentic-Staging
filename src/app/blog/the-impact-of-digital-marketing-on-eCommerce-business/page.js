@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import Image from "next/image";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/the-impact-of-digital-marketing-on-eCommerce-business" },
   title: "The Impact of Digital Marketing on eCommerce Business",
   description:
     "Explore how digital marketing services grow companies, covering types of digital marketing, B2B and B2C strategies and tools like SEO, content and social media.",

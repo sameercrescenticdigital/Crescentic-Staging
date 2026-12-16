@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/conversion-copywriting-fixing-checkout-microcopy-to-boost-sales" },
   title: " Conversion Copywriting: Fixing Checkout Microcopy to Boost Sales",
   description:
     " Stop last-second drop-offs with Crescentic Digital using trust signals and clear call to action buttons that build confidence and help shoppers finish checkout.",

@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/search-engine-marketing-a-complete-guide-for-businesses" },
   title: "Search Engine Marketing: A Complete Guide for Businesses",
   description:
     "Boost visibility with paid search and PPC campaigns that drive targeted traffic and measurable growth for your business.",

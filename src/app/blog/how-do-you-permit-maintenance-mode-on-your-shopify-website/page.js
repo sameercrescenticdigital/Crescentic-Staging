@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import Image from "next/image";
 import React from "react";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/how-do-you-permit-maintenance-mode-on-your-shopify-website" },
   title: "How Do You Permit Maintenance Mode on Your Website?",
   description:
     "Learn how to activate maintenance mode on your Shopify website safely. Discover the ways to customize, secure and manage your online store while updating.",

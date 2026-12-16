@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/the-what-why-and-how-of-seo-vs-sem-for-your-brand" },
   title: "The What, Why, & How of SEO vs SEM for Your Brand",
   description:
     "Explore the differences between SEO and SEM to boost your brand visibility. Learn about SEO consulting services and smart digital strategies for online growth.",

@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/improve-website-authority-with-technical-seo-strategies" },
   title: " Website Authority Through Technical SEO Strategies",
   description:
     " Boost website authority with technical SEO strategies that improve Web Vitals, site structure, customer trust, and global search visibility.",

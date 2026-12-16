@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,6 +7,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/creating-the-future-of-user-interface-with-the-best-tools" },
   title: "Creating the Future of User Interface with the Best Tools",
   description:
     "See how AI tools and design trends are changing user interface design by improving creativity, increasing speed and creating experiences that people love.",

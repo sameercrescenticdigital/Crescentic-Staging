@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/are-figma-prototypes-the-ultimate-presentation-tool" },
   title: "Are Figma Prototypes the Ultimate Presentation Tool?",
   description:
     "Unlock the power of interactive design and usability testing with tools that enhance UX. Discover expert tips to optimize workflow and boost design success.",

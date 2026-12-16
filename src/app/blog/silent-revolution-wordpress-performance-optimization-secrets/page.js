@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/silent-revolution-wordpress-performance-optimization-secrets" },
   title: "Silent Revolution: WordPress Performance Optimization Secrets",
   description:
     "Boost your website speed and user experience with expert WordPress tips. Improve page load time, optimize site performance, caching, and monitor effectively.",

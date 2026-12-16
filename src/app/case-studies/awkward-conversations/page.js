@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import HeroCaseBanner from "@/app/components/global-components/hero-case-banner/herobanner";
 import React from "react";
 import OrangeBar2 from "@/app/components/global-components/orange-bar2/orangebar2";
@@ -8,9 +9,10 @@ import BlogCards from "@/app/components/global-components/recent-blogs/blogcards
 import Contactsec from "@/app/components/global-components/contact-section/contact";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/case-studies/awkward-conversations" },
   title: "Awkward Conversations Case Study | Crescentic Digital",
   description:
-    "How Crescentic Digital redesigned the Awkward Conversations Shopify experience to improve UX, product discovery, and conversions. See the measurable results.",
+    "How Crescentic Digital redesigned the Awkward Conversations Shopify store to improve UX, product discovery, and conversions. See the results.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/case-studies/awkward-conversations",

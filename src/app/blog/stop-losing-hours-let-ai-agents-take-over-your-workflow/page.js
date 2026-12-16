@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/stop-losing-hours-let-ai-agents-take-over-your-workflow" },
   title: " Stop Losing Hours: Let AI Agents Take Over Your Workflow",
   description:
     "Master effective time management with AI tools. Learn simple steps for seamless integration into your routine and boost productivity without overworking.",

@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,6 +7,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/why-choose-magento-for-your-e-commerce-store" },
   title: "Why Choose Magento for Your E-commerce Store?",
   description:
     "Why choose Magento for your e-commerce store? High scalability, powerful catalogs, strong security, analytics, multi-store, and global tools to grow sales.",

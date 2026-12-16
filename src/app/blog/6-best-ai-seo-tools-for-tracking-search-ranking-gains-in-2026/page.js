@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,6 +7,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/6-best-ai-seo-tools-for-tracking-search-ranking-gains-in-2026" },
   title: "6 Best AI SEO Tools for Tracking Search Ranking Gains in 2026",
   description:
     "Ready to boost your Google rankings? Discover the 10 best tools for real time rank tracking, SERP visibility, and keyword tracking in 2026. Rank higher today!",

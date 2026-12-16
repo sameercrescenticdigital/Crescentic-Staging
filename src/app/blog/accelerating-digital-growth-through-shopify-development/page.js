@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/accelerating-digital-growth-through-shopify-development" },
   title: " Accelerating Digital Growth Through Shopify Development",
   description:
     " Unlock your business potential with Shopify. Boost your digital growth through a scalable ecommerce platform, optimized mobile shopping, and payment solutions.",

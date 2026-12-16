@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import Image from "next/image";
 import React from "react";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/why-white-label-services-might-be-the-best-investment-for-your-business" },
   title: "Why White Label Services Help Grow Your Company Fast",
   description:
     "Explore how white label services help businesses save costs, scale faster and expand offerings without investing in product development from scratch",

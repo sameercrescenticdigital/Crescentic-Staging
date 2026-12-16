@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
@@ -7,6 +8,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/driving-customer-engagement-with-shopify-integration-features" },
   title: " Driving Customer Engagement with Shopify Integration Features",
   description:
     "Customer experience thrives with automated marketing and customer loyalty strategies that build deeper connections and long-term engagement.",

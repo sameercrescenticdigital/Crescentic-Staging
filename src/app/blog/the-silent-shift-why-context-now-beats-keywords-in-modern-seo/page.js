@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/the-silent-shift-why-context-now-beats-keywords-in-modern-seo" },
   title: "The Silent Shift: Why Context Now Beats Keywords in Modern SEO",
   description:
     "User experience design and advanced analytics tools boost engagement, enhance insights, and strengthen website performance for smarter audience targeting.",

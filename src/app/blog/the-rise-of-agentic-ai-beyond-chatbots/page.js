@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/the-rise-of-agentic-ai-beyond-chatbots" },
   title: "The Rise of Agentic AI: Beyond Chatbots",
   description:
     "Maximize growth with autonomous ai for ai task automation Learn how agentic systems change workflows and make you more efficient today!",

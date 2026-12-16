@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/level-up-your-loyalty-program-vip-tiers-beyond-discounts" },
   title: "Level Up Your Loyalty Program: VIP Tiers Beyond Discounts",
   description:
     "   Unlock brand loyalty with VIP tiers and customer insights. Enhance satisfaction, build lasting relationships, and elevate your brand to new heights today!",

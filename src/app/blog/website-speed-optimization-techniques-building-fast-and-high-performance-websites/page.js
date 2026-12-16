@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/website-speed-optimization-techniques-building-fast-and-high-performance-websites" },
   title: "Website Speed Optimization Techniques: Build Fast Sites in 2026",
   description:
     "Unlock proven website speed optimization techniques: lazy loading, minify CSS/JS, boost mobile speed & pass Core Web Vitals. Boost UX, SEO, conversions now!",

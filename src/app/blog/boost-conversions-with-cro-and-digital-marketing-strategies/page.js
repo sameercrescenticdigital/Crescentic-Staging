@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
@@ -5,6 +6,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/boost-conversions-with-cro-and-digital-marketing-strategies" },
   title: " Boost Conversions with CRO and Digital Marketing Strategies",
   description:
     "Enhance online conversions with ai personalization and ai in digital marketing, using strategies to engage visitors, boost trust and drive relationships.",

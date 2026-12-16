@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
@@ -5,6 +6,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/how-online-businesses-create-loyal-customers-without-discounts" },
   title: " How Online Businesses Create Loyal Customers Without Discounts",
   description:
     "  Want loyal customers without discounts? Learn how customer relationships, social proof & other strategies can keep customers coming back. Read on to find out!",

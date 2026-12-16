@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/8-best-conversion-rate-optimization-tools-driving-results" },
   title: "8 Best Conversion Rate Optimization Tools Driving Results",
   description:
     "Maximize results with a/b testing and behavior analytics. Explore the tools helping brands boost engagement, refine strategies and grow conversions with ease.",

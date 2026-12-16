@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
@@ -7,6 +8,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/data-visualization-design-presenting-complex-information-clearly" },
   title: "Data Visualization Design for Clear Business Insights",
   description:
     "Improve decision-making with Data Visualization Design. Create clear dashboards, simplify complex data, and uncover actionable insights for growth",

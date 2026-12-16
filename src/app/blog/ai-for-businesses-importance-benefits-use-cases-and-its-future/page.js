@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,6 +7,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/ai-for-businesses-importance-benefits-use-cases-and-its-future" },
   title: "AI for Businesses: Importance, Benefits, Use Cases & it’s Future",
   description:
     "Discover how AI for Businesses drives growth, improves decisions, and unlocks new opportunities with real-world use cases and future insights.",

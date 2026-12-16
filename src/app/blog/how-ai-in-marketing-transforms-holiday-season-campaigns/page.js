@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/how-ai-in-marketing-transforms-holiday-season-campaigns" },
   title: "  How AI in Marketing Transforms Holiday Season Campaigns",
   description:
     "Boost your holiday campaigns by enhancing customer experiences and optimizing email marketing campaigns for higher engagement, conversions, and overall success.",

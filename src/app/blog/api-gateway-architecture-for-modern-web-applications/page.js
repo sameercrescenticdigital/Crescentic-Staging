@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/api-gateway-architecture-for-modern-web-applications" },
   title: "API Gateway Architecture: Scalable System Design Guide",
   description:
     "Learn API Gateway Architecture for modern web systems, covering routing, caching, security, and traffic management in scalable microservices.",

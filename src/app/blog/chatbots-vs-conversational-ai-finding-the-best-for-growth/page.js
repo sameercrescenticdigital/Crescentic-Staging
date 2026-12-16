@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
@@ -7,6 +8,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/chatbots-vs-conversational-ai-finding-the-best-for-growth" },
   title: " Chatbots vs Conversational AI: Finding the Best for Growth",
   description:
     "  Learn how AI and chatbots can help drive growth. Explore their features, automation, customer engagement, and efficiency with insights from Crescentic Digital.",

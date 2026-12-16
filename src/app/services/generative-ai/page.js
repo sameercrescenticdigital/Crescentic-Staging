@@ -1,4 +1,6 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/generative-ai" },
   title: "Boost Your Workflow with Generative AI Development Services",
   description:
     "Transform your digital strategy with generative AI solutions. We deliver AI tools that automate tasks, create visuals and engage customers like never before.",

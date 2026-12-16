@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/important-web-security-protocols-to-safeguard-user-information" },
   title: "Web Security Protocols to Protect User Data Effectively",
   description:
     "Learn essential Web Security protocols, including input validation, access control, data protection, and threat detection to secure users.",

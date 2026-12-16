@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
@@ -7,6 +8,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/uiux-design-principles-for-high-converting-digital-products" },
   title: "ui/ux Design Principles for High-Converting Products",
   description:
     " Boost conversions with ui/ux strategies focused on user behavior, visual hierarchy, accessibility, navigation, and CTA design.",

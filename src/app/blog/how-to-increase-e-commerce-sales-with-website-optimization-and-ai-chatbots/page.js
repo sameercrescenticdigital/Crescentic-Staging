@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
@@ -5,6 +6,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/how-to-increase-e-commerce-sales-with-website-optimization-and-ai-chatbots" },
   title: "How to Increase E-Commerce Sales: Optimization + AI Chatbots",
   description:
     "Increase e-commerce sales with website speed tweaks, mobile UX, SEO, and AI chatbots. Cut load times and skyrocket conversions with proven 2026 strategies.",

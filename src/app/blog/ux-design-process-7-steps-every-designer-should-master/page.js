@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/ux-design-process-7-steps-every-designer-should-master" },
   title: " UX Design Process: 7 Steps Every Designer Should Master",
   description:
     " Discover how user research and usability testing help improve digital experiences, creating intuitive designs that delight users with Crescentic Digital.",

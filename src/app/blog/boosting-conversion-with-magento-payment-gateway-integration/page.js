@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
@@ -5,6 +6,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/boosting-conversion-with-magento-payment-gateway-integration" },
   title: "  Boosting Conversion with magento payment gateway integration",
   description:
     "Enhance customer trust and streamline checkout with advanced payment solutions that improve shopping experiences and drive higher conversion rates.",

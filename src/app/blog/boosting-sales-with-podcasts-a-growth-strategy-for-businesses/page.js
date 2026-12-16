@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import Image from "next/image";
@@ -7,6 +8,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/boosting-sales-with-podcasts-a-growth-strategy-for-businesses" },
   title: "Boost Sales with Podcasting: A Smart Business Growth Tool",
   description:
     "Explore how to start a podcast to grow your business, build audience trust and enhance your digital presence through podcasting and social media integration.",

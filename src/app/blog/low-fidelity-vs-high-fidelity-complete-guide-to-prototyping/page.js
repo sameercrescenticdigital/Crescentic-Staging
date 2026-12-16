@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
@@ -5,6 +6,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/low-fidelity-vs-high-fidelity-complete-guide-to-prototyping" },
   title: "  Low Fidelity vs High Fidelity: Complete Guide To Prototyping",
   description:
     "Explore how low and high fidelity prototypes shape design workflows, speed up testing, and bring ideas to life, plus the tools that transform UX design.",

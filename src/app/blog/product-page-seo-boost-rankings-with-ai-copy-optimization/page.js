@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/product-page-seo-boost-rankings-with-ai-copy-optimization" },
   title: "Product Page SEO: Boost Rankings with AI Copy Optimization",
   description:
     "   Boost results with AI keyword research and user engagement as it helps you create clear, effective product pages that attract shoppers and increase conversions.",

@@ -1,4 +1,6 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/ecommerce-conversion-rate-optimization" },
     title: "Ecommerce Conversion Rate Optimization – Crescentic",
     description:
         "Ecommerce conversion rate optimization to cut cart drop offs and checkout friction. Get a clear, data led CRO plan for your store with Crescentic.",

@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/algorithmic-consumption-smart-ai-is-buying-your-groceries" },
   title: " Algorithmic Consumption: Smart AI Is Buying Your Groceries",
   description:
     "Master grocery shopping and data privacy with our guide on how automation is redefining every modern household's daily kitchen routine.",

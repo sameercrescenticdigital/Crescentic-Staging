@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/squarespace-website-design-creative-layout-ideas-and-tips" },
   title: "Squarespace Website Design: Creative Layout Ideas and Tips",
   description:
     "Discover how modern web design can transform your site and learn easy tweaks to improve it, even without advanced coding skills, for stunning results.",

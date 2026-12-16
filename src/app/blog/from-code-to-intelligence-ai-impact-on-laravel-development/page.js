@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,6 +7,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/from-code-to-intelligence-ai-impact-on-laravel-development" },
   title: " From Code to Intelligence: AI Impact on Laravel Development",
   description:
     "Explore how AI is transforming the Laravel framework. Learn about Laravel validation, CMS, migration and authentication for smarter, faster and secure web apps.",

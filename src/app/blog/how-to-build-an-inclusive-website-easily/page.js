@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/how-to-build-an-inclusive-website-easily" },
   title: "Web Accessibility: How to Build an Inclusive Website Easily",
   description:
     "Learn what accessibility means and how to create an accessible site using best practices like HTML, alt text, ARIA and color contrast for ADA compliance.",

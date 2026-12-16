@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import HeroCaseBanner from "@/app/components/global-components/hero-case-banner/herobanner";
 import React from "react";
 import OrangeBar2 from "@/app/components/global-components/orange-bar2/orangebar2";
@@ -8,6 +9,7 @@ import BlogCards from "@/app/components/global-components/recent-blogs/blogcards
 import Contactsec from "@/app/components/global-components/contact-section/contact";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/case-studies/threadmug" },
   title: "Shopify CRO Redesign Case Study | Crescentic Digital",
   description:
     "Explore how Crescentic Digital redesigned Shopify store with improved UX, product navigation, mobile usability, and conversion-focused design.",

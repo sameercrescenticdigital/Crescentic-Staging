@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import Image from "next/image";
@@ -7,9 +8,10 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/building-a-wordPress-website-using-ai-a-step-by-step-guide" },
   title: "Building WordPress Websites Using AI: A Step-by-Step Guide",
   description:
-    "Learn to build a WordPress website fast with smart tools like Divi and AI assistants. A beginner-friendly guide from setup to launch with Crescentic Digital.",
+    "Learn to build a WordPress website fast with smart tools like Divi and AI assistants. A beginner-friendly guide from setup to launch.",
   alternates: {
     canonical: "https://www.crescenticdigital.com/blog/building-a-wordPress-website-using-ai-a-step-by-step-guide",
   },

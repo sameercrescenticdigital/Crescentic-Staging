@@ -3,6 +3,7 @@ import Script from "next/script";
 import "./styles/globals.css";
 import LayoutUI from "./LayoutUI";
 import Footer from "./components/global-components/footer/footer";
+import { sharedOpenGraph } from "./utils/sharedMetadata";
 
 // Fonts minimal subsets
 const outfit = Outfit({
@@ -69,10 +70,11 @@ export const metadata = {
   // og:description, twitter:title and twitter:description from each
   // page's own `metadata.title` / `metadata.description`, so every page
   // gets its own preview text instead of the home page's.
+  // Pages set their own openGraph (with their own og:url) from
+  // utils/sharedMetadata.js; this one is used by the home page.
   openGraph: {
-    type: "website",
-    siteName: "Crescentic Digital",
-    images: ["/imgs/crescentic-logo.png"],
+    ...sharedOpenGraph,
+    url: "https://www.crescenticdigital.com",
   },
   twitter: {
     card: "summary_large_image",

@@ -1,4 +1,6 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/web-app-design" },
   title: "Web & App UI/UX Design Services | Crescentic Digital",
   description:
     "Get modern, user-centric web and app designs with Crescentic Digital. We focus on intuitive UX and stunning UI for better engagement and conversions.",

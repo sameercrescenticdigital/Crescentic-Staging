@@ -1,4 +1,6 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/magento-development" },
   title: "Magento Development Services for Enterprise | Crescentic",
   description:
     "Magento development services for enterprise commerce. Build custom B2B workflows, integrations, upgrades, and features for complex stores.",

@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/modern-frontend-frameworks-react-vs-vue-vs-angular" },
   title: "Frontend Frameworks: React vs Vue vs Angular Guide",
   description:
     " Compare Frontend Frameworks like React, Vue, and Angular to build scalable apps with better performance, SEO, and developer experience.",

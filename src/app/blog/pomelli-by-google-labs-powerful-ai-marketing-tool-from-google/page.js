@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/pomelli-by-google-labs-powerful-ai-marketing-tool-from-google" },
   title: "Pomelli by Google Labs: Powerful AI Marketing Tool from Google",
   description:
     "Unlock the future of marketing with Pomelli! Improve your marketing strategies with advanced features that enhance ROI and drive results. Learn more today.",

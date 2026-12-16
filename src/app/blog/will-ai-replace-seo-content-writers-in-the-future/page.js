@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/will-ai-replace-seo-content-writers-in-the-future" },
   title: "Will AI Replace SEO Content Writers in the Future?",
   description:
     "Will AI replace writers? Discover how human creativity and AI tools can work together to enhance seo content writing and deliver smarter, deeper content.",

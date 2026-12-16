@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import React from "react";
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
@@ -11,6 +12,7 @@ import AiBanner from "@/app/components/ai-video-production/AiBanner";
 import TwoColumnSection from "@/app/components/global-components/two-column/twocolumn";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/ai-video-production" },
   title: "AI Video Production Services That Bring Your Brand to Life",
   description:
     "Create cinematic brand films, product commercials, and engaging social videos with AI-powered production tailored to your brand and marketing goals.",

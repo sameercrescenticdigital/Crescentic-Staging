@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/ai-ethics-who-is-responsible-for-machine-bias" },
   title: "AI Ethics: Who Is Responsible for Machine Bias?",
   description:
     "Conquer data privacy and address algorithmic bias. Read more about who is responsible for fairness in modern artificial intelligence.",

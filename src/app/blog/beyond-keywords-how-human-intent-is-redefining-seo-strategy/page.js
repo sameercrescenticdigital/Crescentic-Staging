@@ -1,12 +1,14 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/beyond-keywords-how-human-intent-is-redefining-seo-strategy" },
   title: "Beyond Keywords: How Human Intent Is Redefining SEO Strategy",
   description:
-    "User experience design and content strategy guide smarter decisions, improving engagement, readability, and audience satisfaction across digital experiences.",
+    "User experience design and content strategy guide smarter decisions, improving engagement, readability, and audience satisfaction.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/blog/beyond-keywords-how-human-intent-is-redefining-seo-strategy",

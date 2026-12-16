@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/top-project-management-apps-and-tools-teams-will-love-in-2026" },
   title: "Top Project Management Apps and Tools Teams Will Love in 2026",
   description:
     " Unlock the power of task management and team communication tools for 2026. Transform your projects with these tools for enhanced collaboration and success.",

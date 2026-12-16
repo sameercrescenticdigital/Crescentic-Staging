@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
@@ -7,6 +8,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/website-analytics-tools-measuring-user-behavior-and-performance" },
   title: "Website Analytics Tools for Better User Insights",
   description:
     "Learn how website analytics tools reveal user behavior, improve conversion funnels, identify friction points, and support smarter optimization.",

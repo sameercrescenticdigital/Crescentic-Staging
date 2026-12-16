@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
@@ -5,6 +6,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/ai-engineers-strategies-for-deploying-scalable-ai-systems" },
   title: "AI Engineers: Strategies for Deploying Scalable AI Systems",
   description:
     "Discover how effective ai solutions and robust ai infrastructure enable scalable, efficient systems, driving improved performance and smarter business outcomes.",

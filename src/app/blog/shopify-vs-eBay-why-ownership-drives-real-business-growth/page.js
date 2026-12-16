@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/shopify-vs-eBay-why-ownership-drives-real-business-growth" },
   title: "Shopify vs eBay: Why Ownership Drives Real Business Growth",
   description:
     " Power of owning your digital storefront with Shopify! Discover how it beats eBay in brand experience, customer insights, and growth with Crescentic Digital.",

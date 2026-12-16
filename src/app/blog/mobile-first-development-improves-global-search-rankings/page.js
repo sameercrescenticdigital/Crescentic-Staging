@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/mobile-first-development-improves-global-search-rankings" },
   title: " Mobile First Development for Better Global Search Rankings",
   description:
     " Learn how mobile-first development improves Global Search rankings through better performance, user experience, SEO, and mobile optimization.",

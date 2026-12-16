@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/why-animation-captivates-audiences-in-influencer-campaigns" },
   title: "Why Animation Captivates Audiences in Influencer Campaigns!",
   description:
     " Boost your digital campaigns with animation! See how animated visuals elevate your marketing message, cut through the noise, and keep your audience engaged.",

@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/web-performance-engineering-beyond-core-web-vitals-optimization" },
   title: "Web Performance: Beyond Core Web Vitals Guide",
   description:
     "Improve Web Performance with advanced optimization, covering JavaScript execution, network speed, caching, and scalable web application strategies.",

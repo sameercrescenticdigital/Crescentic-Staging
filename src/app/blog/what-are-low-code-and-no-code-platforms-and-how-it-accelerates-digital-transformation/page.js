@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
@@ -7,6 +8,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/what-are-low-code-and-no-code-platforms-and-how-it-accelerates-digital-transformation" },
   title: "Low Code and No Code Platforms for Digital Growth",
   description:
     "Discover how low code and no code platforms accelerate digital transformation with rapid prototyping, automation, and scalable business solutions.",

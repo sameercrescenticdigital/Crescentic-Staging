@@ -1,8 +1,10 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/wix-development" },
   title:
     "Grow Online Faster with WIX Development Services | Crescentic Digital",
   description:
-    "Unlock growth with Crescentic Digital’s WIX SEO and WIX app integrations. We build scalable websites that attract visitors, boost sales, and deliver results.",
+    "Grow with Crescentic Digital’s WIX SEO and app integrations. We build scalable websites that attract visitors, boost sales, and deliver results.",
   alternates: {
     canonical: "https://www.crescenticdigital.com/services/wix-development",
   },

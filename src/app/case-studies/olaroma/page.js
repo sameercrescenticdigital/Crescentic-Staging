@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import HeroCaseBanner from "@/app/components/global-components/hero-case-banner/herobanner";
 import React from "react";
 import OrangeBar2 from "@/app/components/global-components/orange-bar2/orangebar2";
@@ -8,9 +9,10 @@ import BlogCards from "@/app/components/global-components/recent-blogs/blogcards
 import Contactsec from "@/app/components/global-components/contact-section/contact";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/case-studies/olaroma" },
   title: "Olaroma Shopify UX & CRO Redesign Case Study | Crescentic Digital",
   description:
-    "See how Crescentic Digital redesigned Olaroma's Shopify product pages to improve user experience, product storytelling, purchase confidence, and conversions.",
+    "See how Crescentic Digital redesigned Olaroma's Shopify product pages to improve UX, product storytelling, purchase confidence, and conversions.",
   alternates: {
     canonical: "https://www.crescenticdigital.com/case-studies/olaroma",
   },

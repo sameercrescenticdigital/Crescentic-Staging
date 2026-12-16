@@ -1,4 +1,6 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/shopify-development-services" },
   title: "Shopify Development Services | Apps & Themes – Crescentic",
   description:
     "Need custom Shopify development services? Crescentic builds themes, apps, integrations, and workflows around your business. Tell us what your store needs.",

@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/the-power-of-edge-ai-fast-intelligence-without-internet" },
   title: "The Power of Edge AI: Fast Intelligence Without Internet",
   description:
     "Discover how edge computing ai and on device ai deliver lightning fast results without internet. Build smarter, more secure systems today.",

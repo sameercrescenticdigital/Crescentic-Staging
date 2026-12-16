@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
@@ -5,9 +6,10 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/how-storytelling-is-bringing-new-life-to-email-marketing" },
   title: "How Storytelling Is Bringing New Life to Email Marketing",
   description:
-    "Discover how brand loyalty and email personalization turn dull newsletters into engaging experiences that strengthen audience trust and lasting connections.",
+    "See how brand loyalty and email personalization turn dull newsletters into engaging experiences that build audience trust and lasting connections.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/blog/how-storytelling-is-bringing-new-life-to-email-marketing",

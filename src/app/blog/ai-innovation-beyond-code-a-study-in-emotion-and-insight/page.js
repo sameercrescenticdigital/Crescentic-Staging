@@ -1,12 +1,14 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/ai-innovation-beyond-code-a-study-in-emotion-and-insight" },
   title: "AI Innovation Beyond Code: Exploring Emotion and Insight",
   description:
-    "Feel the power of AI and Generative AI as they blend emotion, intelligence, and data-driven insights into human-centered technology with Crescentic Digital.",
+    "Feel the power of AI and Generative AI as they blend emotion, intelligence, and data-driven insights into human-centered technology.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/blog/ai-innovation-beyond-code-a-study-in-emotion-and-insight",

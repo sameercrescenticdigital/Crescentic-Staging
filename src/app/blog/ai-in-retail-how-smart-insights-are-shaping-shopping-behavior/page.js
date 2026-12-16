@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
@@ -5,6 +6,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/ai-in-retail-how-smart-insights-are-shaping-shopping-behavior" },
   title: "AI in Retail: How Smart Insights Are Shaping Shopping Behavior",
   description:
     "See how AI is revolutionizing retail shopping with customer data analytics, insights, and automation, boosting engagement, efficiency, and the future of retail.",

@@ -1,4 +1,6 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/ecommerce-web-development" },
   title: " Boost Conversions with Expert eCommerce Development Services",
   description:
     "Build your store with a trusted eCommerce web development partner. From web design to SEO, integrations & maintenance, we help brands launch and scale fast.",

@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import HeroCaseBanner from "@/app/components/global-components/hero-case-banner/herobanner";
 import React from "react";
 import OrangeBar2 from "@/app/components/global-components/orange-bar2/orangebar2";
@@ -8,6 +9,7 @@ import BlogCards from "@/app/components/global-components/recent-blogs/blogcards
 import Contactsec from "@/app/components/global-components/contact-section/contact";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/case-studies/1010sleep" },
   title: "Shopify CRO & PDP Optimization | Crescentic Digital",
   description:
     "See how Crescentic Digital optimized 1010 Sleep's Shopify store with better product pages, subscription UX, mobile responsiveness, and conversion focus.",

@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/the-role-of-staff-augmentation-in-driving-growth" },
   title: "The Role of Staff Augmentation in Driving Business Growth",
   description:
     "Discover how staff augmentation services help growing businesses scale fast, boost agility, reduce costs and access top global talent for short-term needs.",

@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import HeroCaseBanner from "@/app/components/global-components/hero-case-banner/herobanner";
 import React from "react";
 import OrangeBar2 from "@/app/components/global-components/orange-bar2/orangebar2";
@@ -10,6 +11,7 @@ import VideoThumbnail from "@/app/components/case-study-sec/video-section";
 import Blogsection from "@/app/components/case-study-sec/blog-section";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/case-studies/infinity-computers" },
   title: "Infinity Computers Shopify Case Study | Crescentic Digital",
   description:
     "See how Crescentic Digital built a custom Shopify 2.0 storefront for Infinity Computers with pixel-perfect design, dynamic content, and responsive UX.",

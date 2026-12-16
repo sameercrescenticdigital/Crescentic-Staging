@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/interactive-web-animation-increases-user-engagement-and-retention" },
   title: "Web Animation for Better Engagement and User Retention",
   description:
     "Discover how Web animation improves user engagement, boosts retention, enhances UX, supports performance, and drives conversions.",

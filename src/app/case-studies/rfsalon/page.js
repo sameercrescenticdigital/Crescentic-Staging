@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import HeroCaseBanner from "@/app/components/global-components/hero-case-banner/herobanner";
 import Image from "next/image";
 import React from "react";
@@ -7,6 +8,7 @@ import BlogCards from "@/app/components/global-components/recent-blogs/blogcards
 import Contactsec from "@/app/components/global-components/contact-section/contact";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/case-studies/rfsalon" },
   title: "R&F Salon Scales B2B Sales with Custom Magento Store",
   description:
     "Discover how R&F Salon streamlined bulk orders and tiered pricing using Magento, building a secure, scalable B2B platform for beauty professionals.",

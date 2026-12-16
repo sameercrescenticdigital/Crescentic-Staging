@@ -1,4 +1,6 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/email-marketing-services" },
   title: " Boost Engagement and ROI with Email Marketing Services",
   description:
     "Drive ROI with expert email marketing. We craft high-performing emails with automation, content and strategy to convert, retain and grow loyal customers.",

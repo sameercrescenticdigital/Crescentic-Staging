@@ -1,4 +1,6 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/speech-recognition" },
   title: ' Speech Recognition That Boosts Efficiency | Crescentic Digital',
   description:
     ' Our speech recognition technology converts spoken words into text, saving time, effort and simplifying daily activities.',

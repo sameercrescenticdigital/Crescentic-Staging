@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/the-power-of-ecommerce-web-development-for-modern-retailers" },
   title: "  The Power of Ecommerce Web Development for Modern Retailers",
   description:
     "Design a stunning online storefront  that combines creative website design elements with smooth functionality to boost engagement and drive conversions.",

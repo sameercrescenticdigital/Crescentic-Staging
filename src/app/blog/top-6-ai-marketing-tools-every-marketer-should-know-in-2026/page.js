@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/top-6-ai-marketing-tools-every-marketer-should-know-in-2026" },
   title: "Top 6 AI Marketing Tools Every Marketer Should Know in 2026",
   description:
     "Explore the best tools every marketer needs in 2026. Learn how predictive analytics platforms, chatbots, and email personalization can boost your campaigns.",

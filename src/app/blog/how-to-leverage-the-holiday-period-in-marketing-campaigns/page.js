@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/how-to-leverage-the-holiday-period-in-marketing-campaigns" },
   title: "  How to Leverage the Holiday Period in Marketing Campaigns",
   description:
     " Unlock holiday campaign success with insights into consumer behavior. Learn simple tactics to engage shoppers, drive sales, and build lasting connections.",

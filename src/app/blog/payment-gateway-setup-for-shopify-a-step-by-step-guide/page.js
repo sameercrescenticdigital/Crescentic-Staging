@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/payment-gateway-setup-for-shopify-a-step-by-step-guide" },
   title: "  Payment gateway Setup for Shopify: A Step-by-Step Guide",
   description:
     " Set up your Shopify store effortlessly with expert guidance on Payment Integration and choosing the right Payment Processor for secure, seamless transactions.",

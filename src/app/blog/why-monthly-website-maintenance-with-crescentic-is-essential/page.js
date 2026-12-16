@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import Image from "next/image";
@@ -5,6 +6,7 @@ import React from "react";
 
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/why-monthly-website-maintenance-with-crescentic-is-essential" },
   title: "Why Monthly Website Maintenance with Crescentic is Essential",
   description:
     "Discover why monthly website maintenance matters. Keep your site secure, fast, and error-free with Crescentic Digital’s expert ongoing care and support.",

@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
@@ -7,6 +8,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/from-data-to-decisions-machine-learning-for-business-strategy" },
   title: "From Data to Decisions: Machine Learning for Business Strategy",
   description:
     "Learn how machine learning turns your business data into actionable insights and predictive analytics for smarter, data-driven decisions and better efficiency.",

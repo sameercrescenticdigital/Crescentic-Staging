@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/magento-2-adobe-commerce-mcp-ai-agents-changing-the-game" },
   title: " Magento 2 Adobe Commerce: MCP AI Agents Changing the Game",
   description:
     "Discover how MCP is changing Magento 2 Commerce with smarter tools for customer behavior analysis, decision making, and better online shopping experiences.",

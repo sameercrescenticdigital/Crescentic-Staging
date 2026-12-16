@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
@@ -5,6 +6,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/ai-in-email-marketing-the-secret-to-higher-conversions" },
   title: "  AI in email marketing: The Secret to Higher Conversions",
   description:
     "Discover how artificial intelligence enhances email personalization, driving smarter campaigns, better engagement, and higher conversions effortlessly.",

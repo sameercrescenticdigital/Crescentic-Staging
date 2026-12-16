@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,6 +7,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/from-nlp-to-smart-ux-how-ai-and-ml-boost-user-engagement" },
   title: "From NLP to Smart UX: How AI and ML Boost User Engagement",
   description:
     "Explore how UX machine learning and AI and machine learning trends boost user engagement with smarter design, predictive analytics and sentiment insights.",

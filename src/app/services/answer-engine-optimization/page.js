@@ -1,4 +1,6 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/answer-engine-optimization" },
   title: "Answer Engine Optimization (AEO) Services | Crescentic Digital",
   description:
     "Improve your visibility in AI-generated answers with expert AEO services. Optimize your content for ChatGPT, Google AI Overviews, Perplexity, Claude and more.",

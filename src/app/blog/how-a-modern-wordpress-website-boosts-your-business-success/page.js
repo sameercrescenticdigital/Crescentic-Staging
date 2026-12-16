@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,6 +7,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/how-a-modern-wordpress-website-boosts-your-business-success" },
   title: " How a Modern WordPress Website Boosts Your Business Success",
   description:
     "Unlock growth with smart WordPress website design. Explore key SEO benefits that help your business rank higher, attract traffic, and build trust online.",

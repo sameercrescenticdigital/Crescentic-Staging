@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import Image from "next/image";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/is-an-eCommerce-website-necessary-for-selling-your-products" },
   title: "Is an eCommerce Website Necessary for Selling Your Products?",
   description:
     "Discover how having your own website can boost sales, build a strong brand identity and create a solid foundation for long-term eCommerce growth and success.",

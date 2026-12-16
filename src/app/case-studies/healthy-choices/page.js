@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import HeroCaseBanner from "@/app/components/global-components/hero-case-banner/herobanner";
 import React from "react";
 import OrangeBar2 from "@/app/components/global-components/orange-bar2/orangebar2";
@@ -7,6 +8,7 @@ import Contactsec from "@/app/components/global-components/contact-section/conta
 import Image from "next/image";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/case-studies/healthy-choices" },
   title: "Healthy Choices Meal Delivery App & Bilingual Website Case Study",
   description:
     "See how Crescentic Digital built a bilingual English-Arabic website and mobile app for Healthy Choices, with meal plans, delivery scheduling and order tracking.",

@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/authentication-systems-in-modern-web-apps-JWT-oauth-session-management" },
   title: "Web Apps: Modern Authentication Systems Guide",
   description:
     "Secure Web Apps with JWT, OAuth, session management, and token authentication strategies built for scalable modern applications.",

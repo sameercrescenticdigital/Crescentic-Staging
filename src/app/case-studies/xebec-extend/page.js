@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import HeroCaseBanner from "@/app/components/global-components/hero-case-banner/herobanner";
 import React from "react";
 import OrangeBar2 from "@/app/components/global-components/orange-bar2/orangebar2";
@@ -8,6 +9,7 @@ import Contactsec from "@/app/components/global-components/contact-section/conta
 import Testimonials from "@/app/components/global-components/Testimonials/Testimonials";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/case-studies/xebec-extend" },
   title: " Xebec Extend: Custom API Integration For Shopify Plus Bundles",
   description:
     "Explore our Xebec Extend project featuring custom API integrations for Shopify Plus bundles and enhanced shipping protection for retail brands.",

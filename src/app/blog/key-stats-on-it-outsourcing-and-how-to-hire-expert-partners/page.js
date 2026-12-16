@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/key-stats-on-it-outsourcing-and-how-to-hire-expert-partners" },
   title: "Key Stats on IT Outsourcing and How to Hire Expert Partners",
   description:
     "Want to boost efficiency and cut costs? Learn how vendor selection and tech innovation through outsourcing of IT can drive growth and transform your business",

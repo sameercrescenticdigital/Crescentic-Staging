@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,6 +7,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/ecommerce-growth-secrets-the-top-brands-use-now" },
   title: "Ecommerce growth secrets the top brands use now",
   description:
     "Boost revenue by using ai personalization and social commerce strategies that top global brands implement to dominate the digital market.",

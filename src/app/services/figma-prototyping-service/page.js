@@ -1,4 +1,6 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/figma-prototyping-service" },
   title:
     "Launch Smarter with Figma Prototyping Services | Crescentic Digital",
   description:

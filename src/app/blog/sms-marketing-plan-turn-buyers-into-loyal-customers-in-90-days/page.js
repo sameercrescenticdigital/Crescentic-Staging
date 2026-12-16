@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/sms-marketing-plan-turn-buyers-into-loyal-customers-in-90-days" },
   title: "SMS Marketing Plan: Turn Buyers into Loyal Customers in 90 Days",
   description:
     "  Want to boost customer loyalty? Discover how SMS campaigns can turn first-time buyers into loyal customers in just 90 days with proven, actionable strategies.",

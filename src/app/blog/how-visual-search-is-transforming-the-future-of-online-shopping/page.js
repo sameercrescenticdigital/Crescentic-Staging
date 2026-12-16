@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
@@ -5,6 +6,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/how-visual-search-is-transforming-the-future-of-online-shopping" },
   title: " How Visual Search is Transforming the Future of Online Shopping",
   description:
     "  Search technology is reshaping online shopping, enhancing discovery, improving image recognition, and boosting consumer engagement with Crescentic Digital.",

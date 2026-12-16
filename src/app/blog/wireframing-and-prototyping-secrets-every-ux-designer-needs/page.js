@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/wireframing-and-prototyping-secrets-every-ux-designer-needs" },
   title: "  Wireframing and Prototyping secrets Every UX Designer Needs",
   description:
     "Learn how the UX design process and emerging UX design trends enhance wireframing and prototyping for better user experiences",

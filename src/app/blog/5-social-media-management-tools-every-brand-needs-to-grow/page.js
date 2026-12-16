@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,6 +7,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/5-social-media-management-tools-every-brand-needs-to-grow" },
   title: "5 Social Media Management Tools Every Brand Needs to Grow",
   description:
     "Boost your brand with powerful scheduling software and smart content planning. Save time, stay consistent, and grow a stronger online presence with ease.",

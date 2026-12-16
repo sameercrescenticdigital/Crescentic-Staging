@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
@@ -7,6 +8,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/how-ai-consutling-transforms-business-strategy-and-growth" },
   title: "  How AI consulting Transforms Business Strategy and Growth",
   description:
     "Unlock smarter success with AI transformation and data driven decisions that enhance efficiency, elevate customer experience, and fuel business growth.",

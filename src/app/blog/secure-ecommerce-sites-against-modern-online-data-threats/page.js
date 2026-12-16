@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/secure-ecommerce-sites-against-modern-online-data-threats" },
   title: "Secure  ecommerce Sites Against Modern Online Data Threats",
   description:
     "Protect online stores with trust badges and Strong Passwords to reduce risks, strengthen credibility, and safeguard valuable customer information.",

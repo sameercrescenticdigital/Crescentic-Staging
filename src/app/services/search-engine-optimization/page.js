@@ -1,4 +1,6 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/search-engine-optimization" },
   title: " Increase Sales & Revenue with Proven SEO Consulting Services",
   description:
     "Grow with Crescentic Digital, a trusted SEO consulting agency. From in-depth audits to content and link building, we help boost rankings and conversions.",

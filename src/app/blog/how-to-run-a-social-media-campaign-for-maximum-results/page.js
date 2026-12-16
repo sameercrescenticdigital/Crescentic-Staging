@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/how-to-run-a-social-media-campaign-for-maximum-results" },
   title: "How to Run a Social Media Campaign for Maximum Results",
   description:
     "Learn how to run a successful social media marketing campaign! Explore tips on social media platforms and strategies to boost your brand’s online presence.",

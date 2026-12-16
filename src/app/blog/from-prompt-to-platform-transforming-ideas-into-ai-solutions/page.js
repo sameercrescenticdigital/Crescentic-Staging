@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,6 +7,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/from-prompt-to-platform-transforming-ideas-into-ai-solutions" },
   title: " From Prompt to Platform: Transforming Ideas into AI Solutions",
   description:
     "See how Crescentic Digital uses AI research and AI implementation to transform ideas into scalable solutions that deliver impact and better user experiences.",

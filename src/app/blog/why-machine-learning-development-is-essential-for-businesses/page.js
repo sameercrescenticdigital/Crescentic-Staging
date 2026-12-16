@@ -1,9 +1,11 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/why-machine-learning-development-is-essential-for-businesses" },
   title: "  Why machine learning development is Essential for Businesses",
   description:
     "Enhance business efficiency with machine learning techniques to improve decision-making, streamline operations, and deliver personalized customer experiences.",

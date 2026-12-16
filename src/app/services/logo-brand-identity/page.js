@@ -1,4 +1,6 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/logo-brand-identity" },
   title: "Logo & Brand Identity Design Services | Crescentic Digital",
   description:
     "Build a lasting impression with Crescentic Digital’s logo design and brand identity services—crafted for recognition, trust, and visual appeal.",

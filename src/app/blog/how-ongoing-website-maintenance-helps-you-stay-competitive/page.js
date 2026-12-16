@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import Image from "next/image";
@@ -6,6 +7,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/how-ongoing-website-maintenance-helps-you-stay-competitive" },
   title: "  How Ongoing Website Maintenance Helps You Stay Competitive",
   description:
     " Improving website speed and enhancing user experience keeps your site optimized, attracting visitors and helping you gain a strong competitive edge.",

@@ -1,3 +1,4 @@
+import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 /* eslint-disable react/no-unescaped-entities */
 import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
@@ -7,6 +8,7 @@ import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
 
 export const metadata = {
+  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/building-intelligent-virtual-assistants-with-ai-technology" },
   title: "Building Intelligent Virtual Assistants with AI Technology",
   description:
     "Discover how AI-powered Assistants enhance automation, personalization, and customer experience using NLP, ML, and Cognitive Computing for smarter interactions.",
