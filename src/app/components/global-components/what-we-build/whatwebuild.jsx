@@ -6,12 +6,12 @@ import Image from "next/image";
 const defaultItems = [
   {
     icon: "/imgs/services/shopify-icons/b2b-wholesale.webp",
-    title: "Wholesale accounts, catalogs, and pricing",
+    title: "Wholesale Accounts, Catalogs, and Pricing",
     text: "Buyers sign in to see the goods and prices in their deal. For example, say you sell by the case. We set the minimum order and pack size so buyers add the right count. In addition, we set up the exact payment terms you agreed on.",
   },
   {
     icon: "/imgs/services/shopify-icons/b2b-buyer-portals.webp",
-    title: "Buyer portals and fast reorders",
+    title: "Buyer portals and fast Reorders",
     text: "Some buyers browse your catalog to see what is new. However, others already know the SKUs they need. For them, we add a quick order form to type items in fast. Furthermore, they can open a past order and buy those items again in one click.",
   },
   {
@@ -27,7 +27,7 @@ const defaultItems = [
 ];
 
 const WhatWeBuild = ({
-  heading = "What we build for Shopify B2B stores",
+  heading = "What We Build For Shopify B2B Stores",
   items = defaultItems,
 }) => {
   return (

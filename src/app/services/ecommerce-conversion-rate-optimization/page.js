@@ -45,7 +45,7 @@ export default function EcommerceCRO() {
                 description={<>
                     Crescentic provides <strong>ecommerce conversion rate optimization </strong> to help you turn more visits into orders. Your store may already get traffic, yet too many shoppers leave before they buy. For example, they may struggle to pick a product, get its value, shop on mobile, or finish checkout.
                 </>}
-                ctaText1="Request a CRO consultation"
+                ctaText1="Request A CRO Consultation"
                 ctaLink1="/contact#contact-section"
                 ctaText2="View Our Ecommerce Work"
                 ctaLink2="/case-studies"
@@ -173,7 +173,7 @@ export default function EcommerceCRO() {
                 buttonLink="/contact#contact-section"
             />
             <FaqSection
-                heading="Ecommerce conversion rate optimization questions"
+                heading="Ecommerce Conversion Rate Optimization Questions"
                 icon="plus"
                 faqs={[
                     {
@@ -202,9 +202,9 @@ export default function EcommerceCRO() {
                 centered
                 heading="Turn More Store Visits Into Purchase Opportunities"
                 paragraph="Tell us where shoppers get stuck, or share the page you want us to review. Then, we will learn about your store and suggest a clear next step."
-                buttonText="Request a CRO consultation"
+                buttonText="Request A CRO Consultation"
                 buttonLink="/contact#contact-section"
-                secondaryText="Request a free initial review"
+                secondaryText="Request A Free Initial Review"
                 secondaryLink="/contact#contact-section"
                 gradient="linear-gradient(42.15deg, #FF7200 -25.58%, #000000 34.89%, #FF7200 152.76%, #000000 348.92%)"
             />

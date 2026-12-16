@@ -28,7 +28,7 @@ const defaultParagraphs = [
 const CtaGradientVertical = ({
   heading = "Is Magento development services right for your team?",
   paragraphs = defaultParagraphs,
-  buttonText = "Book a Magento consultation",
+  buttonText = "Book A Magento Consultation",
   buttonLink = "/contact#contact-section",
 }) => {
   return (

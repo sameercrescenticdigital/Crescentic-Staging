@@ -56,7 +56,7 @@ export default function MagentoDevelopment() {
           <br />
           First, bring us a real store challenge. Next, we will review your workflow and learn what your team needs. Then, we will suggest a clear next step.
         </>}
-        ctaText1="Book a Magento Consultation"
+        ctaText1="Book A Magento Consultation"
         ctaLink1="/contact#contact-section"
         ctaText2="View Our Magento Case Studies"
         ctaLink2="/case-studies"
@@ -189,7 +189,7 @@ export default function MagentoDevelopment() {
             <Link href="/services/b2b-ecommerce-development">B2B ecommerce development service</Link>{" "}
             if you are weighing a larger B2B build.</>,
         ]}
-        buttonText="Book a Magento consultation"
+        buttonText="Book A Magento Consultation"
         buttonLink="/contact#contact-section"
       />
       <FaqSection
@@ -219,9 +219,9 @@ export default function MagentoDevelopment() {
         ]}
       />
       <CtaGradient
-        heading="Book a Magento consultation"
+        heading="Book A Magento Consultation"
         paragraph="Tell us what your team wants to improve, such as a B2B order flow, a system link, a site upgrade, or a technical issue. Consequently, our Magento development services team will review the details and recommend a practical next step."
-        buttonText="Book your Magento consultation"
+        buttonText="Book Your Magento Consultation"
         buttonLink="/contact#contact-section"
       />
       <Contactsec />

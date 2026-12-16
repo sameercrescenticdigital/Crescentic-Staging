@@ -34,9 +34,9 @@ export default function ShopifyDevelopmentB2B() {
             <AiBanner
                 title="Shopify B2B & Wholesale Development"
                 description={"When a buyer needs 12 more cases, can they order on their own? Crescentic Digital builds Shopify B2B stores so buyers can log in, see their own prices, buy by the case, and reorder fast."}
-                ctaText1="Discuss your wholesale project"
+                ctaText1="Discuss Your Wholesale Project"
                 ctaLink1="/contact#contact-section"
-                ctaText2="View our Shopify work"
+                ctaText2="View Our Shopify Work"
                 ctaLink2="/case-studies"
                 imageSrc=""
                 industry=""
@@ -56,7 +56,7 @@ export default function ShopifyDevelopmentB2B() {
             <WhatWeBuild />
             <SplitText
                 boxed
-                heading="When does Shopify Plus make sense for Shopify B2B?"
+                heading="When Does Shopify Plus Make Sense For Shopify B2B?"
                 paragraphs={[
                     "You can sell B2B on Shopify Basic, Grow, or Advanced. However, Shopify Plus makes sense when your deals need strict rules. For example, Plus lets you link a price list to one branch or take a deposit at checkout.",
                     <>
@@ -67,7 +67,7 @@ export default function ShopifyDevelopmentB2B() {
             />
             <FeaturedCaseStudies
                 paragraph=""
-                heading="Shopify B2B projects"
+                heading="Shopify B2B Projects"
                 textAlign="left"
                 studies={[
                     {
@@ -95,13 +95,13 @@ export default function ShopifyDevelopmentB2B() {
             />
             <StepsTimeline />
             <CtaGradient
-                heading="Let’s map your next wholesale order"
+                heading="Let’s Map Your Next Wholesale Order"
                 paragraph="Tell us how a wholesale buyer places an order today. For example, does your team spend the most time checking prices, checking stock, or typing in orders? Then, we will use that example to show you what to build first."
-                buttonText="Discuss your wholesale project"
+                buttonText="Discuss Your Wholesale Project"
                 buttonLink="/contact#contact-section"
             />
             <FaqSection
-                heading="Shopify B2B questions"
+                heading="Shopify B2B Questions"
                 icon="plus"
                 faqs={[
                     {

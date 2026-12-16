@@ -11,7 +11,7 @@
 //     <>Read more on <Link href="/blog">our blog</Link>.</>,
 //   ]}
 const SplitText = ({
-  heading = "Give your sales team more time for key accounts",
+  heading = "Give Your Sales Team More Time for Key Accounts",
   paragraphs = [
     "A repeat order often takes three people to finish. First, the buyer emails a list of SKUs. Next, a sales rep checks past prices. Then, your team types the order in by hand. Finally, if a count is wrong, the email chain starts all over.",
     "Instead, we move those slow steps into your store. Buyers check their own prices and pack sizes before they pay. As a result, your reps can spend that time winning new shops or closing big deals.",

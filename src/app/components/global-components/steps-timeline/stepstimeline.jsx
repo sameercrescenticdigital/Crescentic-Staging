@@ -17,7 +17,7 @@ const defaultSteps = [
 ];
 
 const StepsTimeline = ({
-  heading = "How we take a wholesale store from plan to launch",
+  heading = "How We Take A Wholesale Store From Plan To Launch",
   steps = defaultSteps,
 }) => {
   // Number of columns on desktop = number of steps (max 4)
