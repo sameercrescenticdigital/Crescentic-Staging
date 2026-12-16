@@ -27,7 +27,15 @@ const ServicesBanner = ({
           {/* 👇 Conditionally use typewriter */}
           <h1 className="text-4xl md:text-6xl font-bold mb-4">
             {useTypewriter ? (
-              <TypewriterText text={heading} />
+              <>
+                {/* Full heading in the page HTML for Google and screen
+                    readers (the typing effect only fills in after load).
+                    Hidden visually, so the page looks exactly the same. */}
+                <span className="sr-only">{heading}</span>
+                <span aria-hidden="true">
+                  <TypewriterText text={heading} />
+                </span>
+              </>
             ) : (
               heading
             )}

@@ -1,6 +1,6 @@
 export const metadata = {
   title:
-    " Build, Scale, and Succeed with Shopware Development Services | Crescentic Digital",
+    "Shopware Development Services to Build and Scale | Crescentic Digital",
   description:
     " Drive growth with expert shopware development and performance optimization services to build scalable, high-performing, and SEO-friendly online stores.",
   alternates: {

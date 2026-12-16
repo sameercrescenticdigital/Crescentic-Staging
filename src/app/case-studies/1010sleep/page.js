@@ -10,7 +10,7 @@ import Contactsec from "@/app/components/global-components/contact-section/conta
 export const metadata = {
   title: "Shopify CRO & PDP Optimization | Crescentic Digital",
   description:
-    "Discover how Crescentic Digital optimized 1010 Sleep's Shopify store with better product pages, subscription UX, mobile responsiveness, and conversion-focused design.",
+    "See how Crescentic Digital optimized 1010 Sleep's Shopify store with better product pages, subscription UX, mobile responsiveness, and conversion focus.",
   alternates: {
     canonical: "https://www.crescenticdigital.com/case-studies/1010sleep",
   },

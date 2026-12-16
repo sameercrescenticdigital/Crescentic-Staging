@@ -10,7 +10,7 @@ import Contactsec from "@/app/components/global-components/contact-section/conta
 export const metadata = {
   title: "Awkward Conversations Case Study | Crescentic Digital",
   description:
-    "How Crescentic Digital redesigned the Awkward Conversations Shopify experience to improve UX, product discovery, and conversions. Explore the challenge, solution, and measurable results.",
+    "How Crescentic Digital redesigned the Awkward Conversations Shopify experience to improve UX, product discovery, and conversions. See the measurable results.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/case-studies/awkward-conversations",

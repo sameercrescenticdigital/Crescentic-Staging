@@ -5,7 +5,7 @@ import BlogBodyEffect from "../components/blog/blog-body-effect";
 export const metadata = {
   title: "Privacy Policy | Crescentic Digital",
   description:
-    "Learn how Crescentic Digital handles your personal data with care, transparency, and legal compliance. Read our full privacy policy to understand our principles and practices.",
+    "Learn how Crescentic Digital handles your personal data with care, transparency, and legal compliance. Read our privacy policy to understand our practices.",
   alternates: {
     canonical: "https://www.crescenticdigital.com/privacy-policy",
   },

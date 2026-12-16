@@ -6,7 +6,7 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 export const metadata = {
   title: "Why AWS Certification in GenAI Pro Matters for Developers",
   description:
-    "Explore how certification in GenAI Pro can boost your career as a developer. Learn about generative AI applications, AWS tools, and integration for future growth.",
+    "Explore how GenAI Pro certification can boost your developer career. Learn about generative AI applications, AWS tools, and integration for future growth.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/blog/why-aws-certification-in-genAI-pro-matters-for-developers",

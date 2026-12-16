@@ -1,6 +1,6 @@
 export const metadata = {
   title:
-    "Transform your Store with woocommerce development services  | Crescentic Digital",
+    "Transform Your Store with WooCommerce Development | Crescentic Digital",
   description:
     "Get expert woocommerce development and woocommerce website design services to build fast, secure, and scalable online stores that drive sales.",
   alternates: {

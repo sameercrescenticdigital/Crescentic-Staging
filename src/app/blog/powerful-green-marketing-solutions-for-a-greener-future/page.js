@@ -6,7 +6,7 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 export const metadata = {
   title: "Powerful Green Marketing Solutions for a Greener Future",
   description:
-    "Discover green marketing strategies that help brands grow while protecting the planet. Learn about sustainable practices, avoiding greenwashing, and driving impactful green initiatives for long-term success.",
+    "Green marketing strategies that help brands grow while protecting the planet, from sustainable practices to avoiding greenwashing for long-term success.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/blog/powerful-green-marketing-solutions-for-a-greener-future",

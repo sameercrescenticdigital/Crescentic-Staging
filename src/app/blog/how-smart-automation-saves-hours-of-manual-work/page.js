@@ -7,7 +7,7 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 export const metadata = {
   title: " How Smart Automation Saves Hours Of Manual Work",
   description:
-    "  Utilize workflow automation and email sequences to eliminate repetitive manual tasks while significantly increasing your overall business productivity and efficiency.",
+    "Use workflow automation and email sequences to eliminate repetitive manual tasks while significantly increasing your business productivity and efficiency.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/blog/how-smart-automation-saves-hours-of-manual-work",

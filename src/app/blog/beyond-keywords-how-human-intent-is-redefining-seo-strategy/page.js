@@ -6,7 +6,7 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 export const metadata = {
   title: "Beyond Keywords: How Human Intent Is Redefining SEO Strategy",
   description:
-    "User Experience Design and Content Strategy guide smarter decisions, improving engagement, readability, and audience satisfaction while shaping effective digital experiences.",
+    "User experience design and content strategy guide smarter decisions, improving engagement, readability, and audience satisfaction across digital experiences.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/blog/beyond-keywords-how-human-intent-is-redefining-seo-strategy",

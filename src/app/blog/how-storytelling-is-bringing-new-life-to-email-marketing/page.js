@@ -7,7 +7,7 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 export const metadata = {
   title: "How Storytelling Is Bringing New Life to Email Marketing",
   description:
-    "Discover how Brand Loyalty and Email Personalization transform dull newsletters into engaging experiences that strengthen audience trust and lasting connections.",
+    "Discover how brand loyalty and email personalization turn dull newsletters into engaging experiences that strengthen audience trust and lasting connections.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/blog/how-storytelling-is-bringing-new-life-to-email-marketing",

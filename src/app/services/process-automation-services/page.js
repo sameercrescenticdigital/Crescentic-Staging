@@ -1,6 +1,6 @@
 export const metadata = {
   title:
-    "   Optimize and Scale with Robotic Process Automation Services | Crescentic Digital",
+    "Optimize & Scale with Robotic Process Automation | Crescentic Digital",
   description:
     "  Accelerate your business with our robotic process automation and RPA services that streamline workflows, reduce errors, and boost productivity seamlessly.",
   alternates: {

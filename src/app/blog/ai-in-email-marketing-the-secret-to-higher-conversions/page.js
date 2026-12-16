@@ -7,7 +7,7 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 export const metadata = {
   title: "  AI in email marketing: The Secret to Higher Conversions",
   description:
-    " Discover how the role of artificial intelligence enhances email personalization, driving smarter campaigns, better engagement, and higher conversions effortlessly.",
+    "Discover how artificial intelligence enhances email personalization, driving smarter campaigns, better engagement, and higher conversions effortlessly.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/blog/ai-in-email-marketing-the-secret-to-higher-conversions",

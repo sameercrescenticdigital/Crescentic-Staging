@@ -1,6 +1,6 @@
 export const metadata = {
   title:
-    "   Mobile UI UX Design Services for Enhanced User Experience | Crescentic Digital",
+    "Mobile UI UX Design for Enhanced User Experience | Crescentic Digital",
   description:
     "Grow your app with our mobile app UI/UX design services. From stunning interfaces to app store optimization, we create user-friendly apps that drive engagement.",
   alternates: {

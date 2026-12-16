@@ -6,7 +6,7 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 
 export const metadata = {
   title:
-    "  Black Friday Campaign Success With Magento Custom Development | Crescentic Digital",
+    "Black Friday Success with Magento Development | Crescentic Digital",
   description:
     "Boost holiday sales with an online store designed to reduce cart abandonment , improve customer satisfaction, and drive consistent shopping success.",
   alternates: {

@@ -7,7 +7,7 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 export const metadata = {
   title: "How to Increase E-Commerce Sales: Optimization + AI Chatbots",
   description:
-    " Increase e-commerce sales with website speed tweaks, mobile UX, SEO, and AI chatbots. Cut load times, and skyrocket conversions-proven strategies for 2026 stores",
+    "Increase e-commerce sales with website speed tweaks, mobile UX, SEO, and AI chatbots. Cut load times and skyrocket conversions with proven 2026 strategies.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/blog/how-to-increase-e-commerce-sales-with-website-optimization-and-ai-chatbots",

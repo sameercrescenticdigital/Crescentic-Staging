@@ -1,6 +1,6 @@
 export const metadata = {
   title:
-    "Unlock Online Success with Squarespace Development Services | Crescentic Digital",
+    "Online Success with Squarespace Development | Crescentic Digital",
   description:
     "Discover how our Squarespace development services transform your brand with beautiful design, flawless performance, and powerful features for growth.",
   alternates: {

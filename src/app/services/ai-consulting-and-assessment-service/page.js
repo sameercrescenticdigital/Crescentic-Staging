@@ -1,8 +1,8 @@
 export const metadata = {
   title:
-    " Effective AI Consulting Services to Drive Innovation and Growth | Crescentic Digital",
+    "AI Consulting Services for Innovation and Growth | Crescentic Digital",
   description:
-    " Accelerate success with expert AI consulting and AI strategy development services delivering innovation, risk management, and impactful digital transformation for businesses.",
+    "Accelerate success with expert AI consulting and AI strategy development services that deliver innovation, risk management, and digital transformation.",
   alternates: {
     canonical: "https://www.crescenticdigital.com/services/ai-consulting-and-assessment-service",
   },

@@ -10,7 +10,7 @@ import Contactsec from "@/app/components/global-components/contact-section/conta
 export const metadata = {
   title: "Olaroma Shopify UX & CRO Redesign Case Study | Crescentic Digital",
   description:
-    "Explore how Crescentic Digital redesigned Olaroma's Shopify product pages to improve user experience, product storytelling, purchase confidence, and conversions.",
+    "See how Crescentic Digital redesigned Olaroma's Shopify product pages to improve user experience, product storytelling, purchase confidence, and conversions.",
   alternates: {
     canonical: "https://www.crescenticdigital.com/case-studies/olaroma",
   },

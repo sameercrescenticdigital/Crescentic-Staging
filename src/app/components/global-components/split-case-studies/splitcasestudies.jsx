@@ -25,7 +25,7 @@ const defaultStudies = [
 ];
 
 const SplitCaseStudies = ({
-  heading = "Magento B2B work: AveneDerm and RF Salon",
+  heading = "Magento B2B Work: AveneDerm and RF Salon",
   paragraph = "",
   studies = defaultStudies,
 }) => {

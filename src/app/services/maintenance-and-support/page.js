@@ -1,6 +1,6 @@
 export const metadata = {
   title:
-    "   Maintenance and Support Services for Seamless Operations | Crescentic Digital",
+    "Maintenance and Support for Seamless Operations | Crescentic Digital",
   description:
     "Ensure seamless operations with our maintenance and support solutions. From security maintenance to 24/7 support, we keep your systems secure and optimized.",
   alternates: {

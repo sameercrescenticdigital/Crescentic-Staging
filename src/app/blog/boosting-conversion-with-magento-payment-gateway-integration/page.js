@@ -7,7 +7,7 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 export const metadata = {
   title: "  Boosting Conversion with magento payment gateway integration",
   description:
-    "Enhance customer trust and streamline checkout flow with advanced payment solutions that enhance shopping experiences and drive higher conversion rates effortlessly.",
+    "Enhance customer trust and streamline checkout with advanced payment solutions that improve shopping experiences and drive higher conversion rates.",
       alternates: {
     canonical: "https://www.crescenticdigital.com/blog/boosting-conversion-with-magento-payment-gateway-integration",
   },

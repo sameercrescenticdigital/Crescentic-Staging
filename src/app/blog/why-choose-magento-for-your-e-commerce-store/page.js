@@ -8,7 +8,7 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 export const metadata = {
   title: "Why Choose Magento for Your E-commerce Store?",
   description:
-    "Discover why choose Magento for your e-commerce store: high scalability, powerful catalogs, strong security, analytics, multi-store, and global tools to grow sales",
+    "Why choose Magento for your e-commerce store? High scalability, powerful catalogs, strong security, analytics, multi-store, and global tools to grow sales.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/blog/why-choose-magento-for-your-e-commerce-store",

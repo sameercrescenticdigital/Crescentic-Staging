@@ -7,7 +7,7 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 
 export const metadata = {
   title:
-    "  Holiday Season Campaign Tips to Prepare Your Shopify Store | Crescentic Digital",
+    "Holiday Season Tips to Prepare Your Shopify Store | Crescentic Digital",
   description:
     " Get your store ready for the holidays. Discover key holiday shopping trends and learn how to optimize product pages to boost sales this festive season.",
   alternates: {

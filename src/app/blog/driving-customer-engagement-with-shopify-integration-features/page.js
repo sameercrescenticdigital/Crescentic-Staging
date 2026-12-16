@@ -9,7 +9,7 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 export const metadata = {
   title: " Driving Customer Engagement with Shopify Integration Features",
   description:
-    "Customer experience thrives with automated marketing and customer loyalty strategies, fostering deeper connections and long-term engagement with every interaction.",
+    "Customer experience thrives with automated marketing and customer loyalty strategies that build deeper connections and long-term engagement.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/blog/driving-customer-engagement-with-shopify-integration-features",

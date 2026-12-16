@@ -1,6 +1,6 @@
 export const metadata = {
   title:
-    "Scale Smarter with Expert B2C eCommerce Development Services | Crescentic Digital",
+    "Scale Smarter with B2C eCommerce Development | Crescentic Digital",
   description:
     "Boost sales with Crescentic Digital’s B2C eCommerce solutions, web design, mobile apps, and performance optimization for scalable and engaging online growth.",
   alternates: {

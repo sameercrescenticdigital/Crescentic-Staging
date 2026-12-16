@@ -1,7 +1,7 @@
 export const metadata = {
   title: "Smart AI Agent Development Services | Crescentic Digital",
   description:
-    "Boost your business with smart AI agent development services, from chatbots and virtual agents to automation, that simplify tasks and help your company grow faster.",
+    "Boost your business with smart AI agent development services, from chatbots and virtual agents to automation, that simplify tasks and help you grow faster.",
   alternates: {
     canonical: "https://www.crescenticdigital.com/services/ai-agent-development-service",
   },

@@ -6,7 +6,7 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 export const metadata = {
   title: "Affiliate Marketing Strategy: Boost ROI with Micro-Influencers",
   description:
-    "Discover how micro-influencers spark real impact by activating niche communities and using roi measurement to help brands grow with Crescentic Digital’s guidance.",
+    "See how micro-influencers spark real impact by activating niche communities and using ROI measurement to help brands grow, with Crescentic Digital’s guidance.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/blog/affiliate-marketing-strategy-boost-roi-with-micro-influencers",

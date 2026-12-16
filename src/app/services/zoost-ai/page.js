@@ -88,7 +88,7 @@ export default function ZoostAI() {
               "Imagine having a sales assistant available around the clock. A 24/7 assistant services can engage with visitors, recommend products, and assist through every step, ensuring customers never leave without making a purchase.",
           },
           {
-            image: "/imgs/services/zoost/Smart Upselling & Cross-Selling.png",
+            image: "/imgs/services/zoost/Smart Upselling and Cross-Selling.png",
             title: "Smart Upselling & Cross-Selling",
             description:
               "Want to increase your sales effortlessly? AI-powered upselling and cross-selling suggest relevant products, upgrades, and bundles based on customer preferences, helping shoppers discover more value while boosting your average order value and revenue.",

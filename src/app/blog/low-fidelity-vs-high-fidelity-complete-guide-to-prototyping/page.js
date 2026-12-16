@@ -7,7 +7,7 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 export const metadata = {
   title: "  Low Fidelity vs High Fidelity: Complete Guide To Prototyping",
   description:
-    "Explore how low fidelity prototypes and high fidelity prototypes shape creative design workflows, speed up testing, and bring ideas to life seamlessly.  Discover the tools and strategies that make prototyping a game-changer in UX design.",
+    "Explore how low and high fidelity prototypes shape design workflows, speed up testing, and bring ideas to life, plus the tools that transform UX design.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/blog/low-fidelity-vs-high-fidelity-complete-guide-to-prototyping",

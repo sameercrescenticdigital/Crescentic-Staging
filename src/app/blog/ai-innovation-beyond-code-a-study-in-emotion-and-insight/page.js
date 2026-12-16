@@ -6,7 +6,7 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 export const metadata = {
   title: "AI Innovation Beyond Code: Exploring Emotion and Insight",
   description:
-    "Feel the power of AI and Generative AI as they blend emotion, intelligence, and data driven insights to create human-centered technology with Crescentic Digital.",
+    "Feel the power of AI and Generative AI as they blend emotion, intelligence, and data-driven insights into human-centered technology with Crescentic Digital.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/blog/ai-innovation-beyond-code-a-study-in-emotion-and-insight",

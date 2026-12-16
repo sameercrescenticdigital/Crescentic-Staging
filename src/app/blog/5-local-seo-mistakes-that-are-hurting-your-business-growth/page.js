@@ -6,7 +6,7 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 export const metadata = {
   title: "5 Local SEO Mistakes That Are Hurting Your Business Growth",
   description:
-    "Discover five common mistakes blocking growth. Master Google Business Profile optimization and mobile optimization to improve visibility, attract local customers, and strengthen your digital presence today.",
+    "Discover five common local SEO mistakes blocking growth. Optimize your Google Business Profile and mobile experience to attract more local customers.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/blog/5-local-seo-mistakes-that-are-hurting-your-business-growth",

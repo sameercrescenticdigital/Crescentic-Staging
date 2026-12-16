@@ -7,9 +7,9 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 
 export const metadata = {
   title:
-    "How AI in Supply Chain Powers Your Black Friday Campaign | Crescentic Digital",
+    "How AI Supply Chains Power Black Friday Campaigns | Crescentic Digital",
   description:
-    " Boost efficiency and ensure smooth operations during Black Friday campaigns by optimizing supply chain management and improving inventory management for better results.",
+    "Keep Black Friday campaigns running smoothly by optimizing supply chain management and improving inventory management for better efficiency and results.",
   alternates: {
     canonical: "https://www.crescenticdigital.com/blog/how-ai-in-supply-chain-powers-your-black-friday-campaign",
   },

@@ -9,7 +9,7 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 export const metadata = {
   title: "  How AI consulting Transforms Business Strategy and Growth",
   description:
-    " Unlock smarter success with AI transformation and data driven decisions that enhance efficiency, elevate customer experience, and fuel unstoppable business growth.",
+    "Unlock smarter success with AI transformation and data driven decisions that enhance efficiency, elevate customer experience, and fuel business growth.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/blog/how-ai-consutling-transforms-business-strategy-and-growth",

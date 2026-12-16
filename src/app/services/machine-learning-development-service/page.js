@@ -1,8 +1,8 @@
 export const metadata = {
   title:
-    "   Future-Ready Machine Learning Development Services for Business Growth | Crescentic Digital",
+    "Machine Learning Development Services for Growth | Crescentic Digital",
   description:
-    "Unlock innovation with expert machine learning development and predictive analytics solutions to drive growth, automation, and actionable insights for your business.",
+    "Unlock innovation with machine learning development and predictive analytics solutions that drive growth, automation, and actionable business insights.",
   alternates: {
     canonical: "https://www.crescenticdigital.com/services/machine-learning-development-service",
   },

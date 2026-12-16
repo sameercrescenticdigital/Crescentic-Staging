@@ -12,7 +12,7 @@ import Blogsection from "@/app/components/case-study-sec/blog-section";
 export const metadata = {
   title: "Infinity Computers Shopify Case Study | Crescentic Digital",
   description:
-    "Discover how Crescentic Digital built a custom Shopify storefront for Infinity Computers with pixel-perfect design, Shopify 2.0 architecture, dynamic content, and responsive UX.",
+    "See how Crescentic Digital built a custom Shopify 2.0 storefront for Infinity Computers with pixel-perfect design, dynamic content, and responsive UX.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/case-studies/infinity-computers",

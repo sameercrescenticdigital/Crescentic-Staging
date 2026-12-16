@@ -1,8 +1,8 @@
 export const metadata = {
   title:
-    " Grow Online Faster with Expert WIX Development Services | Crescentic Digital",
+    "Grow Online Faster with WIX Development Services | Crescentic Digital",
   description:
-    " Unlock growth with Crescentic Digital’s WIX SEO and WIX app integrations. We build scalable websites designed to attract visitors, boost sales and deliver results.",
+    "Unlock growth with Crescentic Digital’s WIX SEO and WIX app integrations. We build scalable websites that attract visitors, boost sales, and deliver results.",
   alternates: {
     canonical: "https://www.crescenticdigital.com/services/wix-development",
   },

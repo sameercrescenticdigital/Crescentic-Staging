@@ -8,7 +8,7 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 export const metadata = {
   title: "Email Deliverability Secrets to Boost Ecommerce Inboxing!",
   description:
-    "Unlock stronger inboxing by improving domain reputation and refining campaign strategy to increase engagement, visibility, and support long term ecommerce growth.",
+    "Unlock stronger inboxing by improving domain reputation and refining campaign strategy to increase engagement, visibility, and long-term ecommerce growth.",
   alternates: {
     canonical:
       "https://www.crescenticdigital.com/blog/email-deliverability-secrets-to-boost-ecommerce-inboxing",

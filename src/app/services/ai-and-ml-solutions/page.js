@@ -1,6 +1,6 @@
 export const metadata = {
   title:
-    "   AI and ML Development Services for Business Innovation | Crescentic Digital",
+    "AI and ML Development Services for Innovation | Crescentic Digital",
   description:
     " Transform your business with our AI and ML solutions. From AI data analytics to custom models, we deliver scalable solutions to boost efficiency and growth.",
   alternates: {

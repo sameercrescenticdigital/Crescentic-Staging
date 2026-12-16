@@ -47,16 +47,16 @@ export default function MagentoDevelopment() {
         reverse={true}
       /> */}
       <AiBanner
-        title="Magento Development Services for Enterprise Commerce"
+        title="Magento Development Services For Enterprise Commerce"
         description={<>
           When your store has complex catalogs, business buyers, or tools that need to share data, standard features may not fit the way you work. Crescentic provides <strong>Magento development services</strong> for teams that need custom features, B2B workflows, system links, and ongoing updates to Magento or Adobe Commerce.
           <br />
           <br />
           First, bring us a real store challenge. Next, we will review your workflow and learn what your team needs. Then, we will suggest a clear next step.
         </>}
-        ctaText1="Book a Magento consultation"
+        ctaText1="Book a Magento Consultation"
         ctaLink1="/contact#contact-section"
-        ctaText2="View our Magento case studies"
+        ctaText2="View Our Magento Case Studies"
         ctaLink2="/case-studies"
         imageSrc=""
         industry=""
@@ -87,7 +87,7 @@ export default function MagentoDevelopment() {
 
       />
       <SplitText
-        heading="Make complex commerce workflows easier to manage"
+        heading="Make Complex Commerce Workflows Easier To Manage"
         paragraphs={[
           "A B2B buyer may need account approval, custom pricing, and a fast way to place a large order. In addition, your team may need stock, products, and orders to stay in sync across Magento and your other tools.",
           "Therefore, we build around those exact needs. First, we map out how your process works today. After that, we show which Magento features, custom tools, or system links can make it run better.",
@@ -95,17 +95,17 @@ export default function MagentoDevelopment() {
         backgroundColor="bg-[#fff]"
       />
       <ServicesGrid
-        heading="Magento and Adobe Commerce development services"
+        heading="Magento and Adobe Commerce Development Services"
         paragraph=""
         services={[
           {
             icon: "/imgs/services/magento/svc-custom-development.webp",
-            title: "Custom Magento development",
+            title: "Custom Magento Development",
             text: "First, we build custom features for tasks your current store cannot handle. For example, this can include buyer accounts, catalog rules, checkout steps, admin tools, and other store-specific features.",
           },
           {
             icon: "/imgs/services/magento/svc-b2b-ecommerce.webp",
-            title: "Magento B2B ecommerce development",
+            title: "Magento B2B Ecommerce Development",
             text: (
               <>
                 Next, we build B2B buying flows around buyer groups, custom pricing, catalogs, account approval, and bulk orders. In addition, you can see our{" "}
@@ -118,23 +118,23 @@ export default function MagentoDevelopment() {
           },
           {
             icon: "/imgs/services/magento/svc-erp-integrations.webp",
-            title: "ERP and system integrations",
+            title: "ERP and System Integrations",
             text: "Also, we link Magento with the tools you use to track products, buyers, stock, and orders. Before any code is written, we map out your data and workflows so the sync fits your daily work.",
           },
           {
             icon: "/imgs/services/magento/svc-upgrades-extensions.webp",
-            title: "Magento upgrades and extensions",
+            title: "Magento Upgrades and Extensions",
             text: "Meanwhile, we check your current Magento version, custom code, and add-ons before planning an upgrade or new feature. As a result, you will know the scope, risks, and testing needs before work starts.",
           },
           {
             icon: "/imgs/services/magento/svc-performance-support.webp",
-            title: "Performance, maintenance, and support",
+            title: "Performance, Maintenance, and Support",
             text: "Finally, we find what slows your site down, fix bugs, and plan new updates. Then, we rank the work based on its root cause and what your store needs most.",
           },
         ]}
       />
       <SplitCaseStudies
-        heading="Magento B2B work: AveneDerm and RF Salon"
+        heading="Magento B2B Work: AveneDerm and RF Salon"
         studies={[
           {
             image: "/imgs/case-study/avenederm-magento-card.webp",
