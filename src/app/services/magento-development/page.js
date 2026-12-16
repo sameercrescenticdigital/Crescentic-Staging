@@ -34,6 +34,7 @@ import WhyCustom from "@/app/components/global-components/why-custom/whycustom";
 import ServicesGrid from "@/app/components/global-components/services-grid/servicesgrid";
 import SplitCaseStudies from "@/app/components/global-components/split-case-studies/splitcasestudies";
 import CtaGradientVertical from "@/app/components/global-components/cta-gradient-vertical/ctagradientvertical";
+import TestimonialCarouselMagento from "@/app/components/global-components/testimonial-magento/testimonial-magento";
 
 export default function MagentoDevelopment() {
   return (
@@ -156,7 +157,7 @@ export default function MagentoDevelopment() {
           },
         ]}
       />
-
+      <TestimonialCarouselMagento bgColor="bg-[#f8f9fa]" />
 
 
       <StepsTimeline
