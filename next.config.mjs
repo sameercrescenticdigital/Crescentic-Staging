@@ -17,6 +17,11 @@ const renamedAmpersandPages = [
   ["/blog/website-speed-optimization-techniques-building-fast-&-high-performance-websites", "/blog/website-speed-optimization-techniques-building-fast-and-high-performance-websites"],
   ["/services/ai-&-ml-solutions", "/services/ai-and-ml-solutions"],
   ["/services/maintenance-&-support", "/services/maintenance-and-support"],
+  // Audit PDF: a space + "&" file name can't be served in production
+  [
+    "/pdf-audit-reports/Audit%20Report%20Riddles%20Jewelry%20Industry%20Gold&Diamond.pdf",
+    "/pdf-audit-reports/Audit%20Report%20Riddles%20Jewelry%20Industry%20Gold%20and%20Diamond.pdf",
+  ],
 ];
 
 // Match both the plain "&" and the percent-encoded "%26" form of each old URL.
