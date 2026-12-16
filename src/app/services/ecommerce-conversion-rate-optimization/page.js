@@ -121,7 +121,7 @@ export default function EcommerceCRO() {
                 heading="Ecommerce Conversion Rate Optimization Work For Brands"
                 studies={[
                     {
-                        image: "/imgs/case-study/Olaroma_thumbnail.png",
+                        image: "/imgs/case-study/Olaroma_thumbnail.webp",
                         imageAlt: "Olaroma Shopify product page redesign",
                         title: "Olaroma · Product page CRO",
                         text: "For Olaroma, we rebuilt a product page around how shoppers decide to buy. As a result, the work focused on product gains, page order, trust, photos, reviews, and the main buy button.",

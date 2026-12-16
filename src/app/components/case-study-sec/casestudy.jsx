@@ -23,7 +23,7 @@ const allCaseStudies = [
   },
   {
     title: "Awkward Conversations",
-    img: "/imgs/case-study/Awkard_listing.png",
+    img: "/imgs/case-study/Awkard_listing.webp",
     link: "/case-studies/awkward-conversations",
     date: "2026-09-25",
   },
@@ -77,13 +77,13 @@ const allCaseStudies = [
   },
   {
     title: "Heddels Shop",
-    img: "/imgs/case-study/heddle_cs_thumbnail.png",
+    img: "/imgs/case-study/heddle_cs_thumbnail.webp",
     link: "/case-studies/heddels-shop",
     date: "2026-09-22",
   },
   {
     title: "Olaroma",
-    img: "/imgs/case-study/Olaroma_thumbnail.png",
+    img: "/imgs/case-study/Olaroma_thumbnail.webp",
     link: "/case-studies/olaroma",
     date: "2026-09-22",
   },

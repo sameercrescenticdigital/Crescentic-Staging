@@ -169,7 +169,7 @@ export default function ShopifyDevelopment() {
             link: "/case-studies/xebec",
           },
           {
-            image: "/imgs/case-study/Olaroma_thumbnail.png",
+            image: "/imgs/case-study/Olaroma_thumbnail.webp",
             title: "Olaroma: Shopify UX & CRO redesign",
             text: "We redesigned Olaroma’s Shopify product pages to improve product storytelling and purchase confidence. As a result, shoppers find key details faster and buy with more trust.",
             buttonText: "View the Olaroma case study",
