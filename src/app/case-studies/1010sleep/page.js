@@ -7,6 +7,7 @@ import Testimonials from "@/app/components/global-components/Testimonials/Testim
 
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 export const metadata = {
   openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/case-studies/1010sleep" },
@@ -32,6 +33,7 @@ export default function CasestudyPage() {
   ];
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/case-study/1010sleep.webp" type="Article" />
       <HeroCaseBanner
         title="1010 Sleep"
         subtitle="Case Study"

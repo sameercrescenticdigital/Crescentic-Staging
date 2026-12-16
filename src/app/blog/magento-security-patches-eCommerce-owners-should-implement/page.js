@@ -3,6 +3,7 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import Image from "next/image";
 import React from "react";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 export const metadata = {
   openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/magento-security-patches-eCommerce-owners-should-implement" },
@@ -20,6 +21,7 @@ export const metadata = {
 export default function BlogInner() {
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/blogs/magento-security-patches-eCommerce-owners-should-implement.png" />
       <BlogDetailBanner
         title="Magento Security Patches eCommerce Owners Should Implement"
         description=""

@@ -3,6 +3,7 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import Image from "next/image";
 import React from "react";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 
 export const metadata = {
@@ -21,6 +22,7 @@ export const metadata = {
 export default function BlogInner() {
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/blogs/Why-Monthly-Website-Maintenance-with-Crescentic-is-Essential.png" />
       <BlogDetailBanner
         title="Why Monthly Website Maintenance with Crescentic is Essential"
         description="

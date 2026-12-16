@@ -7,6 +7,7 @@ import Image from "next/image";
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
 import Testimonials from "@/app/components/global-components/Testimonials/Testimonials";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 export const metadata = {
   openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/case-studies/xebec-extend" },
@@ -34,6 +35,7 @@ export default function CasestudyPage() {
   ];
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/case-study/xebec-extend-title.png" type="Article" />
       <HeroCaseBanner
         title="Xebec Extend"
         subtitle="Case Study"

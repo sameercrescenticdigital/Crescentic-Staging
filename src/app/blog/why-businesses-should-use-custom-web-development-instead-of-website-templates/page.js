@@ -3,6 +3,7 @@ import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 export const metadata = {
   openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/why-businesses-should-use-custom-web-development-instead-of-website-templates" },
@@ -20,6 +21,7 @@ export const metadata = {
 export default function BlogInner() {
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/blogs/why-businesses-should-use-custom-web-development-instead-of-website-templates.png" />
       <BlogDetailBanner
         title="Why Businesses Should Use Custom Web Development Instead of Website Templates
 

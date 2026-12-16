@@ -3,6 +3,7 @@ import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 export const metadata = {
   openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/how-to-build-a-strong-eCommerce-platform-for-business-growth" },
@@ -19,6 +20,7 @@ export const metadata = {
 export default function BlogInner() {
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/blogs/how-to-build-a-strong-eCommerce-platform-for-business-growth.png" />
       <BlogDetailBanner
         title="How to Build a Strong eCommerce Platform for Business Growth"
         description="Building an online store that helps your business grow can feel confusing at first. But with the right ecommerce platform, you can create a solid base that works well. Whether starting fresh or growing, choosing the right tools is key to success."

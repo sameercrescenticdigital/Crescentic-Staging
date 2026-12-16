@@ -3,6 +3,7 @@ import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 export const metadata = {
   openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/why-ai-beats-seo-and-ppc-strategies-for-smarter-growth" },
@@ -20,6 +21,7 @@ export const metadata = {
 export default function BlogInner() {
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/blogs/why-ranked-ai-beats-seo-and-ppc-strategies-for-smarter-growth.png" />
       <BlogDetailBanner
         title="Why AI Beats SEO and PPC Strategies for Smarter Growth"
         description=""

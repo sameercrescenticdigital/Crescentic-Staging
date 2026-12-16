@@ -3,6 +3,7 @@ import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 export const metadata = {
   openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/meet-gemini-ai-discover-whats-new-and-better-than-before" },
@@ -20,6 +21,7 @@ export const metadata = {
 export default function BlogInner() {
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/blogs/meet-gemini-ai-discover-whats-new-&-better-than-before.png" />
       <BlogDetailBanner
         title="Meet Gemini AI! Discover What’s New & Better Than Before"
         description="

@@ -3,6 +3,7 @@ import BlogDetailBanner from "@/app/components/global-components/blog-banner/blo
 import Image from "next/image";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 export const metadata = {
   openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/is-an-eCommerce-website-necessary-for-selling-your-products" },
@@ -20,6 +21,7 @@ export const metadata = {
 export default function BlogInner() {
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/blogs/Is-an-eCommerce-Website-Necessary-for-Selling-Your-Products.png" />
       <BlogDetailBanner
         title="Is an eCommerce Website Necessary for Selling Your Products?"
         description=""

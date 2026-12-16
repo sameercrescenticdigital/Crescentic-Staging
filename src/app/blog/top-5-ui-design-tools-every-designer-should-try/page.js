@@ -3,6 +3,7 @@ import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 export const metadata = {
   openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/top-5-ui-design-tools-every-designer-should-try" },
@@ -20,6 +21,7 @@ export const metadata = {
 export default function BlogInner() {
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/blogs/top-5-ui-design-tools-every-designer-should-try-in-2025.png" />
       <BlogDetailBanner
         title=" Top 5 UI Design Tools Every Designer Must Explore To Succeed"
         description=""

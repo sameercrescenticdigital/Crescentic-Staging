@@ -6,6 +6,7 @@ import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 export const metadata = {
   openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/building-a-wordPress-website-using-ai-a-step-by-step-guide" },
@@ -22,6 +23,7 @@ export const metadata = {
 export default function BlogInner() {
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/blogs/Building-a-WordPress-Website-Using-AI-A-Step-by-Step-Guide.png" />
       <BlogDetailBanner
         title="Building WordPress Websites Using AI: A Step-by-Step Guide"
         description=""

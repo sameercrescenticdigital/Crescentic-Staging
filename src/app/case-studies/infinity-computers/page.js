@@ -9,6 +9,7 @@ import BlogCards from "@/app/components/global-components/recent-blogs/blogcards
 import Contactsec from "@/app/components/global-components/contact-section/contact";
 import VideoThumbnail from "@/app/components/case-study-sec/video-section";
 import Blogsection from "@/app/components/case-study-sec/blog-section";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 export const metadata = {
   openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/case-studies/infinity-computers" },
@@ -35,6 +36,7 @@ export default function CasestudyPage() {
   ];
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/case-study/infinity-computers-img.webp" type="Article" />
       <HeroCaseBanner
         title="INFINITY COMPUTERS"
         subtitle="Case Study"

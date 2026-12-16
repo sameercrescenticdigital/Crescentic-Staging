@@ -3,6 +3,7 @@ import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInn
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import Image from "next/image";
 import React from "react";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 export const metadata = {
   openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/why-white-label-services-might-be-the-best-investment-for-your-business" },
@@ -20,6 +21,7 @@ export const metadata = {
 export default function BlogInner() {
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/blogs/Why-White-Label-Services-Might-Be-the-Best-Investment-for-Your-Business.png" />
       <BlogDetailBanner
         title=" Why White Label Services Help Grow Your Company Fast"
         description=""

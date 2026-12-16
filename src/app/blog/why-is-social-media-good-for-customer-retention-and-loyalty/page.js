@@ -3,6 +3,7 @@ import BlogDetailBanner from "@/app/components/global-components/blog-banner/blo
 import Image from "next/image";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 export const metadata = {
   openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/why-is-social-media-good-for-customer-retention-and-loyalty" },
@@ -20,6 +21,7 @@ export const metadata = {
 export default function BlogInner() {
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/blogs/The-Impact-of-Social-Media-on-Retention-Why-It-Works.png" />
       <BlogDetailBanner
         title="Why Is Social Media Good for Customer Retention and Loyalty?
 "

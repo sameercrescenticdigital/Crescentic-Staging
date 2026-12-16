@@ -6,6 +6,7 @@ import Testimonials from "@/app/components/global-components/Testimonials/Testim
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
 import Image from "next/image";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 export const metadata = {
   openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/case-studies/healthy-choices" },
@@ -34,6 +35,7 @@ export default function CasestudyPage() {
   ];
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/case-study/healthy-choices-title.png" type="Article" />
       <HeroCaseBanner
         title="Healthy Choices"
         subtitle="Case Study"

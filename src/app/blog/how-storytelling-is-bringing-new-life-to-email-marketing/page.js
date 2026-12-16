@@ -4,6 +4,7 @@ import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 export const metadata = {
   openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/how-storytelling-is-bringing-new-life-to-email-marketing" },
@@ -21,6 +22,7 @@ export const metadata = {
 export default function BlogInner() {
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/blogs/how-storytelling-is-bringing-new-life-to-email-marketing.png" />
       <BlogDetailBanner
         title="How Storytelling Is Bringing New Life to Email Marketing"
         description=""

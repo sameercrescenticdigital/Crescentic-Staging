@@ -6,6 +6,7 @@ import OrangeBar2 from "@/app/components/global-components/orange-bar2/orangebar
 
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 export const metadata = {
   openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/case-studies/rfsalon" },
@@ -34,6 +35,7 @@ export default function CasestudyPage() {
   ];
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/case-study/R-F-Salons-img.png" type="Article" />
       <HeroCaseBanner
         title="RF Salon"
         subtitle="Case Study"

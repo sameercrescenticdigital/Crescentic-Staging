@@ -7,6 +7,7 @@ import Testimonials from "@/app/components/global-components/Testimonials/Testim
 
 import BlogCards from "@/app/components/global-components/recent-blogs/blogcards";
 import Contactsec from "@/app/components/global-components/contact-section/contact";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 export const metadata = {
   openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/case-studies/olaroma" },
@@ -32,6 +33,7 @@ export default function CasestudyPage() {
   ];
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/case-study/Olaroma_hero.png" type="Article" />
       <HeroCaseBanner
         title="Olaroma"
         subtitle="Case Study"

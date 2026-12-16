@@ -6,6 +6,7 @@ import MiniForm from "@/app/components/mini-form/miniform";
 import Link from "next/link";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 export const metadata = {
   openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/boosting-sales-with-podcasts-a-growth-strategy-for-businesses" },
@@ -22,6 +23,7 @@ export const metadata = {
 export default function BlogInner() {
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/blogs/Boosting-Sales-with-Podcasts-A-Growth-Strategy-for-Businesses.png" />
       <BlogDetailBanner
         title="Boost Sales with Podcasting: A Smart Business Growth Tool"
         description=""

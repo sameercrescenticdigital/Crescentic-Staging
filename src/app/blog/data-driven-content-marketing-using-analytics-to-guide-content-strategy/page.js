@@ -6,6 +6,7 @@ import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 export const metadata = {
   openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/data-driven-content-marketing-using-analytics-to-guide-content-strategy" },
@@ -23,6 +24,7 @@ export const metadata = {
 export default function BlogInner() {
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/blogs/data-driven-content-marketing-using-analytics-to-guide-content-strategy.png" />
       <BlogDetailBanner
         title="Data Driven Content Marketing: Using Analytics to Guide Content Strategy"
         description=""

@@ -3,6 +3,7 @@ import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 export const metadata = {
   openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/frontend-architecture-folder-structure-patterns-and-best-practices-for-scalable-web-applications" },
@@ -20,6 +21,7 @@ export const metadata = {
 export default function BlogInner() {
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/blogs/frontend-architecture-folder-structure-patterns-and-best-practices-for-scalable-web-applications.png" />
       <BlogDetailBanner
         title="Frontend Architecture: Folder Structure, Patterns, and Best Practices for Scalable Web Applications
 "

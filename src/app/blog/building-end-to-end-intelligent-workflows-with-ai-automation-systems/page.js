@@ -6,6 +6,7 @@ import Image from "next/image";
 import BlogDetailBanner from "@/app/components/global-components/blog-banner/blogDetailPage";
 import React from "react";
 import BlogInnerRightSide from "@/app/components/blog/BlogInnerRightSide/BlogInnerRightSide";
+import ArticleSchema from "@/app/components/global-components/article-schema/ArticleSchema";
 
 export const metadata = {
   openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/blog/building-end-to-end-intelligent-workflows-with-ai-automation-systems" },
@@ -23,6 +24,7 @@ export const metadata = {
 export default function BlogInner() {
   return (
     <>
+      <ArticleSchema meta={metadata} image="/imgs/blogs/building-end-to-end-intelligent-workflows-with-ai-automation-systems.png" />
       <BlogDetailBanner
         title="Building End-to-End Intelligent Workflows with AI Automation Systems"
         description=""
