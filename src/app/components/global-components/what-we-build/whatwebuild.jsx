@@ -65,7 +65,7 @@ const WhatWeBuild = ({
             {heading}
           </h2>
           {paragraph && (
-            <p className="text-lg leading-snug text-black mb-8 text-center">
+            <p className="text-lg leading-snug text-black mb-8 text-center max-w-[900px] mx-auto" data-aos="fade-up">
               {paragraph}
             </p>
           )}
