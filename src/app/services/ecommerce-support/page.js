@@ -76,7 +76,7 @@ export default function EcommerceSupport() {
                 bgCover
                 bgPosition="right center"
                 bgOverlay
-
+ bgDarken={0.5}
             />
             <WhyCustom
                 trustText={""}

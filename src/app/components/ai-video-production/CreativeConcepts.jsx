@@ -182,6 +182,26 @@ export default function CreativeConcepts() {
 
   return (
     <section className="relative overflow-hidden bg-black py-[60px] text-white">
+      {/* Video schema (VideoObject) for the 1010 Sleep video */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            name: "1010 Sleep Brand Commercial",
+            description:
+              "An AI-produced product commercial for the sleep and wellness brand 1010 Sleep, created by Crescentic Digital.",
+            thumbnailUrl:
+              "https://www.crescenticdigital.com/imgs/ai-video-production/1010sleep-thumb.webp",
+            uploadDate: "2026-10-22T21:40:32+05:00",
+            contentUrl:
+              "https://www.crescenticdigital.com/videos/ai-video-page/1010sleep-video.mp4",
+            duration: "PT10S",
+          }),
+        }}
+      />
+
       {/* Background */}
       <div
         aria-hidden="true"

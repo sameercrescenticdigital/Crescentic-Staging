@@ -88,7 +88,7 @@ export default function AiSeoServices() {
                 bgCover
                 bgPosition="right center"
                 bgOverlay
-
+                    bgDarken={0.5}
             />
             <WhyCustom
                 trustText={""}

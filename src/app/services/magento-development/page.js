@@ -73,7 +73,7 @@ export default function MagentoDevelopment() {
         bgCover
         bgPosition="right center"
         bgOverlay
-
+        bgDarken={0.5}
       />
       <WhyCustom
         trustText={""}

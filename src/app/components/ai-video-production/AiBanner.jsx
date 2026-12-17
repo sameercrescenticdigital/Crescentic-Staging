@@ -34,10 +34,17 @@ const AiBanner = ({
   //   bgPosition -> which part of the picture stays in view on desktop,
   //                 e.g. "right center"
   //   bgOverlay  -> desktop: dark shade on the left, behind the text
+  //   bgDarken   -> even black layer over the background picture, from
+  //                 0 (none) to 1 (fully black), e.g. bgDarken={0.5}.
+  //                 With bgCover it is desktop only, like the picture.
   bgCover = false,
   bgPosition,
   bgOverlay = false,
+  bgDarken = 0,
 }) => {
+  const darken = Number(bgDarken) > 0 ? Math.min(Number(bgDarken), 1) : 0;
+  // Content sits above the background layers when any of them is used.
+  const layered = bgCover || darken > 0;
   const btn1Classes =
     btn1Variant === "orange"
       ? "inline-block bg-[#ff7200] border border-[#ff7200] px-9 rounded-[4px] text-white py-3 shadow w-max hover:bg-white hover:border-white hover:text-black transition duration-300 text-[16px]"
@@ -50,7 +57,7 @@ const AiBanner = ({
 
   return (
     <section
-      className={`bg-gray-900 text-white py-24 ${bgCover ? "relative overflow-hidden" : ""}`}
+      className={`bg-gray-900 text-white py-24 ${layered ? "relative overflow-hidden" : ""}`}
       style={
         bgCover
           ? undefined
@@ -78,7 +85,15 @@ const AiBanner = ({
           aria-hidden="true"
         ></div>
       )}
-      <div className={`max-w-[1280px] pt-20 mx-auto px-4 ${bgCover ? "relative z-10" : ""}`}>
+      {darken > 0 && (
+        // Optional even dark layer over the background picture
+        <div
+          className={`absolute inset-0 bg-black ${bgCover ? "hidden lg:block" : ""}`}
+          style={{ opacity: darken }}
+          aria-hidden="true"
+        ></div>
+      )}
+      <div className={`max-w-[1280px] pt-20 mx-auto px-4 ${layered ? "relative z-10" : ""}`}>
         <div className="flex flex-col-reverse sm:flex-col lg:flex-row items-center justify-between gap-8">
           {/* Left Text Section */}
           <div className="lg:w-2/4 w-full" data-aos="fade-right">

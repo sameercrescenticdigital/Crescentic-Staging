@@ -50,7 +50,7 @@ export default function ShopifyDevelopmentB2B() {
                 bgCover
                 bgPosition="right center"
                 bgOverlay
-
+                bgDarken={0.5}
             />
             <SplitText />
             <WhatWeBuild />

@@ -94,7 +94,7 @@ export default function HeroVideo() {
               "A short showreel of websites designed and built by Crescentic Digital, shown on laptop screens.",
             thumbnailUrl:
               "https://www.crescenticdigital.com/imgs/home-hero-video-thumb.webp",
-            uploadDate: "2025-08-11",
+            uploadDate: "2025-08-11T00:00:00+05:00",
             contentUrl: `https://www.crescenticdigital.com${VIDEO_SRC}`,
             duration: "PT17S",
           }),

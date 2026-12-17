@@ -165,7 +165,7 @@ export default function CasestudyPage() {
                       name: "Healthy Choices Meal Delivery App Case Study",
                       description: "A walkthrough of the Healthy Choices mobile app built by Crescentic Digital, covering sign-up, meal goals, allergies, delivery days and time slots, and subscription management.",
                       thumbnailUrl: "https://www.crescenticdigital.com/imgs/case-study/healthy-choices-video-thumb.webp",
-                      uploadDate: "2025-07-18",
+                      uploadDate: "2025-07-18T00:00:00+05:00",
                       contentUrl: "https://www.crescenticdigital.com/videos/Healthy-choices.mp4",
                       duration: "PT58S",
                     }),

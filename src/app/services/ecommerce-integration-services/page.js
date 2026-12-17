@@ -64,6 +64,7 @@ export default function EcommerceIntegration() {
                 bgCover
                 bgPosition="right center"
                 bgOverlay
+                 bgDarken={0.5}
             />
 
             <SplitText

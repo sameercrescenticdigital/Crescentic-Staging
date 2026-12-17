@@ -179,7 +179,7 @@ export default function CasestudyPage() {
                       name: "AveneDerm Magento B2B Case Study",
                       description: "How Crescentic Digital built a custom Magento B2B store for AveneDerm with professional pricing, verified accounts, real-time stock and bulk ordering for clinics and pharmacies.",
                       thumbnailUrl: "https://www.crescenticdigital.com/imgs/case-study/avene-video-thumb.webp",
-                      uploadDate: "2025-07-18",
+                      uploadDate: "2025-07-18T00:00:00+05:00",
                       contentUrl: "https://www.crescenticdigital.com/videos/Avene-derms.mp4",
                       duration: "PT33S",
                     }),
