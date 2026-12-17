@@ -213,14 +213,15 @@ export default function EcommerceSupport() {
                 ]}
             />
 
-     
+
             <CtaGradient
                 centered
                 heading="Discuss Ecommerce Support for Your Store"
-                paragraphs={[
-                    "Tell us which platform you use and what you need help with. Also explain how the issue affects your store.",
-                    "We will review the details and suggest the next step.",
-                ]}
+                paragraph={<>
+                    Tell us which platform you use and what you need help with. Also explain how the issue affects your store.
+                    <br />
+                    We will review the details and suggest the next step.
+                </>}
                 buttonText="Request A Support Review"
                 buttonLink="/contact#contact-section"
                 gradient="linear-gradient(42.15deg, #FF7200 -25.58%, #000000 34.89%, #FF7200 152.76%, #000000 348.92%)"
