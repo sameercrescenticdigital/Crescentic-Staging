@@ -10,7 +10,7 @@ import Image from "next/image";
 //   listIntro  – small line above the cards, e.g. "For example, it may be a fit when:"
 //   checkIcon  – a different check icon
 //   fullWidth  – with `dark`: the gradient runs edge to edge instead of a rounded box
-//   note       – small line under the cards (light version only)
+//   note       – small line under the cards (light and dark versions)
 //
 // Items can be plain strings (one line with a check, as before) or objects
 // { title, text } for a bigger card: check + bold title, with the text
@@ -112,6 +112,11 @@ const WhoWeWorkWith = ({
                   )
                 )}
               </div>
+              {note && (
+                <p className="text-base text-white mt-4" data-aos="fade-up">
+                  {note}
+                </p>
+              )}
             </div>
           </div>
         </div>
