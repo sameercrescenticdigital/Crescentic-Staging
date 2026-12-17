@@ -46,7 +46,7 @@ const SupportCoverage = ({
   checkIcon = "/imgs/icons/check-orange.svg",
 }) => {
   return (
-    <section className="bg-white py-12 md:pt-6 md:pb-[50px] px-4">
+    <section className="bg-white py-8 md:pt-6 md:pb-[50px] px-4">
       <div className="max-w-7xl mx-auto ">
         <div
           className="rounded-xl px-6 py-10 md:px-[38px] md:py-12"

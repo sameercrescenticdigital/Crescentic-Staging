@@ -41,6 +41,7 @@ const WhatWeBuild = ({
   bgColor = "",
   centerHeading = false,
   fullWidth = false,
+  paragraph = "",
 }) => {
   const fill = Boolean(bgColor && fullWidth); // colour on the whole section
   return (
@@ -63,6 +64,11 @@ const WhatWeBuild = ({
           >
             {heading}
           </h2>
+          {paragraph && (
+            <p className="text-lg leading-snug text-black mb-8 text-center">
+              {paragraph}
+            </p>
+          )}
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6">
             {items.map((item, idx) => (

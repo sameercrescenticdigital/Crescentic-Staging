@@ -120,6 +120,7 @@ export default function AiSeoServices() {
 
             <WhatWeBuild
                 heading="What Our AI SEO Services Include"
+                paragraph="Every site has different needs. We start with your search data, content and business goals. Then, we build a plan around the changes that matter most."
                 numbered
                 bgColor="#FFF0E4"
                 centerHeading
@@ -176,7 +177,7 @@ export default function AiSeoServices() {
                 buttonLink="/contact#contact-section"
                 paddingTop="20px"
             />
-                        <WhoWeWorkWith
+            <WhoWeWorkWith
                 dark
                 fullWidth
                 gradient="linear-gradient(110deg, #0d0703 0%, #241107 45%, #6a3208 100%)"
@@ -191,10 +192,10 @@ export default function AiSeoServices() {
             <MetricsTable />
 
             <WhyChooseCards />
-          
-   
- 
-        
+
+
+
+
 
 
             <FaqSection

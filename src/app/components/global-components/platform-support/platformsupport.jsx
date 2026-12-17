@@ -105,7 +105,7 @@ const PlatformSupport = ({
   platforms = defaultPlatforms,
 }) => {
   return (
-    <section className="bg-white py-12 md:pb-6 md:pt-[50px] px-4">
+    <section className="bg-white py-12 pb-6 md:pb-6 md:pt-[50px] px-4">
       <div className="max-w-7xl mx-auto ">
         <div className="text-center  mx-auto mb-8 md:mb-[25px]" data-aos="fade-up">
           <h2 className="text-3xl md:text-[40px] font-bold text-black mb-4 md:leading-[46px]">
