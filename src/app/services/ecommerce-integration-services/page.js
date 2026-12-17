@@ -1,6 +1,6 @@
 import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 export const metadata = {
-  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/ecommerce-integration-services" },
+    openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/ecommerce-integration-services" },
     title: "Ecommerce Integration Services & Custom Apps | Crescentic",
     description:
         "Ecommerce integration services to connect your store with ERPs, CRMs, and custom apps. Automate workflows and cut manual work with Crescentic.",
@@ -39,7 +39,7 @@ import WhoWeWorkWith from "@/app/components/global-components/who-we-work-with/w
 export default function EcommerceIntegration() {
     return (
         <>
-    
+
             <AiBanner
                 title="Custom Ecommerce Apps and Integration Services"
                 description={<>
@@ -137,8 +137,8 @@ export default function EcommerceIntegration() {
                 paragraph=""
                 heading="Ecommerce App And Integration Projects"
                 textAlign="center"
-            
 
+                paddingTop="48px"
 
                 studies={[
                     {
@@ -164,10 +164,11 @@ export default function EcommerceIntegration() {
                     },
                 ]}
             />
-            <TestimonialCardsSlider />
+            <TestimonialCardsSlider paddingTop="48px" />
 
             <ProcessSection
                 heading="How We Deliver Ecommerce Integration Services"
+                paddingBottom="48px"
                 steps={[
                     {
                         title: "Review the workflow",

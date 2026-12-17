@@ -3,6 +3,12 @@ import Link from "next/link";
 
 // "Featured Case Studies" section: heading + intro, then 3 cards
 // (image on top, title, text, orange pill button). Animates in on scroll (AOS).
+//
+// Optional (off by default, so existing pages look the same):
+//   paddingTop    – space above the section, e.g. "48px" or "3rem"
+//   paddingBottom – space below the section, e.g. "48px"
+//   Each one, when set, is used on every screen size instead of the
+//   default responsive spacing on that side.
 const defaultStudies = [
   {
     image: "/imgs/case-study/cs11-img4.png",
@@ -33,11 +39,19 @@ const FeaturedCaseStudies = ({
   heading = "Featured Shopify Case Studies",
   paragraph = "Real examples of custom Shopify development solving business challenges and driving results",
   studies = defaultStudies,
-  textAlign = "center"
+  textAlign = "center",
+  paddingTop = "",
+  paddingBottom = "",
 }) => {
+  const sectionStyle = {};
+  if (paddingTop) sectionStyle.paddingTop = paddingTop;
+  if (paddingBottom) sectionStyle.paddingBottom = paddingBottom;
   return (
-    <section className="bg-white py-8 md:py-16">
-      <div className="max-w-7xl mx-auto px-4">
+    <section
+      className="bg-white py-0 md:pb-0 md:pt-16 lg:pt-0 px-4"
+      style={paddingTop || paddingBottom ? sectionStyle : undefined}
+    >
+      <div className="max-w-7xl mx-auto ">
         <div className={`text-${textAlign} mb-10`} data-aos="fade-up">
           <h2 className="text-3xl md:text-[40px] font-bold text-black mb-4">
             {heading}

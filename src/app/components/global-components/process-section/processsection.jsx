@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 // "Our ... Process" section: numbered steps in one white card,
 // with orange arrows between them. Animates in on scroll (AOS).
@@ -24,11 +25,27 @@ const defaultSteps = [
 const ProcessSection = ({
   heading = "Our Shopify Development Process",
   steps = defaultSteps,
+  // Optional (off by default, so existing pages look the same):
+  //   buttonText / buttonLink – show a centred orange button under the steps
+  //   noBg                    – remove the peach background box
+  //   paddingTop / paddingBottom – space above / below the section,
+  //                             e.g. "48px" or "3rem" (default 0)
+  buttonText = "",
+  buttonLink = "/contact#contact-section",
+  noBg = false,
+  paddingTop = "",
+  paddingBottom = "",
 }) => {
+  const sectionStyle = {};
+  if (paddingTop) sectionStyle.paddingTop = paddingTop;
+  if (paddingBottom) sectionStyle.paddingBottom = paddingBottom;
   return (
-    <section className="bg-white py-10 md:py-16">
-      <div className="max-w-[1280px] mx-auto px-4">
-        <div className="bg-[#fdeee2] rounded-xl px-4 py-10 md:px-10 md:py-10">
+    <section
+      className="bg-white px-4"
+      style={paddingTop || paddingBottom ? sectionStyle : undefined}
+    >
+      <div className="max-w-[1280px] mx-auto ">
+        <div className={noBg ? "py-10" : "bg-[#fdeee2] rounded-xl px-4 py-10 md:px-10 md:py-10"}>
           <h2
             className="text-3xl md:text-[40px] font-bold text-black text-center mb-8 md:mb-10"
             data-aos="fade-up"
@@ -75,6 +92,17 @@ const ProcessSection = ({
               </div>
             ))}
           </div>
+
+          {buttonText && (
+            <div className="text-center mt-8 md:mt-10" data-aos="fade-up">
+              <Link
+                href={buttonLink}
+                className="inline-block bg-orange-600 text-white px-6 py-3 rounded-full border border-orange-600 hover:bg-white hover:text-orange-600 transition"
+              >
+                {buttonText}
+              </Link>
+            </div>
+          )}
         </div>
       </div>
     </section>

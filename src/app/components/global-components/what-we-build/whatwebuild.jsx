@@ -26,16 +26,39 @@ const defaultItems = [
   },
 ];
 
+// Optional (off by default, so existing pages look the same):
+//   numbered      – show "01", "02"... in the orange box instead of an icon
+//   bgColor       – fill the outer box with this colour (e.g. "#FFF0E4");
+//                   the outer border is removed, cards get a soft tan
+//                   border and the number/icon box turns white
+//   centerHeading – centre the heading
+//   fullWidth     – with `bgColor`: the colour fills the whole page width
+//                   instead of a rounded box
 const WhatWeBuild = ({
   heading = "What We Build For Shopify B2B Stores",
   items = defaultItems,
+  numbered = false,
+  bgColor = "",
+  centerHeading = false,
+  fullWidth = false,
 }) => {
+  const fill = Boolean(bgColor && fullWidth); // colour on the whole section
   return (
-    <section className="bg-white py-16 pb-0">
-      <div className="max-w-7xl mx-auto px-4">
-        <div className="border border-gray-300 rounded-xl p-6 md:p-10">
+    <section
+      className={fill ? "py-12 md:py-16  px-4" : "bg-white py-10 pb-0  px-4"}
+      style={fill ? { backgroundColor: bgColor } : undefined}
+    >
+      <div className="max-w-7xl mx-auto">
+        <div
+          className={
+            fill
+              ? ""
+              : `rounded-xl p-6 md:p-10 ${bgColor ? "" : "border border-gray-300"}`
+          }
+          style={bgColor && !fill ? { backgroundColor: bgColor } : undefined}
+        >
           <h2
-            className="text-3xl md:text-4xl font-bold text-black mb-8"
+            className={`text-3xl md:text-[40px] font-bold text-black mb-8 ${centerHeading ? "text-center" : ""}`}
             data-aos="fade-up"
           >
             {heading}
@@ -45,17 +68,23 @@ const WhatWeBuild = ({
             {items.map((item, idx) => (
               <div
                 key={item.title}
-                className="border border-gray-300 rounded-xl p-5 md:p-6 hover:border-orange-600 hover:shadow-md transition duration-300"
+                className={`border ${bgColor ? "border-[#D9C3B2]" : "border-gray-300"} rounded-xl p-5 md:p-6 hover:border-orange-600 hover:shadow-md transition duration-300`}
                 data-aos="fade-up"
                 data-aos-delay={(idx % 2) * 150}
               >
-                <div className="flex items-center justify-center w-14 h-14 rounded-lg bg-[#fde3cf] mb-4">
-                  <Image
-                    src={item.icon}
-                    alt={`${item.title} icon`}
-                    width={36}
-                    height={36}
-                  />
+                <div className={`flex items-center justify-center w-14 h-14 rounded-lg ${bgColor ? "bg-white" : "bg-[#fde3cf]"} mb-4`}>
+                  {numbered ? (
+                    <span className="text-2xl md:text-[30px] font-bold text-orange-600">
+                      {String(idx + 1).padStart(2, "0")}
+                    </span>
+                  ) : (
+                    <Image
+                      src={item.icon}
+                      alt={`${item.title} icon`}
+                      width={36}
+                      height={36}
+                    />
+                  )}
                 </div>
                 <h3 className="text-xl font-semibold text-black mb-2">
                   {item.title}

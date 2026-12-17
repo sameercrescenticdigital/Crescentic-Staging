@@ -10,6 +10,10 @@ import Link from "next/link";
 //     "Plain text paragraph.",
 //     <>Text with a <Link href="/x">link</Link>.</>,
 //   ]}
+//
+// Optional (off by default, so existing pages look the same):
+//   paddingTop    – space above the section, e.g. "48px" or "3rem" (default 0)
+//   paddingBottom – space below the section, e.g. "48px" (default 0)
 const defaultParagraphs = [
   <>
     We partner with established retailers, enterprise teams, and B2B brands that
@@ -30,10 +34,18 @@ const CtaGradientVertical = ({
   paragraphs = defaultParagraphs,
   buttonText = "Book A Magento Consultation",
   buttonLink = "/contact#contact-section",
+  paddingTop = "",
+  paddingBottom = "",
 }) => {
+  const sectionStyle = {};
+  if (paddingTop) sectionStyle.paddingTop = paddingTop;
+  if (paddingBottom) sectionStyle.paddingBottom = paddingBottom;
   return (
-    <section className="bg-white py-12">
-      <div className="max-w-7xl mx-auto px-4">
+    <section
+      className="bg-white py-0  px-4"
+      style={paddingTop || paddingBottom ? sectionStyle : undefined}
+    >
+      <div className="max-w-7xl mx-auto">
         <div
           className="relative overflow-hidden rounded-xl bg-black px-6 py-10 md:px-10 md:py-12"
           data-aos="fade-up"

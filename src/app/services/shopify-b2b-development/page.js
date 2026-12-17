@@ -1,6 +1,6 @@
 import { sharedOpenGraph } from "@/app/utils/sharedMetadata";
 export const metadata = {
-  openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/shopify-b2b-development" },
+    openGraph: { ...sharedOpenGraph, url: "https://www.crescenticdigital.com/services/shopify-b2b-development" },
     title: "Shopify B2B Development & Wholesale | Crescentic Digital",
     description:
         "Build a Shopify B2B and wholesale experience around your buyer workflows, pricing, and systems. Discuss your project with Crescentic Digital.",
@@ -30,7 +30,7 @@ import Link from "next/link";
 export default function ShopifyDevelopmentB2B() {
     return (
         <>
-   
+
             <AiBanner
                 title="Shopify B2B & Wholesale Development"
                 description={"When a buyer needs 12 more cases, can they order on their own? Crescentic Digital builds Shopify B2B stores so buyers can log in, see their own prices, buy by the case, and reorder fast."}
@@ -99,6 +99,7 @@ export default function ShopifyDevelopmentB2B() {
                 paragraph="Tell us how a wholesale buyer places an order today. For example, does your team spend the most time checking prices, checking stock, or typing in orders? Then, we will use that example to show you what to build first."
                 buttonText="Discuss Your Wholesale Project"
                 buttonLink="/contact#contact-section"
+                paddingBottom="0px"
             />
             <FaqSection
                 heading="Shopify B2B Questions"

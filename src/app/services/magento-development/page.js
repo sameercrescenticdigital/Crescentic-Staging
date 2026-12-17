@@ -65,7 +65,7 @@ export default function MagentoDevelopment() {
         industry=""
         imgWidth={1060}
         imgHeight={792}
-        subtitle="Magento Development Services"
+        subtitle=""
         subtitleStyle="bg-orange-500 text-white px-4 py-1 inline-block mb-4 rounded-full"
         btn1Variant="orange"
         btn2Variant="underline"
@@ -96,6 +96,8 @@ export default function MagentoDevelopment() {
           "Therefore, we build around those exact needs. First, we map out how your process works today. After that, we show which Magento features, custom tools, or system links can make it run better.",
         ]}
         backgroundColor="bg-[#fff]"
+        headingMaxWidth="520px"
+        headingWidth="36%"
       />
       <ServicesGrid
         heading="Magento and Adobe Commerce Development Services"
@@ -161,7 +163,7 @@ export default function MagentoDevelopment() {
 
 
       <StepsTimeline
-        heading="A clear path from requirements to release"
+        heading="A Clear Path From Requirements To Release"
         steps={[
           {
             title: "",
@@ -194,7 +196,7 @@ export default function MagentoDevelopment() {
         buttonLink="/contact#contact-section"
       />
       <FaqSection
-        heading="Magento development services questions"
+        heading="Magento Development Services Questions"
         icon="plus"
         faqs={[
           {

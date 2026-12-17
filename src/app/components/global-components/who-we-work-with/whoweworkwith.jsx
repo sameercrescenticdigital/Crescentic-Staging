@@ -10,6 +10,12 @@ import Image from "next/image";
 //   listIntro  – small line above the cards, e.g. "For example, it may be a fit when:"
 //   checkIcon  – a different check icon
 //   fullWidth  – with `dark`: the gradient runs edge to edge instead of a rounded box
+//   note       – small line under the cards (light version only)
+//
+// Items can be plain strings (one line with a check, as before) or objects
+// { title, text } for a bigger card: check + bold title, with the text
+// underneath (text can be JSX with links). With objects, an odd last card
+// spans the full row.
 const defaultItems = [
   "Growing brands with custom storefront or workflow needs",
   "Established retailers upgrading a current Shopify store",
@@ -31,12 +37,13 @@ const WhoWeWorkWith = ({
   listIntro = "",
   checkIcon = "",
   fullWidth = false, // with `dark`: gradient fills the whole page width, no rounded box
+  note = "",
 }) => {
   if (dark) {
     const bg = { background: gradient || defaultDarkGradient };
     return (
       <section
-        className={fullWidth ? "py-14 md:py-20" : "bg-white py-12 md:py-16"}
+        className={fullWidth ? "py-[30px] md:py-[50px]" : "bg-white py-12 md:py-16"}
         style={fullWidth ? bg : undefined}
       >
         <div className="max-w-7xl mx-auto px-4">
@@ -48,7 +55,7 @@ const WhoWeWorkWith = ({
               <h2 className="text-3xl md:text-[40px] font-bold text-white mb-4 md:leading-[46px]">
                 {heading}
               </h2>
-              <p className="text-base md:text-lg text-white">{paragraph}</p>
+              <p className="text-base md:text-[16px] text-white">{paragraph}</p>
             </div>
 
             <div className="w-full lg:flex-1">
@@ -58,10 +65,37 @@ const WhoWeWorkWith = ({
                 </p>
               )}
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                {items.map((item, idx) => (
+                {items.map((item, idx) =>
+                  typeof item === "object" && item !== null && !Array.isArray(item) && item.title ? (
+                    <div
+                      key={item.title}
+                      className={`border border-white/70 rounded-[15px] px-[14px] py-[19px] hover:border-orange-500 transition duration-300 ${
+                        items.length % 2 === 1 && idx === items.length - 1 ? "sm:col-span-2" : ""
+                      }`}
+                      data-aos="fade-up"
+                      data-aos-delay={idx * 100}
+                    >
+                      <div className="flex items-start gap-3 mb-2">
+                        <Image
+                          src={checkIcon || "/imgs/icons/check-orange-thick.webp"}
+                          alt=""
+                          aria-hidden="true"
+                          width={20}
+                          height={20}
+                          className="shrink-0 mt-0.5 w-5 h-5 object-contain"
+                        />
+                        <h3 className="text-base md:text-lg font-bold leading-snug text-white">{item.title}</h3>
+                      </div>
+                      {item.text && (
+                        <div className="pl-8 text-base leading-snug text-white [&_a]:underline [&_a]:underline-offset-2 [&_a:hover]:text-orange-500">
+                          {item.text}
+                        </div>
+                      )}
+                    </div>
+                  ) : (
                   <div
                     key={item}
-                    className="flex items-start gap-3 border border-white/70 rounded-lg px-4 py-3 hover:border-orange-500 transition duration-300"
+                    className="flex items-start gap-3 border border-white/70 rounded-[15px] px-[14px] py-[19px] hover:border-orange-500 transition duration-300"
                     data-aos="fade-up"
                     data-aos-delay={idx * 100}
                   >
@@ -75,7 +109,8 @@ const WhoWeWorkWith = ({
                     />
                     <p className="text-base leading-snug text-white">{item}</p>
                   </div>
-                ))}
+                  )
+                )}
               </div>
             </div>
           </div>
@@ -85,8 +120,8 @@ const WhoWeWorkWith = ({
   }
 
   return (
-    <section className="bg-white py-16">
-      <div className="max-w-[1280px] mx-auto px-4 flex flex-col lg:flex-row lg:items-center gap-10 lg:gap-16">
+    <section className="bg-white py-10 md:py-16 px-4 ">
+      <div className="max-w-[1280px] mx-auto flex flex-col lg:flex-row lg:items-center gap-10 lg:gap-16">
         <div className="w-full lg:w-[36%]" data-aos="fade-right">
           <h2 className="text-3xl md:text-[40px] font-bold text-black mb-4 md:leading-[46px]">
             {heading}
@@ -117,6 +152,11 @@ const WhoWeWorkWith = ({
               </div>
             ))}
           </div>
+          {note && (
+            <p className="text-lg text-black mt-4" data-aos="fade-up">
+              {note}
+            </p>
+          )}
         </div>
       </div>
     </section>

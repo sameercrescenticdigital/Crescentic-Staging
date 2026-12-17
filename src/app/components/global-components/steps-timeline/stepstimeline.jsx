@@ -28,8 +28,8 @@ const StepsTimeline = ({
   }[Math.min(Math.max(steps.length, 2), 4)];
 
   return (
-    <section className="bg-white py-12">
-      <div className="max-w-7xl mx-auto px-4">
+    <section className="bg-white py-12 px-4">
+      <div className="max-w-7xl mx-auto ">
         <div className="bg-[#fdeee2] rounded-xl px-6 py-10 md:px-10 md:py-14">
           <h2
             className="text-3xl md:text-4xl font-bold text-black text-center mb-10"

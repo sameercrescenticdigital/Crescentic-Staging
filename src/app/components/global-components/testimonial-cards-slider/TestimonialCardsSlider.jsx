@@ -8,6 +8,12 @@ import Testimonialcard from "../testimonial-card/Testimonialcard";
 // "What Our Clients Say": centred heading, then a slider of the existing
 // Testimonialcard (1 card on mobile, 2 from tablet up), dots below.
 // Loops and moves on its own every few seconds; pauses while hovered.
+//
+// Optional (off by default, so existing pages look the same):
+//   paddingTop    – space above the section, e.g. "48px" or "3rem"
+//   paddingBottom – space below the section, e.g. "48px"
+//   Each one, when set, is used on every screen size instead of the
+//   default responsive spacing on that side.
 const defaultTestimonials = [
   {
     name: "All In One Digital Ltd.",
@@ -65,7 +71,12 @@ const TestimonialCardsSlider = ({
   testimonials = defaultTestimonials,
   bgColor = "bg-white",
   autoplay = 3000, // ms between slides; 0 turns it off
+  paddingTop = "",
+  paddingBottom = "",
 }) => {
+  const sectionStyle = {};
+  if (paddingTop) sectionStyle.paddingTop = paddingTop;
+  if (paddingBottom) sectionStyle.paddingBottom = paddingBottom;
   const [currentSlide, setCurrentSlide] = useState(0);
   const [loaded, setLoaded] = useState(false);
   const [paused, setPaused] = useState(false);
@@ -91,7 +102,10 @@ const TestimonialCardsSlider = ({
   }, [autoplay, paused, instanceRef]);
 
   return (
-    <section className={`${bgColor} py-12 md:py-16`}>
+    <section
+      className={`${bgColor} py-12 md:pb-16 pt-0`}
+      style={paddingTop || paddingBottom ? sectionStyle : undefined}
+    >
       <div className="max-w-7xl mx-auto px-4">
         <h2
           className="text-3xl md:text-[40px] font-bold text-black text-center mb-8 md:mb-10"

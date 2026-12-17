@@ -57,7 +57,7 @@ const ServicesGrid = ({
 }) => {
   if (variant === "stacked") {
     return (
-      <section className="bg-[#fdeee2] py-16">
+      <section className="bg-[#fdeee2] py-10 md:py-16">
         <div className="max-w-[1100px] mx-auto px-4">
           <div className="text-center mb-10" data-aos="fade-up">
             <h2 className="text-3xl md:text-[40px] font-bold text-black max-w-3xl mx-auto leading-tight">
@@ -107,7 +107,7 @@ const ServicesGrid = ({
   }
 
   return (
-    <section className="bg-[#fdeee2] py-16">
+    <section className="bg-[#fdeee2] py-10 md:py-16">
       <div className="max-w-[1320px] mx-auto px-4">
         <div className="text-center mb-10" data-aos="fade-up">
           <h2 className="text-3xl md:text-[40px] font-bold text-black mb-4 max-w-[1000px] mx-auto md:leading-[2.7rem]">

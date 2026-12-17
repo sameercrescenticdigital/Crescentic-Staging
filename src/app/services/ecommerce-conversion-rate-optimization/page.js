@@ -171,6 +171,7 @@ export default function EcommerceCRO() {
                 ]}
                 buttonText="Book a Magento consultation"
                 buttonLink="/contact#contact-section"
+                paddingTop="40px"
             />
             <FaqSection
                 heading="Ecommerce Conversion Rate Optimization Questions"

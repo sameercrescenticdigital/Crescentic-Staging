@@ -24,6 +24,12 @@ const FunnelSection = ({
   heading = "Find Where Shoppers Drop Off",
   paragraphs = defaultParagraphs,
   stages = defaultStages,
+  // Optional (off by default, so the current funnel stays the same):
+  // pass `image` to show a picture on the right instead of the funnel.
+  image = "",
+  imageAlt = "",
+  imageWidth = 600,
+  imageHeight = 600,
 }) => {
   const count = stages.length;
   // Top stage is 100% wide, the bottom one ends at 50%.
@@ -44,7 +50,18 @@ const FunnelSection = ({
           </div>
         </div>
 
-        {/* Funnel */}
+        {image ? (
+          <div className="w-full max-w-[420px] mx-auto lg:mx-0 lg:ml-auto lg:w-[35%]" data-aos="fade-left">
+            <Image
+              src={image}
+              alt={imageAlt}
+              width={imageWidth}
+              height={imageHeight}
+              className="w-full h-auto object-contain"
+            />
+          </div>
+        ) : (
+        /* Funnel */
         <div
           className="w-full max-w-[420px] mx-auto lg:mx-0 lg:ml-auto lg:w-[35%] flex flex-col items-center gap-2"
           role="list"
@@ -83,6 +100,7 @@ const FunnelSection = ({
             );
           })}
         </div>
+        )}
       </div>
     </section>
   );

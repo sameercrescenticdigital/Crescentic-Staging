@@ -3,6 +3,14 @@ import Image from "next/image";
 // Trust badges row + "When off-the-shelf Shopify isn't enough" block:
 // heading and intro on the left, 3 problem cards on the right.
 // Animates in on scroll (AOS).
+//
+// Optional (off by default, so existing pages look the same):
+//   paddingTop    – space above the section, e.g. "48px" or "3rem"
+//   paddingBottom – space below the section, e.g. "48px"
+//   Each one, when set, is used on every screen size instead of the
+//   default responsive spacing on that side.
+//   badgeFontSize – badge label size, e.g. "18px" or "1.25rem" (default 16px)
+//   badgeIconSize – badge icon size in px, e.g. 40 (default 30 x 34)
 const defaultBadges = [
   { icon: "/imgs/services/shopify-icons/badge-shopify-expert.svg", label: "Shopify Expert" },
   { icon: "/imgs/services/shopify-icons/badge-custom-development.webp", label: "Custom Development" },
@@ -34,12 +42,21 @@ const WhyCustom = ({
   heading = "When off-the-shelf Shopify isn’t enough",
   paragraph = "Shopify is powerful out of the box, but growing businesses often run into limitations that hold them back.",
   cards = defaultCards,
-  
+  paddingTop = "",
+  paddingBottom = "",
+  badgeFontSize = "",
+  badgeIconSize = 0,
 }) => {
   const equalBadges = cards.length === 0 && !trustText;
+  const sectionStyle = {};
+  if (paddingTop) sectionStyle.paddingTop = paddingTop;
+  if (paddingBottom) sectionStyle.paddingBottom = paddingBottom;
 
   return (
-    <section className="bg-white py-12 md:py-8">
+    <section
+      className="bg-white pt-12 pb-8 md:pb-0 md:py-8"
+      style={paddingTop || paddingBottom ? sectionStyle : undefined}
+    >
       <div className="max-w-[1320px] mx-auto px-4">
         {/* Trust badges */}
         {/* No cards and no trust text: badges fill the row in equal columns */}
@@ -58,15 +75,17 @@ const WhyCustom = ({
             <div
               key={badge.label}
               className={`flex items-center gap-3 bg-[#fdeee2] rounded-full px-5 py-3 text-base text-black ${equalBadges ? "justify-center py-6" : ""}`}
+              style={badgeFontSize ? { fontSize: badgeFontSize } : undefined}
               data-aos="fade-up"
               data-aos-delay={(idx + 1) * 100}
             >
               <Image
                 src={badge.icon}
                 alt={`${badge.label} icon`}
-                width={34}
-                height={34}
-                className="w-[30px] h-[34px] object-contain"
+                width={badgeIconSize || 34}
+                height={badgeIconSize || 34}
+                className={`${badgeIconSize ? "shrink-0" : "w-[30px] h-[34px]"} object-contain`}
+                style={badgeIconSize ? { width: badgeIconSize, height: badgeIconSize } : undefined}
               />
               <span>{badge.label}</span>
             </div>

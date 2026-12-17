@@ -413,6 +413,10 @@ const Header = () => {
                               label: "Answer Engine Optimization",
                               path: "/services/answer-engine-optimization",
                             },
+                            {
+                              label: "AI SEO Services",
+                              path: "/services/ai-seo-services",
+                            },
                           ].map(({ label, path }) => (
                             <li key={path} className="custom-animate-link-h">
                               <Link
@@ -1012,6 +1016,14 @@ const Header = () => {
                               onClick={() => setIsMenuOpen(false)}
                             >
                               Email Marketing Services
+                            </Link>
+                          </li>
+                          <li className="custom-animate-link-h">
+                            <Link
+                              href="/services/ai-seo-services"
+                              onClick={() => setIsMenuOpen(false)}
+                            >
+                              AI SEO Services
                             </Link>
                           </li>
                         </ul>

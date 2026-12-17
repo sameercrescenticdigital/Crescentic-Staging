@@ -41,7 +41,7 @@ const FaqSection = ({
   };
 
   return (
-    <section className="bg-white text-black px-6 lg:px-8 xl:px-16 py-20">
+    <section className="bg-white text-black px-6 lg:px-8 xl:px-16 py-[40px] md:py-[50px]">
       <div className="max-w-7xl mx-auto">
         <h2 className="text-center text-[30px] md:text-[40px] mb-10 font-bold">{heading}</h2>
 

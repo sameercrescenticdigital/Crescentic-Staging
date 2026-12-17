@@ -160,6 +160,7 @@ export default function ShopifyDevelopment() {
       <FeaturedCaseStudies
         heading="Shopify Projects Built Around Real Store Needs"
         paragraph=""
+        paddingTop="48px"
         studies={[
           {
             image: "/imgs/case-study/cs11-img4.png",
@@ -186,6 +187,7 @@ export default function ShopifyDevelopment() {
       />
       <ProcessSection
         heading="Our Shopify Development Process"
+        paddingTop="48px"
         steps={[
           {
             title: "Understand the need",
@@ -222,6 +224,7 @@ export default function ShopifyDevelopment() {
         paragraph="Simply share the workflow, feature, or store issue you want to fix. Then, our Shopify development services team will review your goals and suggest a clear next step for your project."
         buttonText="Book a Shopify Consultation"
         buttonLink="/contact#contact-section"
+        paddingBottom="0px"
       />
       <FaqSection
         heading="Shopify Development Services FAQs"

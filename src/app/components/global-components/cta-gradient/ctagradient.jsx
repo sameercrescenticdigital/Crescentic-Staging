@@ -10,6 +10,8 @@ import Link from "next/link";
 //   gradient        – a custom CSS background for the box, e.g.
 //                     "linear-gradient(42.15deg, #FF7200 -25.58%, #000000 34.89%, ...)"
 //                     It replaces the default soft orange overlay.
+//   paddingTop      – space above the section, e.g. "48px" or "3rem" (default 0)
+//   paddingBottom   – space below the section, e.g. "24px" (default 48px, pb-12)
 const CtaGradient = ({
   heading = "Tell Us What Your Shopify Store Needs",
   paragraph = "Share the workflow, feature, or store issue you want to address. We’ll review the requirements and discuss a practical next step for your project.",
@@ -19,7 +21,12 @@ const CtaGradient = ({
   secondaryText = "",
   secondaryLink = "",
   gradient = "",
+  paddingTop = "",
+  paddingBottom = "",
 }) => {
+  const sectionStyle = {};
+  if (paddingTop) sectionStyle.paddingTop = paddingTop;
+  if (paddingBottom) sectionStyle.paddingBottom = paddingBottom;
   const buttons = (
     <div
       className={`flex flex-wrap items-center gap-x-8 gap-y-4 ${centered ? "justify-center" : ""}`}
@@ -42,8 +49,11 @@ const CtaGradient = ({
   );
 
   return (
-    <section className="bg-white py-12">
-      <div className="max-w-7xl mx-auto px-4">
+    <section
+      className="bg-white pb-12 pt-0 px-4"
+      style={paddingTop || paddingBottom ? sectionStyle : undefined}
+    >
+      <div className="max-w-7xl mx-auto ">
         <div
           className={`relative overflow-hidden rounded-xl bg-black px-6 md:px-14 ${centered ? "py-10 md:py-12" : "py-12 md:py-16"}`}
           style={gradient ? { background: gradient } : undefined}
