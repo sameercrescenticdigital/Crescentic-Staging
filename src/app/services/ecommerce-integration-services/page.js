@@ -45,8 +45,6 @@ export default function EcommerceIntegration() {
                 description={<>
                     When your store cannot handle a key task, your team may use spreadsheets or manual updates. Some apps may only solve part of the problem. Crescentic builds custom apps and provides <strong>ecommerce integration services</strong> to connect your store with the tools your business uses.
                     <br />
-                    <br />
-                    First, we learn how the task works today. Then, we review your store, systems, and data. Next, we recommend a clear solution. It may be a custom app, an API link, or an automated workflow.
                 </>}
                 ctaText1="Discuss Your Ecommerce Project"
                 ctaLink1="/contact#contact-section"
