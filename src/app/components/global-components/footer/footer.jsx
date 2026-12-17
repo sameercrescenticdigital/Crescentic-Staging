@@ -235,25 +235,25 @@ export default function Footer() {
         </div>
 
         {/* Bottom Bar */}
-        <div className="flex flex-col md:flex-row justify-between items-center border-t border-gray-400 pt-2 pb-2 gap-2 text-sm bg-black/50">
-          <div className="flex gap-4 items-center">
+        <div className="flex flex-col md:flex-row justify-between items-center border-t border-gray-400 pt-4 pb-4 gap-2 text-sm bg-black/50">
+          <div className="flex gap-4 items-center sm:flex-row flex-col">
             <Link
               href="/privacy-policy"
               className="hover:text-orange-600 transition"
             >
               Privacy Policy
             </Link>
-            <span>|</span>
+            <span className="rotate-90 hidden sm:block sm:rotate-0">|</span>
             <Link
               href="/terms-and-conditions"
               className="hover:text-orange-600 transition"
             >
               Terms & Conditions
             </Link>
-            <span>|</span>
+            <span className="rotate-90 hidden sm:block sm:rotate-0">|</span>
             <Link
               href="/anti-spam-policy"
-              className="hover:text-orange-600 transition"
+              className="hover:text-orange-600 transition mb-4 sm:mb-0"
             >
               Anti Spam Policy
             </Link>

@@ -12,7 +12,7 @@ const InlineBoxes = ({
     <section className="text-gray-600 body-font bg-white">
       <div className="container px-5 py-16 mx-auto">
         <div className="text-center w-full mb-6" data-aos="fade-up">
-          <h2 className="text-5xl font-bold mb-4 text-black">{heading}</h2>
+          <h2 className="text-[30px] md:text-[40px] font-bold mb-4 text-black">{heading}</h2>
           <p className="text-lg text-black md:text-xl max-w-2xl mx-auto w-full text-center">
             {paragraph}
           </p>

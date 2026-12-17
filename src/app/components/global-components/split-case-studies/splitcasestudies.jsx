@@ -33,7 +33,7 @@ const SplitCaseStudies = ({
     <section className="bg-white py-8 md:py-16">
       <div className="max-w-7xl mx-auto px-4">
         <div className="mb-8 md:mb-10" data-aos="fade-up">
-          <h2 className="text-3xl md:text-[40px] font-bold text-black">
+          <h2 className="text-3xl md:text-[40px] font-bold text-black text-center">
             {heading}
           </h2>
           {paragraph && (

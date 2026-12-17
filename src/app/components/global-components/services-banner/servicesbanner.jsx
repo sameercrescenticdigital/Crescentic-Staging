@@ -25,7 +25,7 @@ const ServicesBanner = ({
       <div className="relative z-20 max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-center text-white">
         <div className="w-full md:w-1/2 mb-10 md:mb-0" data-aos="zoom-in-right">
           {/* 👇 Conditionally use typewriter */}
-          <h1 className="text-4xl md:text-6xl font-bold mb-4">
+          <h1 className="text-[32px] leading-tight md:text-5xl font-bold mb-4">
             {useTypewriter ? (
               <>
                 {/* Full heading in the page HTML for Google and screen

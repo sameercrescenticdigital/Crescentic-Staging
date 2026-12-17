@@ -91,7 +91,7 @@ const AiBanner = ({
               )
             }
 
-            <h1 className="text-4xl lg:text-5xl font-bold mb-3">{title}</h1>
+            <h1 className="text-[32px] leading-tight lg:text-5xl font-bold mb-3">{title}</h1>
             <p className="mt-2 text-lg font-semibold">{industry}</p>
             {platform ? (
               <p className="mt-2 text-lg font-semibold">{platform}</p>
