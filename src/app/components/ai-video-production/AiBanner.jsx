@@ -31,20 +31,40 @@ const AiBanner = ({
   //   bgCover    -> desktop: the picture fills the whole banner;
   //                 tablet/mobile: the picture is shown as a normal image
   //                 next to the text, so the text stays easy to read
+  //                 (only when there is no imageSrc; with an imageSrc,
+  //                 the picture stays a background on all screen sizes
+  //                 and imageSrc shows on top of it)
   //   bgPosition -> which part of the picture stays in view on desktop,
   //                 e.g. "right center"
+  //   bgPositionMobile -> same, but for mobile/tablet (under 1024px),
+  //                 e.g. "center". Leave empty to use bgPosition everywhere.
   //   bgOverlay  -> desktop: dark shade on the left, behind the text
   //   bgDarken   -> even black layer over the background picture, from
   //                 0 (none) to 1 (fully black), e.g. bgDarken={0.5}.
   //                 With bgCover it is desktop only, like the picture.
   bgCover = false,
   bgPosition,
+  bgPositionMobile,
   bgOverlay = false,
   bgDarken = 0,
 }) => {
   const darken = Number(bgDarken) > 0 ? Math.min(Number(bgDarken), 1) : 0;
   // Content sits above the background layers when any of them is used.
   const layered = bgCover || darken > 0;
+  // With bgCover + imageSrc the picture stays a background on every screen
+  // size (mobile included); without imageSrc it is desktop only as before.
+  const bgShow = bgCover && imageSrc ? "block" : "hidden lg:block";
+  // Separate mobile/tablet background position (only when bgPositionMobile
+  // is set; otherwise the old inline backgroundPosition is used).
+  const posClass = bgPositionMobile
+    ? "[background-position:var(--bg-pos-m)] lg:[background-position:var(--bg-pos)]"
+    : "";
+  const posStyle = (desktopDefault) =>
+    bgPositionMobile
+      ? { "--bg-pos-m": bgPositionMobile, "--bg-pos": bgPosition || desktopDefault }
+      : bgPosition || desktopDefault !== "0% 0%"
+        ? { backgroundPosition: bgPosition || desktopDefault }
+        : {};
   const btn1Classes =
     btn1Variant === "orange"
       ? "inline-block bg-[#ff7200] border border-[#ff7200] px-9 rounded-[4px] text-white py-3 shadow w-max hover:bg-white hover:border-white hover:text-black transition duration-300 text-[16px]"
@@ -57,23 +77,23 @@ const AiBanner = ({
 
   return (
     <section
-      className={`bg-gray-900 text-white py-24 ${layered ? "relative overflow-hidden" : ""}`}
+      className={`bg-gray-900 text-white py-24 ${layered ? "relative overflow-hidden" : ""} ${bgCover ? "" : posClass}`}
       style={
         bgCover
           ? undefined
           : {
             backgroundImage: `url('${backgroundImage}')`,
-            ...(bgPosition ? { backgroundPosition: bgPosition } : {}),
+            ...posStyle("0% 0%"),
           }
       }
     >
       {bgCover && (
         // Desktop only: the picture fills the banner
         <div
-          className="absolute inset-0 hidden lg:block bg-no-repeat bg-cover"
+          className={`absolute inset-0 ${bgShow} bg-no-repeat bg-cover ${posClass}`}
           style={{
             backgroundImage: `url('${backgroundImage}')`,
-            backgroundPosition: bgPosition || "center",
+            ...posStyle("center"),
           }}
           aria-hidden="true"
         ></div>
@@ -81,14 +101,14 @@ const AiBanner = ({
       {bgCover && bgOverlay && (
         // Desktop only: dark on the left (behind the text), clear on the right
         <div
-          className="absolute inset-0 hidden lg:block bg-gradient-to-r from-black/80 via-black/40 to-transparent"
+          className={`absolute inset-0 ${bgShow} bg-gradient-to-r from-black/80 via-black/40 to-transparent`}
           aria-hidden="true"
         ></div>
       )}
       {darken > 0 && (
         // Optional even dark layer over the background picture
         <div
-          className={`absolute inset-0 bg-black ${bgCover ? "hidden lg:block" : ""}`}
+          className={`absolute inset-0 bg-black ${bgCover ? bgShow : ""}`}
           style={{ opacity: darken }}
           aria-hidden="true"
         ></div>
@@ -147,8 +167,9 @@ const AiBanner = ({
             </div>
           </div>
 
-          {/* Tablet/mobile only: the banner picture as a normal image */}
-          {bgCover && (
+          {/* Tablet/mobile only: the banner picture as a normal image.
+              Skipped when imageSrc is given, so only that image shows. */}
+          {bgCover && !imageSrc && (
             <div className="lg:hidden w-full" data-aos="fade-up">
               <Image
                 src={backgroundImage}

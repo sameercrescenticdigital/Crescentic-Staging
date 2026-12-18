@@ -38,7 +38,7 @@ export default function ShopifyDevelopmentB2B() {
                 ctaLink1="/contact#contact-section"
                 ctaText2="View Our Shopify Work"
                 ctaLink2="/case-studies"
-                imageSrc=""
+                imageSrc="/imgs/services/shopify-b2b-right.webp"
                 industry=""
                 imgWidth={1060}
                 imgHeight={792}
@@ -46,11 +46,11 @@ export default function ShopifyDevelopmentB2B() {
                 subtitleStyle="bg-orange-500 text-white px-4 py-1 inline-block mb-4 rounded-full"
                 btn1Variant="orange"
                 btn2Variant="underline"
-                backgroundImage="/imgs/services/shopify-b2b.webp"
+                backgroundImage="/imgs/services/new-pages-banner.webp"
                 bgCover
                 bgPosition="right center"
                 bgOverlay
-                bgDarken={0.5}
+                bgPositionMobile={"center center"}
             />
             <SplitText />
             <WhatWeBuild />
