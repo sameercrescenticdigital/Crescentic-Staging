@@ -49,19 +49,19 @@ export default function EcommerceCRO() {
                 ctaLink1="/contact#contact-section"
                 ctaText2="View Our Ecommerce Work"
                 ctaLink2="/case-studies"
-                imageSrc=""
+                imageSrc="/imgs/services/ecommerce-cro/ecommerce-cro-right.webp"
                 industry=""
-                imgWidth={1060}
-                imgHeight={792}
+                imgWidth={1342}
+                imgHeight={674}
                 subtitle=""
                 subtitleStyle="bg-orange-500 text-white px-4 py-1 inline-block mb-4 rounded-full"
                 btn1Variant="orange"
                 btn2Variant="underline"
-                backgroundImage="/imgs/services/ecommerce-cro/ecommerce-cro.webp"
+                backgroundImage="/imgs/services/new-pages-banner.webp"
                 bgCover
                 bgPosition="right center"
                 bgOverlay
-
+                bgPositionMobile="center"
             />
             <WhyCustom
                 trustText={""}

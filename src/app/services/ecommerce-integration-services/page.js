@@ -50,19 +50,19 @@ export default function EcommerceIntegration() {
                 ctaLink1="/contact#contact-section"
                 ctaText2="View Our Work"
                 ctaLink2="/case-studies"
-                imageSrc=""
+                imageSrc="/imgs/services/ecommerce-integration/ecommerce-integ-right.webp"
                 industry=""
-                imgWidth={1060}
-                imgHeight={792}
+                imgWidth={1342}
+                imgHeight={802}
                 subtitle=""
                 subtitleStyle="bg-orange-500 text-white px-4 py-1 inline-block mb-4 rounded-full"
                 btn1Variant="orange"
                 btn2Variant="underline"
-                backgroundImage="/imgs/services/ecommerce-integration/ecommerce-integration.webp"
+                backgroundImage="/imgs/services/new-pages-banner.webp"
                 bgCover
                 bgPosition="right center"
                 bgOverlay
-                 bgDarken={0.5}
+                bgPositionMobile="center"
             />
 
             <SplitText

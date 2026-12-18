@@ -77,7 +77,7 @@ const AiBanner = ({
 
   return (
     <section
-      className={`bg-gray-900 text-white py-24 ${layered ? "relative overflow-hidden" : ""} ${bgCover ? "" : posClass}`}
+      className={`bg-gray-900 text-white py-24 ${layered ? "relative overflow-hidden" : ""}${!bgCover && posClass ? ` ${posClass}` : ""}`}
       style={
         bgCover
           ? undefined

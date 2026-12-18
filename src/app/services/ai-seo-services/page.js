@@ -76,19 +76,19 @@ export default function AiSeoServices() {
                 ctaLink1="/contact#contact-section"
                 ctaText2="Discuss Your SEO Project"
                 ctaLink2="/contact#contact-section"
-                imageSrc=""
+                imageSrc="/imgs/services/ai-seo-services/ai-seo-right.webp"
                 industry=""
-                imgWidth={1060}
-                imgHeight={792}
+                imgWidth={1454}
+                imgHeight={802}
                 subtitle=""
                 subtitleStyle="bg-orange-500 text-white px-4 py-1 inline-block mb-4 rounded-full"
                 btn1Variant="orange"
                 btn2Variant="underline"
-                backgroundImage="/imgs/services/ai-seo-services/ai-seo-bg.webp"
+                backgroundImage="/imgs/services/new-pages-banner.webp"
                 bgCover
                 bgPosition="right center"
                 bgOverlay
-                    bgDarken={0.5}
+                bgPositionMobile={"center"}
             />
             <WhyCustom
                 trustText={""}

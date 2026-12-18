@@ -64,19 +64,19 @@ export default function EcommerceSupport() {
                 ctaLink1="/contact#contact-section"
                 ctaText2="Discuss Ongoing Support"
                 ctaLink2="/contact#contact-section"
-                imageSrc=""
+                imageSrc="/imgs/services/ecommerce-support-services/ecom-support-right.webp"
                 industry=""
-                imgWidth={1060}
-                imgHeight={792}
+                imgWidth={1454}
+                imgHeight={802}
                 subtitle=""
                 subtitleStyle="bg-orange-500 text-white px-4 py-1 inline-block mb-4 rounded-full"
                 btn1Variant="orange"
                 btn2Variant="underline"
-                backgroundImage="/imgs/services/ecommerce-support-services/ecommerce-support-services.webp"
+                backgroundImage="/imgs/services/new-pages-banner.webp"
                 bgCover
                 bgPosition="right center"
                 bgOverlay
- bgDarken={0.5}
+                bgPositionMobile="center"
             />
             <WhyCustom
                 trustText={""}
