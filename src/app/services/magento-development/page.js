@@ -54,8 +54,6 @@ export default function MagentoDevelopment() {
         description={<>
           When your store has complex catalogs, business buyers, or tools that need to share data, standard features may not fit the way you work. Crescentic provides <strong>Magento development services</strong> for teams that need custom features, B2B workflows, system links, and ongoing updates to Magento or Adobe Commerce.
           <br />
-          <br />
-          First, bring us a real store challenge. Next, we will review your workflow and learn what your team needs. Then, we will suggest a clear next step.
         </>}
         ctaText1="Book A Magento Consultation"
         ctaLink1="/contact#contact-section"
